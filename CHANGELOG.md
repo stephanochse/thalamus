@@ -1,5 +1,27 @@
 # Weekly changes
 
+## 2026-11-30
+
+Sources: 6 ok.
+
+Pick changes:
+
+- Negotiation, debate and persuasion, budget: Gemma 4 26B A4B -> GLM 5.3 Flash
+- Strategy, plans and decisions, budget: MiMo-V2.6-Flash -> GLM 5.3 Flash
+- Business, finance and analysis, budget: DeepSeek V4 Flash 0423 -> GLM 5.3 Flash
+- Health and medical, budget: DeepSeek V4.1 Flash (Max) -> Hy3
+- Math and hard reasoning, budget: MiMo-V2.6-Flash -> GLM 5.3 Flash
+- Translation and other languages, budget: MiMo-V2.6-Flash -> GLM 5.3 Flash
+- Following instructions and structured output, budget: Gemma 4 26B A4B -> GLM 5.3 Flash
+- Writing code, budget: MiMo-V2.6-Flash -> GLM 5.3 Flash
+- Backends, SaaS and system design, budget: DeepSeek V4 Flash 0423 -> GLM 5.3 Flash
+- Games, 3D and interactive scenes, value: Claude Opus 5.5 (Max) -> Gemini 4 Neon (xHigh)
+- Reading images, screenshots and documents, best: Claude Opus 5.5 (High) -> Claude Fable 5 (High)
+- Decks, slides and one-pagers, budget: DeepSeek V4 Flash 0423 -> GLM 5.3 Flash
+- Bulk work at the lowest price, budget: MiMo-V2.6-Flash -> GLM 5.3 Flash
+
+Newly scored (2): Seedream 5.5 (ByteDance), Qwen3-235B-A22B-Thinking-2507 (Alibaba (Qwen))
+
 ## 2026-11-25
 
 Sources: 6 ok.

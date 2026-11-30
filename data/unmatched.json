@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-25",
+ "updated": "2026-11-30",
  "note": "Add an entry to data/aliases.json to merge these.",
  "records": [
   {
@@ -163,12 +163,6 @@
    "source_id": "llm:Muse Glimmer",
    "name": "Muse Glimmer",
    "lab": "meta"
-  },
-  {
-   "source": "arena",
-   "source_id": "llm:Kimi K2 Preview (0905)",
-   "name": "Kimi K2 Preview (0905)",
-   "lab": "moonshot"
   },
   {
    "source": "arena",
@@ -1344,7 +1338,7 @@
    "source": "arena",
    "source_id": "llm:InternVL2 26B",
    "name": "InternVL2 26B",
-   "lab": null
+   "lab": "opengvlab"
   },
   {
    "source": "arena",
@@ -1374,7 +1368,7 @@
    "source": "arena",
    "source_id": "llm:Yi Vision",
    "name": "Yi Vision",
-   "lab": null
+   "lab": "zeroone-ai"
   },
   {
    "source": "arena",
@@ -1392,7 +1386,7 @@
    "source": "arena",
    "source_id": "llm:InternVL2 4B",
    "name": "InternVL2 4B",
-   "lab": null
+   "lab": "opengvlab"
   },
   {
    "source": "arena",
@@ -1404,7 +1398,7 @@
    "source": "arena",
    "source_id": "llm:LLaVA 1.6 34B",
    "name": "LLaVA 1.6 34B",
-   "lab": null
+   "lab": "llava"
   },
   {
    "source": "arena",
@@ -1416,13 +1410,13 @@
    "source": "arena",
    "source_id": "llm:LLaVA-OneVision Qwen2 72B OV",
    "name": "LLaVA-OneVision Qwen2 72B OV",
-   "lab": null
+   "lab": "llava"
   },
   {
    "source": "arena",
    "source_id": "llm:MiniCPM-V 2.6",
    "name": "MiniCPM-V 2.6",
-   "lab": null
+   "lab": "openbmb"
   },
   {
    "source": "arena",
@@ -1633,6 +1627,12 @@
    "source_id": "mai-code-1-flash",
    "name": "MAI-Code-1-Flash",
    "lab": "Microsoft"
+  },
+  {
+   "source": "llmstats",
+   "source_id": "qwen3-235b-a22b-thinking-2507",
+   "name": "Qwen3-235B-A22B-Thinking-2507",
+   "lab": "Alibaba Cloud / Qwen Team"
   },
   {
    "source": "llmstats",
@@ -1984,15 +1984,15 @@
   },
   {
    "source": "llmstats",
-   "source_id": "mistral-small-24b-instruct-2501",
-   "name": "Mistral Small 3 24B Instruct",
-   "lab": "Mistral AI"
-  },
-  {
-   "source": "llmstats",
    "source_id": "hermes-3-70b",
    "name": "Hermes 3 70B",
    "lab": "Nous Research"
+  },
+  {
+   "source": "llmstats",
+   "source_id": "mistral-small-24b-instruct-2501",
+   "name": "Mistral Small 3 24B Instruct",
+   "lab": "Mistral AI"
   },
   {
    "source": "llmstats",
