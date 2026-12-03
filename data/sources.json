@@ -1,13 +1,13 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-03",
  "sources": {
   "openrouter": {
    "name": "OpenRouter models",
    "url": "https://openrouter.ai/api/v1/models",
    "attribution": "Model ids, prices and context windows from OpenRouter (openrouter.ai).",
    "ok": true,
-   "rows": 354,
-   "fetched": "2026-11-30",
+   "rows": 358,
+   "fetched": "2026-12-03",
    "seconds": 0.1
   },
   "arena": {
@@ -15,36 +15,36 @@
    "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
    "attribution": "Human-preference ratings from Arena (arena.ai), dataset CC BY 4.0.",
    "ok": true,
-   "rows": 799,
-   "fetched": "2026-11-30",
-   "seconds": 3.8
+   "rows": 800,
+   "fetched": "2026-12-03",
+   "seconds": 1.4
   },
   "llmstats": {
    "name": "llm-stats",
    "url": "https://llm-stats.com",
    "attribution": "Category indexes from llm-stats.com.",
    "ok": true,
-   "rows": 425,
-   "fetched": "2026-11-30",
-   "seconds": 3.9
+   "rows": 426,
+   "fetched": "2026-12-03",
+   "seconds": 1.6
   },
   "epoch": {
    "name": "Epoch AI benchmarking hub",
    "url": "https://epoch.ai/data/benchmark_data.zip",
    "attribution": "Benchmark data from Epoch AI (epoch.ai), CC BY 4.0.",
    "ok": true,
-   "rows": 296,
-   "fetched": "2026-11-30",
-   "seconds": 0.4
+   "rows": 297,
+   "fetched": "2026-12-03",
+   "seconds": 0.1
   },
   "vectara": {
    "name": "Vectara hallucination leaderboard",
    "url": "https://raw.githubusercontent.com/vectara/hallucination-leaderboard/main/README.md",
    "attribution": "Hallucination rates from Vectara's HHEM leaderboard (github.com/vectara/hallucination-leaderboard), Apache-2.0.",
    "ok": true,
-   "rows": 117,
-   "fetched": "2026-11-30",
-   "seconds": 0.1
+   "rows": 120,
+   "fetched": "2026-12-03",
+   "seconds": 0.0
   },
   "tau2": {
    "name": "tau2-bench (Sierra)",
@@ -52,8 +52,8 @@
    "attribution": "Agent results from tau2-bench by Sierra (github.com/sierra-research/tau2-bench), MIT.",
    "ok": true,
    "rows": 27,
-   "fetched": "2026-11-30",
-   "seconds": 0.4
+   "fetched": "2026-12-03",
+   "seconds": 0.3
   }
  }
 }

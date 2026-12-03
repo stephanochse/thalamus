@@ -1,5 +1,44 @@
 # Weekly changes
 
+## 2026-12-03
+
+Sources: 6 ok.
+
+Pick changes:
+
+- Everyday questions and chat, value: Gemini 4 Carbon (High) -> Gemini 4 Neon (High)
+- Everyday questions and chat, budget: GLM 5.3 Flash -> GPT-6 Luna (Max)
+- Negotiation, debate and persuasion, value: Gemini 4 Carbon (High) -> Gemini 4 Neon (High)
+- Negotiation, debate and persuasion, budget: GLM 5.3 Flash -> Gemma 4 26B A4B
+- Learning a skill and being taught, value: Gemini 4 Carbon (High) -> Gemini 4 Neon (High)
+- Strategy, plans and decisions, value: Gemini 4 Carbon (High) -> GPT-6.1 Sol (Max)
+- Strategy, plans and decisions, budget: GLM 5.3 Flash -> MiMo-V2.6-Flash
+- Business, finance and analysis, budget: GLM 5.3 Flash -> DeepSeek V4 Flash 0423
+- Legal and compliance, budget: DeepSeek V4.1 Flash (Max) -> DeepSeek V3.1 Terminus (Thinking)
+- Health and medical, value: Gemini 4 Carbon (High) -> Gemini 4 Neon (High)
+- Research and facts, budget: DeepSeek V4.1 Flash (Max) -> Muse Spark 1.3 (Max)
+- Math and hard reasoning, budget: GLM 5.3 Flash -> MiMo-V2.6-Flash
+- Writing, copy and voice, value: Gemini 4 Carbon (High) -> Gemini 4 Neon (High)
+- Writing, copy and voice, budget: GLM 5.3 Flash -> Hy3
+- Personality and conversation, value: Gemini 4 Carbon (High) -> Gemini 4 Neon (High)
+- Personality and conversation, budget: GLM 5.3 Flash -> Hy3
+- Translation and other languages, budget: GLM 5.3 Flash -> MiMo-V2.6-Flash
+- Following instructions and structured output, budget: GLM 5.3 Flash -> Gemma 4 26B A4B
+- Writing code, value: Gemini 4 Carbon (High) -> Claude Sonnet 5.5 (xHigh)
+- Writing code, budget: GLM 5.3 Flash -> MiMo-V2.6-Flash
+- Backends, SaaS and system design, value: Gemini 4 Carbon (High) -> GPT-6.1 Sol (Max)
+- Backends, SaaS and system design, budget: GLM 5.3 Flash -> DeepSeek V4 Flash 0423
+- Autonomous coding agents, budget: Gemini 4 Carbon (High) -> Claude Sonnet 5.5 (Max)
+- Code review and debugging, value: Gemini 4 Carbon (High) -> Gemini 4 Neon (High)
+- Code review and debugging, budget: GLM 5.3 Flash -> GPT-6 Luna (Max)
+- Tool use and multi-step agents, budget: Gemini 4 Carbon (High) -> Claude Sonnet 5.5 (Max)
+- Decks, slides and one-pagers, budget: GLM 5.3 Flash -> DeepSeek V4 Flash 0423
+- Animate an image into video, best: Gemini Omni 1.1 Flash -> kling-4.0-20261103
+- Bulk work at the lowest price, value: Gemini 4 Carbon (High) -> Gemini 4 Neon
+- Bulk work at the lowest price, budget: GLM 5.3 Flash -> DeepSeek V4.1 Flash 1017
+
+Newly scored (5): Amazon Ergo (Amazon), DeepSeek-V4.1-Flash-20260910 (DeepSeek), Gemini 2.5 Flash (Google), kling-4.0-20261103 (Kuaishou (Kling)), Doubao Seed 1.8 (ByteDance)
+
 ## 2026-11-30
 
 Sources: 6 ok.
