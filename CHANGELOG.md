@@ -1,5 +1,15 @@
 # Weekly changes
 
+## 2026-12-04
+
+Sources: 6 ok.
+
+Pick changes:
+
+- Games, 3D and interactive scenes, value: Gemini 4 Neon (xHigh) -> GPT-6.1 Sol (Max)
+
+Newly scored (3): Step 5 (StepFun), Ergo (Amazon), Solar Mini 4 (Upstage)
+
 ## 2026-12-03
 
 Sources: 6 ok.

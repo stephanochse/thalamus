@@ -1,4 +1,4 @@
-# The brain, week of 2026-12-03
+# The brain, week of 2026-12-04
 
 Thalamus checks its own inputs every week before it trusts them, keeps a memory of past weeks and writes down here what it learned. The weekly sync rewrites this page. How each check works is at the bottom.
 
@@ -12,6 +12,8 @@ Thalamus checks its own inputs every week before it trusts them, keeps a memory 
 
 - Gemini 4 Neon (High) up 4 places to #2 for strategy, plans and decisions
 - Gemini 4 Neon (High) up 3 places to #2 for everyday questions and chat
+- Claude Fable 5.1 (Max) up 3 places to #8 for tool use and multi-step agents
+- Gemini 4 Argon (High) up 3 places to #10 for tool use and multi-step agents
 
 ## How much it trusts each source
 
@@ -22,8 +24,8 @@ Agreement is the rank correlation between one source's view of every job and all
 | arena | 0.605 | 0.609 | 1.0 | 1.0 |
 | epoch | 0.811 | 0.827 | 1.0 | 1.0 |
 | llmstats | 0.57 | 0.583 | 1.0 | 1.0 |
-| tau2 | 0.67 | 0.683 | 1.0 | 1.0 |
-| vectara | -0.238 | -0.226 | 1.0 | 1.0 |
+| tau2 | 0.675 | 0.685 | 1.0 | 1.0 |
+| vectara | -0.24 | -0.227 | 1.0 | 1.0 |
 
 ## Left out this week
 
@@ -34,7 +36,7 @@ Agreement is the rank correlation between one source's view of every job and all
 | Lab | Jobs won | Top 3 in | Strongest at |
 |---|---|---|---|
 | Google | 14 | 19 | Everyday questions and chat (Gemini 4 Carbon (High)), 100% of the top score |
-| Anthropic | 9 | 18 | Research and facts (Claude Opus 5 (Max)), 100% of the top score |
+| Anthropic | 9 | 17 | Research and facts (Claude Opus 5 (Max)), 100% of the top score |
 | OpenAI | 4 | 7 | Image generation (GPT-Image-2.6 Sunburst (Medium)), 100% of the top score |
 | Alibaba (Qwen) | 2 | 4 | Following instructions and structured output (Qwen3.8 Max (xHigh)), 100% of the top score |
 | Meta | 1 | 2 | Video from text (Muse Video), 100% of the top score |
@@ -56,15 +58,15 @@ Strong models ranked on far less evidence than the others in the same table, usu
 
 - Claude Fable 5.2 (xHigh): #1 for games, 3d and interactive scenes on 2 signals (59% of the evidence)
 - Claude Opus 5.5 (Max): #2 for games, 3d and interactive scenes on 2 signals (59% of the evidence)
-- Claude Opus 5.5 (High): #2 for decks, slides and one-pagers on 4 signals (71% of the evidence)
+- Claude Opus 5.5 (High): #3 for decks, slides and one-pagers on 4 signals (71% of the evidence)
 - Gemini 4 Neon (High): #5 for decks, slides and one-pagers on 4 signals (71% of the evidence)
 - Gemini 4 Hydrogen (High): #8 for math and hard reasoning on 2 signals (80% of the evidence)
 - Gemini 3.8 Flash (High): #9 for math and hard reasoning on 2 signals (80% of the evidence)
 - Claude Fable 5.2 (Max): #6 for decks, slides and one-pagers on 4 signals (71% of the evidence)
 - Claude Fable 5.1 (Max): #1 for long documents and big codebases on 1 signal (67% of the evidence)
 - Gemini 4 Neon (xHigh): #9 for games, 3d and interactive scenes on 2 signals (59% of the evidence)
+- GPT-6.2 Astra (Max): #6 for websites, ui and screenshot-to-code on 1 signal (53% of the evidence)
 - Claude Opus 5 (High): #2 for long documents and big codebases on 1 signal (67% of the evidence)
-- GPT-6.2 Astra (Max): #8 for websites, ui and screenshot-to-code on 1 signal (53% of the evidence)
 - GPT-6.2 Sol (Max): #9 for websites, ui and screenshot-to-code on 1 signal (53% of the evidence)
 
 ## Names it couldn't match

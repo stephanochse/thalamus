@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "note": "Add an entry to data/aliases.json to merge these.",
  "records": [
   {
@@ -1264,6 +1264,12 @@
   },
   {
    "source": "arena",
+   "source_id": "llm:Ergo",
+   "name": "Ergo",
+   "lab": "amazon"
+  },
+  {
+   "source": "arena",
    "source_id": "llm:U2 Flash",
    "name": "U2 Flash",
    "lab": "unisound"
@@ -1603,6 +1609,12 @@
    "source_id": "mai-thinking-1",
    "name": "MAI-Thinking-1",
    "lab": "Microsoft"
+  },
+  {
+   "source": "llmstats",
+   "source_id": "solar-mini4",
+   "name": "Solar Mini 4",
+   "lab": "Upstage"
   },
   {
    "source": "llmstats",
