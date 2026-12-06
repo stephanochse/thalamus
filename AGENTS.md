@@ -75,7 +75,7 @@ Run `doctor`. It names the failed lane and the fix (`codex login`, `claude` then
 ## 8. This week's picks
 
 <!-- thalamus:picks:start -->
-Current picks, week of 2026-12-04 (ids are OpenRouter slugs):
+Current picks, week of 2026-12-06 (ids are OpenRouter slugs):
 
 | Job | Best | Value | Budget | Other lab | Mix saves |
 |---|---|---|---|---|---|
@@ -95,7 +95,7 @@ Current picks, week of 2026-12-04 (ids are OpenRouter slugs):
 | Translation and other languages | Gemini 4 Carbon (High) `google/gemini-4-carbon` | Gemini 3.7 Flash (High) `google/gemini-3.7-flash` | MiMo-V2.6-Flash `xiaomi/mimo-v2.6-flash` | Muse Wonder (Max) `meta/muse-wonder` | 83% |
 | Following instructions and structured output | Qwen3.8 Max (xHigh) `qwen/qwen3.8-max-0902` | Gemini 3.8 Flash (High) `google/gemini-3.8-flash` | Gemma 4 26B A4B `google/gemma-4-26b-a4b-it` | Gemini 4 Carbon (High) `google/gemini-4-carbon` |  |
 | Writing code | Gemini 4 Carbon (High) `google/gemini-4-carbon` | Claude Sonnet 5.5 (xHigh) `anthropic/claude-sonnet-5.5` | MiMo-V2.6-Flash `xiaomi/mimo-v2.6-flash` | GPT-6 Astra (Max) `openai/gpt-6-astra` | 74% |
-| Backends, SaaS and system design | Gemini 4 Carbon (High) `google/gemini-4-carbon` | GPT-6.1 Sol (Max) `openai/gpt-6.1-sol` | DeepSeek V4 Flash 0423 `deepseek/deepseek-v4-flash` | Claude Opus 4.7 (Max) `anthropic/claude-opus-4.7` | 74% |
+| Backends, SaaS and system design | Gemini 4 Carbon (High) `google/gemini-4-carbon` | GPT-6.1 Sol (Max) `openai/gpt-6.1-sol` | Gemma 4 26B A4B `google/gemma-4-26b-a4b-it` | Claude Opus 4.7 (Max) `anthropic/claude-opus-4.7` | 74% |
 | Autonomous coding agents | Claude Fable 5.2 (Max) `anthropic/claude-fable-5.2` | Claude Fable 5.2 (Max) `anthropic/claude-fable-5.2` | Claude Sonnet 5.5 (Max) `anthropic/claude-sonnet-5.5` | Gemini 4 Neon (xHigh) `google/gemini-4-neon` | 45% |
 | Code review and debugging | Gemini 4 Carbon (High) `google/gemini-4-carbon` | Gemini 4 Neon (High) `google/gemini-4-neon` | GPT-6 Luna (Max) `openai/gpt-6-luna` | Claude Opus 4.7 (Max) `anthropic/claude-opus-4.7` | 66% |
 | Websites, UI and screenshot-to-code | Claude Opus 5.5 (Max) `anthropic/claude-opus-5.5` | Claude Sonnet 5.5 (xHigh) `anthropic/claude-sonnet-5.5` | GPT-6.1 Terra (Max) `openai/gpt-6.1-terra` | GPT-6 Astra (Max) `openai/gpt-6-astra` | 60% |

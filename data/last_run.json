@@ -1,7 +1,7 @@
 {
- "ran": "2026-12-04T03:30:34+00:00",
+ "ran": "2026-12-06T03:30:31+00:00",
  "sources_ok": 6,
  "sources_total": 6,
- "models": 1119,
- "scored": 983
+ "models": 1118,
+ "scored": 985
 }

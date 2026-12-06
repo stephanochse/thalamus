@@ -1,5 +1,15 @@
 # Weekly changes
 
+## 2026-12-06
+
+Sources: 6 ok.
+
+Pick changes:
+
+- Backends, SaaS and system design, budget: DeepSeek V4 Flash 0423 -> Gemma 4 26B A4B
+
+Newly scored (11): Qwen4 35B A3B (Alibaba (Qwen)), MiniMax M4 (MiniMax), Claude Mythos 5.2 (Anthropic), Claude Mythos 5.1 (Anthropic), GPT-4 (OpenAI), GPT-3.5 Turbo (OpenAI), Ernie 5.5 Flash Preview (Baidu), Devstral 2 (Mistral), MedGemma 2 26B-A4B IT (Google), MedGemma 2 E4B IT (Google), Mixtral 8x22B (Mistral)
+
 ## 2026-12-04
 
 Sources: 6 ok.

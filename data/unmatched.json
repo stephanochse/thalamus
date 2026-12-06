@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "note": "Add an entry to data/aliases.json to merge these.",
  "records": [
   {
@@ -598,12 +598,6 @@
   },
   {
    "source": "arena",
-   "source_id": "llm:Mistral Large (2411)",
-   "name": "Mistral Large (2411)",
-   "lab": "mistral"
-  },
-  {
-   "source": "arena",
    "source_id": "llm:Mercury",
    "name": "Mercury",
    "lab": "inception-ai"
@@ -655,6 +649,12 @@
    "source_id": "llm:Reka Core (20240904)",
    "name": "Reka Core (20240904)",
    "lab": null
+  },
+  {
+   "source": "arena",
+   "source_id": "llm:GPT-4 (0314)",
+   "name": "GPT-4 (0314)",
+   "lab": "openai"
   },
   {
    "source": "arena",
@@ -805,6 +805,12 @@
    "source_id": "llm:Mixtral 8x22B Instruct v0.1",
    "name": "Mixtral 8x22B Instruct v0.1",
    "lab": "mistral"
+  },
+  {
+   "source": "arena",
+   "source_id": "llm:GPT-3.5 Turbo (0125)",
+   "name": "GPT-3.5 Turbo (0125)",
+   "lab": "openai"
   },
   {
    "source": "arena",
@@ -1270,6 +1276,12 @@
   },
   {
    "source": "arena",
+   "source_id": "llm:Ernie 5.5 Flash Preview",
+   "name": "Ernie 5.5 Flash Preview",
+   "lab": "baidu"
+  },
+  {
+   "source": "arena",
    "source_id": "llm:U2 Flash",
    "name": "U2 Flash",
    "lab": "unisound"
@@ -1303,6 +1315,12 @@
    "source_id": "llm:KAT-Coder-Pro V1",
    "name": "KAT-Coder-Pro V1",
    "lab": "kwaikat"
+  },
+  {
+   "source": "arena",
+   "source_id": "llm:Devstral 2",
+   "name": "Devstral 2",
+   "lab": "mistral"
   },
   {
    "source": "arena",
@@ -1468,21 +1486,9 @@
   },
   {
    "source": "llmstats",
-   "source_id": "claude-mythos-5-2",
-   "name": "Claude Mythos 5.2",
-   "lab": "Anthropic"
-  },
-  {
-   "source": "llmstats",
    "source_id": "claude-mythos-preview",
    "name": "Claude Mythos Preview",
    "lab": "Anthropic"
-  },
-  {
-   "source": "llmstats",
-   "source_id": "ernie-5.5-flash-preview",
-   "name": "ERNIE 5.5 Flash Preview",
-   "lab": "Baidu"
   },
   {
    "source": "llmstats",
@@ -1501,12 +1507,6 @@
    "source_id": "swe-2-flash",
    "name": "SWE-2 Flash",
    "lab": "Cognition"
-  },
-  {
-   "source": "llmstats",
-   "source_id": "claude-mythos-5-1",
-   "name": "Claude Mythos 5.1",
-   "lab": "Anthropic"
   },
   {
    "source": "llmstats",
@@ -1906,6 +1906,12 @@
   },
   {
    "source": "llmstats",
+   "source_id": "medgemma-2-26b-a4b-it",
+   "name": "MedGemma 2 26B-A4B IT",
+   "lab": "Google"
+  },
+  {
+   "source": "llmstats",
    "source_id": "deepseek-r1-distill-qwen-14b",
    "name": "DeepSeek R1 Distill Qwen 14B",
    "lab": "DeepSeek"
@@ -1921,6 +1927,12 @@
    "source_id": "magistral-small-2506",
    "name": "Magistral Small 2506",
    "lab": "Mistral AI"
+  },
+  {
+   "source": "llmstats",
+   "source_id": "medgemma-4b-it",
+   "name": "MedGemma 4B IT",
+   "lab": "Google"
   },
   {
    "source": "llmstats",
@@ -2122,6 +2134,12 @@
   },
   {
    "source": "llmstats",
+   "source_id": "medgemma-2-e4b-it",
+   "name": "MedGemma 2 E4B IT",
+   "lab": "Google"
+  },
+  {
+   "source": "llmstats",
    "source_id": "llama-3.2-11b-instruct",
    "name": "Llama 3.2 11B Instruct",
    "lab": "Meta"
@@ -2167,12 +2185,6 @@
    "source_id": "phi-4-mini",
    "name": "Phi 4 Mini",
    "lab": "Microsoft"
-  },
-  {
-   "source": "llmstats",
-   "source_id": "medgemma-4b-it",
-   "name": "MedGemma 4B IT",
-   "lab": "Google"
   },
   {
    "source": "llmstats",
@@ -2287,6 +2299,12 @@
    "source_id": "DeepSeek-V2 (MoE-236B, May 2024)",
    "name": "DeepSeek-V2 (MoE-236B, May 2024)",
    "lab": "DeepSeek"
+  },
+  {
+   "source": "epoch",
+   "source_id": "Mixtral 8x22B",
+   "name": "Mixtral 8x22B",
+   "lab": "Mistral AI"
   },
   {
    "source": "epoch",
