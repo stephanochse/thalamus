@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "note": "Add an entry to data/aliases.json to merge these.",
  "records": [
   {
@@ -2068,15 +2068,15 @@
   },
   {
    "source": "llmstats",
-   "source_id": "granite-3.3-8b-instruct",
-   "name": "Granite 3.3 8B Instruct",
-   "lab": "IBM"
-  },
-  {
-   "source": "llmstats",
    "source_id": "nova-micro",
    "name": "Nova Micro",
    "lab": "Amazon"
+  },
+  {
+   "source": "llmstats",
+   "source_id": "granite-3.3-8b-instruct",
+   "name": "Granite 3.3 8B Instruct",
+   "lab": "IBM"
   },
   {
    "source": "llmstats",

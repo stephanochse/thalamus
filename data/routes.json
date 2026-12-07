@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "sources": {
   "openrouter": {
    "name": "OpenRouter models",
@@ -7,7 +7,7 @@
    "attribution": "Model ids, prices and context windows from OpenRouter (openrouter.ai).",
    "ok": true,
    "rows": 352,
-   "fetched": "2026-12-06",
+   "fetched": "2026-12-07",
    "seconds": 0.1
   },
   "arena": {
@@ -16,8 +16,8 @@
    "attribution": "Human-preference ratings from Arena (arena.ai), dataset CC BY 4.0.",
    "ok": true,
    "rows": 806,
-   "fetched": "2026-12-06",
-   "seconds": 3.4
+   "fetched": "2026-12-07",
+   "seconds": 2.0
   },
   "llmstats": {
    "name": "llm-stats",
@@ -25,8 +25,8 @@
    "attribution": "Category indexes from llm-stats.com.",
    "ok": true,
    "rows": 430,
-   "fetched": "2026-12-06",
-   "seconds": 5.4
+   "fetched": "2026-12-07",
+   "seconds": 3.5
   },
   "epoch": {
    "name": "Epoch AI benchmarking hub",
@@ -34,8 +34,8 @@
    "attribution": "Benchmark data from Epoch AI (epoch.ai), CC BY 4.0.",
    "ok": true,
    "rows": 297,
-   "fetched": "2026-12-06",
-   "seconds": 0.1
+   "fetched": "2026-12-07",
+   "seconds": 0.3
   },
   "vectara": {
    "name": "Vectara hallucination leaderboard",
@@ -43,7 +43,7 @@
    "attribution": "Hallucination rates from Vectara's HHEM leaderboard (github.com/vectara/hallucination-leaderboard), Apache-2.0.",
    "ok": true,
    "rows": 120,
-   "fetched": "2026-12-06",
+   "fetched": "2026-12-07",
    "seconds": 0.1
   },
   "tau2": {
@@ -52,7 +52,7 @@
    "attribution": "Agent results from tau2-bench by Sierra (github.com/sierra-research/tau2-bench), MIT.",
    "ok": true,
    "rows": 27,
-   "fetched": "2026-12-06",
+   "fetched": "2026-12-07",
    "seconds": 0.6
   }
  },
@@ -467,7 +467,7 @@
      "open_weights": false,
      "score": 84.8,
      "coverage": 1.0,
-     "price": 11.25,
+     "price": 12.375,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1050000,
@@ -1423,13 +1423,13 @@
      ]
     },
     "budget": {
-     "id": "openai/gpt-6-luna@max",
-     "name": "GPT-6 Luna (Max)",
-     "lab": "OpenAI",
-     "score": 73.6,
-     "price": 0.2,
+     "id": "z-ai/glm-5.3-flash",
+     "name": "GLM 5.3 Flash",
+     "lab": "Zhipu (Z.ai)",
+     "score": 77.1,
+     "price": 0.0471,
      "price_unit": "usd_per_mtok",
-     "openrouter": "openai/gpt-6-luna",
+     "openrouter": "z-ai/glm-5.3-flash",
      "access": [
       "openrouter"
      ]
@@ -1460,10 +1460,10 @@
     }
    },
    "mix": {
-    "mixed_per_mtok": 2.72,
+    "mixed_per_mtok": 2.628,
     "all_best_per_mtok": 8.0,
     "unit": "M",
-    "saves_pct": 66
+    "saves_pct": 67
    },
    "median_price": 1.5625
   },
@@ -2042,7 +2042,7 @@
      "open_weights": false,
      "score": 88.1,
      "coverage": 1.0,
-     "price": 11.25,
+     "price": 12.375,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1050000,
@@ -2624,7 +2624,7 @@
      "rank": 21,
      "place": 21,
      "of_best": 88,
-     "price": 11.25,
+     "price": 12.375,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -2819,13 +2819,13 @@
      ]
     },
     "budget": {
-     "id": "google/gemma-4-26b-a4b-it",
-     "name": "Gemma 4 26B A4B",
-     "lab": "Google",
-     "score": 75.3,
-     "price": 0.1069,
+     "id": "z-ai/glm-5.3-flash",
+     "name": "GLM 5.3 Flash",
+     "lab": "Zhipu (Z.ai)",
+     "score": 84.2,
+     "price": 0.0471,
      "price_unit": "usd_per_mtok",
-     "openrouter": "google/gemma-4-26b-a4b-it",
+     "openrouter": "z-ai/glm-5.3-flash",
      "access": [
       "openrouter"
      ]
@@ -2856,7 +2856,7 @@
     }
    },
    "mix": {
-    "mixed_per_mtok": 2.664,
+    "mixed_per_mtok": 2.628,
     "all_best_per_mtok": 8.0,
     "unit": "M",
     "saves_pct": 67
@@ -3458,7 +3458,7 @@
      "open_weights": false,
      "score": 85.4,
      "coverage": 1.0,
-     "price": 11.25,
+     "price": 12.375,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1050000,
@@ -4053,7 +4053,7 @@
      "rank": 21,
      "place": 21,
      "of_best": 86,
-     "price": 11.25,
+     "price": 12.375,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -4263,7 +4263,7 @@
      "name": "GLM 5.3 Flash",
      "lab": "Zhipu (Z.ai)",
      "score": 80.7,
-     "price": 0.2375,
+     "price": 0.0471,
      "price_unit": "usd_per_mtok",
      "openrouter": "z-ai/glm-5.3-flash",
      "access": [
@@ -4296,10 +4296,10 @@
     }
    },
    "mix": {
-    "mixed_per_mtok": 2.742,
+    "mixed_per_mtok": 2.628,
     "all_best_per_mtok": 8.0,
     "unit": "M",
-    "saves_pct": 66
+    "saves_pct": 67
    },
    "median_price": 1.55
   },
@@ -4718,7 +4718,7 @@
      "open_weights": false,
      "score": 89.5,
      "coverage": 1.0,
-     "price": 11.25,
+     "price": 12.375,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1050000,
@@ -5661,13 +5661,13 @@
      ]
     },
     "budget": {
-     "id": "xiaomi/mimo-v2.6-flash",
-     "name": "MiMo-V2.6-Flash",
-     "lab": "Xiaomi",
-     "score": 76.7,
-     "price": 0.175,
+     "id": "z-ai/glm-5.3-flash",
+     "name": "GLM 5.3 Flash",
+     "lab": "Zhipu (Z.ai)",
+     "score": 83.4,
+     "price": 0.0471,
      "price_unit": "usd_per_mtok",
-     "openrouter": "xiaomi/mimo-v2.6-flash",
+     "openrouter": "z-ai/glm-5.3-flash",
      "access": [
       "openrouter"
      ]
@@ -5698,10 +5698,10 @@
     }
    },
    "mix": {
-    "mixed_per_mtok": 2.105,
+    "mixed_per_mtok": 2.028,
     "all_best_per_mtok": 8.0,
     "unit": "M",
-    "saves_pct": 74
+    "saves_pct": 75
    },
    "median_price": 1.5625
   },
@@ -6954,13 +6954,13 @@
      ]
     },
     "budget": {
-     "id": "deepseek/deepseek-v4-flash",
-     "name": "DeepSeek V4 Flash 0423",
-     "lab": "DeepSeek",
-     "score": 73.8,
-     "price": 0.1125,
+     "id": "z-ai/glm-5.3-flash",
+     "name": "GLM 5.3 Flash",
+     "lab": "Zhipu (Z.ai)",
+     "score": 78.2,
+     "price": 0.0471,
      "price_unit": "usd_per_mtok",
-     "openrouter": "deepseek/deepseek-v4-flash",
+     "openrouter": "z-ai/glm-5.3-flash",
      "access": [
       "openrouter"
      ]
@@ -6991,7 +6991,7 @@
     }
    },
    "mix": {
-    "mixed_per_mtok": 1.467,
+    "mixed_per_mtok": 1.428,
     "all_best_per_mtok": 8.0,
     "unit": "M",
     "saves_pct": 82
@@ -9814,7 +9814,7 @@
      "open_weights": false,
      "score": 70.5,
      "coverage": 1.0,
-     "price": 11.25,
+     "price": 12.375,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1050000,
@@ -11008,7 +11008,7 @@
      "open_weights": false,
      "score": 76.1,
      "coverage": 1.0,
-     "price": 11.25,
+     "price": 12.375,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1050000,
@@ -12019,7 +12019,7 @@
      "rank": 4,
      "place": 4,
      "of_best": 96,
-     "price": 11.25,
+     "price": 12.375,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -12793,8 +12793,8 @@
     },
     {
      "quality": 85.6,
-     "id": "openai/gpt-5.6-sol@xhigh",
-     "name": "GPT-5.6 Sol (xHigh)",
+     "id": "openai/gpt-5.5@xhigh",
+     "name": "GPT-5.5 (xHigh)",
      "lab": "OpenAI",
      "open_weights": false,
      "score": 85.6,
@@ -12803,15 +12803,16 @@
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1050000,
-     "openrouter": "openai/gpt-5.6-sol",
+     "openrouter": "openai/gpt-5.5",
      "access": [
       "openrouter"
      ],
      "basis": {
-      "arena.math": 89,
-      "epoch.eci": 86,
-      "llmstats.math": 69,
-      "llmstats.gpqa": 96
+      "arena.math": 90,
+      "epoch.eci": 83,
+      "llmstats.math": 80,
+      "llmstats.hle": 66,
+      "llmstats.gpqa": 94
      },
      "pickable": true,
      "unreleased": false,
@@ -12819,8 +12820,8 @@
     },
     {
      "quality": 85.6,
-     "id": "openai/gpt-5.5@xhigh",
-     "name": "GPT-5.5 (xHigh)",
+     "id": "openai/gpt-5.5@search",
+     "name": "GPT-5.5 (Search)",
      "lab": "OpenAI",
      "open_weights": false,
      "score": 85.6,
@@ -12846,26 +12847,25 @@
     },
     {
      "quality": 85.6,
-     "id": "openai/gpt-5.5@search",
-     "name": "GPT-5.5 (Search)",
+     "id": "openai/gpt-5.6-sol@xhigh",
+     "name": "GPT-5.6 Sol (xHigh)",
      "lab": "OpenAI",
      "open_weights": false,
      "score": 85.6,
      "coverage": 1.0,
-     "price": 11.25,
+     "price": 12.375,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1050000,
-     "openrouter": "openai/gpt-5.5",
+     "openrouter": "openai/gpt-5.6-sol",
      "access": [
       "openrouter"
      ],
      "basis": {
-      "arena.math": 90,
-      "epoch.eci": 83,
-      "llmstats.math": 80,
-      "llmstats.hle": 66,
-      "llmstats.gpqa": 94
+      "arena.math": 89,
+      "epoch.eci": 86,
+      "llmstats.math": 69,
+      "llmstats.gpqa": 96
      },
      "pickable": true,
      "unreleased": false,
@@ -13116,7 +13116,7 @@
      "open_weights": true,
      "score": 84.5,
      "coverage": 1.0,
-     "price": 0.2375,
+     "price": 0.0471,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -13472,13 +13472,13 @@
      ]
     },
     "budget": {
-     "id": "xiaomi/mimo-v2.6-flash",
-     "name": "MiMo-V2.6-Flash",
-     "lab": "Xiaomi",
-     "score": 75.8,
-     "price": 0.175,
+     "id": "z-ai/glm-5.3-flash",
+     "name": "GLM 5.3 Flash",
+     "lab": "Zhipu (Z.ai)",
+     "score": 84.5,
+     "price": 0.0471,
      "price_unit": "usd_per_mtok",
-     "openrouter": "xiaomi/mimo-v2.6-flash",
+     "openrouter": "z-ai/glm-5.3-flash",
      "access": [
       "openrouter"
      ]
@@ -13509,7 +13509,7 @@
     }
    },
    "mix": {
-    "mixed_per_mtok": 2.6,
+    "mixed_per_mtok": 2.523,
     "all_best_per_mtok": 20.0,
     "unit": "M",
     "saves_pct": 87
@@ -13838,7 +13838,7 @@
      "open_weights": false,
      "score": 65.9,
      "coverage": 1.0,
-     "price": 11.25,
+     "price": 12.375,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1050000,
@@ -13998,7 +13998,7 @@
      "open_weights": false,
      "score": 59.7,
      "coverage": 0.62,
-     "price": 11.25,
+     "price": 12.375,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1050000,
@@ -15337,7 +15337,7 @@
      "open_weights": false,
      "score": 85.9,
      "coverage": 0.92,
-     "price": 11.25,
+     "price": 12.375,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1050000,
@@ -15778,7 +15778,7 @@
      "rank": 24,
      "place": 22,
      "of_best": 88,
-     "price": 11.25,
+     "price": 12.375,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -15985,13 +15985,13 @@
      ]
     },
     "budget": {
-     "id": "tencent/hy3",
-     "name": "Hy3",
-     "lab": "Tencent",
-     "score": 74.1,
-     "price": 0.231,
+     "id": "z-ai/glm-5.3-flash",
+     "name": "GLM 5.3 Flash",
+     "lab": "Zhipu (Z.ai)",
+     "score": 77.7,
+     "price": 0.0471,
      "price_unit": "usd_per_mtok",
-     "openrouter": "tencent/hy3",
+     "openrouter": "z-ai/glm-5.3-flash",
      "access": [
       "openrouter"
      ]
@@ -16022,10 +16022,10 @@
     }
    },
    "mix": {
-    "mixed_per_mtok": 2.739,
+    "mixed_per_mtok": 2.628,
     "all_best_per_mtok": 8.0,
     "unit": "M",
-    "saves_pct": 66
+    "saves_pct": 67
    },
    "median_price": 1.55
   },
@@ -16829,7 +16829,7 @@
      "open_weights": false,
      "score": 85.8,
      "coverage": 1.0,
-     "price": 11.25,
+     "price": 12.375,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1050000,
@@ -17111,7 +17111,7 @@
      "rank": 32,
      "place": 29,
      "of_best": 86,
-     "price": 11.25,
+     "price": 12.375,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -17295,13 +17295,13 @@
      ]
     },
     "budget": {
-     "id": "tencent/hy3",
-     "name": "Hy3",
-     "lab": "Tencent",
-     "score": 77.0,
-     "price": 0.231,
+     "id": "z-ai/glm-5.3-flash",
+     "name": "GLM 5.3 Flash",
+     "lab": "Zhipu (Z.ai)",
+     "score": 82.0,
+     "price": 0.0471,
      "price_unit": "usd_per_mtok",
-     "openrouter": "tencent/hy3",
+     "openrouter": "z-ai/glm-5.3-flash",
      "access": [
       "openrouter"
      ]
@@ -17332,10 +17332,10 @@
     }
    },
    "mix": {
-    "mixed_per_mtok": 2.739,
+    "mixed_per_mtok": 2.628,
     "all_best_per_mtok": 8.0,
     "unit": "M",
-    "saves_pct": 66
+    "saves_pct": 67
    },
    "median_price": 1.55
   },
@@ -18067,7 +18067,7 @@
      "open_weights": false,
      "score": 86.8,
      "coverage": 0.8,
-     "price": 11.25,
+     "price": 12.375,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1050000,
@@ -18352,7 +18352,7 @@
      "rank": 31,
      "place": 28,
      "of_best": 89,
-     "price": 11.25,
+     "price": 12.375,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -18536,13 +18536,13 @@
      ]
     },
     "budget": {
-     "id": "xiaomi/mimo-v2.6-flash",
-     "name": "MiMo-V2.6-Flash",
-     "lab": "Xiaomi",
-     "score": 75.8,
-     "price": 0.175,
+     "id": "z-ai/glm-5.3-flash",
+     "name": "GLM 5.3 Flash",
+     "lab": "Zhipu (Z.ai)",
+     "score": 84.3,
+     "price": 0.0471,
      "price_unit": "usd_per_mtok",
-     "openrouter": "xiaomi/mimo-v2.6-flash",
+     "openrouter": "z-ai/glm-5.3-flash",
      "access": [
       "openrouter"
      ]
@@ -18573,10 +18573,10 @@
     }
    },
    "mix": {
-    "mixed_per_mtok": 1.355,
+    "mixed_per_mtok": 1.278,
     "all_best_per_mtok": 8.0,
     "unit": "M",
-    "saves_pct": 83
+    "saves_pct": 84
    },
    "median_price": 1.55
   },
@@ -18755,6 +18755,31 @@
      "rank": 5
     },
     {
+     "quality": 80.6,
+     "id": "z-ai/glm-5.3-flash",
+     "name": "GLM 5.3 Flash",
+     "lab": "Zhipu (Z.ai)",
+     "open_weights": true,
+     "score": 71.6,
+     "coverage": 0.64,
+     "price": 0.0471,
+     "price_unit": "usd_per_mtok",
+     "task_cost": null,
+     "context": 1048576,
+     "openrouter": "z-ai/glm-5.3-flash",
+     "access": [
+      "openrouter"
+     ],
+     "basis": {
+      "arena.if": 86,
+      "x.price": 58,
+      "vectara.hallucination": 46
+     },
+     "pickable": true,
+     "unreleased": false,
+     "rank": 6
+    },
+    {
      "quality": 72.9,
      "id": "arena:qwen-3-max@thinking",
      "name": "Qwen3-Max-Preview (Thinking)",
@@ -18777,7 +18802,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 6
+     "rank": 7
     },
     {
      "quality": 76.7,
@@ -18799,7 +18824,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 7
+     "rank": 8
     },
     {
      "quality": 99.3,
@@ -18823,7 +18848,7 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 8
+     "rank": 9
     },
     {
      "quality": 97.3,
@@ -18847,7 +18872,7 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 9
+     "rank": 10
     },
     {
      "quality": 87.4,
@@ -18871,7 +18896,7 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 10
+     "rank": 11
     },
     {
      "quality": 91.1,
@@ -18895,7 +18920,7 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 11
+     "rank": 12
     },
     {
      "quality": 74.0,
@@ -18917,7 +18942,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 12
+     "rank": 13
     },
     {
      "quality": 70.9,
@@ -18941,7 +18966,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 13
+     "rank": 14
     },
     {
      "quality": 86.3,
@@ -18962,31 +18987,6 @@
      "basis": {
       "arena.if": 86,
       "x.price": 32
-     },
-     "pickable": true,
-     "unreleased": false,
-     "rank": 14
-    },
-    {
-     "quality": 80.6,
-     "id": "z-ai/glm-5.3-flash",
-     "name": "GLM 5.3 Flash",
-     "lab": "Zhipu (Z.ai)",
-     "open_weights": true,
-     "score": 67.9,
-     "coverage": 0.64,
-     "price": 0.2375,
-     "price_unit": "usd_per_mtok",
-     "task_cost": null,
-     "context": 1048576,
-     "openrouter": "z-ai/glm-5.3-flash",
-     "access": [
-      "openrouter"
-     ],
-     "basis": {
-      "arena.if": 86,
-      "x.price": 41,
-      "vectara.hallucination": 46
      },
      "pickable": true,
      "unreleased": false,
@@ -19626,25 +19626,25 @@
      "price_unit": "usd_per_mtok"
     },
     {
+     "lab": "Zhipu (Z.ai)",
+     "id": "z-ai/glm-5.3-flash",
+     "name": "GLM 5.3 Flash",
+     "score": 71.6,
+     "rank": 6,
+     "place": 6,
+     "of_best": 92,
+     "price": 0.0471,
+     "price_unit": "usd_per_mtok"
+    },
+    {
      "lab": "Google",
      "id": "google/gemini-4-carbon@high",
      "name": "Gemini 4 Carbon (High)",
      "score": 70.2,
-     "rank": 8,
-     "place": 6,
+     "rank": 9,
+     "place": 7,
      "of_best": 90,
      "price": 8.0,
-     "price_unit": "usd_per_mtok"
-    },
-    {
-     "lab": "Zhipu (Z.ai)",
-     "id": "z-ai/glm-5.3@max",
-     "name": "GLM 5.3 (Max)",
-     "score": 69.5,
-     "rank": 10,
-     "place": 8,
-     "of_best": 89,
-     "price": 0.4023,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -19652,8 +19652,8 @@
      "id": "xiaomi/mimo-v2.6-pro",
      "name": "MiMo-V2.6-Pro",
      "score": 68.0,
-     "rank": 14,
-     "place": 10,
+     "rank": 15,
+     "place": 11,
      "of_best": 87,
      "price": 0.5437,
      "price_unit": "usd_per_mtok"
@@ -19861,37 +19861,37 @@
      ]
     },
     "budget": {
-     "id": "google/gemma-4-26b-a4b-it",
-     "name": "Gemma 4 26B A4B",
-     "lab": "Google",
-     "score": 66.7,
-     "price": 0.1069,
+     "id": "z-ai/glm-5.3-flash",
+     "name": "GLM 5.3 Flash",
+     "lab": "Zhipu (Z.ai)",
+     "score": 71.6,
+     "price": 0.0471,
      "price_unit": "usd_per_mtok",
-     "openrouter": "google/gemma-4-26b-a4b-it",
+     "openrouter": "z-ai/glm-5.3-flash",
      "access": [
       "openrouter"
      ]
     },
     "open": {
-     "id": "z-ai/glm-5.3@max",
-     "name": "GLM 5.3 (Max)",
+     "id": "z-ai/glm-5.3-flash",
+     "name": "GLM 5.3 Flash",
      "lab": "Zhipu (Z.ai)",
-     "score": 69.5,
-     "price": 0.4023,
+     "score": 71.6,
+     "price": 0.0471,
      "price_unit": "usd_per_mtok",
-     "openrouter": "z-ai/glm-5.3",
+     "openrouter": "z-ai/glm-5.3-flash",
      "access": [
       "openrouter"
      ]
     },
     "rival": {
-     "id": "google/gemini-4-carbon@high",
-     "name": "Gemini 4 Carbon (High)",
-     "lab": "Google",
-     "score": 70.2,
-     "price": 8.0,
+     "id": "z-ai/glm-5.3-flash",
+     "name": "GLM 5.3 Flash",
+     "lab": "Zhipu (Z.ai)",
+     "score": 71.6,
+     "price": 0.0471,
      "price_unit": "usd_per_mtok",
-     "openrouter": "google/gemini-4-carbon",
+     "openrouter": "z-ai/glm-5.3-flash",
      "access": [
       "openrouter"
      ]
@@ -20470,7 +20470,7 @@
      "open_weights": false,
      "score": 73.9,
      "coverage": 0.71,
-     "price": 11.25,
+     "price": 12.375,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1050000,
@@ -20836,7 +20836,7 @@
      "open_weights": true,
      "score": 69.1,
      "coverage": 0.71,
-     "price": 0.2375,
+     "price": 0.0471,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -21174,13 +21174,13 @@
      ]
     },
     "budget": {
-     "id": "xiaomi/mimo-v2.6-flash",
-     "name": "MiMo-V2.6-Flash",
-     "lab": "Xiaomi",
-     "score": 69.9,
-     "price": 0.175,
+     "id": "z-ai/glm-5.3-flash",
+     "name": "GLM 5.3 Flash",
+     "lab": "Zhipu (Z.ai)",
+     "score": 69.1,
+     "price": 0.0471,
      "price_unit": "usd_per_mtok",
-     "openrouter": "xiaomi/mimo-v2.6-flash",
+     "openrouter": "z-ai/glm-5.3-flash",
      "access": [
       "openrouter"
      ]
@@ -21211,10 +21211,10 @@
     }
    },
    "mix": {
-    "mixed_per_mtok": 2.105,
+    "mixed_per_mtok": 2.028,
     "all_best_per_mtok": 8.0,
     "unit": "M",
-    "saves_pct": 74
+    "saves_pct": 75
    },
    "median_price": 3.0
   },
@@ -21846,7 +21846,7 @@
      "open_weights": false,
      "score": 87.6,
      "coverage": 0.71,
-     "price": 11.25,
+     "price": 12.375,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1050000,
@@ -22124,7 +22124,7 @@
      "open_weights": true,
      "score": 85.4,
      "coverage": 0.71,
-     "price": 0.2375,
+     "price": 0.0471,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -22515,13 +22515,13 @@
      ]
     },
     "budget": {
-     "id": "google/gemma-4-26b-a4b-it",
-     "name": "Gemma 4 26B A4B",
-     "lab": "Google",
-     "score": 74.7,
-     "price": 0.1069,
+     "id": "z-ai/glm-5.3-flash",
+     "name": "GLM 5.3 Flash",
+     "lab": "Zhipu (Z.ai)",
+     "score": 85.4,
+     "price": 0.0471,
      "price_unit": "usd_per_mtok",
-     "openrouter": "google/gemma-4-26b-a4b-it",
+     "openrouter": "z-ai/glm-5.3-flash",
      "access": [
       "openrouter"
      ]
@@ -22552,10 +22552,10 @@
     }
    },
    "mix": {
-    "mixed_per_mtok": 2.064,
+    "mixed_per_mtok": 2.028,
     "all_best_per_mtok": 8.0,
     "unit": "M",
-    "saves_pct": 74
+    "saves_pct": 75
    },
    "median_price": 1.55
   },
@@ -22996,7 +22996,7 @@
      "open_weights": false,
      "score": 60.9,
      "coverage": 1.0,
-     "price": 11.25,
+     "price": 12.375,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1050000,
@@ -24586,7 +24586,7 @@
      "open_weights": false,
      "score": 80.0,
      "coverage": 0.75,
-     "price": 11.25,
+     "price": 12.375,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1050000,
@@ -25114,13 +25114,13 @@
      ]
     },
     "budget": {
-     "id": "openai/gpt-6-luna@max",
-     "name": "GPT-6 Luna (Max)",
-     "lab": "OpenAI",
-     "score": 72.6,
-     "price": 0.2,
+     "id": "z-ai/glm-5.3-flash",
+     "name": "GLM 5.3 Flash",
+     "lab": "Zhipu (Z.ai)",
+     "score": 75.5,
+     "price": 0.0471,
      "price_unit": "usd_per_mtok",
-     "openrouter": "openai/gpt-6-luna",
+     "openrouter": "z-ai/glm-5.3-flash",
      "access": [
       "openrouter"
      ]
@@ -25151,10 +25151,10 @@
     }
    },
    "mix": {
-    "mixed_per_mtok": 2.72,
+    "mixed_per_mtok": 2.628,
     "all_best_per_mtok": 8.0,
     "unit": "M",
-    "saves_pct": 66
+    "saves_pct": 67
    },
    "median_price": 1.55
   },
@@ -26011,7 +26011,7 @@
      "open_weights": false,
      "score": 62.3,
      "coverage": 0.87,
-     "price": 11.25,
+     "price": 12.375,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1050000,
@@ -26084,7 +26084,7 @@
      "open_weights": true,
      "score": 60.6,
      "coverage": 0.87,
-     "price": 0.2375,
+     "price": 0.0471,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -27058,7 +27058,7 @@
      "open_weights": false,
      "score": 73.9,
      "coverage": 0.88,
-     "price": 11.25,
+     "price": 12.375,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1050000,
@@ -27238,7 +27238,7 @@
      "open_weights": true,
      "score": 71.7,
      "coverage": 0.88,
-     "price": 0.2375,
+     "price": 0.0471,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -28258,7 +28258,7 @@
      "open_weights": false,
      "score": 60.3,
      "coverage": 1.0,
-     "price": 11.25,
+     "price": 12.375,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1050000,
@@ -29819,7 +29819,7 @@
      "open_weights": true,
      "score": 77.2,
      "coverage": 1.0,
-     "price": 0.2375,
+     "price": 0.0471,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -30226,7 +30226,7 @@
      "rank": 28,
      "place": 28,
      "of_best": 80,
-     "price": 0.2375,
+     "price": 0.0471,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -30337,7 +30337,7 @@
      "name": "GLM 5.3 Flash",
      "lab": "Zhipu (Z.ai)",
      "score": 77.2,
-     "price": 0.2375,
+     "price": 0.0471,
      "price_unit": "usd_per_mtok",
      "openrouter": "z-ai/glm-5.3-flash",
      "access": [
@@ -30349,7 +30349,7 @@
      "name": "GLM 5.3 Flash",
      "lab": "Zhipu (Z.ai)",
      "score": 77.2,
-     "price": 0.2375,
+     "price": 0.0471,
      "price_unit": "usd_per_mtok",
      "openrouter": "z-ai/glm-5.3-flash",
      "access": [
@@ -30370,7 +30370,7 @@
     }
    },
    "mix": {
-    "mixed_per_mtok": 2.638,
+    "mixed_per_mtok": 2.523,
     "all_best_per_mtok": 20.0,
     "unit": "M",
     "saves_pct": 87
@@ -30977,7 +30977,7 @@
      "open_weights": false,
      "score": 82.9,
      "coverage": 0.94,
-     "price": 11.25,
+     "price": 12.375,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1050000,
@@ -31713,13 +31713,13 @@
      ]
     },
     "budget": {
-     "id": "deepseek/deepseek-v4-flash",
-     "name": "DeepSeek V4 Flash 0423",
-     "lab": "DeepSeek",
-     "score": 70.6,
-     "price": 0.1125,
+     "id": "z-ai/glm-5.3-flash",
+     "name": "GLM 5.3 Flash",
+     "lab": "Zhipu (Z.ai)",
+     "score": 78.6,
+     "price": 0.0471,
      "price_unit": "usd_per_mtok",
-     "openrouter": "deepseek/deepseek-v4-flash",
+     "openrouter": "z-ai/glm-5.3-flash",
      "access": [
       "openrouter"
      ]
@@ -31750,7 +31750,7 @@
     }
    },
    "mix": {
-    "mixed_per_mtok": 1.768,
+    "mixed_per_mtok": 1.728,
     "all_best_per_mtok": 8.0,
     "unit": "M",
     "saves_pct": 78
@@ -38029,6 +38029,32 @@
      "rank": 4
     },
     {
+     "quality": 82.1,
+     "id": "z-ai/glm-5.3-flash",
+     "name": "GLM 5.3 Flash",
+     "lab": "Zhipu (Z.ai)",
+     "open_weights": true,
+     "score": 70.1,
+     "coverage": 1.0,
+     "price": 0.0471,
+     "price_unit": "usd_per_mtok",
+     "task_cost": null,
+     "context": 1048576,
+     "openrouter": "z-ai/glm-5.3-flash",
+     "access": [
+      "openrouter"
+     ],
+     "basis": {
+      "epoch.eci": 74,
+      "arena.text": 86,
+      "x.price": 58,
+      "arena.if": 86
+     },
+     "pickable": true,
+     "unreleased": false,
+     "rank": 5
+    },
+    {
      "quality": 70.2,
      "id": "arena:claude-opus-4@thinking",
      "name": "Claude Opus 4 (Thinking 16K, 20250514)",
@@ -38049,7 +38075,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 5
+     "rank": 6
     },
     {
      "quality": 69.1,
@@ -38072,7 +38098,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 6
+     "rank": 7
     },
     {
      "quality": 69.1,
@@ -38095,7 +38121,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 7
+     "rank": 8
     },
     {
      "quality": 68.3,
@@ -38118,7 +38144,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 8
+     "rank": 9
     },
     {
      "quality": 66.6,
@@ -38141,7 +38167,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 9
+     "rank": 10
     },
     {
      "quality": 66.6,
@@ -38164,7 +38190,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 10
+     "rank": 11
     },
     {
      "quality": 66.6,
@@ -38187,7 +38213,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 11
+     "rank": 12
     },
     {
      "quality": 66.6,
@@ -38209,32 +38235,6 @@
       "arena.if": 71
      },
      "pickable": false,
-     "unreleased": false,
-     "rank": 12
-    },
-    {
-     "quality": 82.1,
-     "id": "z-ai/glm-5.3-flash",
-     "name": "GLM 5.3 Flash",
-     "lab": "Zhipu (Z.ai)",
-     "open_weights": true,
-     "score": 61.4,
-     "coverage": 1.0,
-     "price": 0.2375,
-     "price_unit": "usd_per_mtok",
-     "task_cost": null,
-     "context": 1048576,
-     "openrouter": "z-ai/glm-5.3-flash",
-     "access": [
-      "openrouter"
-     ],
-     "basis": {
-      "epoch.eci": 74,
-      "arena.text": 86,
-      "x.price": 41,
-      "arena.if": 86
-     },
-     "pickable": true,
      "unreleased": false,
      "rank": 13
     },
@@ -38899,11 +38899,11 @@
      "lab": "Zhipu (Z.ai)",
      "id": "z-ai/glm-5.3-flash",
      "name": "GLM 5.3 Flash",
-     "score": 61.4,
-     "rank": 13,
+     "score": 70.1,
+     "rank": 5,
      "place": 1,
      "of_best": 100,
-     "price": 0.2375,
+     "price": 0.0471,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -38913,7 +38913,7 @@
      "score": 60.1,
      "rank": 18,
      "place": 2,
-     "of_best": 98,
+     "of_best": 86,
      "price": 0.1125,
      "price_unit": "usd_per_mtok"
     },
@@ -38924,7 +38924,7 @@
      "score": 59.9,
      "rank": 20,
      "place": 4,
-     "of_best": 98,
+     "of_best": 85,
      "price": 0.2,
      "price_unit": "usd_per_mtok"
     },
@@ -38935,7 +38935,7 @@
      "score": 59.7,
      "rank": 21,
      "place": 5,
-     "of_best": 97,
+     "of_best": 85,
      "price": 0.1069,
      "price_unit": "usd_per_mtok"
     },
@@ -38946,7 +38946,7 @@
      "score": 59.1,
      "rank": 27,
      "place": 7,
-     "of_best": 96,
+     "of_best": 84,
      "price": 0.2,
      "price_unit": "usd_per_mtok"
     },
@@ -38957,7 +38957,7 @@
      "score": 56.4,
      "rank": 37,
      "place": 11,
-     "of_best": 92,
+     "of_best": 80,
      "price": 0.105,
      "price_unit": "usd_per_mtok"
     },
@@ -38968,7 +38968,7 @@
      "score": 56.0,
      "rank": 39,
      "place": 13,
-     "of_best": 91,
+     "of_best": 80,
      "price": 0.175,
      "price_unit": "usd_per_mtok"
     },
@@ -38979,7 +38979,7 @@
      "score": 55.6,
      "rank": 40,
      "place": 14,
-     "of_best": 91,
+     "of_best": 79,
      "price": 0.1138,
      "price_unit": "usd_per_mtok"
     },
@@ -38990,7 +38990,7 @@
      "score": 55.3,
      "rank": 41,
      "place": 15,
-     "of_best": 90,
+     "of_best": 79,
      "price": 0.231,
      "price_unit": "usd_per_mtok"
     },
@@ -38999,9 +38999,9 @@
      "id": "meta/muse-spark-1.3@max",
      "name": "Muse Spark 1.3 (Max)",
      "score": 52.3,
-     "rank": 53,
-     "place": 25,
-     "of_best": 85,
+     "rank": 54,
+     "place": 26,
+     "of_best": 75,
      "price": 2.0,
      "price_unit": "usd_per_mtok"
     },
@@ -39012,7 +39012,7 @@
      "score": 51.8,
      "rank": 59,
      "place": 30,
-     "of_best": 84,
+     "of_best": 74,
      "price": 0.525,
      "price_unit": "usd_per_mtok"
     },
@@ -39023,7 +39023,7 @@
      "score": 51.7,
      "rank": 62,
      "place": 33,
-     "of_best": 84,
+     "of_best": 74,
      "price": 2.2147,
      "price_unit": "usd_per_mtok"
     },
@@ -39034,7 +39034,7 @@
      "score": 49.8,
      "rank": 87,
      "place": 55,
-     "of_best": 81,
+     "of_best": 71,
      "price": 0.0293,
      "price_unit": "usd_per_mtok"
     },
@@ -39043,9 +39043,9 @@
      "id": "x-ai/grok-4.20@reasoning",
      "name": "Grok 4.20 (Reasoning)",
      "score": 49.5,
-     "rank": 94,
-     "place": 61,
-     "of_best": 81,
+     "rank": 95,
+     "place": 62,
+     "of_best": 71,
      "price": 1.5625,
      "price_unit": "usd_per_mtok"
     },
@@ -39054,9 +39054,9 @@
      "id": "reflection/beam-1.0-501b-a23b",
      "name": "Beam 1.0 501B A23B",
      "score": 48.8,
-     "rank": 110,
-     "place": 77,
-     "of_best": 79,
+     "rank": 111,
+     "place": 78,
+     "of_best": 70,
      "price": 0.475,
      "price_unit": "usd_per_mtok"
     },
@@ -39065,9 +39065,9 @@
      "id": "upstage/solar-pro4",
      "name": "Solar Pro 4",
      "score": 47.3,
-     "rank": 131,
-     "place": 95,
-     "of_best": 77,
+     "rank": 132,
+     "place": 96,
+     "of_best": 67,
      "price": 0.2625,
      "price_unit": "usd_per_mtok"
     },
@@ -39078,7 +39078,7 @@
      "score": 44.8,
      "rank": 165,
      "place": 126,
-     "of_best": 73,
+     "of_best": 64,
      "price": 0.0825,
      "price_unit": "usd_per_mtok"
     },
@@ -39089,7 +39089,7 @@
      "score": 43.5,
      "rank": 188,
      "place": 149,
-     "of_best": 71,
+     "of_best": 62,
      "price": 1.425,
      "price_unit": "usd_per_mtok"
     },
@@ -39098,9 +39098,9 @@
      "id": "microsoft/phi-4",
      "name": "Phi 4",
      "score": 41.7,
-     "rank": 222,
-     "place": 183,
-     "of_best": 68,
+     "rank": 221,
+     "place": 182,
+     "of_best": 59,
      "price": 0.0875,
      "price_unit": "usd_per_mtok"
     },
@@ -39109,9 +39109,9 @@
      "id": "nvidia/nemotron-3-ultra-550b-a55b",
      "name": "Nemotron 3 Ultra",
      "score": 33.9,
-     "rank": 275,
-     "place": 229,
-     "of_best": 55,
+     "rank": 274,
+     "place": 228,
+     "of_best": 48,
      "price": 0.9125,
      "price_unit": "usd_per_mtok"
     },
@@ -39122,7 +39122,7 @@
      "score": 33.1,
      "rank": 278,
      "place": 232,
-     "of_best": 54,
+     "of_best": 47,
      "price": 0.2625,
      "price_unit": "usd_per_mtok"
     }
@@ -39132,8 +39132,8 @@
      "id": "z-ai/glm-5.3-flash",
      "name": "GLM 5.3 Flash",
      "lab": "Zhipu (Z.ai)",
-     "score": 61.4,
-     "price": 0.2375,
+     "score": 70.1,
+     "price": 0.0471,
      "price_unit": "usd_per_mtok",
      "openrouter": "z-ai/glm-5.3-flash",
      "access": [
@@ -39153,13 +39153,13 @@
      ]
     },
     "budget": {
-     "id": "deepseek/deepseek-v4.1-flash-1017",
-     "name": "DeepSeek V4.1 Flash 1017",
-     "lab": "DeepSeek",
-     "score": 58.3,
-     "price": 0.065,
+     "id": "z-ai/glm-5.3-flash",
+     "name": "GLM 5.3 Flash",
+     "lab": "Zhipu (Z.ai)",
+     "score": 70.1,
+     "price": 0.0471,
      "price_unit": "usd_per_mtok",
-     "openrouter": "deepseek/deepseek-v4.1-flash-1017",
+     "openrouter": "z-ai/glm-5.3-flash",
      "access": [
       "openrouter"
      ]
@@ -39168,8 +39168,8 @@
      "id": "z-ai/glm-5.3-flash",
      "name": "GLM 5.3 Flash",
      "lab": "Zhipu (Z.ai)",
-     "score": 61.4,
-     "price": 0.2375,
+     "score": 70.1,
+     "price": 0.0471,
      "price_unit": "usd_per_mtok",
      "openrouter": "z-ai/glm-5.3-flash",
      "access": [

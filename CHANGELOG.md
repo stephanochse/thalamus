@@ -1,5 +1,26 @@
 # Weekly changes
 
+## 2026-12-07
+
+Sources: 6 ok.
+
+Pick changes:
+
+- Everyday questions and chat, budget: GPT-6 Luna (Max) -> GLM 5.3 Flash
+- Negotiation, debate and persuasion, budget: Gemma 4 26B A4B -> GLM 5.3 Flash
+- Strategy, plans and decisions, budget: MiMo-V2.6-Flash -> GLM 5.3 Flash
+- Business, finance and analysis, budget: DeepSeek V4 Flash 0423 -> GLM 5.3 Flash
+- Math and hard reasoning, budget: MiMo-V2.6-Flash -> GLM 5.3 Flash
+- Writing, copy and voice, budget: Hy3 -> GLM 5.3 Flash
+- Personality and conversation, budget: Hy3 -> GLM 5.3 Flash
+- Translation and other languages, budget: MiMo-V2.6-Flash -> GLM 5.3 Flash
+- Following instructions and structured output, budget: Gemma 4 26B A4B -> GLM 5.3 Flash
+- Writing code, budget: MiMo-V2.6-Flash -> GLM 5.3 Flash
+- Backends, SaaS and system design, budget: Gemma 4 26B A4B -> GLM 5.3 Flash
+- Code review and debugging, budget: GPT-6 Luna (Max) -> GLM 5.3 Flash
+- Decks, slides and one-pagers, budget: DeepSeek V4 Flash 0423 -> GLM 5.3 Flash
+- Bulk work at the lowest price, budget: DeepSeek V4.1 Flash 1017 -> GLM 5.3 Flash
+
 ## 2026-12-06
 
 Sources: 6 ok.

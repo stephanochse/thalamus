@@ -1,4 +1,4 @@
-# The brain, week of 2026-12-06
+# The brain, week of 2026-12-07
 
 Thalamus checks its own inputs every week before it trusts them, keeps a memory of past weeks and writes down here what it learned. The weekly sync rewrites this page. How each check works is at the bottom.
 
@@ -10,9 +10,8 @@ Thalamus checks its own inputs every week before it trusts them, keeps a memory 
 
 ## Rising this week
 
-- Gemini 4 Neon (High) up 4 places to #2 for strategy, plans and decisions
-- Gemini 4 Neon (High) up 3 places to #2 for everyday questions and chat
-- GPT-6.1 Sol (Max) up 3 places to #11 for autonomous coding agents
+- GLM 5.3 Flash up 8 places to #5 for following instructions and structured output
+- GLM 5.3 Flash up 4 places to #4 for bulk work at the lowest price
 
 ## How much it trusts each source
 
@@ -20,11 +19,11 @@ Agreement is the rank correlation between one source's view of every job and all
 
 | Source | Agreement this week | Usual | Trust | Last week |
 |---|---|---|---|---|
-| arena | 0.603 | 0.608 | 1.0 | 1.0 |
-| epoch | 0.809 | 0.827 | 1.0 | 1.0 |
-| llmstats | 0.565 | 0.581 | 1.0 | 1.0 |
-| tau2 | 0.641 | 0.675 | 1.0 | 1.0 |
-| vectara | -0.25 | -0.23 | 1.0 | 1.0 |
+| arena | 0.603 | 0.607 | 1.0 | 1.0 |
+| epoch | 0.809 | 0.822 | 1.0 | 1.0 |
+| llmstats | 0.565 | 0.576 | 1.0 | 1.0 |
+| tau2 | 0.641 | 0.665 | 1.0 | 1.0 |
+| vectara | -0.25 | -0.236 | 1.0 | 1.0 |
 
 ## Left out this week
 
@@ -41,15 +40,15 @@ Agreement is the rank correlation between one source's view of every job and all
 | Meta | 1 | 2 | Video from text (Muse Video), 100% of the top score |
 | Zhipu (Z.ai) | 1 | 1 | Bulk work at the lowest price (GLM 5.3 Flash), 100% of the top score |
 | Kuaishou (Kling) | 1 | 1 | Animate an image into video (kling-4.0-20261103), 100% of the top score |
-| DeepSeek | 0 | 1 | Bulk work at the lowest price (DeepSeek V4 Flash 0423), 98% of the top score |
 | ByteDance | 0 | 1 | Video editing (Dreamina Seedance 2.5), 98% of the top score |
 | Moonshot AI | 0 | 1 | Business, finance and analysis (Kimi K3.1 Pro (Max)), 96% of the top score |
 | Microsoft | 0 | 1 | Image editing (MAI-Image-2.7), 88% of the top score |
 | hidream | 0 | 1 | Animate an image into video (HiDream-O1-Video-1.0), 88% of the top score |
+| DeepSeek | 0 | 1 | Bulk work at the lowest price (DeepSeek V4 Flash 0423), 86% of the top score |
 | Xiaomi | 0 | 0 | Backends, SaaS and system design (MiMo-V2.6-Pro), 93% of the top score |
-| Thinking Machines | 0 | 0 | Bulk work at the lowest price (Inkling 2 Mini), 92% of the top score |
-| Tencent | 0 | 0 | Bulk work at the lowest price (Hy3), 90% of the top score |
 | xAI | 0 | 0 | Animate an image into video (Grok Imagine Video 1.5), 87% of the top score |
+| SpaceXSI | 0 | 0 | Translation and other languages (Grok 4.20 (Reasoning)), 86% of the top score |
+| Black Forest Labs | 0 | 0 | Animate an image into video (FLUX 3 Video), 86% of the top score |
 
 ## What it can't judge well yet
 
