@@ -48,7 +48,7 @@ Agreement is the rank correlation between one source's view of every job and all
 | Xiaomi | 0 | 0 | Backends, SaaS and system design (MiMo-V2.6-Pro), 93% of the top score |
 | xAI | 0 | 0 | Animate an image into video (Grok Imagine Video 1.5), 87% of the top score |
 | SpaceXSI | 0 | 0 | Translation and other languages (Grok 4.20 (Reasoning)), 86% of the top score |
-| Black Forest Labs | 0 | 0 | Animate an image into video (FLUX 3 Video), 86% of the top score |
+| Tencent | 0 | 0 | Following instructions and structured output (Hy3), 86% of the top score |
 
 ## What it can't judge well yet
 

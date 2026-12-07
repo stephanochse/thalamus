@@ -6846,6 +6846,19 @@
    "llmstats.deepswe": 48.2,
    "epoch.eci": 151.67
   },
+  "baidu/ernie-5.5-flash-preview": {
+   "arena.webdev": 1612.9653762837565,
+   "llmstats.general": 51.11,
+   "llmstats.agents": 37.92,
+   "llmstats.code": 37.27,
+   "llmstats.reasoning": 49.41,
+   "llmstats.tool_calling": 31.8,
+   "llmstats.search": 29.95,
+   "llmstats.math": 26.32,
+   "llmstats.browsecomp": 87.4,
+   "llmstats.mcp_atlas": 84.6,
+   "llmstats.deepswe": 71.2
+  },
   "thinkingmachines/inkling-2-small": {
    "arena.text": 1412.2006754396411,
    "arena.coding": 1485.7816133266103,

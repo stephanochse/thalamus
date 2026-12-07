@@ -14062,11 +14062,6 @@
       "GPT-6 Luna (Max)"
      ],
      [
-      "google/gemma-4-26b-a4b-it",
-      59.7,
-      "Gemma 4 26B A4B"
-     ],
-     [
       "z-ai/glm-5.3@max",
       59.7,
       "GLM 5.3 (Max)"
@@ -14075,6 +14070,11 @@
       "arena:gemini-2.5-flash",
       59.6,
       "Gemini 2.5 Flash"
+     ],
+     [
+      "arena:kimi-k-2",
+      59.4,
+      "Kimi K2 Preview"
      ]
     ],
     "fast": []

@@ -35,7 +35,7 @@ Business strategy, operations, go-to-market, prioritization and hard trade-offs.
 
 **Best:** Gemini 4 Carbon (High) ($8.00/M) | **Value:** GPT-6.1 Sol (Max) ($4.00/M) | **Budget:** GLM 5.3 Flash ($0.047/M) | **Open weights:** Kimi K3 (Max) ($4.12/M) | **Other lab:** Claude Opus 5.5 (High) ($8.00/M)
 
-**Every lab:** Google: Gemini 4 Carbon (High) (top) · Anthropic: Claude Opus 5.5 (High) (#4, 97%) · Meta: Muse Wonder (Max) (#9, 92%) · OpenAI: GPT-6.1 Sol (Max) (#10, 92%) · Moonshot AI: Kimi K3 (Max) (#23, 90%) · Zhipu (Z.ai): GLM 5.3 (Max) (#32, 88%) · Alibaba (Qwen): Qwen3.8 Max (0902) (#34, 88%) · Xiaomi: MiMo-V2.6-Pro (#42, 86%) · SpaceXSI: Grok 4.6 (High) (#73, 82%) · DeepSeek: DeepSeek V4 Pro (High) (#87, 79%) · StepFun: Step 5 (#88, 79%) · Tencent: Hy3 (#92, 79%)
+**Every lab:** Google: Gemini 4 Carbon (High) (top) · Anthropic: Claude Opus 5.5 (High) (#4, 97%) · Meta: Muse Wonder (Max) (#9, 92%) · OpenAI: GPT-6.1 Sol (Max) (#10, 92%) · Moonshot AI: Kimi K3 (Max) (#23, 90%) · Zhipu (Z.ai): GLM 5.3 (Max) (#32, 88%) · Alibaba (Qwen): Qwen3.8 Max (0902) (#34, 88%) · Xiaomi: MiMo-V2.6-Pro (#42, 86%) · SpaceXSI: Grok 4.6 (High) (#73, 82%) · DeepSeek: DeepSeek V4 Pro (High) (#87, 79%) · StepFun: Step 5 (#88, 79%) · Tencent: Hy3 (#91, 79%)
 
 Mixed plan (best for 10% of tokens, value for 30%, budget for 60%): $2.028/M against $8.0/M all-best, **75% cheaper**.
 
@@ -108,11 +108,11 @@ _411 models ranked. Signals: aa.legal, arena.legal, arena.factuality, llmstats.l
 
 Medical questions, clinical writing, health content. Always check with a professional.
 
-**Best:** Gemini 4 Carbon (High) ($8.00/M) | **Value:** Gemini 4 Neon (High) ($6.00/M) | **Budget:** Hy3 ($0.23/M) | **Open weights:** Kimi K3 (Max) ($4.12/M) | **Other lab:** Claude Fable 5.1 (Max) ($20.00/M)
+**Best:** Gemini 4 Carbon (High) ($8.00/M) | **Value:** Gemini 4 Neon (High) ($6.00/M) | **Budget:** Hy3 ($0.14/M) | **Open weights:** Kimi K3 (Max) ($4.12/M) | **Other lab:** Claude Fable 5.1 (Max) ($20.00/M)
 
 **Every lab:** Google: Gemini 4 Carbon (High) (top) · Anthropic: Claude Fable 5.1 (Max) (#3, 95%) · Alibaba (Qwen): Qwen3.7 Max (#4, 89%) · Meta: Muse Spark 1.2 (xHigh) (#6, 88%) · Moonshot AI: Kimi K3 (Max) (#8, 87%) · Xiaomi: MiMo-V2.6-Pro (#17, 85%) · Zhipu (Z.ai): GLM 5.3 (Max) (#21, 84%) · OpenAI: GPT-6.1 Sol (Max) (#27, 83%) · SpaceXSI: Grok 4.20 (Reasoning) (#36, 79%) · DeepSeek: DeepSeek V3.1 Terminus (Thinking) (#39, 78%) · Tencent: Hy3 (#62, 76%) · StepFun: Step 5 (#104, 72%)
 
-Mixed plan (best for 10% of tokens, value for 30%, budget for 60%): $2.739/M against $8.0/M all-best, **66% cheaper**.
+Mixed plan (best for 10% of tokens, value for 30%, budget for 60%): $2.687/M against $8.0/M all-best, **66% cheaper**.
 
 | # | Tier | Model | Lab | Score | Price | Speed | Based on |
 |---|---|---|---|---|---|---|---|
@@ -149,7 +149,7 @@ Mixed plan (best for 10% of tokens, value for 30%, budget for 60%): $2.864/M aga
 | 6 | B | Claude Opus 4.6 (Search) | Anthropic | 71.3 | $10.00/M |  | arena factuality 76, arena search 89, llmstats search 74, vectara hallucination 16 |
 | 7 | B | GPT-5.5 (Search) | OpenAI | 70.7 | $11.25/M |  | arena factuality 72, arena search 84, llmstats search 64, vectara hallucination 40 |
 | 8 | B | Claude Fable 5 (High) | Anthropic | 70.6 | $20.00/M |  | arena factuality 73, arena search 70, llmstats hle 86 |
-| 9 | B | GPT-5.6 Sol (xHigh) | OpenAI | 70.5 | $12.38/M |  | arena factuality 68, arena search 92, llmstats search 85, vectara hallucination 15 |
+| 9 | B | GPT-5.6 Sol (xHigh) | OpenAI | 70.5 | $11.25/M |  | arena factuality 68, arena search 92, llmstats search 85, vectara hallucination 15 |
 | 10 | B | Claude Opus 5.5 (High) | Anthropic | 70.2 | $8.00/M |  | arena factuality 88, vectara hallucination 35 |
 | 11 | C | Kimi K3 (Max) | Moonshot AI | 68.6 | $4.12/M |  | arena factuality 64, llmstats search 99, llmstats browsecomp 98, llmstats hle 72 |
 | 12 | C | GPT-6 Astra (Max) | OpenAI | 67.3 | $20.00/M |  | arena factuality 62, arena search 72, llmstats search 93, vectara hallucination 44 |
@@ -160,7 +160,7 @@ _161 models ranked. Signals: arena.factuality, arena.search, aa.omniscience, epo
 
 Multi-step research that searches, reads many sources and writes a cited report: market maps, competitor teardowns, due diligence. Search Arena and browsing benchmarks carry the most weight, with hallucination rates as a brake.
 
-**Best:** Claude Opus 5 (High) ($10.00/M) | **Value:** Qwen3.8 Max (0902) ($3.00/M) | **Budget:** Qwen3.8 Max (0902) ($3.00/M) | **Open weights:** DeepSeek V4 Pro (Max) ($1.04/M) | **Other lab:** Qwen3.8 Max (0902) ($3.00/M)
+**Best:** Claude Opus 5 (High) ($10.00/M) | **Value:** Qwen3.8 Max (0902) ($3.00/M) | **Budget:** Qwen3.8 Max (0902) ($3.00/M) | **Open weights:** DeepSeek V4 Pro (Max) ($0.98/M) | **Other lab:** Qwen3.8 Max (0902) ($3.00/M)
 
 **Every lab:** Anthropic: Claude Opus 5 (High) (top) · Alibaba (Qwen): Qwen3.8 Max (0902) (#2, 99%) · OpenAI: GPT-5.6 Sol (xHigh) (#4, 96%) · Google: Gemini 3.1 Pro Preview (#26, 78%) · DeepSeek: DeepSeek V4 Pro (Max) (#30, 73%) · SpaceXSI: Grok 4.5 (#31, 72%) · Moonshot AI: Kimi K2.6 (#35, 69%) · MiniMax: MiniMax M3 (#41, 62%) · Zhipu (Z.ai): GLM 5 (#47, 55%)
 
@@ -170,7 +170,7 @@ Mixed plan (best for 10% of tokens, value for 30%, budget for 60%): $3.7/M again
 |---|---|---|---|---|---|---|---|
 | 1 | B | Claude Opus 5 (High) | Anthropic | 79.2 | $10.00/M |  | arena search 78, arena factuality 69, llmstats search 88, x context 75 |
 | 2 | B | Qwen3.8 Max (0902) | Alibaba (Qwen) | 78.5 | $3.00/M |  | arena search 96, arena factuality 66, llmstats search 64, x context 75 |
-| 4 | B | GPT-5.6 Sol (xHigh) | OpenAI | 76.1 | $12.38/M |  | arena search 92, arena factuality 68, llmstats search 85, x context 77 |
+| 4 | B | GPT-5.6 Sol (xHigh) | OpenAI | 76.1 | $11.25/M |  | arena search 92, arena factuality 68, llmstats search 85, x context 77 |
 | 5 | B | Claude Opus 4.6 (Search) | Anthropic | 74.0 | $10.00/M |  | arena search 89, arena factuality 76, llmstats search 74, x context 75 |
 | 6 | B | GPT-5.5 (Search) | OpenAI | 73.2 | $11.25/M |  | arena search 84, arena factuality 72, llmstats search 64, x context 77 |
 | 7 | B | GPT-6 Astra (Max) | OpenAI | 72.3 | $20.00/M |  | arena search 72, arena factuality 62, llmstats search 93, x context 77 |
@@ -226,7 +226,7 @@ Mixed plan (best for 10% of tokens, value for 30%, budget for 60%): $5.9/M again
 | 6 | B | Claude Opus 4.6 (High) | Anthropic | 70.6 | $10.00/M |  | arena document 94, llmstats long context 69, x context 66, vectara hallucination 7 |
 | 10 | C | Gemini 3.8 Flash (High) | Google | 69.5 | $1.65/M |  | arena document 73, llmstats long context 70, x context 68 |
 | 11 | C | GPT-5.6 Terra (xHigh) | OpenAI | 66.2 | $4.50/M |  | arena document 58, llmstats long context 74, x context 68, llmstats mrcr 88 |
-| 12 | C | GPT-5.6 Sol (xHigh) | OpenAI | 65.9 | $12.38/M |  | arena document 69, llmstats long context 96, x context 68, vectara hallucination 5 |
+| 12 | C | GPT-5.6 Sol (xHigh) | OpenAI | 65.9 | $11.25/M |  | arena document 69, llmstats long context 96, x context 68, vectara hallucination 5 |
 | 13 | C | GPT-5.5 (High) | OpenAI | 63.8 | $11.25/M |  | arena document 74, llmstats long context 54, x context 68, vectara hallucination 37 |
 
 _95 models ranked. Signals: arena.document, epochx.fictionlive, llmstats.long_context, x.context, aa.intelligence, vectara.hallucination, llmstats.lcr, llmstats.mrcr._
@@ -364,7 +364,7 @@ JSON, forms, data extraction and strict formats, usually at volume.
 
 **Best:** Qwen3.8 Max (xHigh) ($3.00/M) | **Value:** Gemini 3.8 Flash (High) ($1.65/M) | **Budget:** GLM 5.3 Flash ($0.047/M) | **Open weights:** GLM 5.3 Flash ($0.047/M) | **Other lab:** GLM 5.3 Flash ($0.047/M)
 
-**Every lab:** Alibaba (Qwen): Qwen3.8 Max (xHigh) (top) · Zhipu (Z.ai): GLM 5.3 Flash (#6, 92%) · Google: Gemini 4 Carbon (High) (#9, 90%) · Xiaomi: MiMo-V2.6-Pro (#15, 87%) · Anthropic: Claude Fable 5 (High) (#18, 86%) · Meta: Muse Spark 1.3 (Max) (#20, 86%) · Moonshot AI: Kimi K3.1 Pro (Max) (#23, 85%) · Thinking Machines: Inkling Small (#24, 85%) · Tencent: Hy3 (#27, 84%) · OpenAI: GPT-6.1 Sol (Max) (#41, 83%) · DeepSeek: DeepSeek V4 Flash 0423 (#46, 82%) · SpaceXSI: Grok 4.5 (High) (#50, 82%)
+**Every lab:** Alibaba (Qwen): Qwen3.8 Max (xHigh) (top) · Zhipu (Z.ai): GLM 5.3 Flash (#6, 92%) · Google: Gemini 4 Carbon (High) (#9, 90%) · Xiaomi: MiMo-V2.6-Pro (#15, 87%) · Tencent: Hy3 (#18, 86%) · Anthropic: Claude Fable 5 (High) (#19, 86%) · Meta: Muse Spark 1.3 (Max) (#20, 86%) · Moonshot AI: Kimi K3.1 Pro (Max) (#23, 85%) · Thinking Machines: Inkling Small (#25, 85%) · OpenAI: GPT-6.1 Sol (Max) (#41, 83%) · DeepSeek: DeepSeek V4 Flash 0423 (#46, 82%) · SpaceXSI: Grok 4.5 (High) (#50, 82%)
 
 Moving: GLM 5.3 Flash up 8 to #5.
 
@@ -783,9 +783,9 @@ Thousands of summaries, classifications, rewrites. Intelligence per dollar.
 
 **Best:** GLM 5.3 Flash ($0.047/M) | **Value:** Gemini 4 Neon ($6.00/M) | **Budget:** GLM 5.3 Flash ($0.047/M) | **Open weights:** GLM 5.3 Flash ($0.047/M) | **Other lab:** DeepSeek V4 Flash 0423 ($0.11/M)
 
-**Every lab:** Zhipu (Z.ai): GLM 5.3 Flash (#5, 100%) · DeepSeek: DeepSeek V4 Flash 0423 (#18, 86%) · OpenAI: GPT-6 Luna (Max) (#20, 85%) · Google: Gemma 4 26B A4B (#21, 85%) · Anthropic: Claude Haiku 5.5 (High) (#27, 84%) · Thinking Machines: Inkling 2 Mini (#37, 80%) · Xiaomi: MiMo-V2.6-Flash (#39, 80%) · Alibaba (Qwen): Qwen3.5-Flash (#40, 79%) · Tencent: Hy3 (#41, 79%) · Meta: Muse Spark 1.3 (Max) (#54, 75%) · MiniMax: MiniMax M3 (#59, 74%) · Moonshot AI: Kimi K3.1 Pro (Max) (#62, 74%)
+**Every lab:** Zhipu (Z.ai): GLM 5.3 Flash (#5, 100%) · DeepSeek: DeepSeek V4 Flash 0423 (#18, 86%) · OpenAI: GPT-6 Luna (Max) (#20, 85%) · Anthropic: Claude Haiku 5.5 (High) (#26, 84%) · Google: Gemma 4 26B A4B (#27, 83%) · Tencent: Hy3 (#31, 83%) · Thinking Machines: Inkling 2 Mini (#38, 80%) · Xiaomi: MiMo-V2.6-Flash (#40, 80%) · Alibaba (Qwen): Qwen3.5-Flash (#41, 79%) · Meta: Muse Spark 1.3 (Max) (#54, 75%) · MiniMax: MiniMax M3 (#59, 74%) · Moonshot AI: Kimi K3.1 Pro (Max) (#63, 74%)
 
-Moving: GLM 5.3 Flash up 4 to #4.
+Moving: GLM 5.3 Flash up 4 to #4, GLM 5.3 (Max) up 1 to #13, Gemini 2.5 Flash up 1 to #14, Kimi K2 Preview new at #15.
 
 | # | Tier | Model | Lab | Score | Price | Speed | Based on |
 |---|---|---|---|---|---|---|---|
@@ -812,7 +812,7 @@ _Not enough data this week._
 
 | Source | Status | Rows | Fetched |
 |---|---|---|---|
-| [OpenRouter models](https://openrouter.ai/api/v1/models) | ok | 352 | 2026-12-07 |
+| [OpenRouter models](https://openrouter.ai/api/v1/models) | ok | 354 | 2026-12-07 |
 | [Arena (lmarena-ai/leaderboard-dataset)](https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset) | ok | 806 | 2026-12-07 |
 | [llm-stats](https://llm-stats.com) | ok | 430 | 2026-12-07 |
 | [Epoch AI benchmarking hub](https://epoch.ai/data/benchmark_data.zip) | ok | 297 | 2026-12-07 |

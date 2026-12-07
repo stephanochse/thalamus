@@ -570,6 +570,7 @@
 "arena:zephyr-7b",
 "arena:zephyr-7b-alpha",
 "arena:zephyr-orpo-141b-a-35b-v-0.1",
+"baidu/ernie-5.5-flash-preview",
 "bytedance-seed/seed-2-1-turbo",
 "bytedance-seed/seed-2.0-lite",
 "bytedance-seed/seed-2.0-mini",

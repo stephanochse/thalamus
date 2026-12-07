@@ -1276,12 +1276,6 @@
   },
   {
    "source": "arena",
-   "source_id": "llm:Ernie 5.5 Flash Preview",
-   "name": "Ernie 5.5 Flash Preview",
-   "lab": "baidu"
-  },
-  {
-   "source": "arena",
    "source_id": "llm:U2 Flash",
    "name": "U2 Flash",
    "lab": "unisound"

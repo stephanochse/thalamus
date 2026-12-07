@@ -6,7 +6,7 @@
    "url": "https://openrouter.ai/api/v1/models",
    "attribution": "Model ids, prices and context windows from OpenRouter (openrouter.ai).",
    "ok": true,
-   "rows": 352,
+   "rows": 354,
    "fetched": "2026-12-07",
    "seconds": 0.1
   },
@@ -17,7 +17,7 @@
    "ok": true,
    "rows": 806,
    "fetched": "2026-12-07",
-   "seconds": 2.0
+   "seconds": 3.9
   },
   "llmstats": {
    "name": "llm-stats",
@@ -26,7 +26,7 @@
    "ok": true,
    "rows": 430,
    "fetched": "2026-12-07",
-   "seconds": 3.5
+   "seconds": 5.4
   },
   "epoch": {
    "name": "Epoch AI benchmarking hub",
@@ -44,7 +44,7 @@
    "ok": true,
    "rows": 120,
    "fetched": "2026-12-07",
-   "seconds": 0.1
+   "seconds": 0.3
   },
   "tau2": {
    "name": "tau2-bench (Sierra)",
@@ -53,7 +53,7 @@
    "ok": true,
    "rows": 27,
    "fetched": "2026-12-07",
-   "seconds": 0.6
+   "seconds": 1.1
   }
  }
 }

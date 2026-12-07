@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-07",
- "count": 1118,
+ "count": 1119,
  "scored": 985,
  "models": [
   {
@@ -6612,45 +6612,6 @@
    },
    "sources": [
     "arena"
-   ],
-   "access": []
-  },
-  {
-   "id": "arena:ernie-5.5-flash",
-   "base": "arena:ernie-5.5-flash",
-   "name": "Ernie 5.5 Flash Preview",
-   "variant": null,
-   "lab": "Baidu",
-   "lab_id": "baidu",
-   "country": "CN",
-   "kind": "llm",
-   "open_weights": true,
-   "released": "2026-12-04",
-   "context": null,
-   "input": null,
-   "reasoning": null,
-   "price": null,
-   "task_cost": null,
-   "metrics": {
-    "arena.webdev": 1612.9653762837565,
-    "llmstats.general": 51.11,
-    "llmstats.agents": 37.92,
-    "llmstats.code": 37.27,
-    "llmstats.reasoning": 49.41,
-    "llmstats.tool_calling": 31.8,
-    "llmstats.search": 29.95,
-    "llmstats.math": 26.32,
-    "llmstats.browsecomp": 87.4,
-    "llmstats.mcp_atlas": 84.6,
-    "llmstats.deepswe": 71.2
-   },
-   "where": {
-    "arena": "llm:Ernie 5.5 Flash Preview",
-    "llmstats": "ernie-5.5-flash-preview"
-   },
-   "sources": [
-    "arena",
-    "llmstats"
    ],
    "access": []
   },
@@ -20830,6 +20791,58 @@
    "access": []
   },
   {
+   "id": "baidu/ernie-5.5-flash-preview",
+   "base": "baidu/ernie-5.5-flash-preview",
+   "name": "ERNIE-5.5-Flash-Preview",
+   "variant": null,
+   "lab": "Baidu",
+   "lab_id": "baidu",
+   "country": "CN",
+   "kind": "llm",
+   "open_weights": true,
+   "released": "2026-11-10",
+   "context": 1024000,
+   "input": [
+    "text"
+   ],
+   "reasoning": true,
+   "price": {
+    "input": 0.28,
+    "output": 1.13,
+    "blended": 0.4925,
+    "unit": "usd_per_mtok"
+   },
+   "task_cost": null,
+   "metrics": {
+    "arena.webdev": 1612.9653762837565,
+    "llmstats.general": 51.11,
+    "llmstats.agents": 37.92,
+    "llmstats.code": 37.27,
+    "llmstats.reasoning": 49.41,
+    "llmstats.tool_calling": 31.8,
+    "llmstats.search": 29.95,
+    "llmstats.math": 26.32,
+    "llmstats.browsecomp": 87.4,
+    "llmstats.mcp_atlas": 84.6,
+    "llmstats.deepswe": 71.2,
+    "x.context": 1024000,
+    "x.price": 0.4925
+   },
+   "where": {
+    "openrouter": "baidu/ernie-5.5-flash-preview",
+    "arena": "llm:Ernie 5.5 Flash Preview",
+    "llmstats": "ernie-5.5-flash-preview"
+   },
+   "sources": [
+    "openrouter",
+    "arena",
+    "llmstats"
+   ],
+   "access": [
+    "openrouter"
+   ]
+  },
+  {
    "id": "baidu/ernie-light-dt-1.0-intl",
    "base": "baidu/ernie-light-dt-1.0-intl",
    "name": "ERNIE-Light-DT-1.0",
@@ -21793,15 +21806,15 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.3,
+    "input": 0.1259,
     "output": 4.4,
-    "blended": 1.325,
+    "blended": 1.1944,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
    "metrics": {
     "x.context": 1048576,
-    "x.price": 1.325
+    "x.price": 1.1944
    },
    "where": {
     "openrouter": "deepseek/deepseek-pro-latest"
@@ -22643,9 +22656,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.89,
-    "output": 1.5069,
-    "blended": 1.0442,
+    "input": 0.7775,
+    "output": 1.5851,
+    "blended": 0.9794,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -22671,7 +22684,7 @@
     "vectara.hallucination": 8.6,
     "vectara.answer_rate": 97.2,
     "x.context": 1048576,
-    "x.price": 1.0442
+    "x.price": 0.9794
    },
    "where": {
     "openrouter": "deepseek/deepseek-v4-pro",
@@ -22706,9 +22719,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.3,
+    "input": 0.1259,
     "output": 4.4,
-    "blended": 1.325,
+    "blended": 1.1944,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -22725,7 +22738,7 @@
     "llmstats.toolathlon": 74.1,
     "epoch.eci": 155.85,
     "x.context": 1048576,
-    "x.price": 1.325
+    "x.price": 1.1944
    },
    "where": {
     "openrouter": "deepseek/deepseek-v4-pro-0813",
@@ -22758,9 +22771,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.89,
-    "output": 1.5069,
-    "blended": 1.0442,
+    "input": 0.7775,
+    "output": 1.5851,
+    "blended": 0.9794,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -22787,7 +22800,7 @@
     "vectara.hallucination": 8.6,
     "vectara.answer_rate": 97.2,
     "x.context": 1048576,
-    "x.price": 1.0442
+    "x.price": 0.9794
    },
    "where": {
     "openrouter": "deepseek/deepseek-v4-pro",
@@ -22817,9 +22830,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.89,
-    "output": 1.5069,
-    "blended": 1.0442,
+    "input": 0.7775,
+    "output": 1.5851,
+    "blended": 0.9794,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -22868,7 +22881,7 @@
     "vectara.hallucination": 8.6,
     "vectara.answer_rate": 97.2,
     "x.context": 1048576,
-    "x.price": 1.0442
+    "x.price": 0.9794
    },
    "where": {
     "openrouter": "deepseek/deepseek-v4-pro",
@@ -27922,9 +27935,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.0675,
-    "output": 0.225,
-    "blended": 0.1069,
+    "input": 0.09,
+    "output": 0.27,
+    "blended": 0.135,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -27970,7 +27983,7 @@
     "vectara.hallucination": 5.2,
     "vectara.answer_rate": 99.8,
     "x.context": 262144,
-    "x.price": 0.1069
+    "x.price": 0.135
    },
    "where": {
     "openrouter": "google/gemma-4-26b-a4b-it",
@@ -28425,6 +28438,45 @@
    "catalog_only": true
   },
   {
+   "id": "inclusionai/ling-3.2-flash",
+   "base": "inclusionai/ling-3.2-flash",
+   "name": "Ling 3.2 Flash",
+   "variant": null,
+   "lab": "inclusionAI",
+   "lab_id": "inclusionai",
+   "country": null,
+   "kind": "llm",
+   "open_weights": true,
+   "released": "2026-11-13",
+   "context": 262144,
+   "input": [
+    "text",
+    "image"
+   ],
+   "reasoning": true,
+   "price": {
+    "input": 0.3,
+    "output": 0.9,
+    "blended": 0.45,
+    "unit": "usd_per_mtok"
+   },
+   "task_cost": null,
+   "metrics": {
+    "x.context": 262144,
+    "x.price": 0.45
+   },
+   "where": {
+    "openrouter": "inclusionai/ling-3.2-flash"
+   },
+   "sources": [
+    "openrouter"
+   ],
+   "access": [
+    "openrouter"
+   ],
+   "catalog_only": true
+  },
+  {
    "id": "inclusionai/lingsante-3.1-air-vl",
    "base": "inclusionai/lingsante-3.1-air-vl",
    "name": "LingSante 3.1 Air VL",
@@ -28442,15 +28494,15 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.06,
-    "output": 0.18,
-    "blended": 0.09,
+    "input": 0.12,
+    "output": 0.36,
+    "blended": 0.18,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
    "metrics": {
     "x.context": 131072,
-    "x.price": 0.09
+    "x.price": 0.18
    },
    "where": {
     "openrouter": "inclusionai/lingsante-3.1-air-vl"
@@ -35466,9 +35518,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.15,
-    "output": 0.6,
-    "blended": 0.2625,
+    "input": 0.075,
+    "output": 0.3,
+    "blended": 0.1312,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -35489,7 +35541,7 @@
     "vectara.hallucination": 11.0,
     "vectara.answer_rate": 100.0,
     "x.context": 1048576,
-    "x.price": 0.2625
+    "x.price": 0.1312
    },
    "where": {
     "openrouter": "minimax/minimax-m3.1-flash",
@@ -41367,9 +41419,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 5.5,
-    "output": 33.0,
-    "blended": 12.375,
+    "input": 5.0,
+    "output": 30.0,
+    "blended": 11.25,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -41397,7 +41449,7 @@
     "vectara.hallucination": 12.4,
     "vectara.answer_rate": 99.1,
     "x.context": 1050000,
-    "x.price": 12.375
+    "x.price": 11.25
    },
    "where": {
     "openrouter": "openai/gpt-5.6-sol",
@@ -41474,9 +41526,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 5.5,
-    "output": 33.0,
-    "blended": 12.375,
+    "input": 5.0,
+    "output": 30.0,
+    "blended": 11.25,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -41529,7 +41581,7 @@
     "vectara.hallucination": 12.4,
     "vectara.answer_rate": 99.1,
     "x.context": 1050000,
-    "x.price": 12.375
+    "x.price": 11.25
    },
    "where": {
     "openrouter": "openai/gpt-5.6-sol",
@@ -46784,9 +46836,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.085,
-    "output": 0.125,
-    "blended": 0.095,
+    "input": 0.083,
+    "output": 0.122,
+    "blended": 0.0927,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -46813,7 +46865,7 @@
     "llmstats.lcr": 63.0,
     "epoch.eci": 139.52,
     "x.context": 262144,
-    "x.price": 0.095
+    "x.price": 0.0927
    },
    "where": {
     "openrouter": "qwen/qwen3.5-9b",
@@ -47000,8 +47052,8 @@
    "reasoning": true,
    "price": {
     "input": 0.25,
-    "output": 2.0,
-    "blended": 0.6875,
+    "output": 2.43,
+    "blended": 0.795,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -47032,7 +47084,7 @@
     "vectara.hallucination": 9.9,
     "vectara.answer_rate": 99.8,
     "x.context": 262144,
-    "x.price": 0.6875
+    "x.price": 0.795
    },
    "where": {
     "openrouter": "qwen/qwen3.6-27b",
@@ -47069,9 +47121,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.12,
-    "output": 0.9,
-    "blended": 0.315,
+    "input": 0.117,
+    "output": 0.878,
+    "blended": 0.3073,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -47103,7 +47155,7 @@
     "llmstats.charxiv": 78.0,
     "epoch.eci": 144.11,
     "x.context": 262144,
-    "x.price": 0.315
+    "x.price": 0.3073
    },
    "where": {
     "openrouter": "qwen/qwen3.6-35b-a3b",
@@ -49066,9 +49118,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.132,
-    "output": 0.528,
-    "blended": 0.231,
+    "input": 0.0825,
+    "output": 0.33,
+    "blended": 0.1444,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -49108,7 +49160,7 @@
     "llmstats.mcp_atlas": 79.1,
     "llmstats.lcr": 73.4,
     "x.context": 262144,
-    "x.price": 0.231
+    "x.price": 0.1444
    },
    "where": {
     "openrouter": "tencent/hy3",
@@ -51368,15 +51420,15 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.25,
-    "output": 0.5,
-    "blended": 0.3125,
+    "input": 0.5,
+    "output": 1.0,
+    "blended": 0.625,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
    "metrics": {
     "x.context": 1048576,
-    "x.price": 0.3125
+    "x.price": 0.625
    },
    "where": {
     "openrouter": "xiaomi/mimo-v2.6-flash-mopd"
