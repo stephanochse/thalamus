@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07",
- "count": 1119,
+ "updated": "2026-12-08",
+ "count": 1123,
  "scored": 985,
  "models": [
   {
@@ -423,45 +423,6 @@
    "access": [
     "openrouter"
    ]
-  },
-  {
-   "id": "amazon/nova-premier-v1",
-   "base": "amazon/nova-premier-v1",
-   "name": "Nova Premier 1.0",
-   "variant": null,
-   "lab": "Amazon",
-   "lab_id": "amazon",
-   "country": "US",
-   "kind": "llm",
-   "open_weights": false,
-   "released": "2025-10-31",
-   "context": 1000000,
-   "input": [
-    "text",
-    "image"
-   ],
-   "reasoning": false,
-   "price": {
-    "input": 2.5,
-    "output": 12.5,
-    "blended": 5.0,
-    "unit": "usd_per_mtok"
-   },
-   "task_cost": null,
-   "metrics": {
-    "x.context": 1000000,
-    "x.price": 5.0
-   },
-   "where": {
-    "openrouter": "amazon/nova-premier-v1"
-   },
-   "sources": [
-    "openrouter"
-   ],
-   "access": [
-    "openrouter"
-   ],
-   "catalog_only": true
   },
   {
    "id": "amazon/nova-pro-v1",
@@ -21806,15 +21767,15 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.1259,
+    "input": 0.3,
     "output": 4.4,
-    "blended": 1.1944,
+    "blended": 1.325,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
    "metrics": {
     "x.context": 1048576,
-    "x.price": 1.1944
+    "x.price": 1.325
    },
    "where": {
     "openrouter": "deepseek/deepseek-pro-latest"
@@ -22656,9 +22617,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.7775,
-    "output": 1.5851,
-    "blended": 0.9794,
+    "input": 0.89,
+    "output": 1.5069,
+    "blended": 1.0442,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -22684,7 +22645,7 @@
     "vectara.hallucination": 8.6,
     "vectara.answer_rate": 97.2,
     "x.context": 1048576,
-    "x.price": 0.9794
+    "x.price": 1.0442
    },
    "where": {
     "openrouter": "deepseek/deepseek-v4-pro",
@@ -22719,9 +22680,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.1259,
+    "input": 0.3,
     "output": 4.4,
-    "blended": 1.1944,
+    "blended": 1.325,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -22738,7 +22699,7 @@
     "llmstats.toolathlon": 74.1,
     "epoch.eci": 155.85,
     "x.context": 1048576,
-    "x.price": 1.1944
+    "x.price": 1.325
    },
    "where": {
     "openrouter": "deepseek/deepseek-v4-pro-0813",
@@ -22771,9 +22732,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.7775,
-    "output": 1.5851,
-    "blended": 0.9794,
+    "input": 0.89,
+    "output": 1.5069,
+    "blended": 1.0442,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -22800,7 +22761,7 @@
     "vectara.hallucination": 8.6,
     "vectara.answer_rate": 97.2,
     "x.context": 1048576,
-    "x.price": 0.9794
+    "x.price": 1.0442
    },
    "where": {
     "openrouter": "deepseek/deepseek-v4-pro",
@@ -22830,9 +22791,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.7775,
-    "output": 1.5851,
-    "blended": 0.9794,
+    "input": 0.89,
+    "output": 1.5069,
+    "blended": 1.0442,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -22881,7 +22842,7 @@
     "vectara.hallucination": 8.6,
     "vectara.answer_rate": 97.2,
     "x.context": 1048576,
-    "x.price": 0.9794
+    "x.price": 1.0442
    },
    "where": {
     "openrouter": "deepseek/deepseek-v4-pro",
@@ -27857,9 +27818,9 @@
    ],
    "reasoning": false,
    "price": {
-    "input": 0.05,
-    "output": 0.1,
-    "blended": 0.0625,
+    "input": 0.04,
+    "output": 0.05,
+    "blended": 0.0425,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -27898,7 +27859,7 @@
     "vectara.hallucination": 6.4,
     "vectara.answer_rate": 67.3,
     "x.context": 131072,
-    "x.price": 0.0625
+    "x.price": 0.0425
    },
    "where": {
     "openrouter": "google/gemma-3-4b-it",
@@ -27935,9 +27896,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.09,
-    "output": 0.27,
-    "blended": 0.135,
+    "input": 0.0445,
+    "output": 0.1633,
+    "blended": 0.0742,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -27983,7 +27944,7 @@
     "vectara.hallucination": 5.2,
     "vectara.answer_rate": 99.8,
     "x.context": 262144,
-    "x.price": 0.135
+    "x.price": 0.0742
    },
    "where": {
     "openrouter": "google/gemma-4-26b-a4b-it",
@@ -28002,6 +27963,46 @@
    "access": [
     "openrouter"
    ]
+  },
+  {
+   "id": "google/gemma-4-26b-a4b-it:tee",
+   "base": "google/gemma-4-26b-a4b-it:tee",
+   "name": "Gemma 4 26B A4B (TEE)",
+   "variant": null,
+   "lab": "Google",
+   "lab_id": "google",
+   "country": "US",
+   "kind": "llm",
+   "open_weights": true,
+   "released": "2026-04-03",
+   "context": 262144,
+   "input": [
+    "image",
+    "text",
+    "video"
+   ],
+   "reasoning": true,
+   "price": {
+    "input": 0.045,
+    "output": 0.165,
+    "blended": 0.075,
+    "unit": "usd_per_mtok"
+   },
+   "task_cost": null,
+   "metrics": {
+    "x.context": 262144,
+    "x.price": 0.075
+   },
+   "where": {
+    "openrouter": "google/gemma-4-26b-a4b-it:tee"
+   },
+   "sources": [
+    "openrouter"
+   ],
+   "access": [
+    "openrouter"
+   ],
+   "catalog_only": true
   },
   {
    "id": "google/gemma-4-31b-it",
@@ -35518,9 +35519,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.075,
-    "output": 0.3,
-    "blended": 0.1312,
+    "input": 0.15,
+    "output": 0.6,
+    "blended": 0.2625,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -35541,7 +35542,7 @@
     "vectara.hallucination": 11.0,
     "vectara.answer_rate": 100.0,
     "x.context": 1048576,
-    "x.price": 0.1312
+    "x.price": 0.2625
    },
    "where": {
     "openrouter": "minimax/minimax-m3.1-flash",
@@ -36302,7 +36303,7 @@
    "kind": "llm",
    "open_weights": true,
    "released": "2025-06-20",
-   "context": 256000,
+   "context": 131072,
    "input": [
     "image",
     "text"
@@ -36330,7 +36331,7 @@
     "llmstats.multimodal": 12.49,
     "llmstats.gpqa": 46.13,
     "llmstats.simpleqa": 12.1,
-    "x.context": 256000,
+    "x.context": 131072,
     "x.price": 0.1062
    },
    "where": {
@@ -37419,9 +37420,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.5,
-    "output": 2.15,
-    "blended": 0.9125,
+    "input": 0.25,
+    "output": 2.0,
+    "blended": 0.6875,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -37454,7 +37455,7 @@
     "llmstats.finance_agent": 37.53,
     "epoch.eci": 146.97,
     "x.context": 262144,
-    "x.price": 0.9125
+    "x.price": 0.6875
    },
    "where": {
     "openrouter": "nvidia/nemotron-3-ultra-550b-a55b",
@@ -37483,7 +37484,7 @@
    "kind": "llm",
    "open_weights": true,
    "released": "2026-08-11",
-   "context": 262144,
+   "context": 1048576,
    "input": [
     "text"
    ],
@@ -37518,7 +37519,7 @@
     "llmstats.terminal_bench": 24.58,
     "llmstats.ifbench": 71.88,
     "llmstats.lcr": 52.0,
-    "x.context": 262144,
+    "x.context": 1048576,
     "x.price": 0.085
    },
    "where": {
@@ -41419,9 +41420,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 5.0,
-    "output": 30.0,
-    "blended": 11.25,
+    "input": 5.5,
+    "output": 33.0,
+    "blended": 12.375,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -41449,7 +41450,7 @@
     "vectara.hallucination": 12.4,
     "vectara.answer_rate": 99.1,
     "x.context": 1050000,
-    "x.price": 11.25
+    "x.price": 12.375
    },
    "where": {
     "openrouter": "openai/gpt-5.6-sol",
@@ -41526,9 +41527,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 5.0,
-    "output": 30.0,
-    "blended": 11.25,
+    "input": 5.5,
+    "output": 33.0,
+    "blended": 12.375,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -41581,7 +41582,7 @@
     "vectara.hallucination": 12.4,
     "vectara.answer_rate": 99.1,
     "x.context": 1050000,
-    "x.price": 11.25
+    "x.price": 12.375
    },
    "where": {
     "openrouter": "openai/gpt-5.6-sol",
@@ -46836,9 +46837,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.083,
-    "output": 0.122,
-    "blended": 0.0927,
+    "input": 0.085,
+    "output": 0.125,
+    "blended": 0.095,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -46865,7 +46866,7 @@
     "llmstats.lcr": 63.0,
     "epoch.eci": 139.52,
     "x.context": 262144,
-    "x.price": 0.0927
+    "x.price": 0.095
    },
    "where": {
     "openrouter": "qwen/qwen3.5-9b",
@@ -47121,9 +47122,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.117,
-    "output": 0.878,
-    "blended": 0.3073,
+    "input": 0.12,
+    "output": 0.9,
+    "blended": 0.315,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -47155,7 +47156,7 @@
     "llmstats.charxiv": 78.0,
     "epoch.eci": 144.11,
     "x.context": 262144,
-    "x.price": 0.3073
+    "x.price": 0.315
    },
    "where": {
     "openrouter": "qwen/qwen3.6-35b-a3b",
@@ -48037,6 +48038,46 @@
    "access": [
     "openrouter"
    ]
+  },
+  {
+   "id": "qwen/qwen4-35b-a3b:tee",
+   "base": "qwen/qwen4-35b-a3b:tee",
+   "name": "Qwen4 35B A3B (TEE)",
+   "variant": null,
+   "lab": "Alibaba (Qwen)",
+   "lab_id": "alibaba",
+   "country": "CN",
+   "kind": "llm",
+   "open_weights": true,
+   "released": "2026-12-04",
+   "context": 1048576,
+   "input": [
+    "text",
+    "image",
+    "video"
+   ],
+   "reasoning": true,
+   "price": {
+    "input": 0.039,
+    "output": 0.29,
+    "blended": 0.1017,
+    "unit": "usd_per_mtok"
+   },
+   "task_cost": null,
+   "metrics": {
+    "x.context": 1048576,
+    "x.price": 0.1017
+   },
+   "where": {
+    "openrouter": "qwen/qwen4-35b-a3b:tee"
+   },
+   "sources": [
+    "openrouter"
+   ],
+   "access": [
+    "openrouter"
+   ],
+   "catalog_only": true
   },
   {
    "id": "qwen/qwen4-max",
@@ -49118,9 +49159,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.0825,
-    "output": 0.33,
-    "blended": 0.1444,
+    "input": 0.132,
+    "output": 0.528,
+    "blended": 0.231,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -49160,7 +49201,7 @@
     "llmstats.mcp_atlas": 79.1,
     "llmstats.lcr": 73.4,
     "x.context": 262144,
-    "x.price": 0.1444
+    "x.price": 0.231
    },
    "where": {
     "openrouter": "tencent/hy3",
@@ -49541,9 +49582,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.06,
-    "output": 0.24,
-    "blended": 0.105,
+    "input": 0.0248,
+    "output": 0.099,
+    "blended": 0.0433,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -49588,7 +49629,7 @@
     "llmstats.deepswe": 48.2,
     "epoch.eci": 151.67,
     "x.context": 1048576,
-    "x.price": 0.105
+    "x.price": 0.0433
    },
    "where": {
     "openrouter": "thinkingmachines/inkling-2-mini",
@@ -49605,6 +49646,45 @@
    "access": [
     "openrouter"
    ]
+  },
+  {
+   "id": "thinkingmachines/inkling-2-mini:tee",
+   "base": "thinkingmachines/inkling-2-mini:tee",
+   "name": "Inkling 2 Mini (TEE)",
+   "variant": null,
+   "lab": "Thinking Machines",
+   "lab_id": "thinkingmachines",
+   "country": null,
+   "kind": "llm",
+   "open_weights": true,
+   "released": "2026-11-21",
+   "context": 262144,
+   "input": [
+    "text",
+    "image"
+   ],
+   "reasoning": true,
+   "price": {
+    "input": 0.025,
+    "output": 0.1,
+    "blended": 0.0437,
+    "unit": "usd_per_mtok"
+   },
+   "task_cost": null,
+   "metrics": {
+    "x.context": 262144,
+    "x.price": 0.0437
+   },
+   "where": {
+    "openrouter": "thinkingmachines/inkling-2-mini:tee"
+   },
+   "sources": [
+    "openrouter"
+   ],
+   "access": [
+    "openrouter"
+   ],
+   "catalog_only": true
   },
   {
    "id": "thinkingmachines/inkling-2-small",
@@ -52251,6 +52331,44 @@
    ]
   },
   {
+   "id": "z-ai/glm-5.1:tee",
+   "base": "z-ai/glm-5.1:tee",
+   "name": "GLM 5.1 (TEE)",
+   "variant": null,
+   "lab": "Zhipu (Z.ai)",
+   "lab_id": "zhipu",
+   "country": "CN",
+   "kind": "llm",
+   "open_weights": true,
+   "released": "2026-04-07",
+   "context": 202752,
+   "input": [
+    "text"
+   ],
+   "reasoning": true,
+   "price": {
+    "input": 0.85,
+    "output": 2.75,
+    "blended": 1.325,
+    "unit": "usd_per_mtok"
+   },
+   "task_cost": null,
+   "metrics": {
+    "x.context": 202752,
+    "x.price": 1.325
+   },
+   "where": {
+    "openrouter": "z-ai/glm-5.1:tee"
+   },
+   "sources": [
+    "openrouter"
+   ],
+   "access": [
+    "openrouter"
+   ],
+   "catalog_only": true
+  },
+  {
    "id": "z-ai/glm-5.2",
    "base": "z-ai/glm-5.2",
    "name": "GLM 5.2",
@@ -52308,6 +52426,44 @@
    "access": [
     "openrouter"
    ]
+  },
+  {
+   "id": "z-ai/glm-5.2:tee",
+   "base": "z-ai/glm-5.2:tee",
+   "name": "GLM 5.2 (TEE)",
+   "variant": null,
+   "lab": "Zhipu (Z.ai)",
+   "lab_id": "zhipu",
+   "country": "CN",
+   "kind": "llm",
+   "open_weights": true,
+   "released": "2026-06-16",
+   "context": 1048576,
+   "input": [
+    "text"
+   ],
+   "reasoning": true,
+   "price": {
+    "input": 0.55,
+    "output": 1.75,
+    "blended": 0.85,
+    "unit": "usd_per_mtok"
+   },
+   "task_cost": null,
+   "metrics": {
+    "x.context": 1048576,
+    "x.price": 0.85
+   },
+   "where": {
+    "openrouter": "z-ai/glm-5.2:tee"
+   },
+   "sources": [
+    "openrouter"
+   ],
+   "access": [
+    "openrouter"
+   ],
+   "catalog_only": true
   },
   {
    "id": "z-ai/glm-5.2@max",
@@ -52516,9 +52672,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.0356,
-    "output": 0.0815,
-    "blended": 0.0471,
+    "input": 0.0399,
+    "output": 0.0784,
+    "blended": 0.0495,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -52564,7 +52720,7 @@
     "vectara.hallucination": 8.5,
     "vectara.answer_rate": 99.8,
     "x.context": 1048576,
-    "x.price": 0.0471
+    "x.price": 0.0495
    },
    "where": {
     "openrouter": "z-ai/glm-5.3-flash",
@@ -52966,15 +53122,15 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.0356,
-    "output": 0.0815,
-    "blended": 0.0471,
+    "input": 0.0399,
+    "output": 0.0784,
+    "blended": 0.0495,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
    "metrics": {
     "x.context": 1048576,
-    "x.price": 0.0471
+    "x.price": 0.0495
    },
    "where": {
     "openrouter": "z-ai/glm-flash-latest"

@@ -33,7 +33,7 @@ Thalamus reads open AI leaderboards each week, ranks every model from every lab 
 <!-- thalamus:example:start -->
 ```console
 $ thalamus top general --labs
-Everyday questions and chat (week of 2026-12-07)
+Everyday questions and chat (week of 2026-12-08)
 Google           Gemini 4 Carbon (High)       #1    100% of the top
 Anthropic        Claude Opus 5.5 (High)       #3     96% of the top
 Meta             Muse Wonder (Max)            #7     91% of the top
@@ -109,9 +109,9 @@ In your brain, the thalamus sits in the middle and relays almost every signal to
 | Video from text | Muse Video |  |  |  |  |
 | Animate an image into video | kling-4.0-20261103 |  |  | Gemini Omni 1.1 Flash |  |
 | Video editing | Wan 3.0 |  |  | Dreamina Seedance 2.5 |  |
-| Bulk work at the lowest price | GLM 5.3 Flash | Gemini 4 Neon | GLM 5.3 Flash | DeepSeek V4 Flash 0423 |  |
+| Bulk work at the lowest price | GLM 5.3 Flash | Gemini 4 Neon | GLM 5.3 Flash | Gemma 4 26B A4B |  |
 
-_Updated 2026-12-07 by the weekly sync. Full tables: [ROUTES.md](ROUTES.md)._
+_Updated 2026-12-08 by the weekly sync. Full tables: [ROUTES.md](ROUTES.md)._
 <!-- thalamus:picks:end -->
 
 </details>
@@ -132,7 +132,7 @@ How each lab did across all 35 jobs this week. "Strongest at" is the job where i
 <!-- thalamus:labs:start -->
 | Lab | Jobs won | In the top 3 for | Strongest at |
 |---|---|---|---|
-| Google | 14 | 19 | Everyday questions and chat (Gemini 4 Carbon (High)), 100% of the top |
+| Google | 14 | 20 | Everyday questions and chat (Gemini 4 Carbon (High)), 100% of the top |
 | Anthropic | 9 | 17 | Research and facts (Claude Opus 5 (Max)), 100% of the top |
 | OpenAI | 4 | 7 | Image generation (GPT-Image-2.6 Sunburst (Medium)), 100% of the top |
 | Alibaba (Qwen) | 2 | 4 | Following instructions and structured output (Qwen3.8 Max (xHigh)), 100% of the top |
@@ -141,9 +141,9 @@ How each lab did across all 35 jobs this week. "Strongest at" is the job where i
 | Kuaishou (Kling) | 1 | 1 | Animate an image into video (kling-4.0-20261103), 100% of the top |
 | ByteDance | 0 | 1 | Video editing (Dreamina Seedance 2.5), 98% of the top |
 | Moonshot AI | 0 | 1 | Business, finance and analysis (Kimi K3.1 Pro (Max)), 96% of the top |
+| Thinking Machines | 0 | 1 | Bulk work at the lowest price (Inkling 2 Mini), 88% of the top |
 | Microsoft | 0 | 1 | Image editing (MAI-Image-2.7), 88% of the top |
 | hidream | 0 | 1 | Animate an image into video (HiDream-O1-Video-1.0), 88% of the top |
-| DeepSeek | 0 | 1 | Bulk work at the lowest price (DeepSeek V4 Flash 0423), 86% of the top |
 | Xiaomi | 0 | 0 | Backends, SaaS and system design (MiMo-V2.6-Pro), 93% of the top |
 | xAI | 0 | 0 | Animate an image into video (Grok Imagine Video 1.5), 87% of the top |
 <!-- thalamus:labs:end -->

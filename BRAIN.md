@@ -1,4 +1,4 @@
-# The brain, week of 2026-12-07
+# The brain, week of 2026-12-08
 
 Thalamus checks its own inputs every week before it trusts them, keeps a memory of past weeks and writes down here what it learned. The weekly sync rewrites this page. How each check works is at the bottom.
 
@@ -11,6 +11,7 @@ Thalamus checks its own inputs every week before it trusts them, keeps a memory 
 ## Rising this week
 
 - GLM 5.3 Flash up 8 places to #5 for following instructions and structured output
+- Gemma 4 26B A4B up 5 places to #8 for bulk work at the lowest price
 - GLM 5.3 Flash up 4 places to #4 for bulk work at the lowest price
 
 ## How much it trusts each source
@@ -33,7 +34,7 @@ Agreement is the rank correlation between one source's view of every job and all
 
 | Lab | Jobs won | Top 3 in | Strongest at |
 |---|---|---|---|
-| Google | 14 | 19 | Everyday questions and chat (Gemini 4 Carbon (High)), 100% of the top score |
+| Google | 14 | 20 | Everyday questions and chat (Gemini 4 Carbon (High)), 100% of the top score |
 | Anthropic | 9 | 17 | Research and facts (Claude Opus 5 (Max)), 100% of the top score |
 | OpenAI | 4 | 7 | Image generation (GPT-Image-2.6 Sunburst (Medium)), 100% of the top score |
 | Alibaba (Qwen) | 2 | 4 | Following instructions and structured output (Qwen3.8 Max (xHigh)), 100% of the top score |
@@ -42,13 +43,13 @@ Agreement is the rank correlation between one source's view of every job and all
 | Kuaishou (Kling) | 1 | 1 | Animate an image into video (kling-4.0-20261103), 100% of the top score |
 | ByteDance | 0 | 1 | Video editing (Dreamina Seedance 2.5), 98% of the top score |
 | Moonshot AI | 0 | 1 | Business, finance and analysis (Kimi K3.1 Pro (Max)), 96% of the top score |
+| Thinking Machines | 0 | 1 | Bulk work at the lowest price (Inkling 2 Mini), 88% of the top score |
 | Microsoft | 0 | 1 | Image editing (MAI-Image-2.7), 88% of the top score |
 | hidream | 0 | 1 | Animate an image into video (HiDream-O1-Video-1.0), 88% of the top score |
-| DeepSeek | 0 | 1 | Bulk work at the lowest price (DeepSeek V4 Flash 0423), 86% of the top score |
 | Xiaomi | 0 | 0 | Backends, SaaS and system design (MiMo-V2.6-Pro), 93% of the top score |
 | xAI | 0 | 0 | Animate an image into video (Grok Imagine Video 1.5), 87% of the top score |
 | SpaceXSI | 0 | 0 | Translation and other languages (Grok 4.20 (Reasoning)), 86% of the top score |
-| Tencent | 0 | 0 | Following instructions and structured output (Hy3), 86% of the top score |
+| DeepSeek | 0 | 0 | Bulk work at the lowest price (DeepSeek V4 Flash 0423), 86% of the top score |
 
 ## What it can't judge well yet
 

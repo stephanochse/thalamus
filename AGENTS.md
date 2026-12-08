@@ -75,7 +75,7 @@ Run `doctor`. It names the failed lane and the fix (`codex login`, `claude` then
 ## 8. This week's picks
 
 <!-- thalamus:picks:start -->
-Current picks, week of 2026-12-07 (ids are OpenRouter slugs):
+Current picks, week of 2026-12-08 (ids are OpenRouter slugs):
 
 | Job | Best | Value | Budget | Other lab | Mix saves |
 |---|---|---|---|---|---|
@@ -110,7 +110,7 @@ Current picks, week of 2026-12-07 (ids are OpenRouter slugs):
 | Video from text | Muse Video |  |  |  |  |
 | Animate an image into video | kling-4.0-20261103 |  |  | Gemini Omni 1.1 Flash |  |
 | Video editing | Wan 3.0 |  |  | Dreamina Seedance 2.5 |  |
-| Bulk work at the lowest price | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Gemini 4 Neon `google/gemini-4-neon` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | DeepSeek V4 Flash 0423 `deepseek/deepseek-v4-flash` |  |
+| Bulk work at the lowest price | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Gemini 4 Neon `google/gemini-4-neon` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Gemma 4 26B A4B `google/gemma-4-26b-a4b-it` |  |
 <!-- thalamus:picks:end -->
 
 Full tables, prices and the signals behind every score: `ROUTES.md` in the repo, or the `leaderboard` tool.

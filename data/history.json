@@ -11659,7 +11659,7 @@
    }
   },
   {
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "jobs": {
     "general": [
      [
@@ -12762,7 +12762,7 @@
      ],
      [
       "z-ai/glm-5.3-flash",
-      71.6,
+      71.4,
       "GLM 5.3 Flash"
      ],
      [
@@ -14018,7 +14018,7 @@
      ],
      [
       "z-ai/glm-5.3-flash",
-      70.1,
+      69.9,
       "GLM 5.3 Flash"
      ],
      [
@@ -14037,9 +14037,19 @@
       "GPT-4.5 Preview"
      ],
      [
+      "google/gemma-4-26b-a4b-it",
+      61.7,
+      "Gemma 4 26B A4B"
+     ],
+     [
       "arena:grok-4",
       61.6,
       "Grok 4"
+     ],
+     [
+      "thinkingmachines/inkling-2-mini",
+      61.2,
+      "Inkling 2 Mini"
      ],
      [
       "arena:grok-4-fast",
@@ -14065,16 +14075,6 @@
       "z-ai/glm-5.3@max",
       59.7,
       "GLM 5.3 (Max)"
-     ],
-     [
-      "arena:gemini-2.5-flash",
-      59.6,
-      "Gemini 2.5 Flash"
-     ],
-     [
-      "arena:kimi-k-2",
-      59.4,
-      "Kimi K2 Preview"
      ]
     ],
     "fast": []
