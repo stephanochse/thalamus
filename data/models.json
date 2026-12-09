@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-08",
- "count": 1123,
- "scored": 985,
+ "updated": "2026-12-09",
+ "count": 1128,
+ "scored": 986,
  "models": [
   {
    "id": "aion-labs/aion-2.0",
@@ -276,6 +276,44 @@
    ]
   },
   {
+   "id": "amazon/ergo-1.0:tee",
+   "base": "amazon/ergo-1.0:tee",
+   "name": "Amazon Ergo (TEE)",
+   "variant": null,
+   "lab": "Amazon",
+   "lab_id": "amazon",
+   "country": "US",
+   "kind": "llm",
+   "open_weights": true,
+   "released": "2026-12-01",
+   "context": 1048576,
+   "input": [
+    "text"
+   ],
+   "reasoning": true,
+   "price": {
+    "input": 0.765,
+    "output": 2.385,
+    "blended": 1.17,
+    "unit": "usd_per_mtok"
+   },
+   "task_cost": null,
+   "metrics": {
+    "x.context": 1048576,
+    "x.price": 1.17
+   },
+   "where": {
+    "openrouter": "amazon/ergo-1.0:tee"
+   },
+   "sources": [
+    "openrouter"
+   ],
+   "access": [
+    "openrouter"
+   ],
+   "catalog_only": true
+  },
+  {
    "id": "amazon/nova-2-lite-v1",
    "base": "amazon/nova-2-lite-v1",
    "name": "Nova 2 Lite",
@@ -316,12 +354,6 @@
     "llmstats.healthcare": 18.71,
     "llmstats.language": 18.71,
     "llmstats.multimodal": 7.1,
-    "llmstats.gpqa": 79.6,
-    "llmstats.aime": 91.0,
-    "llmstats.swe_verified": 64.5,
-    "llmstats.mmmu_pro": 61.8,
-    "llmstats.mcp_atlas": 24.6,
-    "llmstats.ifbench": 70.8,
     "vectara.hallucination": 5.1,
     "vectara.answer_rate": 99.6,
     "x.context": 1000000,
@@ -504,12 +536,7 @@
     "llmstats.math": 41.98,
     "llmstats.healthcare": 26.28,
     "llmstats.multimodal": 31.32,
-    "llmstats.swe_verified": 95.0,
-    "llmstats.hle": 64.5,
     "llmstats.terminal_bench": 84.3,
-    "llmstats.osworld": 85.0,
-    "llmstats.finance_agent": 56.31,
-    "llmstats.deepswe": 70.0,
     "epoch.eci": 163.93,
     "x.context": 1000000,
     "x.price": 20.0
@@ -564,7 +591,6 @@
     "llmstats.vision": 41.2,
     "llmstats.math": 44.07,
     "llmstats.multimodal": 31.93,
-    "llmstats.hle": 65.0,
     "epoch.eci": 166.71,
     "x.context": 1000000,
     "x.price": 20.0
@@ -620,7 +646,6 @@
     "llmstats.vision": 41.2,
     "llmstats.math": 44.07,
     "llmstats.multimodal": 31.93,
-    "llmstats.hle": 65.0,
     "epoch.eci": 166.71,
     "x.context": 1000000,
     "x.price": 20.0
@@ -695,7 +720,6 @@
     "llmstats.vision": 41.2,
     "llmstats.math": 44.07,
     "llmstats.multimodal": 31.93,
-    "llmstats.hle": 65.0,
     "epoch.eci": 166.71,
     "x.context": 1000000,
     "x.price": 20.0
@@ -747,8 +771,6 @@
     "llmstats.healthcare": 36.06,
     "llmstats.language": 23.82,
     "llmstats.multimodal": 41.42,
-    "llmstats.hle": 73.2,
-    "llmstats.deepswe": 74.3,
     "epoch.eci": 172.87,
     "x.context": 1000000,
     "x.price": 16.0
@@ -823,8 +845,6 @@
     "llmstats.healthcare": 36.06,
     "llmstats.language": 23.82,
     "llmstats.multimodal": 41.42,
-    "llmstats.hle": 73.2,
-    "llmstats.deepswe": 74.3,
     "epoch.eci": 172.87,
     "x.context": 1000000,
     "x.price": 16.0
@@ -877,8 +897,6 @@
     "llmstats.healthcare": 36.06,
     "llmstats.language": 23.82,
     "llmstats.multimodal": 41.42,
-    "llmstats.hle": 73.2,
-    "llmstats.deepswe": 74.3,
     "epoch.eci": 172.87,
     "x.context": 1000000,
     "x.price": 16.0
@@ -956,12 +974,7 @@
     "llmstats.math": 41.98,
     "llmstats.healthcare": 26.28,
     "llmstats.multimodal": 31.32,
-    "llmstats.swe_verified": 95.0,
-    "llmstats.hle": 64.5,
     "llmstats.terminal_bench": 84.3,
-    "llmstats.osworld": 85.0,
-    "llmstats.finance_agent": 56.31,
-    "llmstats.deepswe": 70.0,
     "epoch.eci": 163.93,
     "x.context": 1000000,
     "x.price": 20.0
@@ -1016,12 +1029,7 @@
     "llmstats.math": 41.98,
     "llmstats.healthcare": 26.28,
     "llmstats.multimodal": 31.32,
-    "llmstats.swe_verified": 95.0,
-    "llmstats.hle": 64.5,
     "llmstats.terminal_bench": 84.3,
-    "llmstats.osworld": 85.0,
-    "llmstats.finance_agent": 56.31,
-    "llmstats.deepswe": 70.0,
     "epoch.eci": 163.93,
     "x.context": 1000000,
     "x.price": 20.0
@@ -1136,10 +1144,6 @@
     "llmstats.healthcare": 13.89,
     "llmstats.language": 14.4,
     "llmstats.multimodal": 9.63,
-    "llmstats.gpqa": 73.0,
-    "llmstats.aime": 80.7,
-    "llmstats.swe_verified": 73.3,
-    "llmstats.finance_agent": 31.01,
     "epoch.eci": 142.68,
     "vectara.hallucination": 9.8,
     "vectara.answer_rate": 99.5,
@@ -1515,9 +1519,6 @@
     "llmstats.healthcare": 12.93,
     "llmstats.language": 27.51,
     "llmstats.multimodal": 11.45,
-    "llmstats.gpqa": 80.9,
-    "llmstats.aime": 78.0,
-    "llmstats.swe_verified": 74.5,
     "epoch.eci": 144.7,
     "vectara.hallucination": 11.8,
     "vectara.answer_rate": 92.4,
@@ -1597,9 +1598,6 @@
     "llmstats.healthcare": 12.93,
     "llmstats.language": 27.51,
     "llmstats.multimodal": 11.45,
-    "llmstats.gpqa": 80.9,
-    "llmstats.aime": 78.0,
-    "llmstats.swe_verified": 74.5,
     "epoch.eci": 144.7,
     "vectara.hallucination": 11.8,
     "vectara.answer_rate": 92.4,
@@ -1671,9 +1669,6 @@
     "llmstats.healthcare": 12.93,
     "llmstats.language": 27.51,
     "llmstats.multimodal": 11.45,
-    "llmstats.gpqa": 80.9,
-    "llmstats.aime": 78.0,
-    "llmstats.swe_verified": 74.5,
     "epoch.eci": 144.7,
     "vectara.hallucination": 11.8,
     "vectara.answer_rate": 92.4,
@@ -1746,9 +1741,6 @@
     "llmstats.healthcare": 15.99,
     "llmstats.language": 29.51,
     "llmstats.multimodal": 19.01,
-    "llmstats.gpqa": 87.0,
-    "llmstats.swe_verified": 80.9,
-    "llmstats.mcp_atlas": 62.3,
     "epoch.eci": 151.7,
     "epoch.swebench": 0.7665289256198347,
     "vectara.hallucination": 10.9,
@@ -1831,9 +1823,6 @@
     "llmstats.healthcare": 15.99,
     "llmstats.language": 29.51,
     "llmstats.multimodal": 19.01,
-    "llmstats.gpqa": 87.0,
-    "llmstats.swe_verified": 80.9,
-    "llmstats.mcp_atlas": 62.3,
     "epoch.eci": 151.7,
     "epoch.swebench": 0.7665289256198347,
     "vectara.hallucination": 10.9,
@@ -1910,9 +1899,6 @@
     "llmstats.healthcare": 15.99,
     "llmstats.language": 29.51,
     "llmstats.multimodal": 19.01,
-    "llmstats.gpqa": 87.0,
-    "llmstats.swe_verified": 80.9,
-    "llmstats.mcp_atlas": 62.3,
     "epoch.eci": 151.7,
     "epoch.swebench": 0.7665289256198347,
     "vectara.hallucination": 10.9,
@@ -1994,15 +1980,6 @@
     "llmstats.healthcare": 6.33,
     "llmstats.language": 30.22,
     "llmstats.multimodal": 22.65,
-    "llmstats.gpqa": 91.3,
-    "llmstats.aime": 99.79,
-    "llmstats.swe_verified": 80.8,
-    "llmstats.hle": 53.1,
-    "llmstats.mmmu_pro": 77.3,
-    "llmstats.browsecomp": 84.0,
-    "llmstats.mcp_atlas": 62.7,
-    "llmstats.mrcr": 76.0,
-    "llmstats.charxiv": 77.4,
     "epoch.eci": 156.21,
     "epoch.swebench": 0.7871900826446281,
     "vectara.hallucination": 12.2,
@@ -2091,15 +2068,6 @@
     "llmstats.healthcare": 6.33,
     "llmstats.language": 30.22,
     "llmstats.multimodal": 22.65,
-    "llmstats.gpqa": 91.3,
-    "llmstats.aime": 99.79,
-    "llmstats.swe_verified": 80.8,
-    "llmstats.hle": 53.1,
-    "llmstats.mmmu_pro": 77.3,
-    "llmstats.browsecomp": 84.0,
-    "llmstats.mcp_atlas": 62.7,
-    "llmstats.mrcr": 76.0,
-    "llmstats.charxiv": 77.4,
     "epoch.eci": 156.21,
     "epoch.swebench": 0.7871900826446281,
     "vectara.hallucination": 12.2,
@@ -2182,15 +2150,6 @@
     "llmstats.healthcare": 6.33,
     "llmstats.language": 30.22,
     "llmstats.multimodal": 22.65,
-    "llmstats.gpqa": 91.3,
-    "llmstats.aime": 99.79,
-    "llmstats.swe_verified": 80.8,
-    "llmstats.hle": 53.1,
-    "llmstats.mmmu_pro": 77.3,
-    "llmstats.browsecomp": 84.0,
-    "llmstats.mcp_atlas": 62.7,
-    "llmstats.mrcr": 76.0,
-    "llmstats.charxiv": 77.4,
     "epoch.eci": 156.21,
     "epoch.swebench": 0.7871900826446281,
     "vectara.hallucination": 12.2,
@@ -2277,15 +2236,6 @@
     "llmstats.healthcare": 6.33,
     "llmstats.language": 30.22,
     "llmstats.multimodal": 22.65,
-    "llmstats.gpqa": 91.3,
-    "llmstats.aime": 99.79,
-    "llmstats.swe_verified": 80.8,
-    "llmstats.hle": 53.1,
-    "llmstats.mmmu_pro": 77.3,
-    "llmstats.browsecomp": 84.0,
-    "llmstats.mcp_atlas": 62.7,
-    "llmstats.mrcr": 76.0,
-    "llmstats.charxiv": 77.4,
     "epoch.eci": 156.21,
     "epoch.swebench": 0.7871900826446281,
     "vectara.hallucination": 12.2,
@@ -2368,14 +2318,6 @@
     "llmstats.healthcare": 23.68,
     "llmstats.language": 30.99,
     "llmstats.multimodal": 31.3,
-    "llmstats.gpqa": 94.2,
-    "llmstats.swe_verified": 87.6,
-    "llmstats.hle": 54.7,
-    "llmstats.browsecomp": 79.3,
-    "llmstats.mcp_atlas": 77.3,
-    "llmstats.osworld": 78.0,
-    "llmstats.finance_agent": 51.51,
-    "llmstats.charxiv": 91.0,
     "epoch.eci": 157.34,
     "vectara.hallucination": 12.0,
     "vectara.answer_rate": 98.0,
@@ -2464,14 +2406,6 @@
     "llmstats.healthcare": 23.68,
     "llmstats.language": 30.99,
     "llmstats.multimodal": 31.3,
-    "llmstats.gpqa": 94.2,
-    "llmstats.swe_verified": 87.6,
-    "llmstats.hle": 54.7,
-    "llmstats.browsecomp": 79.3,
-    "llmstats.mcp_atlas": 77.3,
-    "llmstats.osworld": 78.0,
-    "llmstats.finance_agent": 51.51,
-    "llmstats.charxiv": 91.0,
     "epoch.eci": 157.34,
     "vectara.hallucination": 12.0,
     "vectara.answer_rate": 98.0,
@@ -2555,14 +2489,6 @@
     "llmstats.healthcare": 23.68,
     "llmstats.language": 30.99,
     "llmstats.multimodal": 31.3,
-    "llmstats.gpqa": 94.2,
-    "llmstats.swe_verified": 87.6,
-    "llmstats.hle": 54.7,
-    "llmstats.browsecomp": 79.3,
-    "llmstats.mcp_atlas": 77.3,
-    "llmstats.osworld": 78.0,
-    "llmstats.finance_agent": 51.51,
-    "llmstats.charxiv": 91.0,
     "epoch.eci": 157.34,
     "vectara.hallucination": 12.0,
     "vectara.answer_rate": 98.0,
@@ -2645,16 +2571,7 @@
     "llmstats.math": 39.97,
     "llmstats.healthcare": 14.38,
     "llmstats.multimodal": 35.63,
-    "llmstats.gpqa": 93.6,
-    "llmstats.swe_verified": 88.6,
-    "llmstats.hle": 57.9,
-    "llmstats.browsecomp": 84.3,
     "llmstats.toolathlon": 59.9,
-    "llmstats.mcp_atlas": 82.2,
-    "llmstats.osworld": 83.4,
-    "llmstats.finance_agent": 53.92,
-    "llmstats.charxiv": 89.9,
-    "llmstats.deepswe": 59.0,
     "epoch.eci": 159.71,
     "x.context": 1000000,
     "x.price": 10.0
@@ -2736,16 +2653,7 @@
     "llmstats.math": 39.97,
     "llmstats.healthcare": 14.38,
     "llmstats.multimodal": 35.63,
-    "llmstats.gpqa": 93.6,
-    "llmstats.swe_verified": 88.6,
-    "llmstats.hle": 57.9,
-    "llmstats.browsecomp": 84.3,
     "llmstats.toolathlon": 59.9,
-    "llmstats.mcp_atlas": 82.2,
-    "llmstats.osworld": 83.4,
-    "llmstats.finance_agent": 53.92,
-    "llmstats.charxiv": 89.9,
-    "llmstats.deepswe": 59.0,
     "epoch.eci": 159.71,
     "x.context": 1000000,
     "x.price": 10.0
@@ -2823,16 +2731,7 @@
     "llmstats.math": 39.97,
     "llmstats.healthcare": 14.38,
     "llmstats.multimodal": 35.63,
-    "llmstats.gpqa": 93.6,
-    "llmstats.swe_verified": 88.6,
-    "llmstats.hle": 57.9,
-    "llmstats.browsecomp": 84.3,
     "llmstats.toolathlon": 59.9,
-    "llmstats.mcp_atlas": 82.2,
-    "llmstats.osworld": 83.4,
-    "llmstats.finance_agent": 53.92,
-    "llmstats.charxiv": 89.9,
-    "llmstats.deepswe": 59.0,
     "epoch.eci": 159.71,
     "x.context": 1000000,
     "x.price": 10.0
@@ -2888,9 +2787,6 @@
     "llmstats.math": 43.22,
     "llmstats.healthcare": 17.87,
     "llmstats.multimodal": 28.4,
-    "llmstats.hle": 64.7,
-    "llmstats.browsecomp": 90.8,
-    "llmstats.deepswe": 68.8,
     "epoch.eci": 164.41,
     "x.context": 1000000,
     "x.price": 10.0
@@ -2946,7 +2842,6 @@
     "llmstats.healthcare": 31.03,
     "llmstats.language": 19.52,
     "llmstats.multimodal": 39.88,
-    "llmstats.deepswe": 74.2,
     "epoch.eci": 168.27,
     "vectara.hallucination": 9.9,
     "vectara.answer_rate": 99.7,
@@ -3026,7 +2921,6 @@
     "llmstats.healthcare": 31.03,
     "llmstats.language": 19.52,
     "llmstats.multimodal": 39.88,
-    "llmstats.deepswe": 74.2,
     "epoch.eci": 168.27,
     "vectara.hallucination": 9.9,
     "vectara.answer_rate": 99.7,
@@ -3084,7 +2978,6 @@
     "llmstats.healthcare": 31.03,
     "llmstats.language": 19.52,
     "llmstats.multimodal": 39.88,
-    "llmstats.deepswe": 74.2,
     "epoch.eci": 168.27,
     "vectara.hallucination": 9.9,
     "vectara.answer_rate": 99.7,
@@ -3140,7 +3033,6 @@
     "llmstats.healthcare": 31.03,
     "llmstats.language": 19.52,
     "llmstats.multimodal": 39.88,
-    "llmstats.deepswe": 74.2,
     "epoch.eci": 168.27,
     "vectara.hallucination": 9.9,
     "vectara.answer_rate": 99.7,
@@ -3217,9 +3109,6 @@
     "llmstats.math": 43.22,
     "llmstats.healthcare": 17.87,
     "llmstats.multimodal": 28.4,
-    "llmstats.hle": 64.7,
-    "llmstats.browsecomp": 90.8,
-    "llmstats.deepswe": 68.8,
     "epoch.eci": 164.41,
     "x.context": 1000000,
     "x.price": 10.0
@@ -3292,9 +3181,6 @@
     "llmstats.math": 43.22,
     "llmstats.healthcare": 17.87,
     "llmstats.multimodal": 28.4,
-    "llmstats.hle": 64.7,
-    "llmstats.browsecomp": 90.8,
-    "llmstats.deepswe": 68.8,
     "epoch.eci": 164.41,
     "x.context": 1000000,
     "x.price": 10.0
@@ -3407,8 +3293,6 @@
     "llmstats.healthcare": 8.2,
     "llmstats.language": 26.34,
     "llmstats.multimodal": 12.13,
-    "llmstats.gpqa": 83.4,
-    "llmstats.aime": 87.0,
     "epoch.eci": 147.53,
     "epoch.swebench": 0.7128099173553719,
     "vectara.hallucination": 12.0,
@@ -3493,8 +3377,6 @@
     "llmstats.healthcare": 8.2,
     "llmstats.language": 26.34,
     "llmstats.multimodal": 12.13,
-    "llmstats.gpqa": 83.4,
-    "llmstats.aime": 87.0,
     "epoch.eci": 147.53,
     "epoch.swebench": 0.7128099173553719,
     "vectara.hallucination": 12.0,
@@ -3571,8 +3453,6 @@
     "llmstats.healthcare": 8.2,
     "llmstats.language": 26.34,
     "llmstats.multimodal": 12.13,
-    "llmstats.gpqa": 83.4,
-    "llmstats.aime": 87.0,
     "epoch.eci": 147.53,
     "epoch.swebench": 0.7128099173553719,
     "vectara.hallucination": 12.0,
@@ -3656,14 +3536,6 @@
     "llmstats.healthcare": 16.88,
     "llmstats.language": 26.95,
     "llmstats.multimodal": 20.04,
-    "llmstats.gpqa": 89.9,
-    "llmstats.swe_verified": 79.6,
-    "llmstats.hle": 49.0,
-    "llmstats.mmmu_pro": 75.6,
-    "llmstats.browsecomp": 74.7,
-    "llmstats.mcp_atlas": 61.3,
-    "llmstats.finance_agent": 51.03,
-    "llmstats.deepswe": 30.0,
     "epoch.eci": 152.74,
     "epoch.swebench": 0.7520661157024794,
     "vectara.hallucination": 10.6,
@@ -3753,14 +3625,6 @@
     "llmstats.healthcare": 16.88,
     "llmstats.language": 26.95,
     "llmstats.multimodal": 20.04,
-    "llmstats.gpqa": 89.9,
-    "llmstats.swe_verified": 79.6,
-    "llmstats.hle": 49.0,
-    "llmstats.mmmu_pro": 75.6,
-    "llmstats.browsecomp": 74.7,
-    "llmstats.mcp_atlas": 61.3,
-    "llmstats.finance_agent": 51.03,
-    "llmstats.deepswe": 30.0,
     "epoch.eci": 152.74,
     "epoch.swebench": 0.7520661157024794,
     "vectara.hallucination": 10.6,
@@ -3817,13 +3681,7 @@
     "llmstats.math": 37.74,
     "llmstats.healthcare": 17.06,
     "llmstats.multimodal": 31.41,
-    "llmstats.swe_verified": 85.2,
-    "llmstats.hle": 57.4,
-    "llmstats.browsecomp": 84.7,
     "llmstats.toolathlon": 54.3,
-    "llmstats.osworld": 81.2,
-    "llmstats.charxiv": 88.3,
-    "llmstats.deepswe": 54.0,
     "epoch.eci": 156.75,
     "x.context": 1000000,
     "x.price": 4.0
@@ -3879,7 +3737,6 @@
     "llmstats.healthcare": 38.03,
     "llmstats.language": 15.29,
     "llmstats.multimodal": 36.13,
-    "llmstats.deepswe": 71.0,
     "epoch.eci": 166.15,
     "x.context": 1000000,
     "x.price": 4.0
@@ -3937,7 +3794,6 @@
     "llmstats.healthcare": 38.03,
     "llmstats.language": 15.29,
     "llmstats.multimodal": 36.13,
-    "llmstats.deepswe": 71.0,
     "epoch.eci": 166.15,
     "x.context": 1000000,
     "x.price": 4.0
@@ -3991,7 +3847,6 @@
     "llmstats.healthcare": 38.03,
     "llmstats.language": 15.29,
     "llmstats.multimodal": 36.13,
-    "llmstats.deepswe": 71.0,
     "epoch.eci": 166.15,
     "x.context": 1000000,
     "x.price": 4.0
@@ -4065,7 +3920,6 @@
     "llmstats.healthcare": 38.03,
     "llmstats.language": 15.29,
     "llmstats.multimodal": 36.13,
-    "llmstats.deepswe": 71.0,
     "epoch.eci": 166.15,
     "x.context": 1000000,
     "x.price": 4.0
@@ -4142,13 +3996,7 @@
     "llmstats.math": 37.74,
     "llmstats.healthcare": 17.06,
     "llmstats.multimodal": 31.41,
-    "llmstats.swe_verified": 85.2,
-    "llmstats.hle": 57.4,
-    "llmstats.browsecomp": 84.7,
     "llmstats.toolathlon": 54.3,
-    "llmstats.osworld": 81.2,
-    "llmstats.charxiv": 88.3,
-    "llmstats.deepswe": 54.0,
     "epoch.eci": 156.75,
     "x.context": 1000000,
     "x.price": 4.0
@@ -4203,13 +4051,7 @@
     "llmstats.math": 37.74,
     "llmstats.healthcare": 17.06,
     "llmstats.multimodal": 31.41,
-    "llmstats.swe_verified": 85.2,
-    "llmstats.hle": 57.4,
-    "llmstats.browsecomp": 84.7,
     "llmstats.toolathlon": 54.3,
-    "llmstats.osworld": 81.2,
-    "llmstats.charxiv": 88.3,
-    "llmstats.deepswe": 54.0,
     "epoch.eci": 156.75,
     "x.context": 1000000,
     "x.price": 4.0
@@ -4914,8 +4756,7 @@
     "arena.diagram": 1253.9971158162325,
     "arena.ocr": 1248.853114738667,
     "llmstats.general": 24.12,
-    "llmstats.reasoning": 23.39,
-    "llmstats.gpqa": 84.0
+    "llmstats.reasoning": 23.39
    },
    "where": {
     "arena": "llm:ChatGPT-4o Latest (20250326)",
@@ -5016,7 +4857,6 @@
     "llmstats.math": 4.49,
     "llmstats.healthcare": 0.41,
     "llmstats.language": 2.09,
-    "llmstats.gpqa": 33.3,
     "epoch.eci": 117.86
    },
    "where": {
@@ -5072,7 +4912,6 @@
     "llmstats.math": 16.27,
     "llmstats.healthcare": 14.67,
     "llmstats.language": 15.0,
-    "llmstats.gpqa": 50.4,
     "epoch.eci": 125.6
    },
    "where": {
@@ -5128,7 +4967,6 @@
     "llmstats.math": 7.52,
     "llmstats.healthcare": 3.34,
     "llmstats.language": 5.08,
-    "llmstats.gpqa": 40.4,
     "epoch.eci": 119.73
    },
    "where": {
@@ -5188,8 +5026,6 @@
     "llmstats.math": 10.74,
     "llmstats.healthcare": 2.81,
     "llmstats.language": 2.81,
-    "llmstats.gpqa": 41.6,
-    "llmstats.swe_verified": 40.6,
     "epoch.eci": 124.79
    },
    "where": {
@@ -5251,8 +5087,6 @@
     "llmstats.healthcare": 22.22,
     "llmstats.language": 24.71,
     "llmstats.multimodal": 16.4,
-    "llmstats.gpqa": 67.2,
-    "llmstats.swe_verified": 49.0,
     "epoch.eci": 133.28
    },
    "where": {
@@ -5315,10 +5149,6 @@
     "llmstats.healthcare": 18.9,
     "llmstats.language": 19.88,
     "llmstats.multimodal": 13.54,
-    "llmstats.gpqa": 84.8,
-    "llmstats.aime": 54.8,
-    "llmstats.swe_verified": 70.3,
-    "llmstats.ifeval": 93.2,
     "epoch.eci": 140.99
    },
    "where": {
@@ -5381,10 +5211,6 @@
     "llmstats.healthcare": 18.9,
     "llmstats.language": 19.88,
     "llmstats.multimodal": 13.54,
-    "llmstats.gpqa": 84.8,
-    "llmstats.aime": 54.8,
-    "llmstats.swe_verified": 70.3,
-    "llmstats.ifeval": 93.2,
     "epoch.eci": 140.99
    },
    "where": {
@@ -5441,9 +5267,6 @@
     "llmstats.healthcare": 9.8,
     "llmstats.language": 24.54,
     "llmstats.multimodal": 7.72,
-    "llmstats.gpqa": 79.6,
-    "llmstats.aime": 75.5,
-    "llmstats.swe_verified": 72.5,
     "epoch.eci": 142.76,
     "epoch.swebench": 0.7066115702479339,
     "vectara.hallucination": 12.0,
@@ -5510,9 +5333,6 @@
     "llmstats.healthcare": 9.8,
     "llmstats.language": 24.54,
     "llmstats.multimodal": 7.72,
-    "llmstats.gpqa": 79.6,
-    "llmstats.aime": 75.5,
-    "llmstats.swe_verified": 72.5,
     "epoch.eci": 142.76,
     "epoch.swebench": 0.7066115702479339,
     "vectara.hallucination": 12.0,
@@ -5572,9 +5392,6 @@
     "llmstats.healthcare": 9.8,
     "llmstats.language": 24.54,
     "llmstats.multimodal": 7.72,
-    "llmstats.gpqa": 79.6,
-    "llmstats.aime": 75.5,
-    "llmstats.swe_verified": 72.5,
     "epoch.eci": 142.76,
     "epoch.swebench": 0.7066115702479339,
     "vectara.hallucination": 12.0,
@@ -5634,9 +5451,6 @@
     "llmstats.healthcare": 17.77,
     "llmstats.language": 21.04,
     "llmstats.multimodal": 12.54,
-    "llmstats.gpqa": 75.4,
-    "llmstats.aime": 70.5,
-    "llmstats.swe_verified": 72.7,
     "epoch.eci": 141.82,
     "vectara.hallucination": 10.3,
     "vectara.answer_rate": 98.6
@@ -5701,9 +5515,6 @@
     "llmstats.healthcare": 17.77,
     "llmstats.language": 21.04,
     "llmstats.multimodal": 12.54,
-    "llmstats.gpqa": 75.4,
-    "llmstats.aime": 70.5,
-    "llmstats.swe_verified": 72.7,
     "epoch.eci": 141.82,
     "vectara.hallucination": 10.3,
     "vectara.answer_rate": 98.6
@@ -6039,8 +5850,7 @@
     "llmstats.writing": 16.02,
     "llmstats.creativity": 19.6,
     "llmstats.healthcare": 6.0,
-    "llmstats.language": 10.08,
-    "llmstats.swe_verified": 16.8
+    "llmstats.language": 10.08
    },
    "where": {
     "arena": "llm:DeepSeek-V2.5 (1210)",
@@ -6231,8 +6041,7 @@
     "llmstats.general": 12.77,
     "llmstats.code": 5.04,
     "llmstats.reasoning": 12.69,
-    "llmstats.frontend_development": 5.21,
-    "llmstats.swe_verified": 61.6
+    "llmstats.frontend_development": 5.21
    },
    "where": {
     "arena": "llm:Devstral Medium (2507)",
@@ -6517,11 +6326,7 @@
     "llmstats.factuality": 25.15,
     "llmstats.math": 31.09,
     "llmstats.healthcare": 30.86,
-    "llmstats.language": 30.86,
-    "llmstats.gpqa": 85.0,
-    "llmstats.aime": 87.0,
-    "llmstats.hle": 39.0,
-    "llmstats.simpleqa": 75.0
+    "llmstats.language": 30.86
    },
    "where": {
     "arena": "llm:ERNIE-5.0-Preview (1203)",
@@ -7025,7 +6830,6 @@
     "llmstats.healthcare": 9.35,
     "llmstats.language": 8.6,
     "llmstats.multimodal": 8.57,
-    "llmstats.gpqa": 51.0,
     "epoch.eci": 127.04
    },
    "where": {
@@ -7082,8 +6886,7 @@
     "llmstats.math": 2.56,
     "llmstats.healthcare": 3.62,
     "llmstats.language": 2.35,
-    "llmstats.multimodal": -0.15,
-    "llmstats.gpqa": 38.4
+    "llmstats.multimodal": -0.15
    },
    "where": {
     "arena": "llm:Gemini 1.5 Flash-8B (001)",
@@ -7139,7 +6942,6 @@
     "llmstats.healthcare": 17.52,
     "llmstats.language": 17.69,
     "llmstats.multimodal": 12.97,
-    "llmstats.gpqa": 59.1,
     "epoch.eci": 130.48
    },
    "where": {
@@ -7201,7 +7003,6 @@
     "llmstats.healthcare": 17.81,
     "llmstats.language": 17.12,
     "llmstats.multimodal": 13.37,
-    "llmstats.gpqa": 62.1,
     "epoch.eci": 134.02
    },
    "where": {
@@ -7286,9 +7087,7 @@
     "llmstats.math": 18.29,
     "llmstats.healthcare": 13.52,
     "llmstats.language": 11.26,
-    "llmstats.multimodal": 7.32,
-    "llmstats.gpqa": 51.5,
-    "llmstats.simpleqa": 21.7
+    "llmstats.multimodal": 7.32
    },
    "where": {
     "arena": "llm:Gemini 2.0 Flash-Lite Preview (02-05)",
@@ -7323,7 +7122,6 @@
     "llmstats.math": 9.8,
     "llmstats.healthcare": 20.61,
     "llmstats.multimodal": 15.05,
-    "llmstats.gpqa": 74.2,
     "epoch.eci": 133.68,
     "arena.text": 1360.0974047998247,
     "arena.coding": 1363.462537720806,
@@ -7408,11 +7206,6 @@
     "llmstats.healthcare": 24.0,
     "llmstats.language": 13.81,
     "llmstats.multimodal": 19.39,
-    "llmstats.gpqa": 82.8,
-    "llmstats.aime": 72.0,
-    "llmstats.swe_verified": 60.4,
-    "llmstats.hle": 11.0,
-    "llmstats.simpleqa": 26.9,
     "epoch.eci": 141.89,
     "vectara.hallucination": 7.8,
     "vectara.answer_rate": 99.0
@@ -7512,14 +7305,6 @@
     "llmstats.healthcare": 35.35,
     "llmstats.language": 31.84,
     "llmstats.multimodal": 27.31,
-    "llmstats.gpqa": 91.9,
-    "llmstats.aime": 100.0,
-    "llmstats.swe_verified": 76.2,
-    "llmstats.hle": 45.8,
-    "llmstats.mmmu_pro": 81.0,
-    "llmstats.simpleqa": 72.1,
-    "llmstats.mrcr": 26.3,
-    "llmstats.charxiv": 81.4,
     "epoch.eci": 152.99,
     "epoch.swebench": 0.7293388429752066,
     "vectara.hallucination": 13.6,
@@ -7622,14 +7407,6 @@
     "llmstats.healthcare": 35.35,
     "llmstats.language": 31.84,
     "llmstats.multimodal": 27.31,
-    "llmstats.gpqa": 91.9,
-    "llmstats.aime": 100.0,
-    "llmstats.swe_verified": 76.2,
-    "llmstats.hle": 45.8,
-    "llmstats.mmmu_pro": 81.0,
-    "llmstats.simpleqa": 72.1,
-    "llmstats.mrcr": 26.3,
-    "llmstats.charxiv": 81.4,
     "epoch.eci": 152.99,
     "epoch.swebench": 0.7293388429752066,
     "vectara.hallucination": 13.6,
@@ -8360,7 +8137,6 @@
     "llmstats.healthcare": -5.35,
     "llmstats.language": -2.57,
     "llmstats.multimodal": -14.55,
-    "llmstats.gpqa": 30.8,
     "epoch.eci": 112.97
    },
    "where": {
@@ -8415,7 +8191,6 @@
     "llmstats.math": 8.72,
     "llmstats.healthcare": 16.11,
     "llmstats.language": 19.32,
-    "llmstats.gpqa": 35.7,
     "epoch.eci": 121.63
    },
    "where": {
@@ -8471,7 +8246,6 @@
     "llmstats.math": 17.37,
     "llmstats.healthcare": 16.53,
     "llmstats.language": 16.53,
-    "llmstats.gpqa": 48.0,
     "epoch.eci": 125.91
    },
    "where": {
@@ -8536,11 +8310,6 @@
     "llmstats.healthcare": 26.85,
     "llmstats.language": 23.58,
     "llmstats.multimodal": 15.64,
-    "llmstats.gpqa": 69.5,
-    "llmstats.swe_verified": 38.0,
-    "llmstats.ifeval": 88.2,
-    "llmstats.simpleqa": 62.5,
-    "llmstats.charxiv": 55.4,
     "epoch.eci": 136.4
    },
    "where": {
@@ -8820,11 +8589,7 @@
     "llmstats.structured_output": 14.73,
     "llmstats.math": 13.85,
     "llmstats.healthcare": 20.71,
-    "llmstats.multimodal": 23.22,
-    "llmstats.gpqa": 85.6,
-    "llmstats.aime": 81.2,
-    "llmstats.mmmu_pro": 76.0,
-    "llmstats.charxiv": 81.6
+    "llmstats.multimodal": 23.22
    },
    "where": {
     "arena": "llm:GPT-5.5 Instant",
@@ -9525,7 +9290,6 @@
     "llmstats.healthcare": 18.64,
     "llmstats.language": 18.88,
     "llmstats.multimodal": 10.13,
-    "llmstats.gpqa": 56.0,
     "epoch.eci": 129.74
    },
    "where": {
@@ -9581,8 +9345,7 @@
     "llmstats.math": 15.85,
     "llmstats.healthcare": 15.99,
     "llmstats.language": 15.99,
-    "llmstats.multimodal": 8.46,
-    "llmstats.gpqa": 51.0
+    "llmstats.multimodal": 8.46
    },
    "where": {
     "arena": "llm:Grok 2 mini (2024-08-13)",
@@ -9633,8 +9396,6 @@
     "llmstats.math": 29.28,
     "llmstats.healthcare": 21.74,
     "llmstats.multimodal": 16.06,
-    "llmstats.gpqa": 84.6,
-    "llmstats.aime": 93.3,
     "epoch.eci": 137.52,
     "vectara.hallucination": 5.8,
     "vectara.answer_rate": 93.0
@@ -9689,8 +9450,6 @@
     "llmstats.code": 18.5,
     "llmstats.reasoning": 29.99,
     "llmstats.math": 28.38,
-    "llmstats.gpqa": 84.0,
-    "llmstats.aime": 90.8,
     "epoch.eci": 139.89
    },
    "where": {
@@ -9741,8 +9500,6 @@
     "llmstats.code": 18.5,
     "llmstats.reasoning": 29.99,
     "llmstats.math": 28.38,
-    "llmstats.gpqa": 84.0,
-    "llmstats.aime": 90.8,
     "epoch.eci": 139.89
    },
    "where": {
@@ -9794,9 +9551,6 @@
     "llmstats.reasoning": 31.98,
     "llmstats.vision": 18.75,
     "llmstats.math": 31.36,
-    "llmstats.gpqa": 87.5,
-    "llmstats.aime": 91.7,
-    "llmstats.hle": 40.0,
     "epoch.eci": 146.89
    },
    "where": {
@@ -9851,11 +9605,6 @@
     "llmstats.search": 1.49,
     "llmstats.factuality": 28.48,
     "llmstats.math": 27.01,
-    "llmstats.gpqa": 85.7,
-    "llmstats.aime": 92.0,
-    "llmstats.hle": 20.0,
-    "llmstats.browsecomp": 44.9,
-    "llmstats.simpleqa": 95.0,
     "epoch.eci": 144.28
    },
    "where": {
@@ -9911,11 +9660,6 @@
     "llmstats.search": 1.49,
     "llmstats.factuality": 28.48,
     "llmstats.math": 27.01,
-    "llmstats.gpqa": 85.7,
-    "llmstats.aime": 92.0,
-    "llmstats.hle": 20.0,
-    "llmstats.browsecomp": 44.9,
-    "llmstats.simpleqa": 95.0,
     "epoch.eci": 144.28
    },
    "where": {
@@ -9973,11 +9717,6 @@
     "llmstats.search": 1.49,
     "llmstats.factuality": 28.48,
     "llmstats.math": 27.01,
-    "llmstats.gpqa": 85.7,
-    "llmstats.aime": 92.0,
-    "llmstats.hle": 20.0,
-    "llmstats.browsecomp": 44.9,
-    "llmstats.simpleqa": 95.0,
     "epoch.eci": 144.28
    },
    "where": {
@@ -10031,11 +9770,6 @@
     "llmstats.search": 1.49,
     "llmstats.factuality": 28.48,
     "llmstats.math": 27.01,
-    "llmstats.gpqa": 85.7,
-    "llmstats.aime": 92.0,
-    "llmstats.hle": 20.0,
-    "llmstats.browsecomp": 44.9,
-    "llmstats.simpleqa": 95.0,
     "epoch.eci": 144.28
    },
    "where": {
@@ -10353,9 +10087,6 @@
     "llmstats.reasoning": 31.98,
     "llmstats.vision": 18.75,
     "llmstats.math": 31.36,
-    "llmstats.gpqa": 87.5,
-    "llmstats.aime": 91.7,
-    "llmstats.hle": 40.0,
     "epoch.eci": 146.89
    },
    "where": {
@@ -10387,8 +10118,7 @@
     "llmstats.general": 19.97,
     "llmstats.code": 12.63,
     "llmstats.reasoning": 19.83,
-    "llmstats.frontend_development": 12.83,
-    "llmstats.swe_verified": 70.8
+    "llmstats.frontend_development": 12.83
    },
    "where": {
     "arena": "llm:Grok Code Fast 1",
@@ -11556,8 +11286,7 @@
     "llmstats.writing": 12.88,
     "llmstats.creativity": 12.88,
     "llmstats.healthcare": 5.5,
-    "llmstats.language": 5.08,
-    "llmstats.gpqa": 36.9
+    "llmstats.language": 5.08
    },
    "where": {
     "arena": "llm:Jamba 1.5 Large",
@@ -11609,8 +11338,7 @@
     "llmstats.writing": 6.94,
     "llmstats.creativity": 6.94,
     "llmstats.healthcare": -3.53,
-    "llmstats.language": -4.4,
-    "llmstats.gpqa": 32.3
+    "llmstats.language": -4.4
    },
    "where": {
     "arena": "llm:Jamba 1.5 Mini",
@@ -11744,7 +11472,6 @@
     "llmstats.math": 24.41,
     "llmstats.healthcare": 26.84,
     "llmstats.language": 26.84,
-    "llmstats.gpqa": 75.8,
     "llmstats.agents": -1.94,
     "llmstats.economics": 9.17,
     "llmstats.tool_calling": 5.72,
@@ -11752,13 +11479,7 @@
     "llmstats.structured_output": 19.66,
     "llmstats.factuality": 12.23,
     "llmstats.instruction_following": 19.66,
-    "llmstats.aime": 49.5,
-    "llmstats.hle": 4.7,
-    "llmstats.ifeval": 89.8,
-    "llmstats.livecodebench": 53.7,
-    "llmstats.simpleqa": 31.0,
     "llmstats.frontend_development": 7.21,
-    "llmstats.swe_verified": 65.8,
     "epoch.eci": 141.2,
     "vectara.hallucination": 13.9,
     "vectara.answer_rate": 97.0
@@ -12654,8 +12375,6 @@
     "llmstats.math": 19.46,
     "llmstats.healthcare": 18.04,
     "llmstats.language": 18.51,
-    "llmstats.gpqa": 50.7,
-    "llmstats.ifeval": 88.6,
     "epoch.eci": 127.92
    },
    "where": {
@@ -12797,10 +12516,7 @@
     "llmstats.tool_calling": 12.19,
     "llmstats.structured_output": 17.74,
     "llmstats.instruction_following": 17.74,
-    "llmstats.math": 15.68,
-    "llmstats.gpqa": 76.01,
-    "llmstats.aime": 72.5,
-    "llmstats.ifeval": 89.45
+    "llmstats.math": 15.68
    },
    "where": {
     "arena": "llm:Llama 3.1 Nemotron Ultra 253B v1",
@@ -13016,9 +12732,7 @@
     "llmstats.tool_calling": 8.68,
     "llmstats.math": 11.79,
     "llmstats.writing": 20.56,
-    "llmstats.creativity": 23.32,
-    "llmstats.gpqa": 66.67,
-    "llmstats.aime": 58.4
+    "llmstats.creativity": 23.32
    },
    "where": {
     "arena": "llm:Llama 3.3 Nemotron Super 49B v1",
@@ -13262,11 +12976,7 @@
     "llmstats.instruction_following": 18.79,
     "llmstats.math": 19.03,
     "llmstats.healthcare": 26.49,
-    "llmstats.language": 24.37,
-    "llmstats.gpqa": 73.23,
-    "llmstats.aime": 61.25,
-    "llmstats.swe_verified": 60.4,
-    "llmstats.ifeval": 89.65
+    "llmstats.language": 24.37
    },
    "where": {
     "arena": "llm:LongCat-Flash-Chat Exp (2602)",
@@ -13308,9 +13018,6 @@
     "llmstats.math": 28.18,
     "llmstats.healthcare": 22.27,
     "llmstats.language": 22.14,
-    "llmstats.gpqa": 81.5,
-    "llmstats.aime": 90.6,
-    "llmstats.swe_verified": 59.4,
     "arena.text": 1435.7292983352388,
     "arena.coding": 1500.5556921360642,
     "arena.creative": 1388.8194010416235,
@@ -13327,8 +13034,7 @@
     "arena.multiturn": 1431.7370704800064,
     "arena.multilingual": 1409.9810147803173,
     "arena.factuality": 1428.4969205094799,
-    "llmstats.instruction_following": 18.79,
-    "llmstats.ifeval": 89.65
+    "llmstats.instruction_following": 18.79
    },
    "where": {
     "arena": "llm:LongCat-Flash-Chat Exp (2602)",
@@ -13516,10 +13222,7 @@
     "llmstats.code": 3.21,
     "llmstats.reasoning": 12.29,
     "llmstats.vision": -3.57,
-    "llmstats.math": 10.97,
-    "llmstats.gpqa": 70.8,
-    "llmstats.aime": 64.9,
-    "llmstats.hle": 9.0
+    "llmstats.math": 10.97
    },
    "where": {
     "arena": "llm:Magistral Medium (2506)",
@@ -13748,9 +13451,6 @@
     "llmstats.tool_calling": 0.16,
     "llmstats.instruction_following": 15.73,
     "llmstats.math": 23.03,
-    "llmstats.gpqa": 74.0,
-    "llmstats.aime": 91.1,
-    "llmstats.ifbench": 71.0,
     "vectara.hallucination": 12.3,
     "vectara.answer_rate": 100.0
    },
@@ -13816,13 +13516,7 @@
     "llmstats.writing": 24.22,
     "llmstats.creativity": 24.22,
     "llmstats.healthcare": 26.35,
-    "llmstats.language": 26.35,
-    "llmstats.gpqa": 83.7,
-    "llmstats.aime": 94.1,
-    "llmstats.swe_verified": 73.4,
-    "llmstats.hle": 22.1,
-    "llmstats.browsecomp": 58.3,
-    "llmstats.livecodebench": 80.6
+    "llmstats.language": 26.35
    },
    "where": {
     "arena": "llm:MiMo-V2-Flash (Non-Thinking)",
@@ -13884,13 +13578,7 @@
     "llmstats.writing": 24.22,
     "llmstats.creativity": 24.22,
     "llmstats.healthcare": 26.35,
-    "llmstats.language": 26.35,
-    "llmstats.gpqa": 83.7,
-    "llmstats.aime": 94.1,
-    "llmstats.swe_verified": 73.4,
-    "llmstats.hle": 22.1,
-    "llmstats.browsecomp": 58.3,
-    "llmstats.livecodebench": 80.6
+    "llmstats.language": 26.35
    },
    "where": {
     "arena": "llm:MiMo-V2-Flash (Non-Thinking)"
@@ -13940,8 +13628,7 @@
     "llmstats.agents": 6.96,
     "llmstats.code": 18.48,
     "llmstats.reasoning": 26.06,
-    "llmstats.frontend_development": 19.19,
-    "llmstats.swe_verified": 74.8
+    "llmstats.frontend_development": 19.19
    },
    "where": {
     "arena": "llm:MiMo-V2-Omni",
@@ -13993,8 +13680,7 @@
     "llmstats.reasoning": 36.93,
     "llmstats.tool_calling": 18.37,
     "llmstats.search": 17.97,
-    "llmstats.frontend_development": 24.35,
-    "llmstats.swe_verified": 78.0
+    "llmstats.frontend_development": 24.35
    },
    "where": {
     "arena": "llm:MiMo-V2-Pro",
@@ -14051,10 +13737,7 @@
     "llmstats.long_context": 7.09,
     "llmstats.tool_calling": 18.97,
     "llmstats.vision": 23.63,
-    "llmstats.multimodal": 25.42,
-    "llmstats.mmmu_pro": 77.9,
-    "llmstats.finance_agent": 36.73,
-    "llmstats.charxiv": 81.0
+    "llmstats.multimodal": 25.42
    },
    "where": {
     "arena": "llm:MiMo-V2.5",
@@ -14113,12 +13796,7 @@
     "llmstats.frontend_development": 25.34,
     "llmstats.math": 25.46,
     "llmstats.healthcare": 17.49,
-    "llmstats.language": 21.89,
-    "llmstats.gpqa": 66.7,
-    "llmstats.swe_verified": 78.9,
-    "llmstats.hle": 34.0,
-    "llmstats.livecodebench": 39.6,
-    "llmstats.finance_agent": 41.5
+    "llmstats.language": 21.89
    },
    "where": {
     "arena": "llm:MiMo-V2.5-Pro",
@@ -14299,12 +13977,7 @@
     "llmstats.frontend_development": 11.12,
     "llmstats.math": 19.33,
     "llmstats.healthcare": 21.32,
-    "llmstats.language": 21.32,
-    "llmstats.gpqa": 78.0,
-    "llmstats.aime": 78.0,
-    "llmstats.swe_verified": 69.4,
-    "llmstats.hle": 12.5,
-    "llmstats.browsecomp": 44.0
+    "llmstats.language": 21.32
    },
    "where": {
     "arena": "llm:MiniMax-M2",
@@ -14365,14 +14038,7 @@
     "llmstats.math": 26.93,
     "llmstats.healthcare": 33.47,
     "llmstats.language": 33.47,
-    "llmstats.gpqa": 81.0,
-    "llmstats.aime": 81.0,
-    "llmstats.swe_verified": 67.0,
-    "llmstats.hle": 22.0,
-    "llmstats.browsecomp": 62.0,
-    "llmstats.toolathlon": 43.5,
-    "llmstats.ifbench": 70.0,
-    "llmstats.lcr": 62.0
+    "llmstats.toolathlon": 43.5
    },
    "where": {
     "arena": "llm:MiniMax-M2.1 Preview",
@@ -15097,11 +14763,6 @@
     "llmstats.math": 40.32,
     "llmstats.healthcare": 36.96,
     "llmstats.multimodal": 31.41,
-    "llmstats.gpqa": 89.5,
-    "llmstats.swe_verified": 77.4,
-    "llmstats.hle": 58.4,
-    "llmstats.mmmu_pro": 80.4,
-    "llmstats.charxiv": 86.4,
     "epoch.eci": 153.05
    },
    "where": {
@@ -15169,8 +14830,7 @@
     "llmstats.tool_calling": 26.63,
     "llmstats.vision": 29.37,
     "llmstats.healthcare": 20.28,
-    "llmstats.multimodal": 29.02,
-    "llmstats.deepswe": 79.0
+    "llmstats.multimodal": 29.02
    },
    "where": {
     "llmstats": "muse-wonder-full-1.0"
@@ -15208,8 +14868,7 @@
     "llmstats.tool_calling": 26.63,
     "llmstats.vision": 29.37,
     "llmstats.healthcare": 20.28,
-    "llmstats.multimodal": 29.02,
-    "llmstats.deepswe": 79.0
+    "llmstats.multimodal": 29.02
    },
    "where": {
     "arena": "llm:Muse Wonder Full (Max)"
@@ -15588,9 +15247,6 @@
     "llmstats.healthcare": 28.06,
     "llmstats.language": 29.02,
     "llmstats.multimodal": 15.8,
-    "llmstats.gpqa": 78.0,
-    "llmstats.swe_verified": 41.0,
-    "llmstats.simpleqa": 47.0,
     "epoch.eci": 141.17
    },
    "where": {
@@ -15645,7 +15301,6 @@
     "llmstats.math": 10.88,
     "llmstats.healthcare": 12.93,
     "llmstats.language": 12.93,
-    "llmstats.gpqa": 60.0,
     "epoch.eci": 135.27
    },
    "where": {
@@ -15707,10 +15362,6 @@
     "llmstats.writing": 18.98,
     "llmstats.healthcare": 17.38,
     "llmstats.language": 27.15,
-    "llmstats.gpqa": 77.2,
-    "llmstats.swe_verified": 49.3,
-    "llmstats.ifeval": 93.9,
-    "llmstats.simpleqa": 15.0,
     "epoch.eci": 140.69
    },
    "where": {
@@ -15772,10 +15423,6 @@
     "llmstats.writing": 18.98,
     "llmstats.healthcare": 17.38,
     "llmstats.language": 27.15,
-    "llmstats.gpqa": 77.2,
-    "llmstats.swe_verified": 49.3,
-    "llmstats.ifeval": 93.9,
-    "llmstats.simpleqa": 15.0,
     "epoch.eci": 140.69
    },
    "where": {
@@ -15833,12 +15480,6 @@
     "llmstats.math": 27.23,
     "llmstats.healthcare": 25.27,
     "llmstats.multimodal": 21.14,
-    "llmstats.gpqa": 81.4,
-    "llmstats.aime": 92.7,
-    "llmstats.swe_verified": 68.1,
-    "llmstats.hle": 14.7,
-    "llmstats.browsecomp": 51.5,
-    "llmstats.charxiv": 72.0,
     "epoch.eci": 145.24
    },
    "where": {
@@ -15902,12 +15543,6 @@
     "llmstats.math": 27.23,
     "llmstats.healthcare": 25.27,
     "llmstats.multimodal": 21.14,
-    "llmstats.gpqa": 81.4,
-    "llmstats.aime": 92.7,
-    "llmstats.swe_verified": 68.1,
-    "llmstats.hle": 14.7,
-    "llmstats.browsecomp": 51.5,
-    "llmstats.charxiv": 72.0,
     "epoch.eci": 145.24
    },
    "where": {
@@ -15970,12 +15605,6 @@
     "llmstats.math": 27.23,
     "llmstats.healthcare": 25.27,
     "llmstats.multimodal": 21.14,
-    "llmstats.gpqa": 81.4,
-    "llmstats.aime": 92.7,
-    "llmstats.swe_verified": 68.1,
-    "llmstats.hle": 14.7,
-    "llmstats.browsecomp": 51.5,
-    "llmstats.charxiv": 72.0,
     "epoch.eci": 145.24
    },
    "where": {
@@ -16721,8 +16350,7 @@
     "llmstats.creativity": 2.65,
     "llmstats.healthcare": -0.53,
     "llmstats.language": -3.99,
-    "llmstats.multimodal": 2.91,
-    "llmstats.ifeval": 61.3
+    "llmstats.multimodal": 2.91
    },
    "where": {
     "arena": "llm:Pixtral 12B (2409)",
@@ -17090,7 +16718,6 @@
     "llmstats.math": 11.15,
     "llmstats.healthcare": 6.27,
     "llmstats.language": 13.35,
-    "llmstats.gpqa": 42.4,
     "epoch.eci": 122.41
    },
    "where": {
@@ -17129,8 +16756,7 @@
     "llmstats.vision": 9.97,
     "llmstats.math": 5.05,
     "llmstats.healthcare": -0.72,
-    "llmstats.multimodal": 10.86,
-    "llmstats.mmmu_pro": 46.2
+    "llmstats.multimodal": 10.86
    },
    "where": {
     "arena": "llm:Qwen2-VL-72B",
@@ -17284,9 +16910,7 @@
     "llmstats.math": 11.42,
     "llmstats.healthcare": 11.15,
     "llmstats.language": 6.74,
-    "llmstats.multimodal": 8.82,
-    "llmstats.gpqa": 46.0,
-    "llmstats.mmmu_pro": 49.5
+    "llmstats.multimodal": 8.82
    },
    "where": {
     "arena": "llm:Qwen2.5-VL-32B-Instruct",
@@ -17342,10 +16966,6 @@
     "llmstats.frontend_development": 11.51,
     "llmstats.math": 22.51,
     "llmstats.healthcare": 26.41,
-    "llmstats.gpqa": 62.0,
-    "llmstats.aime": 81.6,
-    "llmstats.swe_verified": 69.6,
-    "llmstats.livecodebench": 69.0,
     "epoch.eci": 142.47
    },
    "where": {
@@ -17393,14 +17013,7 @@
     "llmstats.math": 31.36,
     "llmstats.healthcare": 33.09,
     "llmstats.language": 28.09,
-    "llmstats.gpqa": 87.4,
-    "llmstats.swe_verified": 75.3,
-    "llmstats.browsecomp": 53.9,
-    "llmstats.ifeval": 93.4,
-    "llmstats.livecodebench": 85.9,
     "llmstats.toolathlon": 18.8,
-    "llmstats.ifbench": 70.9,
-    "llmstats.lcr": 68.7,
     "arena.text": 1434.4469644788437,
     "arena.coding": 1480.5792114319074,
     "arena.creative": 1393.5772887484181,
@@ -17417,7 +17030,6 @@
     "arena.multiturn": 1442.1969279953246,
     "arena.multilingual": 1422.2532421056915,
     "arena.factuality": 1441.7641244747194,
-    "llmstats.aime": 81.6,
     "epoch.eci": 142.47
    },
    "where": {
@@ -17547,13 +17159,7 @@
     "llmstats.instruction_following": 29.09,
     "llmstats.math": 32.24,
     "llmstats.multimodal": 34.6,
-    "llmstats.gpqa": 91.7,
-    "llmstats.hle": 35.9,
-    "llmstats.livecodebench": 91.9,
-    "llmstats.toolathlon": 73.5,
-    "llmstats.ifbench": 81.3,
-    "llmstats.charxiv": 90.6,
-    "llmstats.deepswe": 58.7
+    "llmstats.toolathlon": 73.5
    },
    "where": {
     "arena": "llm:Qwen3.8-Flash-Next",
@@ -17815,8 +17421,6 @@
     "llmstats.structured_output": 9.95,
     "llmstats.instruction_following": 9.95,
     "llmstats.math": 18.19,
-    "llmstats.gpqa": 65.2,
-    "llmstats.ifeval": 83.9,
     "epoch.eci": 136.52
    },
    "where": {
@@ -18552,13 +18156,8 @@
     "llmstats.math": 39.72,
     "llmstats.healthcare": 32.36,
     "llmstats.multimodal": 36.57,
-    "llmstats.hle": 55.7,
-    "llmstats.mmmu_pro": 82.7,
-    "llmstats.browsecomp": 86.2,
     "llmstats.terminal_bench": 71.0,
-    "llmstats.toolathlon": 50.6,
-    "llmstats.mcp_atlas": 83.8,
-    "llmstats.charxiv": 86.4
+    "llmstats.toolathlon": 50.6
    },
    "where": {
     "arena": "llm:Seed2.1 Pro Preview",
@@ -19552,11 +19151,7 @@
     "llmstats.tool_calling": 13.17,
     "llmstats.search": 12.26,
     "llmstats.frontend_development": 18.6,
-    "llmstats.math": 33.98,
-    "llmstats.aime": 97.3,
-    "llmstats.swe_verified": 74.4,
-    "llmstats.browsecomp": 69.0,
-    "llmstats.livecodebench": 86.4
+    "llmstats.math": 33.98
    },
    "where": {
     "arena": "llm:Step-3.5-Flash",
@@ -20783,9 +20378,6 @@
     "llmstats.tool_calling": 31.8,
     "llmstats.search": 29.95,
     "llmstats.math": 26.32,
-    "llmstats.browsecomp": 87.4,
-    "llmstats.mcp_atlas": 84.6,
-    "llmstats.deepswe": 71.2,
     "x.context": 1024000,
     "x.price": 0.4925
    },
@@ -20883,13 +20475,8 @@
     "llmstats.math": 38.99,
     "llmstats.healthcare": 30.36,
     "llmstats.multimodal": 32.23,
-    "llmstats.hle": 54.6,
-    "llmstats.mmmu_pro": 82.2,
-    "llmstats.browsecomp": 84.9,
     "llmstats.terminal_bench": 67.6,
     "llmstats.toolathlon": 49.1,
-    "llmstats.mcp_atlas": 80.3,
-    "llmstats.charxiv": 83.6,
     "x.context": 262144,
     "x.price": 1.0
    },
@@ -20936,10 +20523,6 @@
     "llmstats.reasoning": 30.59,
     "llmstats.frontend_development": 17.63,
     "llmstats.math": 25.07,
-    "llmstats.gpqa": 85.1,
-    "llmstats.aime": 93.0,
-    "llmstats.swe_verified": 73.5,
-    "llmstats.livecodebench": 81.7,
     "x.context": 262144,
     "x.price": 0.6875
    },
@@ -20998,12 +20581,6 @@
     "llmstats.healthcare": 27.14,
     "llmstats.language": 23.64,
     "llmstats.multimodal": 20.96,
-    "llmstats.gpqa": 79.0,
-    "llmstats.aime": 87.0,
-    "llmstats.mmmu_pro": 71.4,
-    "llmstats.livecodebench": 64.1,
-    "llmstats.mrcr": 51.4,
-    "llmstats.charxiv": 70.8,
     "x.context": 262144,
     "x.price": 0.175
    },
@@ -21191,10 +20768,6 @@
     "llmstats.healthcare": 19.47,
     "llmstats.language": 24.47,
     "llmstats.multimodal": 15.34,
-    "llmstats.aime": 90.0,
-    "llmstats.mmmu_pro": 63.0,
-    "llmstats.ifbench": 74.0,
-    "llmstats.charxiv": 52.7,
     "x.context": 192000,
     "x.price": 0.6
    },
@@ -21422,10 +20995,6 @@
     "llmstats.math": 18.08,
     "llmstats.healthcare": 20.23,
     "llmstats.language": 20.02,
-    "llmstats.gpqa": 59.1,
-    "llmstats.swe_verified": 42.0,
-    "llmstats.ifeval": 86.1,
-    "llmstats.simpleqa": 24.9,
     "epoch.eci": 135.27,
     "vectara.hallucination": 6.1,
     "vectara.answer_rate": 97.5,
@@ -21497,7 +21066,6 @@
     "llmstats.math": 15.81,
     "llmstats.healthcare": 19.04,
     "llmstats.language": 19.04,
-    "llmstats.gpqa": 68.4,
     "x.context": 163840,
     "x.price": 0.4375
    },
@@ -21567,12 +21135,6 @@
     "llmstats.math": 18.54,
     "llmstats.healthcare": 24.44,
     "llmstats.language": 24.95,
-    "llmstats.gpqa": 74.9,
-    "llmstats.aime": 49.8,
-    "llmstats.swe_verified": 66.0,
-    "llmstats.hle": 15.9,
-    "llmstats.browsecomp": 30.0,
-    "llmstats.simpleqa": 93.4,
     "epoch.eci": 140.83,
     "vectara.hallucination": 5.5,
     "vectara.answer_rate": 94.5,
@@ -21649,12 +21211,6 @@
     "llmstats.math": 18.54,
     "llmstats.healthcare": 24.44,
     "llmstats.language": 24.95,
-    "llmstats.gpqa": 74.9,
-    "llmstats.aime": 49.8,
-    "llmstats.swe_verified": 66.0,
-    "llmstats.hle": 15.9,
-    "llmstats.browsecomp": 30.0,
-    "llmstats.simpleqa": 93.4,
     "epoch.eci": 140.83,
     "vectara.hallucination": 5.5,
     "vectara.answer_rate": 94.5,
@@ -21840,12 +21396,6 @@
     "llmstats.math": 26.0,
     "llmstats.healthcare": 26.12,
     "llmstats.language": 29.49,
-    "llmstats.gpqa": 81.0,
-    "llmstats.aime": 87.5,
-    "llmstats.swe_verified": 44.6,
-    "llmstats.hle": 17.7,
-    "llmstats.browsecomp": 8.9,
-    "llmstats.simpleqa": 92.3,
     "epoch.eci": 140.68,
     "vectara.hallucination": 11.3,
     "vectara.answer_rate": 97.0,
@@ -22029,11 +21579,6 @@
     "llmstats.math": 31.33,
     "llmstats.healthcare": 26.44,
     "llmstats.language": 26.44,
-    "llmstats.gpqa": 82.4,
-    "llmstats.aime": 93.1,
-    "llmstats.swe_verified": 73.1,
-    "llmstats.hle": 40.8,
-    "llmstats.browsecomp": 51.4,
     "llmstats.toolathlon": 35.2,
     "epoch.eci": 146.21,
     "vectara.hallucination": 6.3,
@@ -22113,12 +21658,6 @@
     "llmstats.math": 26.15,
     "llmstats.healthcare": 26.61,
     "llmstats.language": 26.61,
-    "llmstats.gpqa": 79.9,
-    "llmstats.aime": 89.3,
-    "llmstats.swe_verified": 67.8,
-    "llmstats.hle": 19.8,
-    "llmstats.browsecomp": 40.1,
-    "llmstats.simpleqa": 97.1,
     "epoch.eci": 144.4,
     "vectara.hallucination": 5.3,
     "vectara.answer_rate": 96.6,
@@ -22197,12 +21736,6 @@
     "llmstats.math": 26.15,
     "llmstats.healthcare": 26.61,
     "llmstats.language": 26.61,
-    "llmstats.gpqa": 79.9,
-    "llmstats.aime": 89.3,
-    "llmstats.swe_verified": 67.8,
-    "llmstats.hle": 19.8,
-    "llmstats.browsecomp": 40.1,
-    "llmstats.simpleqa": 97.1,
     "epoch.eci": 144.4,
     "vectara.hallucination": 5.3,
     "vectara.answer_rate": 96.6,
@@ -22274,11 +21807,6 @@
     "llmstats.math": 30.0,
     "llmstats.healthcare": 26.28,
     "llmstats.language": 26.28,
-    "llmstats.gpqa": 82.4,
-    "llmstats.aime": 93.1,
-    "llmstats.swe_verified": 73.1,
-    "llmstats.hle": 25.1,
-    "llmstats.browsecomp": 51.4,
     "llmstats.toolathlon": 35.2,
     "epoch.eci": 146.21,
     "vectara.hallucination": 6.3,
@@ -22354,13 +21882,7 @@
     "llmstats.math": 36.71,
     "llmstats.healthcare": 29.21,
     "llmstats.language": 25.77,
-    "llmstats.gpqa": 87.4,
-    "llmstats.swe_verified": 78.6,
-    "llmstats.hle": 40.3,
-    "llmstats.browsecomp": 53.5,
     "llmstats.toolathlon": 43.5,
-    "llmstats.mcp_atlas": 67.4,
-    "llmstats.simpleqa": 28.9,
     "epoch.eci": 146.87,
     "vectara.hallucination": 6.4,
     "vectara.answer_rate": 97.7,
@@ -22402,9 +21924,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.06,
-    "output": 0.18,
-    "blended": 0.09,
+    "input": 0.0458,
+    "output": 0.27,
+    "blended": 0.1018,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -22418,7 +21940,7 @@
     "llmstats.toolathlon": 70.3,
     "epoch.eci": 154.34,
     "x.context": 1048576,
-    "x.price": 0.09
+    "x.price": 0.1018
    },
    "where": {
     "openrouter": "deepseek/deepseek-v4-flash-0731",
@@ -22576,13 +22098,7 @@
     "llmstats.math": 36.71,
     "llmstats.healthcare": 29.21,
     "llmstats.language": 25.77,
-    "llmstats.gpqa": 87.4,
-    "llmstats.swe_verified": 78.6,
-    "llmstats.hle": 40.3,
-    "llmstats.browsecomp": 53.5,
     "llmstats.toolathlon": 43.5,
-    "llmstats.mcp_atlas": 67.4,
-    "llmstats.simpleqa": 28.9,
     "epoch.eci": 146.87,
     "vectara.hallucination": 6.4,
     "vectara.answer_rate": 97.7,
@@ -22694,7 +22210,6 @@
     "llmstats.tool_calling": 27.04,
     "llmstats.vision": 33.41,
     "llmstats.math": 38.08,
-    "llmstats.hle": 60.0,
     "llmstats.terminal_bench": 87.9,
     "llmstats.toolathlon": 74.1,
     "epoch.eci": 155.85,
@@ -22813,13 +22328,7 @@
     "llmstats.math": 40.21,
     "llmstats.healthcare": 32.09,
     "llmstats.language": 34.69,
-    "llmstats.gpqa": 90.1,
-    "llmstats.swe_verified": 80.6,
-    "llmstats.hle": 48.2,
-    "llmstats.browsecomp": 83.4,
     "llmstats.toolathlon": 51.8,
-    "llmstats.mcp_atlas": 73.6,
-    "llmstats.simpleqa": 57.9,
     "epoch.swebench": 0.7763975155279503,
     "arena.text": 1458.0044903023827,
     "arena.coding": 1500.561034401141,
@@ -22876,9 +22385,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.0503,
+    "input": 0.12,
     "output": 0.48,
-    "blended": 0.1577,
+    "blended": 0.21,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -22891,15 +22400,12 @@
     "llmstats.vision": 30.52,
     "llmstats.math": 34.98,
     "llmstats.multimodal": 31.5,
-    "llmstats.gpqa": 90.9,
-    "llmstats.hle": 36.8,
     "llmstats.terminal_bench": 90.6,
-    "llmstats.deepswe": 74.2,
     "epoch.eci": 156.86,
     "vectara.hallucination": 4.2,
     "vectara.answer_rate": 99.9,
     "x.context": 1048576,
-    "x.price": 0.1577
+    "x.price": 0.21
    },
    "where": {
     "openrouter": "deepseek/deepseek-v4.1-flash",
@@ -22950,8 +22456,6 @@
     "llmstats.vision": 31.93,
     "llmstats.math": 31.1,
     "llmstats.multimodal": 33.8,
-    "llmstats.hle": 42.6,
-    "llmstats.deepswe": 77.0,
     "epoch.eci": 159.23,
     "x.context": 1048576,
     "x.price": 0.065
@@ -23045,8 +22549,6 @@
     "llmstats.vision": 31.93,
     "llmstats.math": 31.1,
     "llmstats.multimodal": 33.8,
-    "llmstats.hle": 42.6,
-    "llmstats.deepswe": 77.0,
     "epoch.eci": 159.23,
     "x.context": 1048576,
     "x.price": 0.065
@@ -24298,6 +23800,33 @@
    "access": []
   },
   {
+   "id": "epoch:qwen-3.8-27b",
+   "base": "epoch:qwen-3.8-27b",
+   "name": "Qwen 3.8 27B",
+   "variant": null,
+   "lab": "Alibaba (Qwen)",
+   "lab_id": "alibaba",
+   "country": "CN",
+   "kind": "llm",
+   "open_weights": true,
+   "released": "2026-08-14",
+   "context": null,
+   "input": null,
+   "reasoning": null,
+   "price": null,
+   "task_cost": null,
+   "metrics": {
+    "epoch.eci": 152.56
+   },
+   "where": {
+    "epoch": "Qwen 3.8 27B"
+   },
+   "sources": [
+    "epoch"
+   ],
+   "access": []
+  },
+  {
    "id": "epoch:qwen-7b",
    "base": "epoch:qwen-7b",
    "name": "Qwen-7B",
@@ -24598,9 +24127,7 @@
     "llmstats.reasoning": 38.11,
     "llmstats.tool_calling": 16.48,
     "llmstats.frontend_development": 34.27,
-    "llmstats.swe_verified": 92.2,
     "llmstats.terminal_bench": 82.0,
-    "llmstats.deepswe": 75.2,
     "x.context": 1048576,
     "x.price": 6.0
    },
@@ -24713,11 +24240,6 @@
     "llmstats.healthcare": 16.65,
     "llmstats.language": 10.12,
     "llmstats.multimodal": 11.35,
-    "llmstats.gpqa": 64.6,
-    "llmstats.aime": 49.8,
-    "llmstats.swe_verified": 31.6,
-    "llmstats.hle": 5.1,
-    "llmstats.simpleqa": 10.7,
     "epoch.eci": 133.02,
     "vectara.hallucination": 3.3,
     "vectara.answer_rate": 99.5,
@@ -24800,11 +24322,6 @@
     "llmstats.healthcare": 16.65,
     "llmstats.language": 10.12,
     "llmstats.multimodal": 11.35,
-    "llmstats.gpqa": 64.6,
-    "llmstats.aime": 49.8,
-    "llmstats.swe_verified": 31.6,
-    "llmstats.hle": 5.1,
-    "llmstats.simpleqa": 10.7,
     "epoch.eci": 133.02,
     "vectara.hallucination": 3.3,
     "vectara.answer_rate": 99.5,
@@ -24883,12 +24400,6 @@
     "llmstats.healthcare": 30.91,
     "llmstats.language": 19.97,
     "llmstats.multimodal": 24.51,
-    "llmstats.gpqa": 86.4,
-    "llmstats.aime": 88.0,
-    "llmstats.swe_verified": 67.2,
-    "llmstats.hle": 21.6,
-    "llmstats.simpleqa": 54.0,
-    "llmstats.mrcr": 16.4,
     "epoch.eci": 144.86,
     "epoch.swebench": 0.5755693581780539,
     "vectara.hallucination": 7.0,
@@ -24976,12 +24487,6 @@
     "llmstats.healthcare": 30.91,
     "llmstats.language": 19.97,
     "llmstats.multimodal": 24.51,
-    "llmstats.gpqa": 86.4,
-    "llmstats.aime": 88.0,
-    "llmstats.swe_verified": 67.2,
-    "llmstats.hle": 21.6,
-    "llmstats.simpleqa": 54.0,
-    "llmstats.mrcr": 16.4,
     "epoch.eci": 144.86,
     "epoch.swebench": 0.5755693581780539,
     "vectara.hallucination": 7.0,
@@ -25071,17 +24576,7 @@
     "llmstats.healthcare": 31.58,
     "llmstats.language": 31.8,
     "llmstats.multimodal": 26.16,
-    "llmstats.gpqa": 90.4,
-    "llmstats.aime": 99.7,
-    "llmstats.swe_verified": 78.0,
-    "llmstats.hle": 43.5,
-    "llmstats.mmmu_pro": 81.2,
     "llmstats.toolathlon": 49.4,
-    "llmstats.mcp_atlas": 57.4,
-    "llmstats.simpleqa": 68.7,
-    "llmstats.mrcr": 22.1,
-    "llmstats.finance_agent": 42.55,
-    "llmstats.charxiv": 80.3,
     "epoch.eci": 152.31,
     "epoch.swebench": 0.7541322314049587,
     "vectara.hallucination": 13.5,
@@ -25176,17 +24671,7 @@
     "llmstats.healthcare": 31.58,
     "llmstats.language": 31.8,
     "llmstats.multimodal": 26.16,
-    "llmstats.gpqa": 90.4,
-    "llmstats.aime": 99.7,
-    "llmstats.swe_verified": 78.0,
-    "llmstats.hle": 43.5,
-    "llmstats.mmmu_pro": 81.2,
     "llmstats.toolathlon": 49.4,
-    "llmstats.mcp_atlas": 57.4,
-    "llmstats.simpleqa": 68.7,
-    "llmstats.mrcr": 22.1,
-    "llmstats.finance_agent": 42.55,
-    "llmstats.charxiv": 80.3,
     "epoch.eci": 152.31,
     "epoch.swebench": 0.7541322314049587,
     "vectara.hallucination": 13.5,
@@ -25276,17 +24761,7 @@
     "llmstats.healthcare": 31.58,
     "llmstats.language": 31.8,
     "llmstats.multimodal": 26.16,
-    "llmstats.gpqa": 90.4,
-    "llmstats.aime": 99.7,
-    "llmstats.swe_verified": 78.0,
-    "llmstats.hle": 43.5,
-    "llmstats.mmmu_pro": 81.2,
     "llmstats.toolathlon": 49.4,
-    "llmstats.mcp_atlas": 57.4,
-    "llmstats.simpleqa": 68.7,
-    "llmstats.mrcr": 22.1,
-    "llmstats.finance_agent": 42.55,
-    "llmstats.charxiv": 80.3,
     "epoch.eci": 152.31,
     "epoch.swebench": 0.7541322314049587,
     "vectara.hallucination": 13.5,
@@ -25501,13 +24976,6 @@
     "llmstats.healthcare": 28.93,
     "llmstats.language": 25.13,
     "llmstats.multimodal": 22.27,
-    "llmstats.gpqa": 86.9,
-    "llmstats.hle": 16.0,
-    "llmstats.mmmu_pro": 76.8,
-    "llmstats.simpleqa": 43.3,
-    "llmstats.mrcr": 60.1,
-    "llmstats.finance_agent": 29.99,
-    "llmstats.charxiv": 73.2,
     "epoch.eci": 145.01,
     "x.context": 1048576,
     "x.price": 0.5625
@@ -25700,15 +25168,6 @@
     "llmstats.healthcare": 18.72,
     "llmstats.language": 32.89,
     "llmstats.multimodal": 23.47,
-    "llmstats.gpqa": 94.3,
-    "llmstats.swe_verified": 80.6,
-    "llmstats.hle": 51.4,
-    "llmstats.mmmu_pro": 80.5,
-    "llmstats.browsecomp": 85.9,
-    "llmstats.mcp_atlas": 69.2,
-    "llmstats.mrcr": 26.3,
-    "llmstats.finance_agent": 42.98,
-    "llmstats.deepswe": 12.0,
     "epoch.eci": 156.11,
     "epoch.swebench": 0.756198347107438,
     "vectara.hallucination": 10.4,
@@ -25844,15 +25303,6 @@
     "llmstats.healthcare": 18.72,
     "llmstats.language": 32.89,
     "llmstats.multimodal": 23.47,
-    "llmstats.gpqa": 94.3,
-    "llmstats.swe_verified": 80.6,
-    "llmstats.hle": 51.4,
-    "llmstats.mmmu_pro": 80.5,
-    "llmstats.browsecomp": 85.9,
-    "llmstats.mcp_atlas": 69.2,
-    "llmstats.mrcr": 26.3,
-    "llmstats.finance_agent": 42.98,
-    "llmstats.deepswe": 12.0,
     "epoch.eci": 156.11,
     "epoch.swebench": 0.756198347107438,
     "vectara.hallucination": 10.4,
@@ -25914,15 +25364,7 @@
     "llmstats.vision": 31.23,
     "llmstats.math": 30.65,
     "llmstats.multimodal": 31.26,
-    "llmstats.hle": 40.2,
-    "llmstats.mmmu_pro": 83.6,
     "llmstats.toolathlon": 56.5,
-    "llmstats.mcp_atlas": 83.6,
-    "llmstats.osworld": 78.4,
-    "llmstats.mrcr": 26.6,
-    "llmstats.finance_agent": 57.86,
-    "llmstats.charxiv": 84.2,
-    "llmstats.deepswe": 37.0,
     "epoch.eci": 155.32,
     "x.context": 1048576,
     "x.price": 3.375
@@ -25999,9 +25441,6 @@
     "llmstats.vision": 18.97,
     "llmstats.multimodal": 20.75,
     "llmstats.terminal_bench": 54.0,
-    "llmstats.osworld": 74.0,
-    "llmstats.mrcr": 21.3,
-    "llmstats.charxiv": 76.5,
     "epoch.eci": 145.58,
     "x.context": 1048576,
     "x.price": 0.85
@@ -26084,15 +25523,7 @@
     "llmstats.vision": 31.23,
     "llmstats.math": 30.65,
     "llmstats.multimodal": 31.26,
-    "llmstats.hle": 40.2,
-    "llmstats.mmmu_pro": 83.6,
     "llmstats.toolathlon": 56.5,
-    "llmstats.mcp_atlas": 83.6,
-    "llmstats.osworld": 78.4,
-    "llmstats.mrcr": 26.6,
-    "llmstats.finance_agent": 57.86,
-    "llmstats.charxiv": 84.2,
-    "llmstats.deepswe": 37.0,
     "epoch.eci": 155.32,
     "x.context": 1048576,
     "x.price": 3.375
@@ -26171,15 +25602,7 @@
     "llmstats.vision": 31.23,
     "llmstats.math": 30.65,
     "llmstats.multimodal": 31.26,
-    "llmstats.hle": 40.2,
-    "llmstats.mmmu_pro": 83.6,
     "llmstats.toolathlon": 56.5,
-    "llmstats.mcp_atlas": 83.6,
-    "llmstats.osworld": 78.4,
-    "llmstats.mrcr": 26.6,
-    "llmstats.finance_agent": 57.86,
-    "llmstats.charxiv": 84.2,
-    "llmstats.deepswe": 37.0,
     "epoch.eci": 155.32,
     "x.context": 1048576,
     "x.price": 3.375
@@ -26232,10 +25655,6 @@
     "llmstats.vision": 32.44,
     "llmstats.multimodal": 33.32,
     "llmstats.terminal_bench": 78.0,
-    "llmstats.osworld": 83.0,
-    "llmstats.mrcr": 54.0,
-    "llmstats.charxiv": 89.4,
-    "llmstats.deepswe": 49.0,
     "epoch.eci": 155.14,
     "x.context": 1048576,
     "x.price": 1.5
@@ -26313,10 +25732,6 @@
     "llmstats.vision": 32.44,
     "llmstats.multimodal": 33.32,
     "llmstats.terminal_bench": 78.0,
-    "llmstats.osworld": 83.0,
-    "llmstats.mrcr": 54.0,
-    "llmstats.charxiv": 89.4,
-    "llmstats.deepswe": 49.0,
     "epoch.eci": 155.14,
     "x.context": 1048576,
     "x.price": 1.5
@@ -26372,9 +25787,6 @@
     "llmstats.frontend_development": -2.07,
     "llmstats.multimodal": 32.55,
     "llmstats.terminal_bench": 85.8,
-    "llmstats.mrcr": 97.0,
-    "llmstats.charxiv": 88.7,
-    "llmstats.deepswe": 65.3,
     "epoch.eci": 158.21,
     "x.context": 1048576,
     "x.price": 1.5
@@ -26456,9 +25868,6 @@
     "llmstats.frontend_development": -2.07,
     "llmstats.multimodal": 32.55,
     "llmstats.terminal_bench": 85.8,
-    "llmstats.mrcr": 97.0,
-    "llmstats.charxiv": 88.7,
-    "llmstats.deepswe": 65.3,
     "epoch.eci": 158.21,
     "x.context": 1048576,
     "x.price": 1.5
@@ -26513,8 +25922,6 @@
     "llmstats.vision": 33.11,
     "llmstats.multimodal": 34.02,
     "llmstats.terminal_bench": 89.4,
-    "llmstats.charxiv": 86.2,
-    "llmstats.deepswe": 73.7,
     "epoch.eci": 158.6,
     "x.context": 1048576,
     "x.price": 1.65
@@ -26595,8 +26002,6 @@
     "llmstats.vision": 33.11,
     "llmstats.multimodal": 34.02,
     "llmstats.terminal_bench": 89.4,
-    "llmstats.charxiv": 86.2,
-    "llmstats.deepswe": 73.7,
     "epoch.eci": 158.6,
     "x.context": 1048576,
     "x.price": 1.65
@@ -26651,7 +26056,6 @@
     "llmstats.vision": 35.07,
     "llmstats.math": -1.52,
     "llmstats.multimodal": 34.75,
-    "llmstats.deepswe": 77.9,
     "epoch.eci": 166.28,
     "vectara.hallucination": 12.1,
     "vectara.answer_rate": 99.1,
@@ -26731,7 +26135,6 @@
     "llmstats.vision": 35.07,
     "llmstats.math": -1.52,
     "llmstats.multimodal": 34.75,
-    "llmstats.deepswe": 77.9,
     "epoch.eci": 166.28,
     "vectara.hallucination": 12.1,
     "vectara.answer_rate": 99.1,
@@ -27389,6 +26792,45 @@
    "catalog_only": true
   },
   {
+   "id": "google/gemini-nano-banana-3",
+   "base": "google/gemini-nano-banana-3",
+   "name": "Nano Banana 3",
+   "variant": null,
+   "lab": "Google",
+   "lab_id": "google",
+   "country": "US",
+   "kind": "llm",
+   "open_weights": false,
+   "released": "2026-12-08",
+   "context": 131072,
+   "input": [
+    "image",
+    "text"
+   ],
+   "reasoning": true,
+   "price": {
+    "input": 1.5,
+    "output": 7.5,
+    "blended": 3.0,
+    "unit": "usd_per_mtok"
+   },
+   "task_cost": null,
+   "metrics": {
+    "x.context": 131072,
+    "x.price": 3.0
+   },
+   "where": {
+    "openrouter": "google/gemini-nano-banana-3"
+   },
+   "sources": [
+    "openrouter"
+   ],
+   "access": [
+    "openrouter"
+   ],
+   "catalog_only": true
+  },
+  {
    "id": "google/gemini-neon-latest",
    "base": "google/gemini-neon-latest",
    "name": "Gemini Neon Latest",
@@ -27690,9 +27132,6 @@
     "llmstats.healthcare": 3.37,
     "llmstats.language": 8.24,
     "llmstats.multimodal": -1.88,
-    "llmstats.gpqa": 40.9,
-    "llmstats.ifeval": 88.9,
-    "llmstats.simpleqa": 6.3,
     "vectara.hallucination": 4.4,
     "vectara.answer_rate": 97.4,
     "x.context": 131072,
@@ -27772,10 +27211,6 @@
     "llmstats.healthcare": 6.94,
     "llmstats.language": 10.62,
     "llmstats.multimodal": -0.9,
-    "llmstats.gpqa": 42.4,
-    "llmstats.ifeval": 90.4,
-    "llmstats.simpleqa": 10.0,
-    "llmstats.mrcr": 13.5,
     "epoch.eci": 127.61,
     "vectara.hallucination": 7.4,
     "vectara.answer_rate": 98.8,
@@ -27818,9 +27253,9 @@
    ],
    "reasoning": false,
    "price": {
-    "input": 0.04,
-    "output": 0.05,
-    "blended": 0.0425,
+    "input": 0.05,
+    "output": 0.1,
+    "blended": 0.0625,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -27853,13 +27288,10 @@
     "llmstats.healthcare": -4.24,
     "llmstats.language": -1.95,
     "llmstats.multimodal": -9.64,
-    "llmstats.gpqa": 30.8,
-    "llmstats.ifeval": 90.2,
-    "llmstats.simpleqa": 4.0,
     "vectara.hallucination": 6.4,
     "vectara.answer_rate": 67.3,
     "x.context": 131072,
-    "x.price": 0.0425
+    "x.price": 0.0625
    },
    "where": {
     "openrouter": "google/gemma-3-4b-it",
@@ -27896,9 +27328,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.0445,
-    "output": 0.1633,
-    "blended": 0.0742,
+    "input": 0.0765,
+    "output": 0.2295,
+    "blended": 0.1147,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -27935,16 +27367,11 @@
     "llmstats.healthcare": 23.9,
     "llmstats.language": 25.99,
     "llmstats.multimodal": 18.36,
-    "llmstats.gpqa": 82.3,
-    "llmstats.hle": 17.2,
-    "llmstats.mmmu_pro": 73.8,
-    "llmstats.livecodebench": 77.1,
-    "llmstats.mrcr": 44.1,
     "epoch.eci": 141.57,
     "vectara.hallucination": 5.2,
     "vectara.answer_rate": 99.8,
     "x.context": 262144,
-    "x.price": 0.0742
+    "x.price": 0.1147
    },
    "where": {
     "openrouter": "google/gemma-4-26b-a4b-it",
@@ -27983,15 +27410,15 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.045,
-    "output": 0.165,
-    "blended": 0.075,
+    "input": 0.0433,
+    "output": 0.159,
+    "blended": 0.0722,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
    "metrics": {
     "x.context": 262144,
-    "x.price": 0.075
+    "x.price": 0.0722
    },
    "where": {
     "openrouter": "google/gemma-4-26b-a4b-it:tee"
@@ -28063,11 +27490,6 @@
     "llmstats.healthcare": 27.31,
     "llmstats.language": 30.4,
     "llmstats.multimodal": 22.01,
-    "llmstats.gpqa": 84.3,
-    "llmstats.hle": 26.5,
-    "llmstats.mmmu_pro": 76.9,
-    "llmstats.livecodebench": 80.0,
-    "llmstats.mrcr": 66.4,
     "epoch.eci": 144.09,
     "vectara.hallucination": 7.4,
     "vectara.answer_rate": 100.0,
@@ -28091,6 +27513,46 @@
    "access": [
     "openrouter"
    ]
+  },
+  {
+   "id": "google/gemma-4-31b-it:tee",
+   "base": "google/gemma-4-31b-it:tee",
+   "name": "Gemma 4 31B (TEE)",
+   "variant": null,
+   "lab": "Google",
+   "lab_id": "google",
+   "country": "US",
+   "kind": "llm",
+   "open_weights": true,
+   "released": "2026-04-02",
+   "context": 131072,
+   "input": [
+    "image",
+    "text",
+    "video"
+   ],
+   "reasoning": true,
+   "price": {
+    "input": 0.096,
+    "output": 0.296,
+    "blended": 0.146,
+    "unit": "usd_per_mtok"
+   },
+   "task_cost": null,
+   "metrics": {
+    "x.context": 131072,
+    "x.price": 0.146
+   },
+   "where": {
+    "openrouter": "google/gemma-4-31b-it:tee"
+   },
+   "sources": [
+    "openrouter"
+   ],
+   "access": [
+    "openrouter"
+   ],
+   "catalog_only": true
   },
   {
    "id": "google/lyria-3-clip-preview",
@@ -28300,12 +27762,7 @@
     "llmstats.instruction_following": 25.46,
     "llmstats.math": 29.62,
     "llmstats.language": 27.03,
-    "llmstats.browsecomp": 72.2,
-    "llmstats.livecodebench": 82.8,
     "llmstats.terminal_bench": 57.0,
-    "llmstats.mcp_atlas": 65.5,
-    "llmstats.ifbench": 74.5,
-    "llmstats.lcr": 65.1,
     "x.context": 262144,
     "x.price": 0.0315
    },
@@ -28704,15 +28161,7 @@
     "llmstats.instruction_following": 30.08,
     "llmstats.math": 7.5,
     "llmstats.language": 28.4,
-    "llmstats.gpqa": 63.37,
-    "llmstats.swe_verified": 43.4,
-    "llmstats.hle": 7.17,
-    "llmstats.ifeval": 96.66,
-    "llmstats.livecodebench": 73.46,
     "llmstats.terminal_bench": 12.92,
-    "llmstats.mcp_atlas": 32.57,
-    "llmstats.ifbench": 73.03,
-    "llmstats.lcr": 52.83,
     "x.context": 262144,
     "x.price": 0.11
    },
@@ -28753,10 +28202,7 @@
     "llmstats.instruction_following": 8.47,
     "llmstats.math": -7.59,
     "llmstats.healthcare": -11.14,
-    "llmstats.language": -3.79,
-    "llmstats.gpqa": 28.18,
-    "llmstats.ifeval": 83.9,
-    "llmstats.ifbench": 32.0
+    "llmstats.language": -3.79
    },
    "where": {
     "llmstats": "aion-1.0-instruct"
@@ -28795,15 +28241,7 @@
     "llmstats.frontend_development": 30.54,
     "llmstats.instruction_following": 26.16,
     "llmstats.math": 34.14,
-    "llmstats.gpqa": 90.6,
-    "llmstats.swe_verified": 81.6,
-    "llmstats.hle": 36.0,
-    "llmstats.browsecomp": 76.8,
     "llmstats.terminal_bench": 80.1,
-    "llmstats.mcp_atlas": 80.8,
-    "llmstats.ifbench": 79.6,
-    "llmstats.lcr": 78.2,
-    "llmstats.deepswe": 43.3,
     "epoch.eci": 150.8
    },
    "where": {
@@ -28845,13 +28283,7 @@
     "llmstats.math": 47.45,
     "llmstats.healthcare": 11.46,
     "llmstats.language": 34.11,
-    "llmstats.multimodal": 36.3,
-    "llmstats.gpqa": 94.6,
-    "llmstats.swe_verified": 93.9,
-    "llmstats.hle": 64.7,
-    "llmstats.browsecomp": 86.9,
-    "llmstats.osworld": 79.6,
-    "llmstats.charxiv": 93.2
+    "llmstats.multimodal": 36.3
    },
    "where": {
     "llmstats": "claude-mythos-preview"
@@ -28910,8 +28342,7 @@
     "llmstats.general": 13.67,
     "llmstats.code": 8.39,
     "llmstats.reasoning": 13.99,
-    "llmstats.math": 16.47,
-    "llmstats.gpqa": 65.2
+    "llmstats.math": 16.47
    },
    "where": {
     "llmstats": "deepseek-r1-distill-llama-70b"
@@ -28941,8 +28372,7 @@
     "llmstats.general": 6.17,
     "llmstats.code": 2.37,
     "llmstats.reasoning": 6.53,
-    "llmstats.math": 10.8,
-    "llmstats.gpqa": 49.0
+    "llmstats.math": 10.8
    },
    "where": {
     "llmstats": "deepseek-r1-distill-llama-8b"
@@ -28972,8 +28402,7 @@
     "llmstats.general": -3.59,
     "llmstats.code": -4.75,
     "llmstats.reasoning": -3.22,
-    "llmstats.math": 5.41,
-    "llmstats.gpqa": 33.8
+    "llmstats.math": 5.41
    },
    "where": {
     "llmstats": "deepseek-r1-distill-qwen-1.5b"
@@ -29003,8 +28432,7 @@
     "llmstats.general": 10.07,
     "llmstats.code": 5.34,
     "llmstats.reasoning": 10.45,
-    "llmstats.math": 13.39,
-    "llmstats.gpqa": 59.1
+    "llmstats.math": 13.39
    },
    "where": {
     "llmstats": "deepseek-r1-distill-qwen-14b"
@@ -29034,8 +28462,7 @@
     "llmstats.general": 12.17,
     "llmstats.code": 7.96,
     "llmstats.reasoning": 12.52,
-    "llmstats.math": 15.06,
-    "llmstats.gpqa": 62.1
+    "llmstats.math": 15.06
    },
    "where": {
     "llmstats": "deepseek-r1-distill-qwen-32b"
@@ -29065,8 +28492,7 @@
     "llmstats.general": 7.59,
     "llmstats.code": 1.88,
     "llmstats.reasoning": 7.98,
-    "llmstats.math": 14.02,
-    "llmstats.gpqa": 49.1
+    "llmstats.math": 14.02
    },
    "where": {
     "llmstats": "deepseek-r1-distill-qwen-7b"
@@ -29096,8 +28522,7 @@
     "llmstats.general": 15.21,
     "llmstats.code": 4.13,
     "llmstats.reasoning": 15.55,
-    "llmstats.math": 17.52,
-    "llmstats.gpqa": 73.3
+    "llmstats.math": 17.52
    },
    "where": {
     "llmstats": "deepseek-r1-zero"
@@ -29132,9 +28557,6 @@
     "llmstats.vision": 12.48,
     "llmstats.frontend_development": 17.07,
     "llmstats.math": 33.91,
-    "llmstats.aime": 96.0,
-    "llmstats.swe_verified": 73.1,
-    "llmstats.hle": 30.6,
     "llmstats.toolathlon": 35.2
    },
    "where": {
@@ -29177,13 +28599,7 @@
     "llmstats.math": 39.21,
     "llmstats.healthcare": 28.19,
     "llmstats.language": 28.56,
-    "llmstats.gpqa": 88.1,
-    "llmstats.swe_verified": 79.0,
-    "llmstats.hle": 45.1,
-    "llmstats.browsecomp": 73.2,
-    "llmstats.toolathlon": 47.8,
-    "llmstats.mcp_atlas": 69.0,
-    "llmstats.simpleqa": 34.1
+    "llmstats.toolathlon": 47.8
    },
    "where": {
     "llmstats": "deepseek-v4-flash-max"
@@ -29309,8 +28725,7 @@
     "llmstats.general": 8.13,
     "llmstats.code": 0.19,
     "llmstats.reasoning": 8.1,
-    "llmstats.frontend_development": 0.34,
-    "llmstats.swe_verified": 53.6
+    "llmstats.frontend_development": 0.34
    },
    "where": {
     "llmstats": "devstral-small-2507"
@@ -29349,11 +28764,7 @@
     "llmstats.math": 17.3,
     "llmstats.healthcare": 18.91,
     "llmstats.language": 17.98,
-    "llmstats.multimodal": 14.24,
-    "llmstats.gpqa": 73.2,
-    "llmstats.hle": 11.9,
-    "llmstats.mmmu_pro": 54.3,
-    "llmstats.livecodebench": 69.1
+    "llmstats.multimodal": 14.24
    },
    "where": {
     "llmstats": "diffusiongemma-26b-a4b-it"
@@ -29387,9 +28798,7 @@
     "llmstats.factuality": -8.74,
     "llmstats.math": -16.6,
     "llmstats.healthcare": -15.75,
-    "llmstats.language": -16.18,
-    "llmstats.gpqa": 74.0,
-    "llmstats.simpleqa": 1.8
+    "llmstats.language": -16.18
    },
    "where": {
     "llmstats": "ernie-4.5"
@@ -29428,13 +28837,7 @@
     "llmstats.math": 28.36,
     "llmstats.healthcare": 27.25,
     "llmstats.language": 23.64,
-    "llmstats.multimodal": 15.95,
-    "llmstats.gpqa": 80.5,
-    "llmstats.aime": 92.9,
-    "llmstats.mmmu_pro": 68.6,
-    "llmstats.ifeval": 89.6,
-    "llmstats.livecodebench": 81.4,
-    "llmstats.lcr": 50.6
+    "llmstats.multimodal": 15.95
    },
    "where": {
     "llmstats": "exaone-4.5-33b"
@@ -29470,8 +28873,7 @@
     "llmstats.math": -1.65,
     "llmstats.healthcare": -1.22,
     "llmstats.language": 6.32,
-    "llmstats.multimodal": -6.47,
-    "llmstats.gpqa": 27.9
+    "llmstats.multimodal": -6.47
    },
    "where": {
     "llmstats": "gemini-1.0-pro"
@@ -29561,10 +28963,7 @@
     "llmstats.reasoning": 0.05,
     "llmstats.frontend_development": -10.62,
     "llmstats.math": -4.42,
-    "llmstats.language": 0.33,
-    "llmstats.gpqa": 40.4,
-    "llmstats.aime": 23.3,
-    "llmstats.swe_verified": 22.9
+    "llmstats.language": 0.33
    },
    "where": {
     "llmstats": "gemini-diffusion"
@@ -29601,10 +29000,7 @@
     "llmstats.instruction_following": 4.48,
     "llmstats.math": -9.25,
     "llmstats.healthcare": -16.21,
-    "llmstats.language": -14.0,
-    "llmstats.gpqa": 19.2,
-    "llmstats.ifeval": 80.2,
-    "llmstats.simpleqa": 2.2
+    "llmstats.language": -14.0
    },
    "where": {
     "llmstats": "gemma-3-1b-it"
@@ -29670,9 +29066,7 @@
     "llmstats.finance": -8.98,
     "llmstats.math": -7.57,
     "llmstats.healthcare": -8.98,
-    "llmstats.language": -5.85,
-    "llmstats.gpqa": 24.8,
-    "llmstats.aime": 6.7
+    "llmstats.language": -5.85
    },
    "where": {
     "llmstats": "gemma-3n-e2b-it"
@@ -29708,9 +29102,7 @@
     "llmstats.math": -6.11,
     "llmstats.creativity": 0.34,
     "llmstats.healthcare": -8.94,
-    "llmstats.language": -5.74,
-    "llmstats.gpqa": 24.8,
-    "llmstats.aime": 6.7
+    "llmstats.language": -5.74
    },
    "where": {
     "llmstats": "gemma-3n-e2b-it-litert-preview"
@@ -29744,9 +29136,7 @@
     "llmstats.finance": -4.03,
     "llmstats.math": -1.68,
     "llmstats.healthcare": -4.03,
-    "llmstats.language": 1.0,
-    "llmstats.gpqa": 23.7,
-    "llmstats.aime": 11.6
+    "llmstats.language": 1.0
    },
    "where": {
     "llmstats": "gemma-3n-e4b-it"
@@ -29782,9 +29172,7 @@
     "llmstats.math": -1.13,
     "llmstats.creativity": 3.79,
     "llmstats.healthcare": -3.94,
-    "llmstats.language": -1.24,
-    "llmstats.gpqa": 23.7,
-    "llmstats.aime": 11.6
+    "llmstats.language": -1.24
    },
    "where": {
     "llmstats": "gemma-3n-e4b-it-litert-preview"
@@ -29821,12 +29209,7 @@
     "llmstats.math": 18.14,
     "llmstats.healthcare": 17.43,
     "llmstats.language": 17.86,
-    "llmstats.multimodal": 16.56,
-    "llmstats.gpqa": 78.8,
-    "llmstats.hle": 5.2,
-    "llmstats.mmmu_pro": 69.1,
-    "llmstats.livecodebench": 72.0,
-    "llmstats.mrcr": 43.4
+    "llmstats.multimodal": 16.56
    },
    "where": {
     "llmstats": "gemma-4-12b-it"
@@ -29864,11 +29247,7 @@
     "llmstats.math": 5.37,
     "llmstats.healthcare": 3.49,
     "llmstats.language": 6.6,
-    "llmstats.multimodal": 2.42,
-    "llmstats.gpqa": 43.4,
-    "llmstats.mmmu_pro": 44.2,
-    "llmstats.livecodebench": 44.0,
-    "llmstats.mrcr": 19.1
+    "llmstats.multimodal": 2.42
    },
    "where": {
     "llmstats": "gemma-4-e2b-it"
@@ -29906,11 +29285,7 @@
     "llmstats.math": 11.13,
     "llmstats.healthcare": 10.58,
     "llmstats.language": 12.93,
-    "llmstats.multimodal": 5.9,
-    "llmstats.gpqa": 58.6,
-    "llmstats.mmmu_pro": 52.6,
-    "llmstats.livecodebench": 52.0,
-    "llmstats.mrcr": 25.4
+    "llmstats.multimodal": 5.9
    },
    "where": {
     "llmstats": "gemma-4-e4b-it"
@@ -29940,8 +29315,7 @@
     "llmstats.general": 26.04,
     "llmstats.code": 19.16,
     "llmstats.reasoning": 25.9,
-    "llmstats.frontend_development": 19.0,
-    "llmstats.swe_verified": 74.5
+    "llmstats.frontend_development": 19.0
    },
    "where": {
     "llmstats": "gpt-5-codex-2025-09-15"
@@ -29977,10 +29351,7 @@
     "llmstats.frontend_development": 20.99,
     "llmstats.math": 29.99,
     "llmstats.healthcare": 31.45,
-    "llmstats.multimodal": 24.91,
-    "llmstats.gpqa": 88.1,
-    "llmstats.aime": 94.0,
-    "llmstats.swe_verified": 76.3
+    "llmstats.multimodal": 24.91
    },
    "where": {
     "llmstats": "gpt-5.1-instant-2025-11-12"
@@ -30080,7 +29451,6 @@
     "llmstats.creativity": 15.2,
     "llmstats.healthcare": 1.68,
     "llmstats.language": -3.95,
-    "llmstats.ifeval": 74.82,
     "vectara.hallucination": 10.6,
     "vectara.answer_rate": 100.0
    },
@@ -30122,8 +29492,7 @@
     "llmstats.writing": 14.74,
     "llmstats.creativity": 15.17,
     "llmstats.healthcare": -6.78,
-    "llmstats.language": -3.11,
-    "llmstats.ifeval": 74.82
+    "llmstats.language": -3.11
    },
    "where": {
     "llmstats": "granite-3.3-8b-base"
@@ -30159,8 +29528,7 @@
     "llmstats.math": 5.04,
     "llmstats.healthcare": 5.09,
     "llmstats.language": 4.84,
-    "llmstats.multimodal": -2.93,
-    "llmstats.gpqa": 35.9
+    "llmstats.multimodal": -2.93
    },
    "where": {
     "llmstats": "grok-1.5"
@@ -30223,10 +29591,7 @@
     "llmstats.code": 17.51,
     "llmstats.reasoning": 38.07,
     "llmstats.vision": 25.56,
-    "llmstats.math": 41.65,
-    "llmstats.gpqa": 88.4,
-    "llmstats.aime": 100.0,
-    "llmstats.hle": 50.7
+    "llmstats.math": 41.65
    },
    "where": {
     "llmstats": "grok-4-heavy"
@@ -30323,9 +29688,7 @@
     "llmstats.math": -0.97,
     "llmstats.creativity": 23.27,
     "llmstats.healthcare": 3.48,
-    "llmstats.language": 4.98,
-    "llmstats.gpqa": 66.1,
-    "llmstats.ifbench": 81.21
+    "llmstats.language": 4.98
    },
    "where": {
     "llmstats": "hermes-3-70b"
@@ -30363,8 +29726,7 @@
     "llmstats.writing": -6.44,
     "llmstats.creativity": -6.48,
     "llmstats.healthcare": -3.3,
-    "llmstats.language": -7.13,
-    "llmstats.ifeval": 63.0
+    "llmstats.language": -7.13
    },
    "where": {
     "llmstats": "granite-4.0-tiny-preview"
@@ -30406,12 +29768,7 @@
     "llmstats.creativity": 14.54,
     "llmstats.healthcare": 15.71,
     "llmstats.language": 15.71,
-    "llmstats.gpqa": 66.41,
-    "llmstats.aime": 89.17,
-    "llmstats.swe_verified": 57.0,
-    "llmstats.livecodebench": 75.77,
-    "llmstats.terminal_bench": 29.24,
-    "llmstats.ifbench": 77.17
+    "llmstats.terminal_bench": 29.24
    },
    "where": {
     "llmstats": "granite-4.2-30b"
@@ -30451,11 +29808,7 @@
     "llmstats.writing": -5.97,
     "llmstats.creativity": -5.97,
     "llmstats.healthcare": 6.29,
-    "llmstats.language": 6.29,
-    "llmstats.gpqa": 54.8,
-    "llmstats.aime": 78.33,
-    "llmstats.livecodebench": 69.71,
-    "llmstats.ifbench": 74.33
+    "llmstats.language": 6.29
    },
    "where": {
     "llmstats": "granite-4.2-3b"
@@ -30497,12 +29850,7 @@
     "llmstats.creativity": 12.24,
     "llmstats.healthcare": 11.85,
     "llmstats.language": 11.85,
-    "llmstats.gpqa": 64.14,
-    "llmstats.aime": 86.67,
-    "llmstats.swe_verified": 47.67,
-    "llmstats.livecodebench": 73.24,
-    "llmstats.terminal_bench": 20.56,
-    "llmstats.ifbench": 79.33
+    "llmstats.terminal_bench": 20.56
    },
    "where": {
     "llmstats": "granite-4.2-8b"
@@ -30533,10 +29881,7 @@
     "llmstats.agents": -5.74,
     "llmstats.reasoning": 0.36,
     "llmstats.tool_calling": -5.05,
-    "llmstats.math": 3.38,
-    "llmstats.gpqa": 27.3,
-    "llmstats.aime": 41.7,
-    "llmstats.livecodebench": 37.4
+    "llmstats.math": 3.38
    },
    "where": {
     "llmstats": "k2-horizon-0.9b"
@@ -30571,9 +29916,6 @@
     "llmstats.vision": 1.24,
     "llmstats.frontend_development": 6.81,
     "llmstats.math": 12.68,
-    "llmstats.gpqa": 68.9,
-    "llmstats.swe_verified": 65.6,
-    "llmstats.hle": 14.0,
     "llmstats.terminal_bench": 39.7
    },
    "where": {
@@ -30609,10 +29951,7 @@
     "llmstats.tool_calling": 11.25,
     "llmstats.vision": 10.18,
     "llmstats.math": 22.03,
-    "llmstats.gpqa": 82.8,
-    "llmstats.hle": 25.2,
-    "llmstats.terminal_bench": 62.6,
-    "llmstats.lcr": 68.0
+    "llmstats.terminal_bench": 62.6
    },
    "where": {
     "llmstats": "k2-horizon-32b"
@@ -30650,11 +29989,7 @@
     "llmstats.vision": 14.01,
     "llmstats.search": 13.02,
     "llmstats.math": 29.38,
-    "llmstats.gpqa": 87.3,
-    "llmstats.hle": 32.0,
-    "llmstats.browsecomp": 72.8,
-    "llmstats.terminal_bench": 70.2,
-    "llmstats.lcr": 76.0
+    "llmstats.terminal_bench": 70.2
    },
    "where": {
     "llmstats": "k2-horizon-375b-a23b"
@@ -30691,11 +30026,7 @@
     "llmstats.search": 8.67,
     "llmstats.frontend_development": 12.06,
     "llmstats.math": 14.33,
-    "llmstats.swe_verified": 70.6,
-    "llmstats.hle": 18.6,
-    "llmstats.browsecomp": 59.0,
-    "llmstats.terminal_bench": 39.1,
-    "llmstats.lcr": 68.0
+    "llmstats.terminal_bench": 39.1
    },
    "where": {
     "llmstats": "k2-horizon-7b"
@@ -30730,10 +30061,7 @@
     "llmstats.tool_calling": 11.65,
     "llmstats.vision": 10.39,
     "llmstats.math": 21.6,
-    "llmstats.gpqa": 80.8,
-    "llmstats.hle": 25.2,
-    "llmstats.terminal_bench": 58.6,
-    "llmstats.lcr": 66.3
+    "llmstats.terminal_bench": 58.6
    },
    "where": {
     "llmstats": "k2-horizon-mova-36b-a4b"
@@ -30769,10 +30097,7 @@
     "llmstats.instruction_following": 9.74,
     "llmstats.math": 28.1,
     "llmstats.healthcare": 25.05,
-    "llmstats.language": 25.66,
-    "llmstats.aime": 92.8,
-    "llmstats.livecodebench": 80.7,
-    "llmstats.ifbench": 67.3
+    "llmstats.language": 25.66
    },
    "where": {
     "llmstats": "k-exaone-236b-a23b"
@@ -30809,8 +30134,7 @@
     "llmstats.math": 20.2,
     "llmstats.healthcare": 18.88,
     "llmstats.language": 20.31,
-    "llmstats.multimodal": 14.19,
-    "llmstats.ifeval": 87.2
+    "llmstats.multimodal": 14.19
    },
    "where": {
     "llmstats": "kimi-k1.5"
@@ -30846,10 +30170,7 @@
     "llmstats.factuality": 13.46,
     "llmstats.math": 14.43,
     "llmstats.healthcare": 16.63,
-    "llmstats.language": 19.63,
-    "llmstats.gpqa": 48.1,
-    "llmstats.livecodebench": 26.3,
-    "llmstats.simpleqa": 35.3
+    "llmstats.language": 19.63
    },
    "where": {
     "llmstats": "kimi-k2-base"
@@ -30890,12 +30211,6 @@
     "llmstats.creativity": -2.47,
     "llmstats.healthcare": 29.2,
     "llmstats.language": 32.14,
-    "llmstats.gpqa": 84.5,
-    "llmstats.aime": 100.0,
-    "llmstats.swe_verified": 71.3,
-    "llmstats.hle": 51.0,
-    "llmstats.browsecomp": 60.2,
-    "llmstats.livecodebench": 83.1,
     "epoch.eci": 145.44
    },
    "where": {
@@ -30931,8 +30246,7 @@
     "llmstats.reasoning": 38.91,
     "llmstats.tool_calling": 15.73,
     "llmstats.terminal_bench": 70.2,
-    "llmstats.toolathlon": 49.7,
-    "llmstats.deepswe": 40.4
+    "llmstats.toolathlon": 49.7
    },
    "where": {
     "llmstats": "laguna-s-2.1"
@@ -30964,8 +30278,7 @@
     "llmstats.code": 14.23,
     "llmstats.reasoning": 23.85,
     "llmstats.tool_calling": -0.69,
-    "llmstats.frontend_development": 13.21,
-    "llmstats.swe_verified": 70.9
+    "llmstats.frontend_development": 13.21
    },
    "where": {
     "llmstats": "laguna-xs-2.1"
@@ -31000,10 +30313,7 @@
     "llmstats.structured_output": 21.81,
     "llmstats.instruction_following": 17.15,
     "llmstats.math": 2.81,
-    "llmstats.language": 24.44,
-    "llmstats.aime": 51.87,
-    "llmstats.livecodebench": 59.41,
-    "llmstats.ifbench": 59.17
+    "llmstats.language": 24.44
    },
    "where": {
     "llmstats": "lfm-2.5-2.6b"
@@ -31040,10 +30350,7 @@
     "llmstats.math": 4.17,
     "llmstats.healthcare": -7.03,
     "llmstats.language": 0.93,
-    "llmstats.multimodal": 2.96,
-    "llmstats.mmmu_pro": 30.5,
-    "llmstats.ifeval": 82.3,
-    "llmstats.ifbench": 25.8
+    "llmstats.multimodal": 2.96
    },
    "where": {
     "llmstats": "lfm-2.5-vl-3b"
@@ -31077,9 +30384,7 @@
     "llmstats.structured_output": 11.94,
     "llmstats.math": 19.05,
     "llmstats.healthcare": -0.85,
-    "llmstats.multimodal": 12.45,
-    "llmstats.mmmu_pro": 45.7,
-    "llmstats.charxiv": 70.2
+    "llmstats.multimodal": 12.45
    },
    "where": {
     "llmstats": "lfm3-vl-2b"
@@ -31110,8 +30415,7 @@
     "llmstats.agents": 27.92,
     "llmstats.reasoning": 43.34,
     "llmstats.finance": 35.47,
-    "llmstats.tool_calling": 21.36,
-    "llmstats.finance_agent": 59.81
+    "llmstats.tool_calling": 21.36
    },
    "where": {
     "llmstats": "ling-3.0-flash-fin"
@@ -31144,10 +30448,7 @@
     "llmstats.structured_output": 3.86,
     "llmstats.instruction_following": 3.86,
     "llmstats.math": 8.94,
-    "llmstats.creativity": 6.31,
-    "llmstats.gpqa": 54.1,
-    "llmstats.aime": 47.1,
-    "llmstats.ifeval": 79.3
+    "llmstats.creativity": 6.31
    },
    "where": {
     "llmstats": "llama-3.1-nemotron-nano-8b-v1"
@@ -31182,9 +30483,7 @@
     "llmstats.math": 1.93,
     "llmstats.healthcare": 0.52,
     "llmstats.language": -0.3,
-    "llmstats.multimodal": 1.9,
-    "llmstats.gpqa": 32.8,
-    "llmstats.mmmu_pro": 33.0
+    "llmstats.multimodal": 1.9
    },
    "where": {
     "llmstats": "llama-3.2-11b-instruct"
@@ -31220,8 +30519,6 @@
     "llmstats.healthcare": 13.68,
     "llmstats.language": 15.04,
     "llmstats.multimodal": 5.03,
-    "llmstats.gpqa": 46.7,
-    "llmstats.mmmu_pro": 45.2,
     "epoch.eci": 122.95
    },
    "where": {
@@ -31260,11 +30557,7 @@
     "llmstats.search": 32.98,
     "llmstats.math": 37.07,
     "llmstats.multimodal": 34.73,
-    "llmstats.browsecomp": 91.9,
-    "llmstats.terminal_bench": 88.4,
-    "llmstats.mcp_atlas": 83.1,
-    "llmstats.charxiv": 90.2,
-    "llmstats.deepswe": 64.6
+    "llmstats.terminal_bench": 88.4
    },
    "where": {
     "llmstats": "longcat-2.5"
@@ -31301,10 +30594,7 @@
     "llmstats.frontend_development": 1.22,
     "llmstats.math": 17.28,
     "llmstats.healthcare": 18.31,
-    "llmstats.language": 17.62,
-    "llmstats.gpqa": 66.78,
-    "llmstats.aime": 63.23,
-    "llmstats.swe_verified": 54.4
+    "llmstats.language": 17.62
    },
    "where": {
     "llmstats": "longcat-flash-lite"
@@ -31339,12 +30629,7 @@
     "llmstats.vision": 10.59,
     "llmstats.search": 11.34,
     "llmstats.frontend_development": 11.49,
-    "llmstats.math": 30.17,
-    "llmstats.gpqa": 80.5,
-    "llmstats.aime": 99.6,
-    "llmstats.swe_verified": 70.0,
-    "llmstats.hle": 25.2,
-    "llmstats.browsecomp": 56.6
+    "llmstats.math": 30.17
    },
    "where": {
     "llmstats": "longcat-flash-thinking-2601"
@@ -31374,9 +30659,7 @@
     "llmstats.general": 9.94,
     "llmstats.code": 5.04,
     "llmstats.reasoning": 10.24,
-    "llmstats.math": 8.6,
-    "llmstats.gpqa": 68.18,
-    "llmstats.aime": 62.76
+    "llmstats.math": 8.6
    },
    "where": {
     "llmstats": "magistral-small-2506"
@@ -31411,11 +30694,7 @@
     "llmstats.vision": 5.3,
     "llmstats.frontend_development": 12.74,
     "llmstats.instruction_following": 20.43,
-    "llmstats.math": 20.67,
-    "llmstats.gpqa": 84.6,
-    "llmstats.swe_verified": 71.6,
-    "llmstats.hle": 18.0,
-    "llmstats.ifbench": 75.0
+    "llmstats.math": 20.67
    },
    "where": {
     "llmstats": "mai-code-1-flash"
@@ -31448,7 +30727,6 @@
     "llmstats.reasoning": 26.84,
     "llmstats.tool_calling": 7.37,
     "llmstats.frontend_development": 15.91,
-    "llmstats.swe_verified": 72.6,
     "llmstats.terminal_bench": 62.9
    },
    "where": {
@@ -31492,12 +30770,7 @@
     "llmstats.math": 33.64,
     "llmstats.healthcare": 20.52,
     "llmstats.language": 26.77,
-    "llmstats.multimodal": 5.84,
-    "llmstats.gpqa": 84.2,
-    "llmstats.aime": 97.0,
-    "llmstats.swe_verified": 73.5,
-    "llmstats.livecodebench": 87.7,
-    "llmstats.ifbench": 69.0
+    "llmstats.multimodal": 5.84
    },
    "where": {
     "llmstats": "mai-thinking-1"
@@ -31626,10 +30899,7 @@
     "llmstats.long_context": 23.45,
     "llmstats.tool_calling": 14.76,
     "llmstats.search": -2.84,
-    "llmstats.instruction_following": 22.05,
-    "llmstats.gpqa": 89.23,
-    "llmstats.ifbench": 76.84,
-    "llmstats.lcr": 77.67
+    "llmstats.instruction_following": 22.05
    },
    "where": {
     "llmstats": "mercury-3"
@@ -31659,9 +30929,7 @@
     "llmstats.general": 10.35,
     "llmstats.code": 6.66,
     "llmstats.reasoning": 10.65,
-    "llmstats.math": 12.93,
-    "llmstats.gpqa": 53.4,
-    "llmstats.aime": 72.1
+    "llmstats.math": 12.93
    },
    "where": {
     "llmstats": "ministral-3b-latest"
@@ -31698,10 +30966,7 @@
     "llmstats.instruction_following": 1.85,
     "llmstats.math": 14.3,
     "llmstats.healthcare": 4.76,
-    "llmstats.language": 7.23,
-    "llmstats.aime": 78.33,
-    "llmstats.ifeval": 76.34,
-    "llmstats.livecodebench": 52.0
+    "llmstats.language": 7.23
    },
    "where": {
     "llmstats": "minicpm-sala"
@@ -31741,12 +31006,7 @@
     "llmstats.factuality": 6.51,
     "llmstats.math": 17.87,
     "llmstats.healthcare": 18.18,
-    "llmstats.language": 18.18,
-    "llmstats.gpqa": 69.2,
-    "llmstats.aime": 74.6,
-    "llmstats.swe_verified": 55.6,
-    "llmstats.hle": 7.2,
-    "llmstats.simpleqa": 17.9
+    "llmstats.language": 18.18
    },
    "where": {
     "llmstats": "minimax-m1-40k"
@@ -31786,12 +31046,7 @@
     "llmstats.factuality": 7.26,
     "llmstats.math": 19.35,
     "llmstats.healthcare": 19.09,
-    "llmstats.language": 19.09,
-    "llmstats.gpqa": 70.0,
-    "llmstats.aime": 76.9,
-    "llmstats.swe_verified": 56.0,
-    "llmstats.hle": 8.4,
-    "llmstats.simpleqa": 18.5
+    "llmstats.language": 19.09
    },
    "where": {
     "llmstats": "minimax-m1-80k"
@@ -31822,8 +31077,6 @@
     "llmstats.code": 10.95,
     "llmstats.reasoning": 19.79,
     "llmstats.math": 21.1,
-    "llmstats.gpqa": 71.2,
-    "llmstats.aime": 85.0,
     "llmstats.writing": 10.13,
     "llmstats.creativity": 10.13,
     "llmstats.multimodal": 0.43,
@@ -31868,9 +31121,7 @@
     "llmstats.writing": 19.48,
     "llmstats.creativity": 18.14,
     "llmstats.healthcare": 3.2,
-    "llmstats.language": 3.2,
-    "llmstats.gpqa": 45.3,
-    "llmstats.ifeval": 82.9
+    "llmstats.language": 3.2
    },
    "where": {
     "llmstats": "mistral-small-24b-instruct-2501"
@@ -31903,8 +31154,7 @@
     "llmstats.finance": 5.08,
     "llmstats.math": 4.65,
     "llmstats.healthcare": 5.08,
-    "llmstats.language": 5.08,
-    "llmstats.gpqa": 34.37
+    "llmstats.language": 5.08
    },
    "where": {
     "llmstats": "mistral-small-24b-base-2501"
@@ -31939,8 +31189,7 @@
     "llmstats.math": 4.83,
     "llmstats.healthcare": 7.39,
     "llmstats.language": 5.53,
-    "llmstats.multimodal": 2.15,
-    "llmstats.gpqa": 37.5
+    "llmstats.multimodal": 2.15
    },
    "where": {
     "llmstats": "mistral-small-3.1-24b-base-2503"
@@ -31976,12 +31225,7 @@
     "llmstats.vision": 10.56,
     "llmstats.search": 11.34,
     "llmstats.math": 23.23,
-    "llmstats.gpqa": 86.43,
-    "llmstats.hle": 25.3,
-    "llmstats.browsecomp": 66.75,
-    "llmstats.terminal_bench": 50.98,
-    "llmstats.mcp_atlas": 52.2,
-    "llmstats.lcr": 64.06
+    "llmstats.terminal_bench": 50.98
    },
    "where": {
     "llmstats": "nemotron-3.5-bolt-74b-a9b-24gb"
@@ -32020,12 +31264,7 @@
     "llmstats.frontend_development": 4.58,
     "llmstats.instruction_following": 23.79,
     "llmstats.math": 12.24,
-    "llmstats.gpqa": 72.41,
-    "llmstats.swe_verified": 59.5,
-    "llmstats.hle": 10.89,
-    "llmstats.terminal_bench": 18.1,
-    "llmstats.ifbench": 77.94,
-    "llmstats.lcr": 71.0
+    "llmstats.terminal_bench": 18.1
    },
    "where": {
     "llmstats": "nemotron-labs-dory-1.0-4b"
@@ -32057,10 +31296,7 @@
     "llmstats.reasoning": 16.45,
     "llmstats.structured_output": 20.79,
     "llmstats.instruction_following": 20.79,
-    "llmstats.math": 16.51,
-    "llmstats.gpqa": 64.0,
-    "llmstats.aime": 72.1,
-    "llmstats.ifeval": 90.3
+    "llmstats.math": 16.51
    },
    "where": {
     "llmstats": "nvidia-nemotron-nano-9b-v2"
@@ -32097,8 +31333,7 @@
     "llmstats.math": -13.18,
     "llmstats.healthcare": -12.94,
     "llmstats.language": -12.8,
-    "llmstats.multimodal": -3.62,
-    "llmstats.ifeval": 74.9
+    "llmstats.multimodal": -3.62
    },
    "where": {
     "llmstats": "north-micro-vision-instruct"
@@ -32131,9 +31366,7 @@
     "llmstats.reasoning": 21.26,
     "llmstats.tool_calling": -2.27,
     "llmstats.frontend_development": 8.78,
-    "llmstats.math": 16.67,
-    "llmstats.swe_verified": 67.6,
-    "llmstats.livecodebench": 70.3
+    "llmstats.math": 16.67
    },
    "where": {
     "llmstats": "north-mini-code-1.0"
@@ -32171,10 +31404,7 @@
     "llmstats.math": 25.22,
     "llmstats.healthcare": 18.55,
     "llmstats.language": 21.38,
-    "llmstats.multimodal": 8.32,
-    "llmstats.aime": 92.1,
-    "llmstats.mmmu_pro": 61.4,
-    "llmstats.ifbench": 68.7
+    "llmstats.multimodal": 8.32
    },
    "where": {
     "llmstats": "nova-2-omni"
@@ -32214,12 +31444,7 @@
     "llmstats.math": 26.0,
     "llmstats.healthcare": 19.8,
     "llmstats.language": 19.8,
-    "llmstats.multimodal": 9.31,
-    "llmstats.gpqa": 81.4,
-    "llmstats.aime": 92.3,
-    "llmstats.swe_verified": 70.0,
-    "llmstats.mmmu_pro": 63.5,
-    "llmstats.ifbench": 80.2
+    "llmstats.multimodal": 9.31
    },
    "where": {
     "llmstats": "nova-2-pro"
@@ -32251,8 +31476,7 @@
     "llmstats.long_context": 9.26,
     "llmstats.tool_calling": 12.27,
     "llmstats.structured_output": 12.48,
-    "llmstats.instruction_following": 3.22,
-    "llmstats.ifbench": 37.5
+    "llmstats.instruction_following": 3.22
    },
    "where": {
     "llmstats": "nova-2-sonic"
@@ -32296,9 +31520,7 @@
     "llmstats.math": 13.68,
     "llmstats.healthcare": 7.17,
     "llmstats.language": 9.9,
-    "llmstats.multimodal": 3.82,
-    "llmstats.gpqa": 42.0,
-    "llmstats.ifeval": 89.7
+    "llmstats.multimodal": 3.82
    },
    "where": {
     "llmstats": "nova-lite"
@@ -32338,9 +31560,7 @@
     "llmstats.instruction_following": 13.77,
     "llmstats.math": 9.29,
     "llmstats.healthcare": 2.1,
-    "llmstats.language": 3.18,
-    "llmstats.gpqa": 40.0,
-    "llmstats.ifeval": 87.2
+    "llmstats.language": 3.18
    },
    "where": {
     "llmstats": "nova-micro"
@@ -32384,9 +31604,7 @@
     "llmstats.math": 19.0,
     "llmstats.healthcare": 13.99,
     "llmstats.language": 16.53,
-    "llmstats.multimodal": 8.04,
-    "llmstats.gpqa": 46.9,
-    "llmstats.ifeval": 92.1
+    "llmstats.multimodal": 8.04
    },
    "where": {
     "llmstats": "nova-pro"
@@ -32415,8 +31633,7 @@
    "metrics": {
     "llmstats.general": 18.92,
     "llmstats.reasoning": 19.36,
-    "llmstats.math": 16.15,
-    "llmstats.gpqa": 79.0
+    "llmstats.math": 16.15
    },
    "where": {
     "llmstats": "o1-pro"
@@ -32453,8 +31670,7 @@
     "llmstats.writing": 2.82,
     "llmstats.creativity": 9.53,
     "llmstats.healthcare": 0.84,
-    "llmstats.language": 0.16,
-    "llmstats.gpqa": 30.4
+    "llmstats.language": 0.16
    },
    "where": {
     "llmstats": "phi-3.5-mini-instruct"
@@ -32491,8 +31707,7 @@
     "llmstats.writing": 4.37,
     "llmstats.creativity": 11.55,
     "llmstats.healthcare": 4.55,
-    "llmstats.language": 6.38,
-    "llmstats.gpqa": 36.8
+    "llmstats.language": 6.38
    },
    "where": {
     "llmstats": "phi-3.5-moe-instruct"
@@ -32528,7 +31743,6 @@
     "llmstats.creativity": 7.63,
     "llmstats.healthcare": 1.39,
     "llmstats.language": -2.24,
-    "llmstats.gpqa": 25.2,
     "vectara.hallucination": 23.5,
     "vectara.answer_rate": 92.5
    },
@@ -32561,8 +31775,7 @@
    "metrics": {
     "llmstats.general": 6.32,
     "llmstats.reasoning": 6.74,
-    "llmstats.math": 11.38,
-    "llmstats.gpqa": 52.0
+    "llmstats.math": 11.38
    },
    "where": {
     "llmstats": "phi-4-mini-reasoning"
@@ -32594,8 +31807,7 @@
     "llmstats.vision": 1.16,
     "llmstats.math": 6.13,
     "llmstats.healthcare": 2.72,
-    "llmstats.multimodal": 3.14,
-    "llmstats.mmmu_pro": 38.5
+    "llmstats.multimodal": 3.14
    },
    "where": {
     "llmstats": "phi-4-multimodal-instruct"
@@ -32633,10 +31845,7 @@
     "llmstats.writing": 17.48,
     "llmstats.creativity": 17.48,
     "llmstats.healthcare": 13.85,
-    "llmstats.language": 13.85,
-    "llmstats.gpqa": 68.9,
-    "llmstats.aime": 78.0,
-    "llmstats.ifeval": 84.9
+    "llmstats.language": 13.85
    },
    "where": {
     "llmstats": "phi-4-reasoning-plus"
@@ -32704,8 +31913,7 @@
     "llmstats.writing": -1.3,
     "llmstats.creativity": 11.29,
     "llmstats.healthcare": -3.26,
-    "llmstats.language": -3.92,
-    "llmstats.gpqa": 25.3
+    "llmstats.language": -3.92
    },
    "where": {
     "llmstats": "qwen2-7b-instruct"
@@ -32739,8 +31947,7 @@
     "llmstats.finance": 5.26,
     "llmstats.math": 10.74,
     "llmstats.healthcare": 5.86,
-    "llmstats.language": 8.4,
-    "llmstats.gpqa": 45.5
+    "llmstats.language": 8.4
    },
    "where": {
     "llmstats": "qwen-2.5-14b-instruct"
@@ -32774,8 +31981,7 @@
     "llmstats.finance": 9.51,
     "llmstats.math": 16.49,
     "llmstats.healthcare": 9.26,
-    "llmstats.language": 14.08,
-    "llmstats.gpqa": 49.5
+    "llmstats.language": 14.08
    },
    "where": {
     "llmstats": "qwen-2.5-32b-instruct"
@@ -32813,9 +32019,7 @@
     "llmstats.writing": 10.46,
     "llmstats.creativity": 16.15,
     "llmstats.healthcare": 0.0,
-    "llmstats.language": 4.42,
-    "llmstats.gpqa": 36.4,
-    "llmstats.ifeval": 71.2
+    "llmstats.language": 4.42
    },
    "where": {
     "llmstats": "qwen-2.5-7b-instruct"
@@ -32886,9 +32090,7 @@
     "llmstats.math": 5.02,
     "llmstats.healthcare": 1.58,
     "llmstats.language": 3.05,
-    "llmstats.multimodal": 6.3,
-    "llmstats.gpqa": 30.8,
-    "llmstats.mmmu_pro": 36.6
+    "llmstats.multimodal": 6.3
    },
    "where": {
     "llmstats": "qwen2.5-omni-7b"
@@ -32924,8 +32126,7 @@
     "llmstats.math": 2.46,
     "llmstats.healthcare": 4.71,
     "llmstats.language": -4.36,
-    "llmstats.multimodal": 6.42,
-    "llmstats.mmmu_pro": 38.3
+    "llmstats.multimodal": 6.42
    },
    "where": {
     "llmstats": "qwen2.5-vl-7b"
@@ -32967,12 +32168,7 @@
     "llmstats.creativity": 27.75,
     "llmstats.healthcare": 32.29,
     "llmstats.language": 33.56,
-    "llmstats.multimodal": 14.72,
-    "llmstats.gpqa": 81.1,
-    "llmstats.aime": 92.3,
-    "llmstats.hle": 18.2,
-    "llmstats.ifeval": 87.8,
-    "llmstats.livecodebench": 74.1
+    "llmstats.multimodal": 14.72
    },
    "where": {
     "llmstats": "qwen3-235b-a22b-thinking-2507"
@@ -33015,13 +32211,7 @@
     "llmstats.creativity": 16.73,
     "llmstats.healthcare": 22.3,
     "llmstats.language": 21.64,
-    "llmstats.multimodal": 16.84,
-    "llmstats.gpqa": 68.9,
-    "llmstats.aime": 66.2,
-    "llmstats.mmmu_pro": 65.3,
-    "llmstats.ifeval": 84.7,
-    "llmstats.livecodebench": 43.8,
-    "llmstats.charxiv": 62.8
+    "llmstats.multimodal": 16.84
    },
    "where": {
     "llmstats": "qwen3-vl-32b-instruct"
@@ -33065,14 +32255,7 @@
     "llmstats.creativity": 16.7,
     "llmstats.healthcare": 27.52,
     "llmstats.language": 27.46,
-    "llmstats.multimodal": 18.96,
-    "llmstats.gpqa": 73.1,
-    "llmstats.aime": 83.7,
-    "llmstats.mmmu_pro": 68.1,
-    "llmstats.ifeval": 87.8,
-    "llmstats.livecodebench": 65.6,
-    "llmstats.simpleqa": 55.4,
-    "llmstats.charxiv": 65.2
+    "llmstats.multimodal": 18.96
    },
    "where": {
     "llmstats": "qwen3-vl-32b-thinking"
@@ -33116,13 +32299,7 @@
     "llmstats.creativity": 6.2,
     "llmstats.healthcare": 8.39,
     "llmstats.language": 8.04,
-    "llmstats.multimodal": 8.15,
-    "llmstats.aime": 46.6,
-    "llmstats.mmmu_pro": 53.2,
-    "llmstats.ifeval": 82.3,
-    "llmstats.livecodebench": 37.9,
-    "llmstats.simpleqa": 48.0,
-    "llmstats.charxiv": 39.7
+    "llmstats.multimodal": 8.15
    },
    "where": {
     "llmstats": "qwen3-vl-4b-instruct"
@@ -33165,13 +32342,7 @@
     "llmstats.creativity": 7.75,
     "llmstats.healthcare": 15.98,
     "llmstats.language": 16.16,
-    "llmstats.multimodal": 10.25,
-    "llmstats.gpqa": 64.1,
-    "llmstats.aime": 74.5,
-    "llmstats.mmmu_pro": 57.0,
-    "llmstats.ifeval": 82.6,
-    "llmstats.livecodebench": 51.3,
-    "llmstats.charxiv": 50.3
+    "llmstats.multimodal": 10.25
    },
    "where": {
     "llmstats": "qwen3-vl-4b-thinking"
@@ -33212,11 +32383,7 @@
     "llmstats.math": -7.23,
     "llmstats.healthcare": -4.83,
     "llmstats.language": -8.19,
-    "llmstats.multimodal": -7.39,
-    "llmstats.gpqa": 11.9,
-    "llmstats.ifeval": 44.0,
-    "llmstats.ifbench": 21.0,
-    "llmstats.lcr": 4.7
+    "llmstats.multimodal": -7.39
    },
    "where": {
     "llmstats": "qwen3.5-0.8b"
@@ -33257,11 +32424,7 @@
     "llmstats.math": 3.72,
     "llmstats.healthcare": 3.71,
     "llmstats.language": 3.25,
-    "llmstats.multimodal": -2.52,
-    "llmstats.gpqa": 51.6,
-    "llmstats.ifeval": 78.6,
-    "llmstats.ifbench": 41.3,
-    "llmstats.lcr": 25.6
+    "llmstats.multimodal": -2.52
    },
    "where": {
     "llmstats": "qwen3.5-2b"
@@ -33302,12 +32465,7 @@
     "llmstats.math": 19.67,
     "llmstats.healthcare": 19.06,
     "llmstats.language": 18.34,
-    "llmstats.multimodal": 9.29,
-    "llmstats.gpqa": 76.2,
-    "llmstats.ifeval": 89.8,
-    "llmstats.livecodebench": 55.8,
-    "llmstats.ifbench": 59.2,
-    "llmstats.lcr": 57.0
+    "llmstats.multimodal": 9.29
    },
    "where": {
     "llmstats": "qwen3.5-4b"
@@ -33349,14 +32507,7 @@
     "llmstats.writing": 15.7,
     "llmstats.creativity": 15.7,
     "llmstats.healthcare": 26.62,
-    "llmstats.language": 26.62,
-    "llmstats.gpqa": 78.7,
-    "llmstats.aime": 96.7,
-    "llmstats.swe_verified": 45.0,
-    "llmstats.hle": 11.2,
-    "llmstats.browsecomp": 49.5,
-    "llmstats.ifeval": 84.8,
-    "llmstats.livecodebench": 71.7
+    "llmstats.language": 26.62
    },
    "where": {
     "llmstats": "sarvam-105b"
@@ -33395,12 +32546,7 @@
     "llmstats.writing": 2.11,
     "llmstats.creativity": 2.11,
     "llmstats.healthcare": 18.29,
-    "llmstats.language": 18.29,
-    "llmstats.gpqa": 66.5,
-    "llmstats.aime": 96.7,
-    "llmstats.swe_verified": 34.0,
-    "llmstats.browsecomp": 35.5,
-    "llmstats.livecodebench": 70.0
+    "llmstats.language": 18.29
    },
    "where": {
     "llmstats": "sarvam-30b"
@@ -33443,13 +32589,7 @@
     "llmstats.math": 32.15,
     "llmstats.healthcare": 35.19,
     "llmstats.language": 32.01,
-    "llmstats.multimodal": 26.69,
-    "llmstats.aime": 94.3,
-    "llmstats.swe_verified": 72.9,
-    "llmstats.mmmu_pro": 73.2,
-    "llmstats.browsecomp": 67.6,
-    "llmstats.livecodebench": 79.5,
-    "llmstats.charxiv": 71.4
+    "llmstats.multimodal": 26.69
    },
    "where": {
     "llmstats": "seed-1.8"
@@ -33482,12 +32622,7 @@
     "llmstats.reasoning": 37.78,
     "llmstats.search": 16.23,
     "llmstats.frontend_development": 21.62,
-    "llmstats.math": 32.07,
-    "llmstats.gpqa": 88.9,
-    "llmstats.aime": 98.3,
-    "llmstats.swe_verified": 76.5,
-    "llmstats.browsecomp": 77.3,
-    "llmstats.livecodebench": 87.8
+    "llmstats.math": 32.07
    },
    "where": {
     "llmstats": "seed-2.0-pro"
@@ -33547,8 +32682,7 @@
     "llmstats.reasoning": 31.13,
     "llmstats.long_context": 27.04,
     "llmstats.tool_calling": -0.4,
-    "llmstats.math": 24.73,
-    "llmstats.lcr": 83.3
+    "llmstats.math": 24.73
    },
    "where": {
     "llmstats": "solar-mini4"
@@ -33580,8 +32714,7 @@
     "llmstats.vision": 15.96,
     "llmstats.math": 23.39,
     "llmstats.healthcare": 22.31,
-    "llmstats.multimodal": 19.58,
-    "llmstats.aime": 87.7
+    "llmstats.multimodal": 19.58
    },
    "where": {
     "llmstats": "step3-vl-10b"
@@ -33613,8 +32746,7 @@
     "llmstats.code": 36.82,
     "llmstats.reasoning": 44.61,
     "llmstats.tool_calling": 26.18,
-    "llmstats.terminal_bench": 92.8,
-    "llmstats.deepswe": 73.0
+    "llmstats.terminal_bench": 92.8
    },
    "where": {
     "llmstats": "swe-2"
@@ -33646,8 +32778,7 @@
     "llmstats.code": 33.0,
     "llmstats.reasoning": 42.2,
     "llmstats.tool_calling": 23.34,
-    "llmstats.terminal_bench": 89.2,
-    "llmstats.deepswe": 60.1
+    "llmstats.terminal_bench": 89.2
    },
    "where": {
     "llmstats": "swe-2-flash"
@@ -33741,8 +32872,6 @@
     "llmstats.math": 11.56,
     "llmstats.healthcare": 9.52,
     "llmstats.language": 9.69,
-    "llmstats.gpqa": 41.7,
-    "llmstats.ifeval": 87.5,
     "epoch.eci": 124.72,
     "x.context": 131072,
     "x.price": 0.72
@@ -33813,8 +32942,6 @@
     "llmstats.math": -2.29,
     "llmstats.healthcare": -2.7,
     "llmstats.language": -2.69,
-    "llmstats.gpqa": 30.4,
-    "llmstats.ifeval": 80.4,
     "epoch.eci": 110.97,
     "x.context": 131072,
     "x.price": 0.0575
@@ -33884,8 +33011,6 @@
     "llmstats.math": -3.42,
     "llmstats.healthcare": -8.97,
     "llmstats.language": -8.97,
-    "llmstats.gpqa": 32.8,
-    "llmstats.ifeval": 77.4,
     "x.context": 131072,
     "x.price": 0.12
    },
@@ -33953,8 +33078,6 @@
     "llmstats.math": 17.63,
     "llmstats.healthcare": 14.1,
     "llmstats.language": 14.1,
-    "llmstats.gpqa": 50.5,
-    "llmstats.ifeval": 92.1,
     "epoch.eci": 126.2,
     "x.context": 131072,
     "x.price": 0.64
@@ -34010,8 +33133,6 @@
     "llmstats.healthcare": 21.04,
     "llmstats.language": 18.98,
     "llmstats.multimodal": 14.81,
-    "llmstats.gpqa": 69.8,
-    "llmstats.mmmu_pro": 59.6,
     "epoch.eci": 132.2,
     "x.context": 524288,
     "x.price": 0.5125
@@ -34065,7 +33186,6 @@
     "llmstats.healthcare": 13.45,
     "llmstats.language": 10.38,
     "llmstats.multimodal": 12.27,
-    "llmstats.gpqa": 57.2,
     "epoch.eci": 127.71,
     "x.context": 1310720,
     "x.price": 0.15
@@ -34270,16 +33390,7 @@
     "llmstats.healthcare": 23.86,
     "llmstats.language": 23.11,
     "llmstats.multimodal": 22.81,
-    "llmstats.gpqa": 83.5,
-    "llmstats.swe_verified": 76.0,
-    "llmstats.hle": 22.0,
-    "llmstats.mmmu_pro": 74.0,
     "llmstats.terminal_bench": 51.7,
-    "llmstats.mcp_atlas": 75.5,
-    "llmstats.osworld": 65.9,
-    "llmstats.ifbench": 77.0,
-    "llmstats.lcr": 80.0,
-    "llmstats.charxiv": 78.8,
     "x.context": 131072,
     "x.price": 0.525
    },
@@ -34354,14 +33465,8 @@
     "llmstats.vision": 34.63,
     "llmstats.math": 41.37,
     "llmstats.multimodal": 32.12,
-    "llmstats.hle": 62.1,
     "llmstats.terminal_bench": 80.0,
     "llmstats.toolathlon": 75.6,
-    "llmstats.mcp_atlas": 88.1,
-    "llmstats.osworld": 80.8,
-    "llmstats.finance_agent": 57.2,
-    "llmstats.charxiv": 88.4,
-    "llmstats.deepswe": 53.0,
     "epoch.eci": 154.8,
     "x.context": 1048576,
     "x.price": 2.0
@@ -34442,14 +33547,8 @@
     "llmstats.vision": 34.63,
     "llmstats.math": 41.37,
     "llmstats.multimodal": 32.12,
-    "llmstats.hle": 62.1,
     "llmstats.terminal_bench": 80.0,
     "llmstats.toolathlon": 75.6,
-    "llmstats.mcp_atlas": 88.1,
-    "llmstats.osworld": 80.8,
-    "llmstats.finance_agent": 57.2,
-    "llmstats.charxiv": 88.4,
-    "llmstats.deepswe": 53.0,
     "epoch.eci": 154.8,
     "x.context": 1048576,
     "x.price": 2.0
@@ -34501,7 +33600,6 @@
     "llmstats.reasoning": 32.09,
     "llmstats.tool_calling": 16.61,
     "llmstats.terminal_bench": 82.9,
-    "llmstats.deepswe": 59.3,
     "epoch.eci": 154.84,
     "x.context": 1048576,
     "x.price": 2.0
@@ -34615,7 +33713,6 @@
     "llmstats.reasoning": 32.09,
     "llmstats.tool_calling": 16.61,
     "llmstats.terminal_bench": 82.9,
-    "llmstats.deepswe": 59.3,
     "epoch.eci": 154.84,
     "x.context": 1048576,
     "x.price": 2.0
@@ -34670,8 +33767,6 @@
     "llmstats.search": 19.27,
     "llmstats.multimodal": 26.32,
     "llmstats.terminal_bench": 88.8,
-    "llmstats.mrcr": 98.5,
-    "llmstats.deepswe": 75.4,
     "epoch.eci": 158.05,
     "x.context": 1048576,
     "x.price": 2.0
@@ -34793,8 +33888,6 @@
     "llmstats.search": 19.27,
     "llmstats.multimodal": 26.32,
     "llmstats.terminal_bench": 88.8,
-    "llmstats.mrcr": 98.5,
-    "llmstats.deepswe": 75.4,
     "epoch.eci": 158.05,
     "x.context": 1048576,
     "x.price": 2.0
@@ -34854,8 +33947,6 @@
     "llmstats.search": 19.27,
     "llmstats.multimodal": 26.32,
     "llmstats.terminal_bench": 88.8,
-    "llmstats.mrcr": 98.5,
-    "llmstats.deepswe": 75.4,
     "epoch.eci": 158.05,
     "x.context": 1048576,
     "x.price": 2.0
@@ -34909,11 +34000,7 @@
     "llmstats.vision": 31.08,
     "llmstats.math": 32.73,
     "llmstats.multimodal": 32.62,
-    "llmstats.gpqa": 89.0,
     "llmstats.terminal_bench": 76.4,
-    "llmstats.mcp_atlas": 89.2,
-    "llmstats.osworld": 80.4,
-    "llmstats.deepswe": 60.0,
     "epoch.eci": 155.42,
     "x.context": 1048576,
     "x.price": 2.0
@@ -34971,11 +34058,7 @@
     "llmstats.vision": 31.08,
     "llmstats.math": 32.73,
     "llmstats.multimodal": 32.62,
-    "llmstats.gpqa": 89.0,
     "llmstats.terminal_bench": 76.4,
-    "llmstats.mcp_atlas": 89.2,
-    "llmstats.osworld": 80.4,
-    "llmstats.deepswe": 60.0,
     "epoch.eci": 155.42,
     "x.context": 1048576,
     "x.price": 2.0
@@ -35029,7 +34112,6 @@
     "llmstats.vision": 24.52,
     "llmstats.healthcare": 19.57,
     "llmstats.multimodal": 24.34,
-    "llmstats.deepswe": 78.8,
     "epoch.eci": 161.66,
     "x.context": 1048576,
     "x.price": 8.0
@@ -35104,7 +34186,6 @@
     "llmstats.vision": 24.52,
     "llmstats.healthcare": 19.57,
     "llmstats.multimodal": 24.34,
-    "llmstats.deepswe": 78.8,
     "epoch.eci": 161.66,
     "x.context": 1048576,
     "x.price": 8.0
@@ -35172,9 +34253,6 @@
     "llmstats.creativity": 15.6,
     "llmstats.healthcare": 13.0,
     "llmstats.language": 13.0,
-    "llmstats.gpqa": 56.1,
-    "llmstats.ifeval": 63.0,
-    "llmstats.simpleqa": 3.0,
     "epoch.eci": 129.29,
     "vectara.hallucination": 3.7,
     "vectara.answer_rate": 80.7,
@@ -35235,9 +34313,6 @@
     "llmstats.creativity": 14.69,
     "llmstats.healthcare": 12.22,
     "llmstats.language": 12.22,
-    "llmstats.gpqa": 65.8,
-    "llmstats.aime": 62.9,
-    "llmstats.ifeval": 83.4,
     "arena.text": 1256.300052478166,
     "arena.coding": 1305.6231208016204,
     "arena.creative": 1209.8428626187233,
@@ -35254,7 +34329,6 @@
     "arena.multiturn": 1241.7872736729691,
     "arena.multilingual": 1233.154072124344,
     "llmstats.factuality": -1.98,
-    "llmstats.simpleqa": 3.0,
     "epoch.eci": 129.29,
     "vectara.hallucination": 3.7,
     "vectara.answer_rate": 80.7,
@@ -35322,8 +34396,6 @@
     "llmstats.search": 15.31,
     "llmstats.frontend_development": 27.64,
     "llmstats.multimodal": -0.61,
-    "llmstats.swe_verified": 80.2,
-    "llmstats.browsecomp": 76.3,
     "x.context": 65536,
     "x.price": 0.525
    },
@@ -35389,7 +34461,6 @@
     "llmstats.finance": -4.06,
     "llmstats.tool_calling": 15.16,
     "llmstats.toolathlon": 46.3,
-    "llmstats.finance_agent": 27.89,
     "x.context": 196608,
     "x.price": 0.9
    },
@@ -35469,13 +34540,7 @@
     "llmstats.math": 25.04,
     "llmstats.healthcare": 29.49,
     "llmstats.multimodal": 28.41,
-    "llmstats.swe_verified": 80.5,
-    "llmstats.mmmu_pro": 78.1,
-    "llmstats.browsecomp": 83.52,
     "llmstats.terminal_bench": 66.0,
-    "llmstats.mcp_atlas": 74.2,
-    "llmstats.osworld": 70.06,
-    "llmstats.finance_agent": 48.27,
     "epoch.eci": 147.81,
     "vectara.hallucination": 11.2,
     "vectara.answer_rate": 100.0,
@@ -35537,8 +34602,6 @@
     "llmstats.vision": 28.44,
     "llmstats.math": 23.57,
     "llmstats.multimodal": 29.56,
-    "llmstats.charxiv": 82.5,
-    "llmstats.deepswe": 73.7,
     "vectara.hallucination": 11.0,
     "vectara.answer_rate": 100.0,
     "x.context": 1048576,
@@ -35594,7 +34657,6 @@
     "llmstats.finance": 26.42,
     "llmstats.tool_calling": 0.06,
     "llmstats.frontend_development": 5.27,
-    "llmstats.finance_agent": 66.7,
     "x.context": 1000000,
     "x.price": 1.375
    },
@@ -35862,8 +34924,6 @@
     "llmstats.multimodal": 13.59,
     "llmstats.code": 1.33,
     "llmstats.factuality": 8.71,
-    "llmstats.gpqa": 43.9,
-    "llmstats.simpleqa": 23.8,
     "epoch.eci": 120.01,
     "vectara.hallucination": 4.5,
     "vectara.answer_rate": 99.9,
@@ -35945,9 +35005,6 @@
     "llmstats.search": 22.8,
     "llmstats.math": 35.51,
     "llmstats.multimodal": 1.92,
-    "llmstats.browsecomp": 84.5,
-    "llmstats.finance_agent": 54.7,
-    "llmstats.deepswe": 61.7,
     "epoch.eci": 154.48,
     "x.context": 1048576,
     "x.price": 1.05
@@ -36027,11 +35084,6 @@
     "llmstats.math": 18.95,
     "llmstats.writing": 15.23,
     "llmstats.language": 19.12,
-    "llmstats.aime": 86.3,
-    "llmstats.swe_verified": 77.6,
-    "llmstats.browsecomp": 48.6,
-    "llmstats.ifbench": 69.0,
-    "llmstats.finance_agent": 32.1,
     "epoch.eci": 141.58,
     "x.context": 262144,
     "x.price": 3.0
@@ -36195,11 +35247,6 @@
     "llmstats.healthcare": 16.01,
     "llmstats.language": 17.23,
     "llmstats.multimodal": 5.94,
-    "llmstats.gpqa": 71.2,
-    "llmstats.aime": 83.8,
-    "llmstats.mmmu_pro": 60.0,
-    "llmstats.ifbench": 48.0,
-    "llmstats.lcr": 71.2,
     "vectara.hallucination": 5.1,
     "vectara.answer_rate": 97.9,
     "x.context": 262144,
@@ -36273,8 +35320,6 @@
     "llmstats.healthcare": 8.74,
     "llmstats.language": 7.46,
     "llmstats.multimodal": 2.25,
-    "llmstats.gpqa": 45.96,
-    "llmstats.simpleqa": 10.43,
     "x.context": 128000,
     "x.price": 0.402
    },
@@ -36329,8 +35374,6 @@
     "llmstats.healthcare": 11.25,
     "llmstats.language": 9.41,
     "llmstats.multimodal": 12.49,
-    "llmstats.gpqa": 46.13,
-    "llmstats.simpleqa": 12.1,
     "x.context": 131072,
     "x.price": 0.1062
    },
@@ -36497,15 +35540,6 @@
     "llmstats.healthcare": 35.87,
     "llmstats.language": 31.46,
     "llmstats.multimodal": 28.54,
-    "llmstats.gpqa": 87.6,
-    "llmstats.aime": 96.1,
-    "llmstats.swe_verified": 76.8,
-    "llmstats.hle": 50.2,
-    "llmstats.mmmu_pro": 78.5,
-    "llmstats.browsecomp": 74.9,
-    "llmstats.livecodebench": 85.0,
-    "llmstats.lcr": 70.0,
-    "llmstats.charxiv": 77.5,
     "epoch.eci": 148.77,
     "epoch.swebench": 0.737603305785124,
     "vectara.hallucination": 14.2,
@@ -36594,15 +35628,6 @@
     "llmstats.healthcare": 35.87,
     "llmstats.language": 31.46,
     "llmstats.multimodal": 28.54,
-    "llmstats.gpqa": 87.6,
-    "llmstats.aime": 96.1,
-    "llmstats.swe_verified": 76.8,
-    "llmstats.hle": 50.2,
-    "llmstats.mmmu_pro": 78.5,
-    "llmstats.browsecomp": 74.9,
-    "llmstats.livecodebench": 85.0,
-    "llmstats.lcr": 70.0,
-    "llmstats.charxiv": 77.5,
     "epoch.eci": 148.77,
     "epoch.swebench": 0.737603305785124,
     "vectara.hallucination": 14.2,
@@ -36679,16 +35704,7 @@
     "llmstats.frontend_development": 27.51,
     "llmstats.math": 36.47,
     "llmstats.multimodal": 30.96,
-    "llmstats.gpqa": 90.5,
-    "llmstats.swe_verified": 80.2,
-    "llmstats.hle": 36.4,
-    "llmstats.mmmu_pro": 80.1,
-    "llmstats.browsecomp": 86.3,
-    "llmstats.livecodebench": 89.6,
     "llmstats.toolathlon": 50.0,
-    "llmstats.osworld": 73.1,
-    "llmstats.finance_agent": 44.87,
-    "llmstats.charxiv": 86.7,
     "epoch.eci": 151.72,
     "epoch.swebench": 0.7665289256198347,
     "vectara.hallucination": 10.8,
@@ -36747,8 +35763,6 @@
     "llmstats.reasoning": 32.67,
     "llmstats.tool_calling": 22.69,
     "llmstats.math": 18.92,
-    "llmstats.mcp_atlas": 76.0,
-    "llmstats.deepswe": 31.0,
     "epoch.eci": 151.11,
     "x.context": 262144,
     "x.price": 1.3475
@@ -36804,15 +35818,8 @@
     "llmstats.search": 34.04,
     "llmstats.math": 42.13,
     "llmstats.multimodal": 35.32,
-    "llmstats.gpqa": 93.5,
-    "llmstats.hle": 56.0,
-    "llmstats.mmmu_pro": 81.6,
-    "llmstats.browsecomp": 91.2,
     "llmstats.terminal_bench": 88.3,
     "llmstats.toolathlon": 73.2,
-    "llmstats.mcp_atlas": 84.2,
-    "llmstats.charxiv": 91.3,
-    "llmstats.deepswe": 69.0,
     "epoch.eci": 158.37,
     "x.context": 1048576,
     "x.price": 4.119
@@ -36867,11 +35874,6 @@
     "llmstats.search": 34.24,
     "llmstats.math": 38.32,
     "llmstats.multimodal": 38.9,
-    "llmstats.gpqa": 94.2,
-    "llmstats.hle": 51.1,
-    "llmstats.mmmu_pro": 84.1,
-    "llmstats.browsecomp": 92.1,
-    "llmstats.charxiv": 89.0,
     "epoch.eci": 160.92,
     "x.context": 1048576,
     "x.price": 2.2147
@@ -36945,11 +35947,6 @@
     "llmstats.search": 34.24,
     "llmstats.math": 38.32,
     "llmstats.multimodal": 38.9,
-    "llmstats.gpqa": 94.2,
-    "llmstats.hle": 51.1,
-    "llmstats.mmmu_pro": 84.1,
-    "llmstats.browsecomp": 92.1,
-    "llmstats.charxiv": 89.0,
     "epoch.eci": 160.92,
     "x.context": 1048576,
     "x.price": 2.2147
@@ -37020,15 +36017,8 @@
     "llmstats.search": 34.04,
     "llmstats.math": 42.13,
     "llmstats.multimodal": 35.32,
-    "llmstats.gpqa": 93.5,
-    "llmstats.hle": 56.0,
-    "llmstats.mmmu_pro": 81.6,
-    "llmstats.browsecomp": 91.2,
     "llmstats.terminal_bench": 88.3,
     "llmstats.toolathlon": 73.2,
-    "llmstats.mcp_atlas": 84.2,
-    "llmstats.charxiv": 91.3,
-    "llmstats.deepswe": 69.0,
     "epoch.eci": 158.37,
     "x.context": 1048576,
     "x.price": 4.119
@@ -37316,11 +36306,6 @@
     "llmstats.creativity": 13.39,
     "llmstats.healthcare": 14.18,
     "llmstats.language": 23.06,
-    "llmstats.gpqa": 75.0,
-    "llmstats.aime": 99.2,
-    "llmstats.swe_verified": 38.8,
-    "llmstats.hle": 15.5,
-    "llmstats.livecodebench": 68.3,
     "vectara.hallucination": 9.6,
     "vectara.answer_rate": 99.6,
     "x.context": 262144,
@@ -37381,13 +36366,6 @@
     "llmstats.creativity": 16.89,
     "llmstats.healthcare": 27.36,
     "llmstats.language": 32.14,
-    "llmstats.gpqa": 82.7,
-    "llmstats.aime": 90.21,
-    "llmstats.swe_verified": 53.73,
-    "llmstats.hle": 22.82,
-    "llmstats.browsecomp": 31.28,
-    "llmstats.ifbench": 72.56,
-    "llmstats.lcr": 58.31,
     "x.context": 262144,
     "x.price": 0.1562
    },
@@ -37420,9 +36398,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.25,
-    "output": 2.0,
-    "blended": 0.6875,
+    "input": 0.6,
+    "output": 2.4,
+    "blended": 1.05,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -37444,18 +36422,10 @@
     "llmstats.math": 35.86,
     "llmstats.healthcare": 34.67,
     "llmstats.language": 34.53,
-    "llmstats.gpqa": 87.0,
-    "llmstats.swe_verified": 70.7,
-    "llmstats.hle": 37.4,
-    "llmstats.browsecomp": 44.4,
-    "llmstats.livecodebench": 89.0,
     "llmstats.terminal_bench": 56.4,
-    "llmstats.ifbench": 81.7,
-    "llmstats.lcr": 65.4,
-    "llmstats.finance_agent": 37.53,
     "epoch.eci": 146.97,
     "x.context": 262144,
-    "x.price": 0.6875
+    "x.price": 1.05
    },
    "where": {
     "openrouter": "nvidia/nemotron-3-ultra-550b-a55b",
@@ -37512,13 +36482,7 @@
     "llmstats.math": 17.64,
     "llmstats.healthcare": 20.94,
     "llmstats.language": 20.94,
-    "llmstats.gpqa": 75.44,
-    "llmstats.swe_verified": 51.56,
-    "llmstats.hle": 11.72,
-    "llmstats.browsecomp": 36.97,
     "llmstats.terminal_bench": 24.58,
-    "llmstats.ifbench": 71.88,
-    "llmstats.lcr": 52.0,
     "x.context": 1048576,
     "x.price": 0.085
    },
@@ -37574,16 +36538,7 @@
     "llmstats.instruction_following": 14.49,
     "llmstats.math": 27.69,
     "llmstats.multimodal": 21.4,
-    "llmstats.gpqa": 89.52,
-    "llmstats.swe_verified": 71.1,
-    "llmstats.hle": 31.79,
-    "llmstats.browsecomp": 78.0,
-    "llmstats.livecodebench": 88.22,
     "llmstats.terminal_bench": 66.7,
-    "llmstats.osworld": 51.14,
-    "llmstats.ifbench": 70.86,
-    "llmstats.lcr": 68.62,
-    "llmstats.charxiv": 80.82,
     "x.context": 1048576,
     "x.price": 0.23
    },
@@ -37660,12 +36615,6 @@
     "llmstats.healthcare": 24.74,
     "llmstats.language": 23.98,
     "llmstats.multimodal": 14.45,
-    "llmstats.gpqa": 66.3,
-    "llmstats.aime": 46.4,
-    "llmstats.swe_verified": 54.6,
-    "llmstats.hle": 5.4,
-    "llmstats.ifeval": 87.4,
-    "llmstats.charxiv": 56.7,
     "epoch.eci": 136.11,
     "epoch.swebench": 0.48541666666666666,
     "vectara.hallucination": 5.6,
@@ -37751,12 +36700,6 @@
     "llmstats.healthcare": 20.59,
     "llmstats.language": 16.25,
     "llmstats.multimodal": 15.16,
-    "llmstats.gpqa": 65.0,
-    "llmstats.aime": 40.2,
-    "llmstats.swe_verified": 23.6,
-    "llmstats.hle": 3.7,
-    "llmstats.ifeval": 84.1,
-    "llmstats.charxiv": 56.8,
     "epoch.eci": 134.26,
     "x.context": 1047576,
     "x.price": 0.7
@@ -37834,9 +36777,6 @@
     "llmstats.healthcare": 6.13,
     "llmstats.language": 3.69,
     "llmstats.multimodal": 0.4,
-    "llmstats.gpqa": 50.3,
-    "llmstats.ifeval": 74.5,
-    "llmstats.charxiv": 40.5,
     "epoch.eci": 126.85,
     "x.context": 1047576,
     "x.price": 0.175
@@ -37900,13 +36840,6 @@
     "llmstats.healthcare": 17.38,
     "llmstats.language": 15.82,
     "llmstats.multimodal": 11.51,
-    "llmstats.gpqa": 70.1,
-    "llmstats.swe_verified": 33.2,
-    "llmstats.hle": 5.3,
-    "llmstats.mmmu_pro": 59.9,
-    "llmstats.ifeval": 81.0,
-    "llmstats.simpleqa": 38.2,
-    "llmstats.charxiv": 58.8,
     "vectara.hallucination": 9.6,
     "vectara.answer_rate": 93.8,
     "x.context": 128000,
@@ -38117,8 +37050,6 @@
     "llmstats.healthcare": 10.23,
     "llmstats.language": 9.42,
     "llmstats.multimodal": 2.14,
-    "llmstats.gpqa": 40.2,
-    "llmstats.swe_verified": 8.7,
     "epoch.eci": 123.89,
     "x.context": 128000,
     "x.price": 0.2625
@@ -38238,13 +37169,6 @@
     "llmstats.healthcare": 17.38,
     "llmstats.language": 15.82,
     "llmstats.multimodal": 11.51,
-    "llmstats.gpqa": 70.1,
-    "llmstats.swe_verified": 33.2,
-    "llmstats.hle": 5.3,
-    "llmstats.mmmu_pro": 59.9,
-    "llmstats.ifeval": 81.0,
-    "llmstats.simpleqa": 38.2,
-    "llmstats.charxiv": 58.8,
     "vectara.hallucination": 9.6,
     "vectara.answer_rate": 93.8,
     "x.context": 128000,
@@ -38323,13 +37247,6 @@
     "llmstats.healthcare": 32.52,
     "llmstats.language": 32.84,
     "llmstats.multimodal": 26.99,
-    "llmstats.gpqa": 85.7,
-    "llmstats.aime": 94.6,
-    "llmstats.swe_verified": 74.9,
-    "llmstats.hle": 24.8,
-    "llmstats.mmmu_pro": 78.4,
-    "llmstats.browsecomp": 54.9,
-    "llmstats.charxiv": 81.1,
     "epoch.eci": 150.0,
     "x.context": 400000,
     "x.price": 3.4375
@@ -38420,9 +37337,6 @@
     "llmstats.reasoning": 25.78,
     "llmstats.vision": 3.87,
     "llmstats.math": 25.31,
-    "llmstats.gpqa": 82.3,
-    "llmstats.aime": 91.1,
-    "llmstats.hle": 16.7,
     "epoch.eci": 146.04,
     "vectara.hallucination": 12.9,
     "vectara.answer_rate": 99.9,
@@ -38494,9 +37408,6 @@
     "llmstats.reasoning": 25.78,
     "llmstats.vision": 3.87,
     "llmstats.math": 25.31,
-    "llmstats.gpqa": 82.3,
-    "llmstats.aime": 91.1,
-    "llmstats.hle": 16.7,
     "epoch.eci": 146.04,
     "vectara.hallucination": 12.9,
     "vectara.answer_rate": 99.9,
@@ -38545,9 +37456,6 @@
     "llmstats.reasoning": 25.78,
     "llmstats.vision": 3.87,
     "llmstats.math": 25.31,
-    "llmstats.gpqa": 82.3,
-    "llmstats.aime": 91.1,
-    "llmstats.hle": 16.7,
     "epoch.eci": 146.04,
     "vectara.hallucination": 12.9,
     "vectara.answer_rate": 99.9,
@@ -38596,9 +37504,6 @@
     "llmstats.reasoning": 17.8,
     "llmstats.vision": -4.12,
     "llmstats.math": 18.8,
-    "llmstats.gpqa": 71.2,
-    "llmstats.aime": 85.2,
-    "llmstats.hle": 8.7,
     "epoch.eci": 139.17,
     "vectara.hallucination": 10.5,
     "vectara.answer_rate": 100.0,
@@ -38669,9 +37574,6 @@
     "llmstats.reasoning": 17.8,
     "llmstats.vision": -4.12,
     "llmstats.math": 18.8,
-    "llmstats.gpqa": 71.2,
-    "llmstats.aime": 85.2,
-    "llmstats.hle": 8.7,
     "epoch.eci": 139.17,
     "vectara.hallucination": 10.5,
     "vectara.answer_rate": 100.0,
@@ -38789,9 +37691,6 @@
     "llmstats.math": 29.88,
     "llmstats.healthcare": 31.43,
     "llmstats.multimodal": 24.89,
-    "llmstats.gpqa": 88.1,
-    "llmstats.aime": 94.0,
-    "llmstats.swe_verified": 76.3,
     "epoch.eci": 150.91,
     "x.context": 400000,
     "x.price": 3.4375
@@ -38844,7 +37743,6 @@
     "llmstats.reasoning": 28.95,
     "llmstats.tool_calling": 10.62,
     "llmstats.frontend_development": 17.82,
-    "llmstats.swe_verified": 73.7,
     "x.context": 400000,
     "x.price": 3.4375
    },
@@ -38930,7 +37828,6 @@
     "llmstats.general": -3.29,
     "llmstats.reasoning": -3.15,
     "llmstats.math": -1.35,
-    "llmstats.aime": 42.1,
     "x.context": 400000,
     "x.price": 0.6875
    },
@@ -38976,13 +37873,11 @@
     "llmstats.general": 28.52,
     "llmstats.reasoning": 28.32,
     "llmstats.math": 29.75,
-    "llmstats.aime": 96.7,
     "arena.webdev": 1338.2630619119882,
     "llmstats.agents": 9.58,
     "llmstats.code": 20.57,
     "llmstats.tool_calling": 10.62,
     "llmstats.frontend_development": 17.82,
-    "llmstats.swe_verified": 73.7,
     "x.context": 400000,
     "x.price": 3.4375
    },
@@ -39047,8 +37942,6 @@
     "llmstats.general": 34.12,
     "llmstats.reasoning": 33.7,
     "llmstats.math": 30.48,
-    "llmstats.gpqa": 88.1,
-    "llmstats.aime": 99.6,
     "epoch.swebench": 0.6797520661157025,
     "vectara.hallucination": 12.1,
     "vectara.answer_rate": 100.0,
@@ -39061,7 +37954,6 @@
     "llmstats.frontend_development": 20.8,
     "llmstats.healthcare": 31.43,
     "llmstats.multimodal": 24.89,
-    "llmstats.swe_verified": 76.3,
     "epoch.eci": 150.91,
     "x.context": 400000,
     "x.price": 3.4375
@@ -39143,9 +38035,6 @@
     "llmstats.math": 29.88,
     "llmstats.healthcare": 31.43,
     "llmstats.multimodal": 24.89,
-    "llmstats.gpqa": 88.1,
-    "llmstats.aime": 94.0,
-    "llmstats.swe_verified": 76.3,
     "epoch.eci": 150.91,
     "x.context": 400000,
     "x.price": 3.4375
@@ -39194,7 +38083,6 @@
     "llmstats.general": 30.31,
     "llmstats.reasoning": 30.13,
     "llmstats.math": 31.62,
-    "llmstats.aime": 98.4,
     "arena.text": 1438.5066246826416,
     "arena.coding": 1475.4254690700575,
     "arena.creative": 1407.7085053404978,
@@ -39223,8 +38111,6 @@
     "llmstats.frontend_development": 20.8,
     "llmstats.healthcare": 31.43,
     "llmstats.multimodal": 24.89,
-    "llmstats.gpqa": 88.1,
-    "llmstats.swe_verified": 76.3,
     "epoch.eci": 150.91,
     "x.context": 400000,
     "x.price": 3.4375
@@ -39301,9 +38187,6 @@
     "llmstats.math": 29.88,
     "llmstats.healthcare": 31.43,
     "llmstats.multimodal": 24.89,
-    "llmstats.gpqa": 88.1,
-    "llmstats.aime": 94.0,
-    "llmstats.swe_verified": 76.3,
     "epoch.eci": 150.91,
     "x.context": 400000,
     "x.price": 3.4375
@@ -39355,9 +38238,6 @@
     "llmstats.math": 30.11,
     "llmstats.healthcare": 31.49,
     "llmstats.multimodal": 24.94,
-    "llmstats.gpqa": 88.1,
-    "llmstats.aime": 94.0,
-    "llmstats.swe_verified": 76.3,
     "arena.text": 1438.5066246826416,
     "arena.coding": 1475.4254690700575,
     "arena.creative": 1407.7085053404978,
@@ -39455,15 +38335,7 @@
     "llmstats.healthcare": 32.04,
     "llmstats.language": 28.16,
     "llmstats.multimodal": 30.33,
-    "llmstats.gpqa": 92.4,
-    "llmstats.aime": 100.0,
-    "llmstats.swe_verified": 80.0,
-    "llmstats.hle": 34.5,
-    "llmstats.mmmu_pro": 79.5,
-    "llmstats.browsecomp": 65.8,
     "llmstats.toolathlon": 46.3,
-    "llmstats.mcp_atlas": 60.6,
-    "llmstats.charxiv": 82.1,
     "epoch.eci": 154.46,
     "tau2.banking": 12.63,
     "tau2.classic": 61.58,
@@ -39609,10 +38481,6 @@
     "llmstats.vision": 24.25,
     "llmstats.search": 17.15,
     "llmstats.math": 38.51,
-    "llmstats.gpqa": 93.2,
-    "llmstats.aime": 100.0,
-    "llmstats.hle": 36.6,
-    "llmstats.browsecomp": 77.9,
     "epoch.eci": 157.33,
     "x.context": 400000,
     "x.price": 57.75
@@ -39693,15 +38561,7 @@
     "llmstats.healthcare": 32.04,
     "llmstats.language": 28.16,
     "llmstats.multimodal": 30.33,
-    "llmstats.gpqa": 92.4,
-    "llmstats.aime": 100.0,
-    "llmstats.swe_verified": 80.0,
-    "llmstats.hle": 34.5,
-    "llmstats.mmmu_pro": 79.5,
-    "llmstats.browsecomp": 65.8,
     "llmstats.toolathlon": 46.3,
-    "llmstats.mcp_atlas": 60.6,
-    "llmstats.charxiv": 82.1,
     "epoch.eci": 154.46,
     "x.context": 400000,
     "x.price": 4.8125
@@ -39781,15 +38641,7 @@
     "llmstats.healthcare": 32.04,
     "llmstats.language": 28.16,
     "llmstats.multimodal": 30.33,
-    "llmstats.gpqa": 92.4,
-    "llmstats.aime": 100.0,
-    "llmstats.swe_verified": 80.0,
-    "llmstats.hle": 34.5,
-    "llmstats.mmmu_pro": 79.5,
-    "llmstats.browsecomp": 65.8,
     "llmstats.toolathlon": 46.3,
-    "llmstats.mcp_atlas": 60.6,
-    "llmstats.charxiv": 82.1,
     "epoch.eci": 154.46,
     "tau2.banking": 12.63,
     "tau2.classic": 61.58,
@@ -39843,7 +38695,6 @@
     "llmstats.vision": 14.51,
     "llmstats.math": 21.23,
     "llmstats.multimodal": 16.0,
-    "llmstats.osworld": 64.7,
     "x.context": 400000,
     "x.price": 4.8125
    },
@@ -39898,7 +38749,6 @@
     "llmstats.vision": 14.51,
     "llmstats.math": 21.23,
     "llmstats.multimodal": 16.0,
-    "llmstats.osworld": 64.7,
     "x.context": 400000,
     "x.price": 4.8125
    },
@@ -39977,14 +38827,7 @@
     "llmstats.math": 36.29,
     "llmstats.healthcare": 24.97,
     "llmstats.multimodal": 27.67,
-    "llmstats.gpqa": 92.8,
-    "llmstats.hle": 39.8,
-    "llmstats.mmmu_pro": 81.2,
-    "llmstats.browsecomp": 82.7,
     "llmstats.toolathlon": 54.6,
-    "llmstats.mcp_atlas": 67.2,
-    "llmstats.osworld": 75.0,
-    "llmstats.deepswe": 52.0,
     "epoch.eci": 157.77,
     "vectara.hallucination": 7.0,
     "vectara.answer_rate": 99.9,
@@ -40088,14 +38931,7 @@
     "llmstats.math": 20.56,
     "llmstats.healthcare": 22.39,
     "llmstats.multimodal": 22.12,
-    "llmstats.gpqa": 88.0,
-    "llmstats.hle": 28.2,
-    "llmstats.mmmu_pro": 76.6,
     "llmstats.toolathlon": 42.9,
-    "llmstats.mcp_atlas": 57.7,
-    "llmstats.osworld": 72.1,
-    "llmstats.mrcr": 33.6,
-    "llmstats.finance_agent": 45.36,
     "epoch.eci": 149.36,
     "vectara.hallucination": 5.5,
     "vectara.answer_rate": 100.0,
@@ -40177,14 +39013,7 @@
     "llmstats.math": 20.56,
     "llmstats.healthcare": 22.39,
     "llmstats.multimodal": 22.12,
-    "llmstats.gpqa": 88.0,
-    "llmstats.hle": 28.2,
-    "llmstats.mmmu_pro": 76.6,
     "llmstats.toolathlon": 42.9,
-    "llmstats.mcp_atlas": 57.7,
-    "llmstats.osworld": 72.1,
-    "llmstats.mrcr": 33.6,
-    "llmstats.finance_agent": 45.36,
     "epoch.eci": 149.36,
     "vectara.hallucination": 5.5,
     "vectara.answer_rate": 100.0,
@@ -40240,14 +39069,7 @@
     "llmstats.math": 21.14,
     "llmstats.healthcare": 25.66,
     "llmstats.multimodal": 10.27,
-    "llmstats.gpqa": 82.8,
-    "llmstats.hle": 24.3,
-    "llmstats.mmmu_pro": 66.1,
     "llmstats.toolathlon": 35.5,
-    "llmstats.mcp_atlas": 56.1,
-    "llmstats.osworld": 39.0,
-    "llmstats.mrcr": 33.1,
-    "llmstats.finance_agent": 38.22,
     "epoch.eci": 146.39,
     "vectara.hallucination": 3.1,
     "vectara.answer_rate": 100.0,
@@ -40327,14 +39149,7 @@
     "llmstats.math": 21.14,
     "llmstats.healthcare": 25.66,
     "llmstats.multimodal": 10.27,
-    "llmstats.gpqa": 82.8,
-    "llmstats.hle": 24.3,
-    "llmstats.mmmu_pro": 66.1,
     "llmstats.toolathlon": 35.5,
-    "llmstats.mcp_atlas": 56.1,
-    "llmstats.osworld": 39.0,
-    "llmstats.mrcr": 33.1,
-    "llmstats.finance_agent": 38.22,
     "epoch.eci": 146.39,
     "vectara.hallucination": 3.1,
     "vectara.answer_rate": 100.0,
@@ -40462,14 +39277,7 @@
     "llmstats.math": 36.29,
     "llmstats.healthcare": 24.97,
     "llmstats.multimodal": 27.67,
-    "llmstats.gpqa": 92.8,
-    "llmstats.hle": 39.8,
-    "llmstats.mmmu_pro": 81.2,
-    "llmstats.browsecomp": 82.7,
     "llmstats.toolathlon": 54.6,
-    "llmstats.mcp_atlas": 67.2,
-    "llmstats.osworld": 75.0,
-    "llmstats.deepswe": 52.0,
     "epoch.eci": 157.77,
     "vectara.hallucination": 7.0,
     "vectara.answer_rate": 99.9,
@@ -40551,14 +39359,7 @@
     "llmstats.math": 36.29,
     "llmstats.healthcare": 24.97,
     "llmstats.multimodal": 27.67,
-    "llmstats.gpqa": 92.8,
-    "llmstats.hle": 39.8,
-    "llmstats.mmmu_pro": 81.2,
-    "llmstats.browsecomp": 82.7,
     "llmstats.toolathlon": 54.6,
-    "llmstats.mcp_atlas": 67.2,
-    "llmstats.osworld": 75.0,
-    "llmstats.deepswe": 52.0,
     "epoch.eci": 157.77,
     "vectara.hallucination": 7.0,
     "vectara.answer_rate": 99.9,
@@ -40639,14 +39440,7 @@
     "llmstats.math": 36.29,
     "llmstats.healthcare": 24.97,
     "llmstats.multimodal": 27.67,
-    "llmstats.gpqa": 92.8,
-    "llmstats.hle": 39.8,
-    "llmstats.mmmu_pro": 81.2,
-    "llmstats.browsecomp": 82.7,
     "llmstats.toolathlon": 54.6,
-    "llmstats.mcp_atlas": 67.2,
-    "llmstats.osworld": 75.0,
-    "llmstats.deepswe": 52.0,
     "epoch.eci": 157.77,
     "vectara.hallucination": 7.0,
     "vectara.answer_rate": 99.9,
@@ -40727,14 +39521,7 @@
     "llmstats.math": 36.29,
     "llmstats.healthcare": 24.97,
     "llmstats.multimodal": 27.67,
-    "llmstats.gpqa": 92.8,
-    "llmstats.hle": 39.8,
-    "llmstats.mmmu_pro": 81.2,
-    "llmstats.browsecomp": 82.7,
     "llmstats.toolathlon": 54.6,
-    "llmstats.mcp_atlas": 67.2,
-    "llmstats.osworld": 75.0,
-    "llmstats.deepswe": 52.0,
     "epoch.eci": 157.77,
     "vectara.hallucination": 7.0,
     "vectara.answer_rate": 99.9,
@@ -40817,16 +39604,7 @@
     "llmstats.search": 22.29,
     "llmstats.math": 38.59,
     "llmstats.multimodal": 31.6,
-    "llmstats.gpqa": 93.6,
-    "llmstats.hle": 52.2,
-    "llmstats.mmmu_pro": 83.2,
-    "llmstats.browsecomp": 84.4,
     "llmstats.toolathlon": 55.6,
-    "llmstats.mcp_atlas": 75.3,
-    "llmstats.osworld": 78.7,
-    "llmstats.mrcr": 74.0,
-    "llmstats.finance_agent": 51.76,
-    "llmstats.deepswe": 67.0,
     "epoch.eci": 160.05,
     "vectara.hallucination": 9.3,
     "vectara.answer_rate": 100.0,
@@ -40885,8 +39663,6 @@
     "llmstats.search": 27.9,
     "llmstats.math": 37.91,
     "llmstats.multimodal": 8.54,
-    "llmstats.hle": 57.2,
-    "llmstats.browsecomp": 90.1,
     "epoch.eci": 162.69,
     "x.context": 1050000,
     "x.price": 67.5
@@ -40966,16 +39742,7 @@
     "llmstats.search": 22.29,
     "llmstats.math": 38.59,
     "llmstats.multimodal": 31.6,
-    "llmstats.gpqa": 93.6,
-    "llmstats.hle": 52.2,
-    "llmstats.mmmu_pro": 83.2,
-    "llmstats.browsecomp": 84.4,
     "llmstats.toolathlon": 55.6,
-    "llmstats.mcp_atlas": 75.3,
-    "llmstats.osworld": 78.7,
-    "llmstats.mrcr": 74.0,
-    "llmstats.finance_agent": 51.76,
-    "llmstats.deepswe": 67.0,
     "epoch.eci": 160.05,
     "vectara.hallucination": 9.3,
     "vectara.answer_rate": 100.0,
@@ -41055,16 +39822,7 @@
     "llmstats.search": 22.29,
     "llmstats.math": 38.59,
     "llmstats.multimodal": 31.6,
-    "llmstats.gpqa": 93.6,
-    "llmstats.hle": 52.2,
-    "llmstats.mmmu_pro": 83.2,
-    "llmstats.browsecomp": 84.4,
     "llmstats.toolathlon": 55.6,
-    "llmstats.mcp_atlas": 75.3,
-    "llmstats.osworld": 78.7,
-    "llmstats.mrcr": 74.0,
-    "llmstats.finance_agent": 51.76,
-    "llmstats.deepswe": 67.0,
     "epoch.eci": 160.05,
     "vectara.hallucination": 9.3,
     "vectara.answer_rate": 100.0,
@@ -41145,16 +39903,7 @@
     "llmstats.search": 22.29,
     "llmstats.math": 38.59,
     "llmstats.multimodal": 31.6,
-    "llmstats.gpqa": 93.6,
-    "llmstats.hle": 52.2,
-    "llmstats.mmmu_pro": 83.2,
-    "llmstats.browsecomp": 84.4,
     "llmstats.toolathlon": 55.6,
-    "llmstats.mcp_atlas": 75.3,
-    "llmstats.osworld": 78.7,
-    "llmstats.mrcr": 74.0,
-    "llmstats.finance_agent": 51.76,
-    "llmstats.deepswe": 67.0,
     "epoch.eci": 160.05,
     "vectara.hallucination": 9.3,
     "vectara.answer_rate": 100.0,
@@ -41253,13 +40002,8 @@
     "llmstats.math": 28.41,
     "llmstats.healthcare": 26.16,
     "llmstats.multimodal": 24.24,
-    "llmstats.gpqa": 92.3,
-    "llmstats.mmmu_pro": 78.4,
-    "llmstats.browsecomp": 83.3,
     "llmstats.terminal_bench": 84.7,
     "llmstats.toolathlon": 53.4,
-    "llmstats.mrcr": 41.3,
-    "llmstats.deepswe": 67.0,
     "epoch.eci": 156.68,
     "x.context": 1050000,
     "x.price": 0.45
@@ -41379,13 +40123,8 @@
     "llmstats.math": 28.41,
     "llmstats.healthcare": 26.16,
     "llmstats.multimodal": 24.24,
-    "llmstats.gpqa": 92.3,
-    "llmstats.mmmu_pro": 78.4,
-    "llmstats.browsecomp": 83.3,
     "llmstats.terminal_bench": 84.7,
     "llmstats.toolathlon": 53.4,
-    "llmstats.mrcr": 41.3,
-    "llmstats.deepswe": 67.0,
     "epoch.eci": 156.68,
     "x.context": 1050000,
     "x.price": 0.45
@@ -41439,13 +40178,8 @@
     "llmstats.math": 33.83,
     "llmstats.healthcare": 31.87,
     "llmstats.multimodal": 33.61,
-    "llmstats.gpqa": 94.6,
-    "llmstats.mmmu_pro": 83.0,
-    "llmstats.browsecomp": 90.4,
     "llmstats.terminal_bench": 88.8,
     "llmstats.toolathlon": 58.0,
-    "llmstats.mrcr": 91.5,
-    "llmstats.deepswe": 73.0,
     "epoch.eci": 162.79,
     "vectara.hallucination": 12.4,
     "vectara.answer_rate": 99.1,
@@ -41571,13 +40305,8 @@
     "llmstats.math": 33.83,
     "llmstats.healthcare": 31.87,
     "llmstats.multimodal": 33.61,
-    "llmstats.gpqa": 94.6,
-    "llmstats.mmmu_pro": 83.0,
-    "llmstats.browsecomp": 90.4,
     "llmstats.terminal_bench": 88.8,
     "llmstats.toolathlon": 58.0,
-    "llmstats.mrcr": 91.5,
-    "llmstats.deepswe": 73.0,
     "epoch.eci": 162.79,
     "vectara.hallucination": 12.4,
     "vectara.answer_rate": 99.1,
@@ -41635,13 +40364,8 @@
     "llmstats.math": 31.61,
     "llmstats.healthcare": 28.58,
     "llmstats.multimodal": 27.72,
-    "llmstats.gpqa": 92.9,
-    "llmstats.mmmu_pro": 80.7,
-    "llmstats.browsecomp": 87.5,
     "llmstats.terminal_bench": 87.4,
     "llmstats.toolathlon": 53.1,
-    "llmstats.mrcr": 89.6,
-    "llmstats.deepswe": 70.0,
     "epoch.eci": 160.62,
     "x.context": 1050000,
     "x.price": 4.5
@@ -41761,13 +40485,8 @@
     "llmstats.math": 31.61,
     "llmstats.healthcare": 28.58,
     "llmstats.multimodal": 27.72,
-    "llmstats.gpqa": 92.9,
-    "llmstats.mmmu_pro": 80.7,
-    "llmstats.browsecomp": 87.5,
     "llmstats.terminal_bench": 87.4,
     "llmstats.toolathlon": 53.1,
-    "llmstats.mrcr": 89.6,
-    "llmstats.deepswe": 70.0,
     "epoch.eci": 160.62,
     "x.context": 1050000,
     "x.price": 4.5
@@ -41831,8 +40550,6 @@
     "llmstats.general": 32.92,
     "llmstats.reasoning": 31.91,
     "llmstats.math": 28.57,
-    "llmstats.gpqa": 87.3,
-    "llmstats.aime": 94.6,
     "epoch.swebench": 0.7355371900826446,
     "vectara.hallucination": 15.1,
     "vectara.answer_rate": 99.9,
@@ -41850,11 +40567,6 @@
     "llmstats.healthcare": 32.52,
     "llmstats.language": 32.84,
     "llmstats.multimodal": 26.99,
-    "llmstats.swe_verified": 74.9,
-    "llmstats.hle": 24.8,
-    "llmstats.mmmu_pro": 78.4,
-    "llmstats.browsecomp": 54.9,
-    "llmstats.charxiv": 81.1,
     "epoch.eci": 150.0,
     "x.context": 400000,
     "x.price": 3.4375
@@ -41906,8 +40618,6 @@
     "llmstats.general": 28.56,
     "llmstats.reasoning": 27.54,
     "llmstats.math": 19.69,
-    "llmstats.gpqa": 88.1,
-    "llmstats.aime": 88.9,
     "epoch.swebench": 0.7148760330578512,
     "arena.text": 1426.6593238034627,
     "arena.coding": 1461.6860788564236,
@@ -41942,11 +40652,6 @@
     "llmstats.healthcare": 32.52,
     "llmstats.language": 32.84,
     "llmstats.multimodal": 26.99,
-    "llmstats.swe_verified": 74.9,
-    "llmstats.hle": 24.8,
-    "llmstats.mmmu_pro": 78.4,
-    "llmstats.browsecomp": 54.9,
-    "llmstats.charxiv": 81.1,
     "epoch.eci": 150.0,
     "x.context": 400000,
     "x.price": 3.4375
@@ -42030,13 +40735,6 @@
     "llmstats.healthcare": 32.52,
     "llmstats.language": 32.84,
     "llmstats.multimodal": 26.99,
-    "llmstats.gpqa": 85.7,
-    "llmstats.aime": 94.6,
-    "llmstats.swe_verified": 74.9,
-    "llmstats.hle": 24.8,
-    "llmstats.mmmu_pro": 78.4,
-    "llmstats.browsecomp": 54.9,
-    "llmstats.charxiv": 81.1,
     "epoch.eci": 150.0,
     "x.context": 400000,
     "x.price": 3.4375
@@ -42118,13 +40816,6 @@
     "llmstats.healthcare": 32.52,
     "llmstats.language": 32.84,
     "llmstats.multimodal": 26.99,
-    "llmstats.gpqa": 85.7,
-    "llmstats.aime": 94.6,
-    "llmstats.swe_verified": 74.9,
-    "llmstats.hle": 24.8,
-    "llmstats.mmmu_pro": 78.4,
-    "llmstats.browsecomp": 54.9,
-    "llmstats.charxiv": 81.1,
     "epoch.eci": 150.0,
     "x.context": 400000,
     "x.price": 3.4375
@@ -42176,9 +40867,6 @@
     "llmstats.math": 32.71,
     "llmstats.healthcare": 27.56,
     "llmstats.multimodal": 37.88,
-    "llmstats.gpqa": 96.0,
-    "llmstats.browsecomp": 91.5,
-    "llmstats.deepswe": 74.1,
     "epoch.eci": 168.87,
     "vectara.hallucination": 8.7,
     "vectara.answer_rate": 100.0,
@@ -42301,9 +40989,6 @@
     "llmstats.math": 32.71,
     "llmstats.healthcare": 27.56,
     "llmstats.multimodal": 37.88,
-    "llmstats.gpqa": 96.0,
-    "llmstats.browsecomp": 91.5,
-    "llmstats.deepswe": 74.1,
     "epoch.eci": 168.87,
     "vectara.hallucination": 8.7,
     "vectara.answer_rate": 100.0,
@@ -42354,7 +41039,6 @@
     "llmstats.tool_calling": 21.67,
     "llmstats.vision": 21.33,
     "llmstats.multimodal": 21.69,
-    "llmstats.deepswe": 66.6,
     "epoch.eci": 156.36,
     "x.context": 1050000,
     "x.price": 0.2
@@ -42447,7 +41131,6 @@
     "llmstats.tool_calling": 21.67,
     "llmstats.vision": 21.33,
     "llmstats.multimodal": 21.69,
-    "llmstats.deepswe": 66.6,
     "epoch.eci": 156.36,
     "x.context": 1050000,
     "x.price": 0.2
@@ -42519,7 +41202,6 @@
     "llmstats.tool_calling": 21.67,
     "llmstats.vision": 21.33,
     "llmstats.multimodal": 21.69,
-    "llmstats.deepswe": 66.6,
     "epoch.eci": 156.36,
     "x.context": 1050000,
     "x.price": 0.2
@@ -42569,7 +41251,6 @@
     "llmstats.tool_calling": 21.67,
     "llmstats.vision": 21.33,
     "llmstats.multimodal": 21.69,
-    "llmstats.deepswe": 66.6,
     "epoch.eci": 156.36,
     "x.context": 1050000,
     "x.price": 0.2
@@ -42618,7 +41299,6 @@
     "llmstats.tool_calling": 24.92,
     "llmstats.vision": 25.55,
     "llmstats.multimodal": 25.38,
-    "llmstats.deepswe": 68.8,
     "epoch.eci": 163.54,
     "vectara.hallucination": 6.5,
     "vectara.answer_rate": 100.0,
@@ -42737,7 +41417,6 @@
     "llmstats.tool_calling": 24.92,
     "llmstats.vision": 25.55,
     "llmstats.multimodal": 25.38,
-    "llmstats.deepswe": 68.8,
     "epoch.eci": 163.54,
     "vectara.hallucination": 6.5,
     "vectara.answer_rate": 100.0,
@@ -42791,8 +41470,6 @@
     "llmstats.math": 34.77,
     "llmstats.healthcare": 33.78,
     "llmstats.multimodal": 35.3,
-    "llmstats.mmmu_pro": 85.95,
-    "llmstats.deepswe": 75.22,
     "epoch.eci": 168.29,
     "x.context": 1050000,
     "x.price": 4.0
@@ -42910,8 +41587,6 @@
     "llmstats.math": 34.77,
     "llmstats.healthcare": 33.78,
     "llmstats.multimodal": 35.3,
-    "llmstats.mmmu_pro": 85.95,
-    "llmstats.deepswe": 75.22,
     "epoch.eci": 168.29,
     "x.context": 1050000,
     "x.price": 4.0
@@ -42964,8 +41639,6 @@
     "llmstats.math": 34.77,
     "llmstats.healthcare": 33.78,
     "llmstats.multimodal": 35.3,
-    "llmstats.mmmu_pro": 85.95,
-    "llmstats.deepswe": 75.22,
     "epoch.eci": 168.29,
     "x.context": 1050000,
     "x.price": 4.0
@@ -43220,7 +41893,6 @@
     "llmstats.reasoning": 54.83,
     "llmstats.tool_calling": 37.66,
     "llmstats.healthcare": 27.37,
-    "llmstats.gpqa": 97.0,
     "epoch.eci": 171.38,
     "x.context": 1050000,
     "x.price": 16.0
@@ -43330,7 +42002,6 @@
     "llmstats.reasoning": 54.83,
     "llmstats.tool_calling": 37.66,
     "llmstats.healthcare": 27.37,
-    "llmstats.gpqa": 97.0,
     "epoch.eci": 171.38,
     "x.context": 1050000,
     "x.price": 16.0
@@ -43378,7 +42049,6 @@
     "llmstats.reasoning": 49.15,
     "llmstats.tool_calling": 32.65,
     "llmstats.healthcare": 25.3,
-    "llmstats.gpqa": 96.0,
     "epoch.eci": 168.08,
     "x.context": 1050000,
     "x.price": 4.0
@@ -43488,7 +42158,6 @@
     "llmstats.reasoning": 49.15,
     "llmstats.tool_calling": 32.65,
     "llmstats.healthcare": 25.3,
-    "llmstats.gpqa": 96.0,
     "epoch.eci": 168.08,
     "x.context": 1050000,
     "x.price": 4.0
@@ -43791,8 +42460,6 @@
     "llmstats.math": 23.01,
     "llmstats.healthcare": 30.17,
     "llmstats.language": 23.28,
-    "llmstats.gpqa": 80.1,
-    "llmstats.hle": 14.9,
     "epoch.eci": 140.26,
     "vectara.hallucination": 14.2,
     "vectara.answer_rate": 99.9,
@@ -43851,10 +42518,6 @@
     "llmstats.math": 24.2,
     "llmstats.healthcare": 18.33,
     "llmstats.language": 20.35,
-    "llmstats.gpqa": 80.9,
-    "llmstats.aime": 92.5,
-    "llmstats.livecodebench": 81.9,
-    "llmstats.ifbench": 69.5,
     "arena.text": 1351.6644549920006,
     "arena.coding": 1389.3080693899208,
     "arena.creative": 1278.9844906113235,
@@ -43872,7 +42535,6 @@
     "arena.multilingual": 1337.1483652392799,
     "arena.factuality": 1384.844708195449,
     "llmstats.vision": 2.2,
-    "llmstats.hle": 14.9,
     "epoch.eci": 140.26,
     "vectara.hallucination": 14.2,
     "vectara.answer_rate": 99.9,
@@ -43939,8 +42601,6 @@
     "llmstats.math": 16.64,
     "llmstats.healthcare": 18.05,
     "llmstats.language": 13.35,
-    "llmstats.gpqa": 71.5,
-    "llmstats.hle": 10.9,
     "epoch.eci": 134.97,
     "x.context": 131072,
     "x.price": 0.055
@@ -43988,8 +42648,6 @@
     "llmstats.general": 26.77,
     "llmstats.reasoning": 26.92,
     "llmstats.math": 32.11,
-    "llmstats.gpqa": 74.2,
-    "llmstats.aime": 98.7,
     "arena.text": 1317.4956608829252,
     "arena.coding": 1368.1429894887117,
     "arena.creative": 1240.9269648879178,
@@ -44011,7 +42669,6 @@
     "llmstats.vision": -2.03,
     "llmstats.healthcare": 18.05,
     "llmstats.language": 13.35,
-    "llmstats.hle": 10.9,
     "epoch.eci": 134.97,
     "x.context": 131072,
     "x.price": 0.055
@@ -44204,13 +42861,6 @@
     "llmstats.healthcare": 31.21,
     "llmstats.language": 20.75,
     "llmstats.multimodal": 24.88,
-    "llmstats.gpqa": 83.3,
-    "llmstats.aime": 86.4,
-    "llmstats.swe_verified": 69.1,
-    "llmstats.hle": 14.7,
-    "llmstats.mmmu_pro": 76.4,
-    "llmstats.browsecomp": 49.7,
-    "llmstats.charxiv": 78.6,
     "epoch.eci": 147.03,
     "x.context": 200000,
     "x.price": 3.5
@@ -44336,13 +42986,6 @@
     "llmstats.healthcare": 31.21,
     "llmstats.language": 20.75,
     "llmstats.multimodal": 24.88,
-    "llmstats.gpqa": 83.3,
-    "llmstats.aime": 86.4,
-    "llmstats.swe_verified": 69.1,
-    "llmstats.hle": 14.7,
-    "llmstats.mmmu_pro": 76.4,
-    "llmstats.browsecomp": 49.7,
-    "llmstats.charxiv": 78.6,
     "epoch.eci": 147.03,
     "x.context": 200000,
     "x.price": 3.5
@@ -44419,13 +43062,6 @@
     "llmstats.healthcare": 31.21,
     "llmstats.language": 20.75,
     "llmstats.multimodal": 24.88,
-    "llmstats.gpqa": 83.3,
-    "llmstats.aime": 86.4,
-    "llmstats.swe_verified": 69.1,
-    "llmstats.hle": 14.7,
-    "llmstats.mmmu_pro": 76.4,
-    "llmstats.browsecomp": 49.7,
-    "llmstats.charxiv": 78.6,
     "epoch.eci": 147.03,
     "x.context": 200000,
     "x.price": 3.5
@@ -44475,7 +43111,6 @@
     "llmstats.healthcare": 15.45,
     "llmstats.language": 15.45,
     "llmstats.multimodal": 27.69,
-    "llmstats.gpqa": 90.4,
     "x.context": 1048576,
     "x.price": 0.1775
    },
@@ -44975,8 +43610,6 @@
     "llmstats.creativity": 23.58,
     "llmstats.healthcare": 9.84,
     "llmstats.language": 14.44,
-    "llmstats.gpqa": 49.0,
-    "llmstats.ifeval": 84.1,
     "epoch.eci": 127.22,
     "x.context": 32768,
     "x.price": 0.37
@@ -45153,7 +43786,6 @@
     "llmstats.math": 7.05,
     "llmstats.healthcare": 13.88,
     "llmstats.multimodal": 11.58,
-    "llmstats.mmmu_pro": 51.1,
     "x.context": 128000,
     "x.price": 0.85
    },
@@ -45208,8 +43840,6 @@
     "llmstats.writing": 17.32,
     "llmstats.creativity": 17.9,
     "llmstats.language": 18.49,
-    "llmstats.aime": 70.4,
-    "llmstats.ifeval": 85.4,
     "epoch.eci": 136.13,
     "vectara.hallucination": 5.4,
     "vectara.answer_rate": 99.9,
@@ -45290,11 +43920,6 @@
     "llmstats.healthcare": 28.54,
     "llmstats.language": 30.83,
     "llmstats.multimodal": 8.31,
-    "llmstats.gpqa": 77.5,
-    "llmstats.aime": 70.3,
-    "llmstats.ifeval": 88.7,
-    "llmstats.livecodebench": 51.8,
-    "llmstats.simpleqa": 54.3,
     "epoch.eci": 138.38,
     "vectara.hallucination": 9.3,
     "vectara.answer_rate": 94.9,
@@ -45378,11 +44003,6 @@
     "llmstats.healthcare": 28.54,
     "llmstats.language": 30.83,
     "llmstats.multimodal": 8.31,
-    "llmstats.gpqa": 77.5,
-    "llmstats.aime": 70.3,
-    "llmstats.ifeval": 88.7,
-    "llmstats.livecodebench": 51.8,
-    "llmstats.simpleqa": 54.3,
     "vectara.hallucination": 9.3,
     "vectara.answer_rate": 94.9,
     "x.context": 262144,
@@ -45450,8 +44070,6 @@
     "llmstats.writing": 21.73,
     "llmstats.creativity": 21.73,
     "llmstats.language": 13.18,
-    "llmstats.gpqa": 65.8,
-    "llmstats.aime": 70.9,
     "epoch.eci": 134.89,
     "x.context": 40960,
     "x.price": 0.215
@@ -45576,8 +44194,6 @@
     "llmstats.writing": 21.73,
     "llmstats.creativity": 21.73,
     "llmstats.language": 13.18,
-    "llmstats.gpqa": 65.8,
-    "llmstats.aime": 70.9,
     "x.context": 40960,
     "x.price": 0.215
    },
@@ -45640,7 +44256,6 @@
     "llmstats.math": 21.3,
     "llmstats.writing": 24.48,
     "llmstats.creativity": 24.48,
-    "llmstats.aime": 72.9,
     "epoch.eci": 136.87,
     "vectara.hallucination": 5.9,
     "vectara.answer_rate": 99.9,
@@ -45715,7 +44330,6 @@
     "llmstats.structured_output": 11.79,
     "llmstats.frontend_development": 10.42,
     "llmstats.multimodal": -5.7,
-    "llmstats.swe_verified": 69.6,
     "x.context": 262144,
     "x.price": 0.475
    },
@@ -45750,15 +44364,15 @@
    ],
    "reasoning": false,
    "price": {
-    "input": 0.07,
-    "output": 0.28,
-    "blended": 0.1225,
+    "input": 0.15,
+    "output": 0.6,
+    "blended": 0.2625,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
    "metrics": {
     "x.context": 262144,
-    "x.price": 0.1225
+    "x.price": 0.2625
    },
    "where": {
     "openrouter": "qwen/qwen3-coder-30b-a3b-instruct"
@@ -45904,10 +44518,6 @@
     "llmstats.healthcare": 23.27,
     "llmstats.language": 24.81,
     "llmstats.multimodal": 6.33,
-    "llmstats.gpqa": 72.9,
-    "llmstats.aime": 69.5,
-    "llmstats.ifeval": 87.6,
-    "llmstats.livecodebench": 56.6,
     "x.context": 262144,
     "x.price": 0.35
    },
@@ -45980,10 +44590,6 @@
     "llmstats.healthcare": 27.02,
     "llmstats.language": 27.48,
     "llmstats.multimodal": 12.43,
-    "llmstats.gpqa": 77.2,
-    "llmstats.aime": 87.8,
-    "llmstats.ifeval": 88.9,
-    "llmstats.livecodebench": 68.7,
     "vectara.hallucination": 9.3,
     "vectara.answer_rate": 94.4,
     "arena.factuality": 1418.6666994795974,
@@ -46068,12 +44674,6 @@
     "llmstats.healthcare": 26.6,
     "llmstats.language": 28.91,
     "llmstats.multimodal": 20.0,
-    "llmstats.aime": 74.7,
-    "llmstats.mmmu_pro": 68.1,
-    "llmstats.ifeval": 87.8,
-    "llmstats.livecodebench": 54.3,
-    "llmstats.simpleqa": 51.9,
-    "llmstats.charxiv": 62.1,
     "x.context": 262144,
     "x.price": 0.6325
    },
@@ -46152,13 +44752,6 @@
     "llmstats.healthcare": 32.03,
     "llmstats.language": 32.16,
     "llmstats.multimodal": 19.53,
-    "llmstats.aime": 89.7,
-    "llmstats.hle": 13.6,
-    "llmstats.mmmu_pro": 69.3,
-    "llmstats.ifeval": 88.2,
-    "llmstats.livecodebench": 70.1,
-    "llmstats.simpleqa": 44.4,
-    "llmstats.charxiv": 66.1,
     "arena.factuality": 1414.9035922415528,
     "x.context": 262144,
     "x.price": 0.6325
@@ -46219,13 +44812,6 @@
     "llmstats.healthcare": 19.37,
     "llmstats.language": 19.57,
     "llmstats.multimodal": 13.17,
-    "llmstats.gpqa": 70.4,
-    "llmstats.aime": 69.3,
-    "llmstats.mmmu_pro": 60.4,
-    "llmstats.ifeval": 85.8,
-    "llmstats.livecodebench": 42.6,
-    "llmstats.simpleqa": 27.0,
-    "llmstats.charxiv": 48.9,
     "x.context": 262144,
     "x.price": 0.2625
    },
@@ -46284,13 +44870,6 @@
     "llmstats.healthcare": 24.21,
     "llmstats.language": 23.46,
     "llmstats.multimodal": 14.55,
-    "llmstats.gpqa": 74.4,
-    "llmstats.aime": 83.1,
-    "llmstats.mmmu_pro": 63.0,
-    "llmstats.ifeval": 81.7,
-    "llmstats.livecodebench": 64.2,
-    "llmstats.simpleqa": 23.9,
-    "llmstats.charxiv": 56.6,
     "x.context": 262144,
     "x.price": 0.2625
    },
@@ -46347,11 +44926,6 @@
     "llmstats.healthcare": 14.0,
     "llmstats.language": 15.46,
     "llmstats.multimodal": 10.7,
-    "llmstats.aime": 45.9,
-    "llmstats.mmmu_pro": 55.9,
-    "llmstats.ifeval": 83.7,
-    "llmstats.livecodebench": 39.3,
-    "llmstats.charxiv": 46.4,
     "x.context": 262144,
     "x.price": 0.375
    },
@@ -46410,13 +44984,6 @@
     "llmstats.healthcare": 19.09,
     "llmstats.language": 19.89,
     "llmstats.multimodal": 12.87,
-    "llmstats.gpqa": 69.9,
-    "llmstats.aime": 80.3,
-    "llmstats.mmmu_pro": 60.4,
-    "llmstats.ifeval": 83.2,
-    "llmstats.livecodebench": 58.6,
-    "llmstats.simpleqa": 49.6,
-    "llmstats.charxiv": 53.0,
     "x.context": 262144,
     "x.price": 0.375
    },
@@ -46495,17 +45062,6 @@
     "llmstats.healthcare": 38.3,
     "llmstats.language": 33.65,
     "llmstats.multimodal": 28.29,
-    "llmstats.gpqa": 86.6,
-    "llmstats.swe_verified": 72.0,
-    "llmstats.hle": 47.5,
-    "llmstats.mmmu_pro": 76.9,
-    "llmstats.browsecomp": 63.8,
-    "llmstats.ifeval": 93.4,
-    "llmstats.livecodebench": 78.9,
-    "llmstats.osworld": 58.0,
-    "llmstats.ifbench": 76.1,
-    "llmstats.lcr": 66.9,
-    "llmstats.charxiv": 77.2,
     "vectara.hallucination": 11.2,
     "vectara.answer_rate": 99.8,
     "x.context": 262144,
@@ -46591,17 +45147,6 @@
     "llmstats.healthcare": 35.37,
     "llmstats.language": 32.12,
     "llmstats.multimodal": 27.02,
-    "llmstats.gpqa": 85.5,
-    "llmstats.swe_verified": 72.4,
-    "llmstats.hle": 48.5,
-    "llmstats.mmmu_pro": 75.0,
-    "llmstats.browsecomp": 61.0,
-    "llmstats.ifeval": 95.0,
-    "llmstats.livecodebench": 80.7,
-    "llmstats.osworld": 56.2,
-    "llmstats.ifbench": 76.5,
-    "llmstats.lcr": 66.1,
-    "llmstats.charxiv": 79.5,
     "vectara.hallucination": 12.1,
     "vectara.answer_rate": 99.8,
     "x.context": 262144,
@@ -46622,6 +45167,46 @@
    "access": [
     "openrouter"
    ]
+  },
+  {
+   "id": "qwen/qwen3.5-27b:tee",
+   "base": "qwen/qwen3.5-27b:tee",
+   "name": "Qwen3.5-27B (TEE)",
+   "variant": null,
+   "lab": "Alibaba (Qwen)",
+   "lab_id": "alibaba",
+   "country": "CN",
+   "kind": "llm",
+   "open_weights": true,
+   "released": "2026-02-25",
+   "context": 262144,
+   "input": [
+    "text",
+    "image",
+    "video"
+   ],
+   "reasoning": true,
+   "price": {
+    "input": 0.18,
+    "output": 1.5,
+    "blended": 0.51,
+    "unit": "usd_per_mtok"
+   },
+   "task_cost": null,
+   "metrics": {
+    "x.context": 262144,
+    "x.price": 0.51
+   },
+   "where": {
+    "openrouter": "qwen/qwen3.5-27b:tee"
+   },
+   "sources": [
+    "openrouter"
+   ],
+   "access": [
+    "openrouter"
+   ],
+   "catalog_only": true
   },
   {
    "id": "qwen/qwen3.5-35b-a3b",
@@ -46684,17 +45269,6 @@
     "llmstats.healthcare": 32.15,
     "llmstats.language": 29.62,
     "llmstats.multimodal": 24.25,
-    "llmstats.gpqa": 84.2,
-    "llmstats.swe_verified": 69.2,
-    "llmstats.hle": 47.4,
-    "llmstats.mmmu_pro": 75.1,
-    "llmstats.browsecomp": 61.0,
-    "llmstats.ifeval": 91.9,
-    "llmstats.livecodebench": 74.6,
-    "llmstats.osworld": 54.5,
-    "llmstats.ifbench": 70.2,
-    "llmstats.lcr": 58.5,
-    "llmstats.charxiv": 77.5,
     "epoch.eci": 143.99,
     "vectara.hallucination": 10.5,
     "vectara.answer_rate": 99.8,
@@ -46785,15 +45359,7 @@
     "llmstats.healthcare": 39.31,
     "llmstats.language": 36.95,
     "llmstats.multimodal": 19.72,
-    "llmstats.gpqa": 88.4,
-    "llmstats.swe_verified": 76.4,
-    "llmstats.hle": 28.7,
-    "llmstats.browsecomp": 69.0,
-    "llmstats.ifeval": 92.6,
-    "llmstats.livecodebench": 83.6,
     "llmstats.toolathlon": 38.3,
-    "llmstats.ifbench": 76.5,
-    "llmstats.lcr": 68.7,
     "epoch.eci": 147.88,
     "tau2.banking": 9.79,
     "tau2.classic": 87.91,
@@ -46859,11 +45425,6 @@
     "llmstats.healthcare": 23.94,
     "llmstats.language": 22.83,
     "llmstats.multimodal": 13.56,
-    "llmstats.gpqa": 81.7,
-    "llmstats.ifeval": 91.5,
-    "llmstats.livecodebench": 65.6,
-    "llmstats.ifbench": 64.5,
-    "llmstats.lcr": 63.0,
     "epoch.eci": 139.52,
     "x.context": 262144,
     "x.price": 0.095
@@ -47052,9 +45613,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.25,
+    "input": 0.249,
     "output": 2.43,
-    "blended": 0.795,
+    "blended": 0.7943,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -47075,17 +45636,11 @@
     "llmstats.healthcare": 36.24,
     "llmstats.language": 31.16,
     "llmstats.multimodal": 26.97,
-    "llmstats.gpqa": 87.8,
-    "llmstats.swe_verified": 77.2,
-    "llmstats.hle": 24.0,
-    "llmstats.mmmu_pro": 75.8,
-    "llmstats.livecodebench": 83.9,
-    "llmstats.charxiv": 78.4,
     "epoch.eci": 146.77,
     "vectara.hallucination": 9.9,
     "vectara.answer_rate": 99.8,
     "x.context": 262144,
-    "x.price": 0.795
+    "x.price": 0.7943
    },
    "where": {
     "openrouter": "qwen/qwen3.6-27b",
@@ -47102,6 +45657,46 @@
    "access": [
     "openrouter"
    ]
+  },
+  {
+   "id": "qwen/qwen3.6-27b:tee",
+   "base": "qwen/qwen3.6-27b:tee",
+   "name": "Qwen3.6 27B (TEE)",
+   "variant": null,
+   "lab": "Alibaba (Qwen)",
+   "lab_id": "alibaba",
+   "country": "CN",
+   "kind": "llm",
+   "open_weights": true,
+   "released": "2026-04-27",
+   "context": 262144,
+   "input": [
+    "text",
+    "image",
+    "video"
+   ],
+   "reasoning": true,
+   "price": {
+    "input": 0.249,
+    "output": 2.43,
+    "blended": 0.7943,
+    "unit": "usd_per_mtok"
+   },
+   "task_cost": null,
+   "metrics": {
+    "x.context": 262144,
+    "x.price": 0.7943
+   },
+   "where": {
+    "openrouter": "qwen/qwen3.6-27b:tee"
+   },
+   "sources": [
+    "openrouter"
+   ],
+   "access": [
+    "openrouter"
+   ],
+   "catalog_only": true
   },
   {
    "id": "qwen/qwen3.6-35b-a3b",
@@ -47122,9 +45717,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.12,
+    "input": 0.1,
     "output": 0.9,
-    "blended": 0.315,
+    "blended": 0.3,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -47146,17 +45741,10 @@
     "llmstats.healthcare": 33.5,
     "llmstats.language": 29.3,
     "llmstats.multimodal": 25.39,
-    "llmstats.gpqa": 86.0,
-    "llmstats.swe_verified": 73.4,
-    "llmstats.hle": 21.4,
-    "llmstats.mmmu_pro": 75.3,
-    "llmstats.livecodebench": 80.4,
     "llmstats.toolathlon": 26.9,
-    "llmstats.mcp_atlas": 62.8,
-    "llmstats.charxiv": 78.0,
     "epoch.eci": 144.11,
     "x.context": 262144,
-    "x.price": 0.315
+    "x.price": 0.3
    },
    "where": {
     "openrouter": "qwen/qwen3.6-35b-a3b",
@@ -47276,19 +45864,7 @@
     "llmstats.healthcare": 42.14,
     "llmstats.language": 38.65,
     "llmstats.multimodal": 30.67,
-    "llmstats.gpqa": 90.4,
-    "llmstats.swe_verified": 78.8,
-    "llmstats.hle": 28.8,
-    "llmstats.mmmu_pro": 78.8,
-    "llmstats.ifeval": 94.3,
-    "llmstats.livecodebench": 87.1,
     "llmstats.toolathlon": 39.8,
-    "llmstats.mcp_atlas": 74.1,
-    "llmstats.osworld": 62.5,
-    "llmstats.ifbench": 74.2,
-    "llmstats.lcr": 68.3,
-    "llmstats.finance_agent": 40.85,
-    "llmstats.charxiv": 81.5,
     "epoch.eci": 148.9,
     "epoch.swebench": 0.5785123966942148,
     "x.context": 1000000,
@@ -47408,14 +45984,6 @@
     "llmstats.healthcare": 44.93,
     "llmstats.language": 41.69,
     "llmstats.multimodal": 24.27,
-    "llmstats.gpqa": 92.4,
-    "llmstats.swe_verified": 80.4,
-    "llmstats.hle": 41.4,
-    "llmstats.ifeval": 94.3,
-    "llmstats.livecodebench": 91.6,
-    "llmstats.mcp_atlas": 76.4,
-    "llmstats.ifbench": 79.1,
-    "llmstats.finance_agent": 48.35,
     "epoch.eci": 154.39,
     "epoch.swebench": 0.7727272727272727,
     "x.context": 1000000,
@@ -47455,9 +46023,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.32,
-    "output": 1.28,
-    "blended": 0.56,
+    "input": 0.2208,
+    "output": 0.8808,
+    "blended": 0.3858,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -47500,20 +46068,9 @@
     "llmstats.healthcare": 42.23,
     "llmstats.language": 39.51,
     "llmstats.multimodal": 34.27,
-    "llmstats.gpqa": 90.3,
-    "llmstats.swe_verified": 77.7,
-    "llmstats.hle": 34.7,
-    "llmstats.mmmu_pro": 79.0,
-    "llmstats.ifeval": 94.6,
-    "llmstats.livecodebench": 89.6,
-    "llmstats.mcp_atlas": 73.2,
-    "llmstats.osworld": 73.3,
-    "llmstats.ifbench": 79.1,
-    "llmstats.finance_agent": 38.22,
-    "llmstats.charxiv": 85.9,
     "epoch.eci": 147.9,
     "x.context": 1000000,
-    "x.price": 0.56
+    "x.price": 0.3858
    },
    "where": {
     "openrouter": "qwen/qwen3.7-plus",
@@ -47627,33 +46184,63 @@
     "llmstats.instruction_following": 25.52,
     "llmstats.math": 30.37,
     "llmstats.multimodal": 35.73,
-    "llmstats.gpqa": 89.2,
-    "llmstats.hle": 30.8,
-    "llmstats.livecodebench": 90.3,
     "llmstats.terminal_bench": 73.0,
-    "llmstats.osworld": 84.3,
-    "llmstats.ifbench": 79.5,
-    "llmstats.charxiv": 90.2,
-    "llmstats.deepswe": 42.2,
-    "epoch.eci": 152.56,
     "x.context": 1024000,
     "x.price": 0.535
    },
    "where": {
     "openrouter": "qwen/qwen3.8-27b",
     "arena": "llm:Qwen3.8-27B",
-    "llmstats": "qwen3.8-27b",
-    "epoch": "Qwen 3.8 27B"
+    "llmstats": "qwen3.8-27b"
    },
    "sources": [
     "openrouter",
     "arena",
-    "llmstats",
-    "epoch"
+    "llmstats"
    ],
    "access": [
     "openrouter"
    ]
+  },
+  {
+   "id": "qwen/qwen3.8-27b:tee",
+   "base": "qwen/qwen3.8-27b:tee",
+   "name": "Qwen3.8 27B (TEE)",
+   "variant": null,
+   "lab": "Alibaba (Qwen)",
+   "lab_id": "alibaba",
+   "country": "CN",
+   "kind": "llm",
+   "open_weights": true,
+   "released": "2026-08-14",
+   "context": 262144,
+   "input": [
+    "text",
+    "image",
+    "video"
+   ],
+   "reasoning": true,
+   "price": {
+    "input": 0.034,
+    "output": 1.25,
+    "blended": 0.338,
+    "unit": "usd_per_mtok"
+   },
+   "task_cost": null,
+   "metrics": {
+    "x.context": 262144,
+    "x.price": 0.338
+   },
+   "where": {
+    "openrouter": "qwen/qwen3.8-27b:tee"
+   },
+   "sources": [
+    "openrouter"
+   ],
+   "access": [
+    "openrouter"
+   ],
+   "catalog_only": true
   },
   {
    "id": "qwen/qwen3.8-flash",
@@ -47674,9 +46261,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.15,
-    "output": 0.47,
-    "blended": 0.23,
+    "input": 0.113,
+    "output": 0.382,
+    "blended": 0.1803,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -47691,17 +46278,11 @@
     "llmstats.instruction_following": 29.04,
     "llmstats.math": 32.09,
     "llmstats.multimodal": 34.58,
-    "llmstats.gpqa": 91.7,
-    "llmstats.hle": 35.9,
-    "llmstats.livecodebench": 91.9,
     "llmstats.toolathlon": 73.5,
-    "llmstats.ifbench": 81.3,
-    "llmstats.charxiv": 90.6,
-    "llmstats.deepswe": 58.7,
     "vectara.hallucination": 13.3,
     "vectara.answer_rate": 99.9,
     "x.context": 1000000,
-    "x.price": 0.23
+    "x.price": 0.1803
    },
    "where": {
     "openrouter": "qwen/qwen3.8-flash",
@@ -47779,15 +46360,8 @@
     "llmstats.math": 32.59,
     "llmstats.healthcare": 26.84,
     "llmstats.multimodal": 37.3,
-    "llmstats.gpqa": 92.6,
-    "llmstats.hle": 43.6,
-    "llmstats.mmmu_pro": 82.3,
     "llmstats.terminal_bench": 86.6,
     "llmstats.toolathlon": 72.5,
-    "llmstats.osworld": 86.1,
-    "llmstats.ifbench": 82.8,
-    "llmstats.mrcr": 92.9,
-    "llmstats.deepswe": 56.6,
     "epoch.eci": 157.45,
     "x.context": 1000000,
     "x.price": 3.0
@@ -47871,15 +46445,8 @@
     "llmstats.math": 32.59,
     "llmstats.healthcare": 26.84,
     "llmstats.multimodal": 37.3,
-    "llmstats.gpqa": 92.6,
-    "llmstats.hle": 43.6,
-    "llmstats.mmmu_pro": 82.3,
     "llmstats.terminal_bench": 86.6,
     "llmstats.toolathlon": 72.5,
-    "llmstats.osworld": 86.1,
-    "llmstats.ifbench": 82.8,
-    "llmstats.mrcr": 92.9,
-    "llmstats.deepswe": 56.6,
     "epoch.eci": 157.45,
     "x.context": 1000000,
     "x.price": 3.0
@@ -48020,8 +46587,6 @@
     "llmstats.vision": 1.54,
     "llmstats.healthcare": 12.18,
     "llmstats.multimodal": -0.56,
-    "llmstats.gpqa": 86.9,
-    "llmstats.deepswe": 61.8,
     "x.context": 1048576,
     "x.price": 0.135
    },
@@ -48115,8 +46680,6 @@
     "llmstats.math": 35.31,
     "llmstats.healthcare": 18.7,
     "llmstats.multimodal": 8.58,
-    "llmstats.hle": 51.7,
-    "llmstats.deepswe": 75.7,
     "epoch.eci": 159.8,
     "x.context": 1000000,
     "x.price": 2.1375
@@ -48174,8 +46737,6 @@
     "llmstats.math": 35.31,
     "llmstats.healthcare": 18.7,
     "llmstats.multimodal": 8.58,
-    "llmstats.hle": 51.7,
-    "llmstats.deepswe": 75.7,
     "epoch.eci": 159.8,
     "x.context": 1000000,
     "x.price": 2.1375
@@ -48631,7 +47192,6 @@
     "llmstats.math": 37.85,
     "llmstats.healthcare": 36.43,
     "llmstats.language": 36.43,
-    "llmstats.livecodebench": 90.33,
     "x.context": 262144,
     "x.price": 2.925
    },
@@ -48756,48 +47316,6 @@
    },
    "where": {
     "openrouter": "scaledown/summarize"
-   },
-   "sources": [
-    "openrouter"
-   ],
-   "access": [
-    "openrouter"
-   ],
-   "catalog_only": true
-  },
-  {
-   "id": "stealth/tinsel-alpha",
-   "base": "stealth/tinsel-alpha",
-   "name": "Tinsel Alpha",
-   "variant": null,
-   "lab": "stealth",
-   "lab_id": "stealth",
-   "country": null,
-   "kind": "llm",
-   "open_weights": false,
-   "released": "2026-12-04",
-   "context": 1048576,
-   "input": [
-    "text",
-    "image",
-    "video",
-    "file",
-    "audio"
-   ],
-   "reasoning": true,
-   "price": {
-    "input": 0.0,
-    "output": 0.0,
-    "blended": 0.0,
-    "unit": "usd_per_mtok"
-   },
-   "task_cost": null,
-   "metrics": {
-    "x.context": 1048576,
-    "x.price": 0.0
-   },
-   "where": {
-    "openrouter": "stealth/tinsel-alpha"
    },
    "sources": [
     "openrouter"
@@ -49193,13 +47711,8 @@
     "llmstats.search": 25.45,
     "llmstats.frontend_development": 24.18,
     "llmstats.math": 34.81,
-    "llmstats.gpqa": 90.4,
-    "llmstats.swe_verified": 78.0,
-    "llmstats.browsecomp": 84.2,
     "llmstats.terminal_bench": 71.7,
     "llmstats.toolathlon": 48.5,
-    "llmstats.mcp_atlas": 79.1,
-    "llmstats.lcr": 73.4,
     "x.context": 262144,
     "x.price": 0.231
    },
@@ -49293,8 +47806,6 @@
     "llmstats.vision": 21.26,
     "llmstats.math": 19.6,
     "llmstats.multimodal": 22.05,
-    "llmstats.mmmu_pro": 75.8,
-    "llmstats.deepswe": 64.6,
     "x.context": 1048576,
     "x.price": 0.1227
    },
@@ -49345,10 +47856,8 @@
     "llmstats.tool_calling": 28.12,
     "llmstats.search": 25.88,
     "llmstats.math": 37.74,
-    "llmstats.gpqa": 92.3,
     "llmstats.terminal_bench": 85.4,
     "llmstats.toolathlon": 74.1,
-    "llmstats.mcp_atlas": 83.7,
     "x.context": 1048576,
     "x.price": 1.2508
    },
@@ -49538,12 +48047,7 @@
     "llmstats.math": 28.02,
     "llmstats.language": 17.79,
     "llmstats.multimodal": 18.41,
-    "llmstats.swe_verified": 77.6,
-    "llmstats.mmmu_pro": 73.5,
     "llmstats.terminal_bench": 63.8,
-    "llmstats.mcp_atlas": 76.0,
-    "llmstats.ifbench": 79.8,
-    "llmstats.charxiv": 78.1,
     "epoch.eci": 148.35,
     "x.context": 1048576,
     "x.price": 1.7625
@@ -49582,9 +48086,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.0248,
-    "output": 0.099,
-    "blended": 0.0433,
+    "input": 0.06,
+    "output": 0.24,
+    "blended": 0.105,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -49620,16 +48124,10 @@
     "llmstats.frontend_development": 26.24,
     "llmstats.math": 32.01,
     "llmstats.multimodal": 24.1,
-    "llmstats.swe_verified": 79.2,
-    "llmstats.mmmu_pro": 74.9,
-    "llmstats.browsecomp": 79.0,
     "llmstats.terminal_bench": 71.6,
-    "llmstats.mcp_atlas": 82.7,
-    "llmstats.mrcr": 46.4,
-    "llmstats.deepswe": 48.2,
     "epoch.eci": 151.67,
     "x.context": 1048576,
-    "x.price": 0.0433
+    "x.price": 0.105
    },
    "where": {
     "openrouter": "thinkingmachines/inkling-2-mini",
@@ -49665,15 +48163,15 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.025,
-    "output": 0.1,
-    "blended": 0.0437,
+    "input": 0.0241,
+    "output": 0.0965,
+    "blended": 0.0422,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
    "metrics": {
     "x.context": 262144,
-    "x.price": 0.0437
+    "x.price": 0.0422
    },
    "where": {
     "openrouter": "thinkingmachines/inkling-2-mini:tee"
@@ -49743,13 +48241,6 @@
     "llmstats.frontend_development": 31.17,
     "llmstats.math": 30.4,
     "llmstats.multimodal": 28.96,
-    "llmstats.gpqa": 93.0,
-    "llmstats.swe_verified": 82.2,
-    "llmstats.hle": 44.1,
-    "llmstats.mmmu_pro": 81.6,
-    "llmstats.browsecomp": 90.2,
-    "llmstats.mcp_atlas": 85.0,
-    "llmstats.charxiv": 85.6,
     "x.context": 1048576,
     "x.price": 0.2375
    },
@@ -49830,16 +48321,8 @@
     "llmstats.math": 32.35,
     "llmstats.language": 11.96,
     "llmstats.multimodal": 16.8,
-    "llmstats.gpqa": 89.5,
-    "llmstats.swe_verified": 80.2,
-    "llmstats.hle": 31.6,
-    "llmstats.mmmu_pro": 74.0,
-    "llmstats.browsecomp": 77.4,
     "llmstats.terminal_bench": 64.7,
     "llmstats.toolathlon": 54.4,
-    "llmstats.mcp_atlas": 79.6,
-    "llmstats.ifbench": 82.2,
-    "llmstats.charxiv": 77.4,
     "epoch.eci": 150.72,
     "x.context": 524288,
     "x.price": 0.6375
@@ -49919,12 +48402,7 @@
     "llmstats.math": 28.02,
     "llmstats.language": 17.79,
     "llmstats.multimodal": 18.41,
-    "llmstats.swe_verified": 77.6,
-    "llmstats.mmmu_pro": 73.5,
     "llmstats.terminal_bench": 63.8,
-    "llmstats.mcp_atlas": 76.0,
-    "llmstats.ifbench": 79.8,
-    "llmstats.charxiv": 78.1,
     "epoch.eci": 148.35,
     "x.context": 1048576,
     "x.price": 1.7625
@@ -50112,11 +48590,7 @@
     "llmstats.math": 32.11,
     "llmstats.healthcare": 28.69,
     "llmstats.language": 28.69,
-    "llmstats.gpqa": 89.0,
-    "llmstats.swe_verified": 70.6,
-    "llmstats.browsecomp": 49.2,
     "llmstats.terminal_bench": 57.0,
-    "llmstats.lcr": 71.0,
     "x.context": 524288,
     "x.price": 0.2625
    },
@@ -50824,7 +49298,6 @@
     "llmstats.reasoning": 14.52,
     "llmstats.finance": 2.03,
     "llmstats.long_context": 13.15,
-    "llmstats.finance_agent": 28.49,
     "epoch.eci": 152.2,
     "x.context": 2000000,
     "x.price": 1.5625
@@ -50894,7 +49367,6 @@
     "llmstats.agents": 9.41,
     "llmstats.reasoning": 21.85,
     "llmstats.finance": 16.12,
-    "llmstats.finance_agent": 37.71,
     "epoch.eci": 149.93,
     "x.context": 1000000,
     "x.price": 1.5625
@@ -50969,9 +49441,7 @@
     "llmstats.code": 30.3,
     "llmstats.reasoning": 41.39,
     "llmstats.tool_calling": 21.33,
-    "llmstats.gpqa": 93.0,
     "llmstats.terminal_bench": 83.3,
-    "llmstats.deepswe": 54.0,
     "epoch.eci": 154.88,
     "x.context": 500000,
     "x.price": 3.0
@@ -51047,9 +49517,7 @@
     "llmstats.code": 30.3,
     "llmstats.reasoning": 41.39,
     "llmstats.tool_calling": 21.33,
-    "llmstats.gpqa": 93.0,
     "llmstats.terminal_bench": 83.3,
-    "llmstats.deepswe": 54.0,
     "epoch.eci": 154.88,
     "x.context": 500000,
     "x.price": 3.0
@@ -51101,7 +49569,6 @@
     "llmstats.legal": 18.91,
     "llmstats.finance": 18.91,
     "llmstats.tool_calling": 17.94,
-    "llmstats.deepswe": 65.9,
     "epoch.eci": 157.63,
     "x.context": 500000,
     "x.price": 3.0
@@ -51175,7 +49642,6 @@
     "llmstats.legal": 18.91,
     "llmstats.finance": 18.91,
     "llmstats.tool_calling": 17.94,
-    "llmstats.deepswe": 65.9,
     "epoch.eci": 157.63,
     "x.context": 500000,
     "x.price": 3.0
@@ -51225,7 +49691,6 @@
     "llmstats.legal": 18.91,
     "llmstats.finance": 18.91,
     "llmstats.tool_calling": 17.94,
-    "llmstats.deepswe": 65.9,
     "epoch.eci": 157.63,
     "x.context": 500000,
     "x.price": 3.0
@@ -51274,7 +49739,6 @@
     "llmstats.legal": 13.01,
     "llmstats.tool_calling": 19.19,
     "llmstats.healthcare": 15.32,
-    "llmstats.deepswe": 71.0,
     "epoch.eci": 156.21,
     "x.context": 500000,
     "x.price": 3.0
@@ -51348,7 +49812,6 @@
     "llmstats.legal": 13.01,
     "llmstats.tool_calling": 19.19,
     "llmstats.healthcare": 15.32,
-    "llmstats.deepswe": 71.0,
     "epoch.eci": 156.21,
     "x.context": 500000,
     "x.price": 3.0
@@ -51461,8 +49924,6 @@
     "llmstats.vision": 25.93,
     "llmstats.multimodal": 26.24,
     "llmstats.terminal_bench": 87.6,
-    "llmstats.osworld": 80.8,
-    "llmstats.deepswe": 67.9,
     "x.context": 1048576,
     "x.price": 0.175
    },
@@ -51578,8 +50039,6 @@
     "llmstats.vision": 27.46,
     "llmstats.multimodal": 27.81,
     "llmstats.terminal_bench": 89.9,
-    "llmstats.osworld": 82.0,
-    "llmstats.deepswe": 71.9,
     "x.context": 1048576,
     "x.price": 0.5437
    },
@@ -51691,10 +50150,6 @@
     "llmstats.math": 26.54,
     "llmstats.healthcare": 26.1,
     "llmstats.language": 26.1,
-    "llmstats.gpqa": 79.1,
-    "llmstats.swe_verified": 64.2,
-    "llmstats.hle": 14.4,
-    "llmstats.browsecomp": 26.4,
     "x.context": 131072,
     "x.price": 1.0
    },
@@ -51766,10 +50221,6 @@
     "llmstats.math": 21.9,
     "llmstats.healthcare": 19.42,
     "llmstats.language": 19.42,
-    "llmstats.gpqa": 75.0,
-    "llmstats.swe_verified": 57.6,
-    "llmstats.hle": 10.6,
-    "llmstats.browsecomp": 21.3,
     "x.context": 131072,
     "x.price": 0.425
    },
@@ -51894,12 +50345,6 @@
     "llmstats.search": 2.08,
     "llmstats.frontend_development": 9.57,
     "llmstats.math": 24.29,
-    "llmstats.gpqa": 81.0,
-    "llmstats.aime": 93.9,
-    "llmstats.swe_verified": 68.0,
-    "llmstats.hle": 17.2,
-    "llmstats.browsecomp": 45.1,
-    "llmstats.livecodebench": 82.8,
     "vectara.hallucination": 9.5,
     "vectara.answer_rate": 94.5,
     "x.context": 202752,
@@ -52034,12 +50479,6 @@
     "llmstats.math": 34.55,
     "llmstats.healthcare": 25.46,
     "llmstats.language": 25.46,
-    "llmstats.gpqa": 85.7,
-    "llmstats.aime": 95.7,
-    "llmstats.swe_verified": 73.8,
-    "llmstats.hle": 42.8,
-    "llmstats.browsecomp": 52.0,
-    "llmstats.livecodebench": 84.9,
     "epoch.eci": 143.37,
     "x.context": 202752,
     "x.price": 0.7375
@@ -52109,11 +50548,6 @@
     "llmstats.search": -0.45,
     "llmstats.frontend_development": 3.76,
     "llmstats.math": 20.66,
-    "llmstats.gpqa": 75.2,
-    "llmstats.aime": 91.6,
-    "llmstats.swe_verified": 59.2,
-    "llmstats.hle": 14.4,
-    "llmstats.browsecomp": 42.8,
     "vectara.hallucination": 9.3,
     "vectara.answer_rate": 91.6,
     "x.context": 131072,
@@ -52183,9 +50617,6 @@
     "llmstats.tool_calling": 17.51,
     "llmstats.search": 14.85,
     "llmstats.frontend_development": 23.93,
-    "llmstats.swe_verified": 77.8,
-    "llmstats.browsecomp": 75.9,
-    "llmstats.mcp_atlas": 67.8,
     "epoch.eci": 146.45,
     "epoch.swebench": 0.7207792207792207,
     "vectara.hallucination": 10.1,
@@ -52303,12 +50734,7 @@
     "llmstats.vision": 28.11,
     "llmstats.search": 18.54,
     "llmstats.math": 33.33,
-    "llmstats.gpqa": 86.2,
-    "llmstats.hle": 52.3,
-    "llmstats.browsecomp": 79.3,
     "llmstats.toolathlon": 40.7,
-    "llmstats.mcp_atlas": 71.8,
-    "llmstats.finance_agent": 44.79,
     "epoch.eci": 150.63,
     "epoch.swebench": 0.7417,
     "x.context": 204800,
@@ -52347,15 +50773,15 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.85,
-    "output": 2.75,
-    "blended": 1.325,
+    "input": 0.94,
+    "output": 2.95,
+    "blended": 1.4425,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
    "metrics": {
     "x.context": 202752,
-    "x.price": 1.325
+    "x.price": 1.4425
    },
    "where": {
     "openrouter": "z-ai/glm-5.1:tee"
@@ -52399,12 +50825,8 @@
     "llmstats.tool_calling": 19.99,
     "llmstats.vision": 29.45,
     "llmstats.math": 41.17,
-    "llmstats.gpqa": 91.2,
-    "llmstats.hle": 54.7,
     "llmstats.terminal_bench": 82.7,
     "llmstats.toolathlon": 48.2,
-    "llmstats.mcp_atlas": 76.8,
-    "llmstats.deepswe": 44.0,
     "epoch.eci": 153.02,
     "vectara.hallucination": 9.7,
     "vectara.answer_rate": 99.7,
@@ -52426,44 +50848,6 @@
    "access": [
     "openrouter"
    ]
-  },
-  {
-   "id": "z-ai/glm-5.2:tee",
-   "base": "z-ai/glm-5.2:tee",
-   "name": "GLM 5.2 (TEE)",
-   "variant": null,
-   "lab": "Zhipu (Z.ai)",
-   "lab_id": "zhipu",
-   "country": "CN",
-   "kind": "llm",
-   "open_weights": true,
-   "released": "2026-06-16",
-   "context": 1048576,
-   "input": [
-    "text"
-   ],
-   "reasoning": true,
-   "price": {
-    "input": 0.55,
-    "output": 1.75,
-    "blended": 0.85,
-    "unit": "usd_per_mtok"
-   },
-   "task_cost": null,
-   "metrics": {
-    "x.context": 1048576,
-    "x.price": 0.85
-   },
-   "where": {
-    "openrouter": "z-ai/glm-5.2:tee"
-   },
-   "sources": [
-    "openrouter"
-   ],
-   "access": [
-    "openrouter"
-   ],
-   "catalog_only": true
   },
   {
    "id": "z-ai/glm-5.2@max",
@@ -52515,12 +50899,8 @@
     "llmstats.tool_calling": 19.99,
     "llmstats.vision": 29.45,
     "llmstats.math": 41.17,
-    "llmstats.gpqa": 91.2,
-    "llmstats.hle": 54.7,
     "llmstats.terminal_bench": 82.7,
     "llmstats.toolathlon": 48.2,
-    "llmstats.mcp_atlas": 76.8,
-    "llmstats.deepswe": 44.0,
     "epoch.eci": 153.02,
     "vectara.hallucination": 9.7,
     "vectara.answer_rate": 99.7,
@@ -52572,12 +50952,8 @@
     "llmstats.tool_calling": 19.99,
     "llmstats.vision": 29.45,
     "llmstats.math": 41.17,
-    "llmstats.gpqa": 91.2,
-    "llmstats.hle": 54.7,
     "llmstats.terminal_bench": 82.7,
     "llmstats.toolathlon": 48.2,
-    "llmstats.mcp_atlas": 76.8,
-    "llmstats.deepswe": 44.0,
     "epoch.eci": 153.02,
     "vectara.hallucination": 9.7,
     "vectara.answer_rate": 99.7,
@@ -52631,10 +51007,8 @@
     "llmstats.tool_calling": 29.72,
     "llmstats.vision": 34.65,
     "llmstats.math": 41.94,
-    "llmstats.hle": 62.5,
     "llmstats.terminal_bench": 88.2,
     "llmstats.toolathlon": 73.0,
-    "llmstats.deepswe": 66.9,
     "epoch.eci": 156.87,
     "x.context": 1048576,
     "x.price": 0.4023
@@ -52672,9 +51046,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.0399,
-    "output": 0.0784,
-    "blended": 0.0495,
+    "input": 0.042,
+    "output": 0.184,
+    "blended": 0.0775,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -52711,16 +51085,13 @@
     "llmstats.vision": 31.52,
     "llmstats.math": 37.57,
     "llmstats.multimodal": 30.07,
-    "llmstats.hle": 55.3,
     "llmstats.terminal_bench": 84.3,
     "llmstats.toolathlon": 78.4,
-    "llmstats.charxiv": 89.4,
-    "llmstats.deepswe": 63.4,
     "epoch.eci": 153.58,
     "vectara.hallucination": 8.5,
     "vectara.answer_rate": 99.8,
     "x.context": 1048576,
-    "x.price": 0.0495
+    "x.price": 0.0775
    },
    "where": {
     "openrouter": "z-ai/glm-5.3-flash",
@@ -52954,10 +51325,8 @@
     "llmstats.tool_calling": 29.72,
     "llmstats.vision": 34.65,
     "llmstats.math": 41.94,
-    "llmstats.hle": 62.5,
     "llmstats.terminal_bench": 88.2,
     "llmstats.toolathlon": 73.0,
-    "llmstats.deepswe": 66.9,
     "epoch.eci": 156.87,
     "x.context": 1048576,
     "x.price": 0.4023

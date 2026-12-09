@@ -653,6 +653,7 @@
 "epoch:qwen-2.5-coder-14b",
 "epoch:qwen-2.5-coder-3b",
 "epoch:qwen-3-8b",
+"epoch:qwen-3.8-27b",
 "epoch:qwen-7b",
 "epoch:redpajama-incite-7b-base",
 "epoch:stable-beluga-2",

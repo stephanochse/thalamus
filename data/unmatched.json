@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "note": "Add an entry to data/aliases.json to merge these.",
  "records": [
   {
@@ -2263,6 +2263,12 @@
    "source_id": "ernie-4.5",
    "name": "ERNIE 4.5",
    "lab": "Baidu"
+  },
+  {
+   "source": "epoch",
+   "source_id": "Qwen 3.8 27B",
+   "name": "Qwen 3.8 27B",
+   "lab": "Alibaba"
   },
   {
    "source": "epoch",

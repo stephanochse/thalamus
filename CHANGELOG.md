@@ -1,5 +1,21 @@
 # Weekly changes
 
+## 2026-12-09
+
+Sources: 6 ok.
+
+Pick changes:
+
+- Legal and compliance, budget: DeepSeek V3.1 Terminus (Thinking) -> Qwen3.7 Plus
+- Research and facts, best: Claude Opus 5 (High) -> Qwen3.8 Max (0902)
+- Deep research and investigations, best: Claude Opus 5 (High) -> Qwen3.8 Max (0902)
+- Long documents and big codebases, budget: Gemini 3.7 Flash (High) -> Claude Opus 5 (High)
+- Autonomous coding agents, budget: Claude Sonnet 5.5 (Max) -> Gemini 4 Neon (xHigh)
+- Games, 3D and interactive scenes, budget: Qwen3.7 Plus -> GPT-6.1 Terra (Max)
+- Bulk work at the lowest price, budget: GLM 5.3 Flash -> DeepSeek V4.1 Flash 1017
+
+Newly scored (1): Qwen 3.8 27B (Alibaba (Qwen))
+
 ## 2026-12-08
 
 Sources: 6 ok.
