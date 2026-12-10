@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "note": "Add an entry to data/aliases.json to merge these.",
  "records": [
   {
@@ -1260,6 +1260,12 @@
    "source": "arena",
    "source_id": "llm:Muse Wonder Full (Max)",
    "name": "Muse Wonder Full (Max)",
+   "lab": "meta"
+  },
+  {
+   "source": "arena",
+   "source_id": "llm:Muse Ember 1.1 (Max)",
+   "name": "Muse Ember 1.1 (Max)",
    "lab": "meta"
   },
   {

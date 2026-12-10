@@ -1,4 +1,4 @@
-# The brain, week of 2026-12-09
+# The brain, week of 2026-12-10
 
 Thalamus checks its own inputs every week before it trusts them, keeps a memory of past weeks and writes down here what it learned. The weekly sync rewrites this page. How each check works is at the bottom.
 
@@ -8,12 +8,12 @@ Thalamus checks its own inputs every week before it trusts them, keeps a memory 
 
 ## Rising this week
 
-- GLM 5.3 Flash up 8 places to #5 for following instructions and structured output
 - Claude Opus 5.5 (High) up 5 places to #3 for research and facts
+- Gemma 4 26B A4B up 5 places to #8 for bulk work at the lowest price
 - Claude Opus 4.7 (High) up 4 places to #6 for business, finance and analysis
 - Kimi K3 (Max) up 4 places to #10 for math and hard reasoning
-- GLM 5.3 Flash up 4 places to #4 for bulk work at the lowest price
 - GPT-5.2 Chat (Low) up 3 places to #3 for following instructions and structured output
+- GLM 5.3 Flash up 3 places to #10 for following instructions and structured output
 
 ## How much it trusts each source
 
@@ -22,9 +22,9 @@ Agreement is the rank correlation between one source's view of every job and all
 | Source | Agreement this week | Usual | Trust | Last week |
 |---|---|---|---|---|
 | arena | 0.59 | 0.603 | 1.0 | 1.0 |
-| epoch | 0.806 | 0.821 | 1.0 | 1.0 |
-| llmstats | 0.563 | 0.576 | 1.0 | 1.0 |
-| tau2 | 0.617 | 0.658 | 1.0 | 1.0 |
+| epoch | 0.807 | 0.821 | 1.0 | 1.0 |
+| llmstats | 0.565 | 0.576 | 1.0 | 1.0 |
+| tau2 | 0.65 | 0.667 | 1.0 | 1.0 |
 | vectara | -0.24 | -0.233 | 1.0 | 1.0 |
 
 ## Left out this week
@@ -50,7 +50,7 @@ Agreement is the rank correlation between one source's view of every job and all
 
 | Lab | Jobs won | Top 3 in | Strongest at |
 |---|---|---|---|
-| Google | 14 | 18 | Everyday questions and chat (Gemini 4 Carbon (High)), 100% of the top score |
+| Google | 14 | 20 | Everyday questions and chat (Gemini 4 Carbon (High)), 100% of the top score |
 | Anthropic | 7 | 17 | Math and hard reasoning (Claude Fable 5.1 (Max)), 100% of the top score |
 | OpenAI | 4 | 7 | Image generation (GPT-Image-2.6 Sunburst (Medium)), 100% of the top score |
 | Alibaba (Qwen) | 4 | 4 | Research and facts (Qwen3.8 Max (0902)), 100% of the top score |
@@ -59,13 +59,13 @@ Agreement is the rank correlation between one source's view of every job and all
 | Kuaishou (Kling) | 1 | 1 | Animate an image into video (kling-4.0-20261103), 100% of the top score |
 | ByteDance | 0 | 1 | Video editing (Dreamina Seedance 2.5), 98% of the top score |
 | Moonshot AI | 0 | 1 | Business, finance and analysis (Kimi K3.1 Pro (Max)), 96% of the top score |
-| DeepSeek | 0 | 1 | Bulk work at the lowest price (DeepSeek V4 Flash 0423), 89% of the top score |
-| Microsoft | 0 | 1 | Image editing (MAI-Image-2.7), 88% of the top score |
+| DeepSeek | 0 | 1 | Bulk work at the lowest price (DeepSeek V4 Flash 0423), 95% of the top score |
 | hidream | 0 | 1 | Animate an image into video (HiDream-O1-Video-1.0), 88% of the top score |
 | Xiaomi | 0 | 0 | Backends, SaaS and system design (MiMo-V2.6-Pro), 93% of the top score |
+| Thinking Machines | 0 | 0 | Bulk work at the lowest price (Inkling 2 Mini), 89% of the top score |
+| Microsoft | 0 | 0 | Image editing (MAI-Image-2.7), 88% of the top score |
 | Tencent | 0 | 0 | Following instructions and structured output (Hy3), 87% of the top score |
 | xAI | 0 | 0 | Animate an image into video (Grok Imagine Video 1.5), 87% of the top score |
-| SpaceXSI | 0 | 0 | Translation and other languages (Grok 4.20 (Reasoning)), 86% of the top score |
 
 ## What it can't judge well yet
 
@@ -73,7 +73,7 @@ Strong models ranked on far less evidence than the others in the same table, usu
 
 - Claude Fable 5.2 (xHigh): #1 for games, 3d and interactive scenes on 2 signals (59% of the evidence)
 - Claude Opus 5.5 (Max): #2 for games, 3d and interactive scenes on 2 signals (59% of the evidence)
-- Claude Opus 5.5 (High): #2 for decks, slides and one-pagers on 4 signals (71% of the evidence)
+- Claude Opus 5.5 (High): #3 for decks, slides and one-pagers on 4 signals (71% of the evidence)
 - GPT-6.2 Astra (Max): #7 for math and hard reasoning on 2 signals (80% of the evidence)
 - Gemini 4 Neon (High): #5 for decks, slides and one-pagers on 4 signals (71% of the evidence)
 - Gemini 4 Hydrogen (High): #8 for math and hard reasoning on 2 signals (80% of the evidence)

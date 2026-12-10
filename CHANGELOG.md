@@ -1,5 +1,25 @@
 # Weekly changes
 
+## 2026-12-10
+
+Sources: 5 ok, not fresh: llmstats.
+
+Pick changes:
+
+- Negotiation, debate and persuasion, budget: GLM 5.3 Flash -> Gemma 4 26B A4B
+- Strategy, plans and decisions, budget: GLM 5.3 Flash -> Gemma 4 31B
+- Business, finance and analysis, budget: GLM 5.3 Flash -> DeepSeek V4 Flash 0423
+- Math and hard reasoning, budget: GLM 5.3 Flash -> Gemma 4 31B
+- Personality and conversation, budget: GLM 5.3 Flash -> Gemma 4 31B
+- Translation and other languages, budget: GLM 5.3 Flash -> Gemma 4 31B
+- Following instructions and structured output, budget: GLM 5.3 Flash -> Gemma 4 26B A4B
+- Backends, SaaS and system design, budget: GLM 5.3 Flash -> Gemma 4 26B A4B
+- Autonomous coding agents, budget: Gemini 4 Neon (xHigh) -> Claude Sonnet 5.5 (Max)
+- Games, 3D and interactive scenes, budget: GPT-6.1 Terra (Max) -> MiMo-V2.6-Pro
+- Decks, slides and one-pagers, budget: GLM 5.3 Flash -> DeepSeek V4 Flash 0423
+
+Newly scored (2): Muse Ember 1.1 (Meta), Gemini Nano Banana 3 (Google)
+
 ## 2026-12-09
 
 Sources: 6 ok.
