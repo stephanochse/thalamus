@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "week": "2026-W50",
  "trust": {
   "arena": {
@@ -12,32 +12,32 @@
   },
   "epoch": {
    "trust": 1.0,
-   "agreement": 0.807,
-   "baseline": 0.821,
+   "agreement": 0.804,
+   "baseline": 0.82,
    "previous": 1.0,
    "weeks": 6,
    "flagged": 0
   },
   "llmstats": {
    "trust": 1.0,
-   "agreement": 0.565,
-   "baseline": 0.576,
+   "agreement": 0.546,
+   "baseline": 0.571,
    "previous": 1.0,
    "weeks": 6,
    "flagged": 0
   },
   "tau2": {
    "trust": 1.0,
-   "agreement": 0.65,
-   "baseline": 0.667,
+   "agreement": 0.663,
+   "baseline": 0.671,
    "previous": 1.0,
    "weeks": 6,
    "flagged": 0
   },
   "vectara": {
    "trust": 1.0,
-   "agreement": -0.24,
-   "baseline": -0.233,
+   "agreement": -0.249,
+   "baseline": -0.236,
    "previous": 1.0,
    "weeks": 6,
    "flagged": 0
@@ -85,22 +85,5 @@
    "flagged": 0
   }
  },
- "quarantined": {
-  "llmstats.aime": "lost 34 of 34 rows since last week",
-  "llmstats.browsecomp": "lost 60 of 60 rows since last week",
-  "llmstats.charxiv": "lost 42 of 42 rows since last week",
-  "llmstats.deepswe": "lost 74 of 74 rows since last week",
-  "llmstats.finance_agent": "lost 32 of 32 rows since last week",
-  "llmstats.gpqa": "lost 94 of 94 rows since last week",
-  "llmstats.hle": "lost 82 of 82 rows since last week",
-  "llmstats.ifbench": "lost 15 of 15 rows since last week",
-  "llmstats.livecodebench": "lost 15 of 15 rows since last week",
-  "llmstats.mcp_atlas": "lost 47 of 47 rows since last week",
-  "llmstats.mmmu_pro": "lost 46 of 46 rows since last week",
-  "llmstats.mrcr": "lost 27 of 27 rows since last week",
-  "llmstats.osworld": "lost 34 of 34 rows since last week",
-  "llmstats.simpleqa": "lost 18 of 18 rows since last week",
-  "llmstats.swe_pro": "lost 55 of 55 rows since last week",
-  "llmstats.swe_verified": "lost 61 of 61 rows since last week"
- }
+ "quarantined": {}
 }

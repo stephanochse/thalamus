@@ -1,5 +1,23 @@
 # Weekly changes
 
+## 2026-12-11
+
+Sources: 6 ok.
+
+Pick changes:
+
+- Strategy, plans and decisions, budget: Gemma 4 31B -> GLM 5.3 Flash
+- Research and facts, best: Qwen3.8 Max (0902) -> Claude Opus 5 (Max)
+- Math and hard reasoning, budget: Gemma 4 31B -> GLM 5.3 Flash
+- Long documents and big codebases, budget: Claude Opus 5 (High) -> Gemini 3.7 Flash (High)
+- Personality and conversation, budget: Gemma 4 31B -> GLM 5.3 Flash
+- Translation and other languages, budget: Gemma 4 31B -> GLM 5.3 Flash
+- Backends, SaaS and system design, value: GPT-6.1 Sol (Max) -> MiMo-V2.6-Pro
+- Games, 3D and interactive scenes, budget: MiMo-V2.6-Pro -> Qwen3.7 Plus
+- Bulk work at the lowest price, budget: DeepSeek V4.1 Flash 1017 -> DeepSeek V4.1 Flash
+
+Newly scored (6): Solar Mini 4.5 (Upstage), DaisyRose 27B (RadixArk), GPT-6.2 Astra Law (OpenAI), MAI Code 2 (Microsoft), Flint 1.1 (Recursive), MAI Code 2 Flash (Microsoft)
+
 ## 2026-12-10
 
 Sources: 5 ok, not fresh: llmstats.

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "note": "Add an entry to data/aliases.json to merge these.",
  "records": [
   {
@@ -1504,6 +1504,12 @@
   },
   {
    "source": "llmstats",
+   "source_id": "gpt-6.2-astra-law",
+   "name": "GPT-6.2 Astra Law",
+   "lab": "OpenAI"
+  },
+  {
+   "source": "llmstats",
    "source_id": "swe-2-flash",
    "name": "SWE-2 Flash",
    "lab": "Cognition"
@@ -1519,6 +1525,12 @@
    "source_id": "ling-3.0-flash-fin",
    "name": "Ling 3.0 Flash Fin",
    "lab": "InclusionAI"
+  },
+  {
+   "source": "llmstats",
+   "source_id": "mai-code-2",
+   "name": "MAI Code 2",
+   "lab": "Microsoft"
   },
   {
    "source": "llmstats",
@@ -1540,9 +1552,9 @@
   },
   {
    "source": "llmstats",
-   "source_id": "laguna-s-2.1",
-   "name": "Laguna S 2.1",
-   "lab": "Poolside"
+   "source_id": "flint-1.1",
+   "name": "Flint 1.1",
+   "lab": "Recursive"
   },
   {
    "source": "llmstats",
@@ -1558,9 +1570,21 @@
   },
   {
    "source": "llmstats",
+   "source_id": "laguna-s-2.1",
+   "name": "Laguna S 2.1",
+   "lab": "Poolside"
+  },
+  {
+   "source": "llmstats",
    "source_id": "k2-horizon-375b-a23b",
    "name": "K2 Horizon 375B-A23B",
    "lab": "Institute of Foundation Models"
+  },
+  {
+   "source": "llmstats",
+   "source_id": "mai-code-2-flash",
+   "name": "MAI Code 2 Flash",
+   "lab": "Microsoft"
   },
   {
    "source": "llmstats",
@@ -1624,15 +1648,15 @@
   },
   {
    "source": "llmstats",
-   "source_id": "nova-2-pro",
-   "name": "Nova 2 Pro",
-   "lab": "Amazon"
-  },
-  {
-   "source": "llmstats",
    "source_id": "k2-horizon-32b",
    "name": "K2 Horizon 32B",
    "lab": "Institute of Foundation Models"
+  },
+  {
+   "source": "llmstats",
+   "source_id": "nova-2-pro",
+   "name": "Nova 2 Pro",
+   "lab": "Amazon"
   },
   {
    "source": "llmstats",
@@ -2020,15 +2044,15 @@
   },
   {
    "source": "llmstats",
-   "source_id": "hermes-3-70b",
-   "name": "Hermes 3 70B",
-   "lab": "Nous Research"
-  },
-  {
-   "source": "llmstats",
    "source_id": "mistral-small-24b-instruct-2501",
    "name": "Mistral Small 3 24B Instruct",
    "lab": "Mistral AI"
+  },
+  {
+   "source": "llmstats",
+   "source_id": "hermes-3-70b",
+   "name": "Hermes 3 70B",
+   "lab": "Nous Research"
   },
   {
    "source": "llmstats",
@@ -2068,15 +2092,15 @@
   },
   {
    "source": "llmstats",
-   "source_id": "nova-micro",
-   "name": "Nova Micro",
-   "lab": "Amazon"
-  },
-  {
-   "source": "llmstats",
    "source_id": "granite-3.3-8b-instruct",
    "name": "Granite 3.3 8B Instruct",
    "lab": "IBM"
+  },
+  {
+   "source": "llmstats",
+   "source_id": "nova-micro",
+   "name": "Nova Micro",
+   "lab": "Amazon"
   },
   {
    "source": "llmstats",
