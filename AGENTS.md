@@ -75,29 +75,29 @@ Run `doctor`. It names the failed lane and the fix (`codex login`, `claude` then
 ## 8. This week's picks
 
 <!-- thalamus:picks:start -->
-Current picks, week of 2026-12-11 (ids are OpenRouter slugs):
+Current picks, week of 2026-12-13 (ids are OpenRouter slugs):
 
 | Job | Best | Value | Budget | Other lab | Mix saves |
 |---|---|---|---|---|---|
-| Everyday questions and chat | Gemini 4 Carbon (High) `google/gemini-4-carbon` | Gemini 4 Neon (High) `google/gemini-4-neon` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Claude Opus 5.5 (High) `anthropic/claude-opus-5.5` | 66% |
+| Everyday questions and chat | Gemini 4 Carbon (High) `google/gemini-4-carbon` | Gemini 4 Neon (High) `google/gemini-4-neon` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Claude Opus 5.5 (High) `anthropic/claude-opus-5.5` | 67% |
 | Strategy, plans and decisions | Gemini 4 Carbon (High) `google/gemini-4-carbon` | GPT-6.1 Sol (Max) `openai/gpt-6.1-sol` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Claude Opus 5.5 (High) `anthropic/claude-opus-5.5` | 74% |
 | Business, finance and analysis | Gemini 4 Carbon (High) `google/gemini-4-carbon` | Muse Spark 1.2 (xHigh) `meta/muse-spark-1.2` | DeepSeek V4 Flash 0423 `deepseek/deepseek-v4-flash` | Claude Opus 5.5 (High) `anthropic/claude-opus-5.5` | 82% |
 | Legal and compliance | Gemini 4 Carbon (High) `google/gemini-4-carbon` | Gemini 4 Hydrogen (High) `google/gemini-4-hydrogen` | Qwen3.7 Plus `qwen/qwen3.7-plus` | Muse Wonder (Max) `meta/muse-wonder` | 76% |
-| Health and medical | Gemini 4 Carbon (High) `google/gemini-4-carbon` | Gemini 4 Neon (High) `google/gemini-4-neon` | Hy3 `tencent/hy3` | Claude Fable 5.1 (Max) `anthropic/claude-fable-5.1` | 66% |
+| Health and medical | Gemini 4 Carbon (High) `google/gemini-4-carbon` | Gemini 4 Neon (High) `google/gemini-4-neon` | Qwen3.7 Plus `qwen/qwen3.7-plus` | Claude Fable 5.1 (Max) `anthropic/claude-fable-5.1` | 65% |
 | Research and facts | Claude Opus 5 (Max) `anthropic/claude-opus-5` | Kimi K3.1 Pro (Max) `moonshotai/kimi-k3.1-pro` | Muse Spark 1.3 (Max) `meta/muse-spark-1.3` | Qwen3.8 Max (0902) `qwen/qwen3.8-max-0902` | 71% |
 | Deep research and investigations | Qwen3.8 Max (0902) `qwen/qwen3.8-max-0902` | Qwen3.8 Max (0902) `qwen/qwen3.8-max-0902` | Qwen3.8 Max (0902) `qwen/qwen3.8-max-0902` | Claude Opus 5 (High) `anthropic/claude-opus-5` | 0% |
 | Math and hard reasoning | Claude Fable 5.1 (Max) `anthropic/claude-fable-5.1` | Gemini 3.8 Flash (High) `google/gemini-3.8-flash` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | GPT-6.2 Astra (Max) `openai/gpt-6.2-astra` | 87% |
-| Long documents and big codebases | Claude Fable 5.1 (Max) `anthropic/claude-fable-5.1` | Claude Opus 5 (High) `anthropic/claude-opus-5` | Gemini 3.7 Flash (High) `google/gemini-3.7-flash` |  | 70% |
+| Long documents and big codebases | Claude Fable 5.1 (Max) `anthropic/claude-fable-5.1` | Claude Opus 5 (High) `anthropic/claude-opus-5` | Mistral Small 4 `mistralai/mistral-small-2603` |  | 74% |
 | Negotiation, debate and persuasion | Gemini 4 Carbon (High) `google/gemini-4-carbon` | Gemini 4 Neon (High) `google/gemini-4-neon` | Gemma 4 26B A4B `google/gemma-4-26b-a4b-it` | Claude Fable 5 (High) `anthropic/claude-fable-5` | 67% |
-| Learning a skill and being taught | Gemini 4 Carbon (High) `google/gemini-4-carbon` | Gemini 4 Neon (High) `google/gemini-4-neon` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Claude Opus 5.5 (High) `anthropic/claude-opus-5.5` | 66% |
-| Writing, copy and voice | Gemini 4 Argon (High) `google/gemini-4-argon` | Gemini 4 Neon (High) `google/gemini-4-neon` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Claude Fable 5.2 (Max) `anthropic/claude-fable-5.2` | 66% |
-| Personality and conversation | Gemini 4 Carbon (High) `google/gemini-4-carbon` | Gemini 4 Neon (High) `google/gemini-4-neon` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Muse Wonder (Max) `meta/muse-wonder` | 66% |
-| Translation and other languages | Gemini 4 Carbon (High) `google/gemini-4-carbon` | Gemini 3.7 Flash (High) `google/gemini-3.7-flash` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Muse Wonder (Max) `meta/muse-wonder` | 83% |
+| Learning a skill and being taught | Gemini 4 Carbon (High) `google/gemini-4-carbon` | Gemini 4 Neon (High) `google/gemini-4-neon` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Claude Opus 5.5 (High) `anthropic/claude-opus-5.5` | 67% |
+| Writing, copy and voice | Gemini 4 Argon (High) `google/gemini-4-argon` | Gemini 4 Neon (High) `google/gemini-4-neon` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Claude Fable 5.2 (Max) `anthropic/claude-fable-5.2` | 67% |
+| Personality and conversation | Gemini 4 Carbon (High) `google/gemini-4-carbon` | Gemini 4 Neon (High) `google/gemini-4-neon` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Muse Wonder (Max) `meta/muse-wonder` | 67% |
+| Translation and other languages | Gemini 4 Carbon (High) `google/gemini-4-carbon` | Gemini 3.7 Flash (High) `google/gemini-3.7-flash` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Muse Wonder (Max) `meta/muse-wonder` | 84% |
 | Following instructions and structured output | Qwen3.8 Max (xHigh) `qwen/qwen3.8-max-0902` | Gemini 3.8 Flash (High) `google/gemini-3.8-flash` | Gemma 4 26B A4B `google/gemma-4-26b-a4b-it` | Gemini 4 Carbon (High) `google/gemini-4-carbon` |  |
 | Writing code | Gemini 4 Carbon (High) `google/gemini-4-carbon` | Claude Sonnet 5.5 (xHigh) `anthropic/claude-sonnet-5.5` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | GPT-6 Astra (Max) `openai/gpt-6-astra` | 74% |
-| Backends, SaaS and system design | Gemini 4 Carbon (High) `google/gemini-4-carbon` | MiMo-V2.6-Pro `xiaomi/mimo-v2.6-pro` | Gemma 4 26B A4B `google/gemma-4-26b-a4b-it` | Claude Fable 5 (High) `anthropic/claude-fable-5` | 88% |
+| Backends, SaaS and system design | Gemini 4 Carbon (High) `google/gemini-4-carbon` | MiMo-V2.6-Pro `xiaomi/mimo-v2.6-pro` | Gemma 4 26B A4B `google/gemma-4-26b-a4b-it` | Claude Fable 5 (High) `anthropic/claude-fable-5` | 87% |
 | Autonomous coding agents | Claude Fable 5.2 (Max) `anthropic/claude-fable-5.2` | Claude Fable 5.2 (Max) `anthropic/claude-fable-5.2` | Claude Sonnet 5.5 (Max) `anthropic/claude-sonnet-5.5` | Gemini 4 Neon (xHigh) `google/gemini-4-neon` | 45% |
-| Code review and debugging | Gemini 4 Carbon (High) `google/gemini-4-carbon` | Gemini 4 Neon (High) `google/gemini-4-neon` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Claude Opus 4.7 (Max) `anthropic/claude-opus-4.7` | 66% |
+| Code review and debugging | Gemini 4 Carbon (High) `google/gemini-4-carbon` | Gemini 4 Neon (High) `google/gemini-4-neon` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Claude Opus 4.7 (Max) `anthropic/claude-opus-4.7` | 67% |
 | Websites, UI and screenshot-to-code | Claude Opus 5.5 (Max) `anthropic/claude-opus-5.5` | Claude Sonnet 5.5 (xHigh) `anthropic/claude-sonnet-5.5` | GPT-6.1 Terra (Max) `openai/gpt-6.1-terra` | GPT-6 Astra (Max) `openai/gpt-6-astra` | 60% |
 | Games, 3D and interactive scenes | Claude Fable 5.2 (xHigh) `anthropic/claude-fable-5.2` | GPT-6.1 Sol (Max) `openai/gpt-6.1-sol` | Qwen3.7 Plus `qwen/qwen3.7-plus` | GPT-6 Astra (Max) `openai/gpt-6-astra` | 81% |
 | Tool use and multi-step agents | Claude Fable 5.2 (Max) `anthropic/claude-fable-5.2` | Claude Fable 5.2 (Max) `anthropic/claude-fable-5.2` | Claude Sonnet 5.5 (Max) `anthropic/claude-sonnet-5.5` | Gemini 4 Neon (xHigh) `google/gemini-4-neon` | 45% |
@@ -110,7 +110,7 @@ Current picks, week of 2026-12-11 (ids are OpenRouter slugs):
 | Video from text | Muse Video |  |  |  |  |
 | Animate an image into video | kling-4.0-20261103 |  |  | Gemini Omni 1.1 Flash |  |
 | Video editing | Wan 3.0 |  |  | Dreamina Seedance 2.5 |  |
-| Bulk work at the lowest price | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Gemini 4 Neon `google/gemini-4-neon` | DeepSeek V4.1 Flash `deepseek/deepseek-v4.1-flash` | Gemma 4 26B A4B `google/gemma-4-26b-a4b-it` |  |
+| Bulk work at the lowest price | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Gemini 4 Neon `google/gemini-4-neon` | DeepSeek V4 Flash 0731 `deepseek/deepseek-v4-flash-0731` | DeepSeek V4 Flash 0423 `deepseek/deepseek-v4-flash` |  |
 <!-- thalamus:picks:end -->
 
 Full tables, prices and the signals behind every score: `ROUTES.md` in the repo, or the `leaderboard` tool.

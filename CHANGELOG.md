@@ -1,5 +1,17 @@
 # Weekly changes
 
+## 2026-12-13
+
+Sources: 6 ok.
+
+Pick changes:
+
+- Health and medical, budget: Hy3 -> Qwen3.7 Plus
+- Long documents and big codebases, budget: Gemini 3.7 Flash (High) -> Mistral Small 4
+- Bulk work at the lowest price, budget: DeepSeek V4.1 Flash -> DeepSeek V4 Flash 0731
+
+Newly scored (6): GPT-6.3 Astra (OpenAI), GLM 5.4 (Zhipu (Z.ai)), Hy3 (Tencent), o3 (OpenAI), GPT-5 Pro (OpenAI), o3-pro (OpenAI)
+
 ## 2026-12-11
 
 Sources: 6 ok.

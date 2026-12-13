@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-13",
  "week": "2026-W50",
  "trust": {
   "arena": {
    "trust": 1.0,
-   "agreement": 0.59,
-   "baseline": 0.603,
+   "agreement": 0.584,
+   "baseline": 0.601,
    "previous": 1.0,
    "weeks": 6,
    "flagged": 0
   },
   "epoch": {
    "trust": 1.0,
-   "agreement": 0.804,
-   "baseline": 0.82,
+   "agreement": 0.801,
+   "baseline": 0.819,
    "previous": 1.0,
    "weeks": 6,
    "flagged": 0
   },
   "llmstats": {
    "trust": 1.0,
-   "agreement": 0.546,
-   "baseline": 0.571,
+   "agreement": 0.542,
+   "baseline": 0.569,
    "previous": 1.0,
    "weeks": 6,
    "flagged": 0
   },
   "tau2": {
    "trust": 1.0,
-   "agreement": 0.663,
+   "agreement": 0.662,
    "baseline": 0.671,
    "previous": 1.0,
    "weeks": 6,
@@ -36,8 +36,8 @@
   },
   "vectara": {
    "trust": 1.0,
-   "agreement": -0.249,
-   "baseline": -0.236,
+   "agreement": -0.247,
+   "baseline": -0.235,
    "previous": 1.0,
    "weeks": 6,
    "flagged": 0
