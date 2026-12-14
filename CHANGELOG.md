@@ -6,7 +6,23 @@ Sources: 6 ok.
 
 Pick changes:
 
-- Bulk work at the lowest price, budget: DeepSeek V4 Flash 0731 -> DeepSeek V4.1 Flash
+- Negotiation, debate and persuasion, budget: Gemma 4 26B A4B -> GLM 5.3 Flash
+- Business, finance and analysis, budget: DeepSeek V4 Flash 0423 -> GLM 5.3 Flash
+- Legal and compliance, budget: Qwen3.7 Plus -> DeepSeek V3.1 Terminus (Thinking)
+- Health and medical, budget: Qwen3.7 Plus -> GLM 5.3 (Max)
+- Following instructions and structured output, budget: Gemma 4 26B A4B -> GLM 5.3 Flash
+- Backends, SaaS and system design, budget: Gemma 4 26B A4B -> GLM 5.3 Flash
+- Websites, UI and screenshot-to-code, best: Claude Opus 5.5 (Max) -> GPT-6.3 Astra (Max)
+- Websites, UI and screenshot-to-code, value: Claude Sonnet 5.5 (xHigh) -> GPT-6.3 Astra (Max)
+- Websites, UI and screenshot-to-code, budget: GPT-6.1 Terra (Max) -> Claude Sonnet 5.5 (xHigh)
+- Games, 3D and interactive scenes, best: Claude Fable 5.2 (xHigh) -> GPT-6 Astra (Max)
+- Games, 3D and interactive scenes, value: GPT-6.1 Sol (Max) -> Qwen3.7 Plus
+- Games, 3D and interactive scenes, budget: Qwen3.7 Plus -> GLM 5.3 Flash
+- Decks, slides and one-pagers, budget: DeepSeek V4 Flash 0423 -> GLM 5.3 Flash
+- Bulk work at the lowest price, budget: DeepSeek V4.1 Flash -> GLM 5.3 Flash
+
+Newly scored (2): DeepSeek V4.1 Flash 1214 (DeepSeek), MAI-Code-2.1 (Microsoft)
+
 
 ## 2026-12-13
 

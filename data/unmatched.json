@@ -1270,6 +1270,12 @@
   },
   {
    "source": "arena",
+   "source_id": "llm:MAI-Code-2.1",
+   "name": "MAI-Code-2.1",
+   "lab": "microsoft-ai"
+  },
+  {
+   "source": "arena",
    "source_id": "llm:Muse Wonder Full (Max)",
    "name": "Muse Wonder Full (Max)",
    "lab": "meta"

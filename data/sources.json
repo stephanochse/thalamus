@@ -6,27 +6,27 @@
    "url": "https://openrouter.ai/api/v1/models",
    "attribution": "Model ids, prices and context windows from OpenRouter (openrouter.ai).",
    "ok": true,
-   "rows": 357,
+   "rows": 358,
    "fetched": "2026-12-14",
-   "seconds": 0.1
+   "seconds": 0.3
   },
   "arena": {
    "name": "Arena (lmarena-ai/leaderboard-dataset)",
    "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
    "attribution": "Human-preference ratings from Arena (arena.ai), dataset CC BY 4.0.",
    "ok": true,
-   "rows": 809,
+   "rows": 810,
    "fetched": "2026-12-14",
-   "seconds": 1.7
+   "seconds": 4.0
   },
   "llmstats": {
    "name": "llm-stats",
    "url": "https://llm-stats.com",
    "attribution": "Category indexes from llm-stats.com.",
    "ok": true,
-   "rows": 439,
+   "rows": 440,
    "fetched": "2026-12-14",
-   "seconds": 1.8
+   "seconds": 3.2
   },
   "epoch": {
    "name": "Epoch AI benchmarking hub",
@@ -35,7 +35,7 @@
    "ok": true,
    "rows": 302,
    "fetched": "2026-12-14",
-   "seconds": 0.1
+   "seconds": 0.4
   },
   "vectara": {
    "name": "Vectara hallucination leaderboard",
@@ -53,7 +53,7 @@
    "ok": true,
    "rows": 27,
    "fetched": "2026-12-14",
-   "seconds": 0.4
+   "seconds": 0.6
   }
  }
 }

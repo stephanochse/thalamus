@@ -4,24 +4,24 @@
  "trust": {
   "arena": {
    "trust": 1.0,
-   "agreement": 0.585,
-   "baseline": 0.596,
+   "agreement": 0.567,
+   "baseline": 0.591,
    "previous": 1.0,
    "weeks": 7,
    "flagged": 0
   },
   "epoch": {
    "trust": 1.0,
-   "agreement": 0.8,
-   "baseline": 0.813,
+   "agreement": 0.786,
+   "baseline": 0.809,
    "previous": 1.0,
    "weeks": 7,
    "flagged": 0
   },
   "llmstats": {
    "trust": 1.0,
-   "agreement": 0.542,
-   "baseline": 0.561,
+   "agreement": 0.527,
+   "baseline": 0.556,
    "previous": 1.0,
    "weeks": 7,
    "flagged": 0
