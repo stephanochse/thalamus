@@ -1,4 +1,4 @@
-# The brain, week of 2026-12-13
+# The brain, week of 2026-12-14
 
 Thalamus checks its own inputs every week before it trusts them, keeps a memory of past weeks and writes down here what it learned. The weekly sync rewrites this page. How each check works is at the bottom.
 
@@ -10,9 +10,7 @@ Thalamus checks its own inputs every week before it trusts them, keeps a memory 
 
 ## Rising this week
 
-- GLM 5.3 Flash up 4 places to #9 for following instructions and structured output
-- GLM 5.3 Flash up 4 places to #4 for bulk work at the lowest price
-- Claude Fable 5.1 (Max) up 3 places to #7 for autonomous coding agents
+- Nothing moved three places or more (or this is the first week on record).
 
 ## How much it trusts each source
 
@@ -20,11 +18,11 @@ Agreement is the rank correlation between one source's view of every job and all
 
 | Source | Agreement this week | Usual | Trust | Last week |
 |---|---|---|---|---|
-| arena | 0.584 | 0.601 | 1.0 | 1.0 |
-| epoch | 0.801 | 0.819 | 1.0 | 1.0 |
-| llmstats | 0.542 | 0.569 | 1.0 | 1.0 |
-| tau2 | 0.662 | 0.671 | 1.0 | 1.0 |
-| vectara | -0.247 | -0.235 | 1.0 | 1.0 |
+| arena | 0.585 | 0.596 | 1.0 | 1.0 |
+| epoch | 0.8 | 0.813 | 1.0 | 1.0 |
+| llmstats | 0.542 | 0.561 | 1.0 | 1.0 |
+| tau2 | 0.652 | 0.665 | 1.0 | 1.0 |
+| vectara | -0.247 | -0.239 | 1.0 | 1.0 |
 
 ## Left out this week
 
@@ -34,9 +32,9 @@ Agreement is the rank correlation between one source's view of every job and all
 
 | Lab | Jobs won | Top 3 in | Strongest at |
 |---|---|---|---|
-| Google | 14 | 19 | Everyday questions and chat (Gemini 4 Carbon (High)), 100% of the top score |
+| Google | 14 | 17 | Everyday questions and chat (Gemini 4 Carbon (High)), 100% of the top score |
 | Anthropic | 9 | 16 | Research and facts (Claude Opus 5 (Max)), 100% of the top score |
-| OpenAI | 4 | 7 | Image generation (GPT-Image-2.6 Sunburst (Medium)), 100% of the top score |
+| OpenAI | 4 | 9 | Image generation (GPT-Image-2.6 Sunburst (Medium)), 100% of the top score |
 | Alibaba (Qwen) | 2 | 4 | Following instructions and structured output (Qwen3.8 Max (xHigh)), 100% of the top score |
 | Meta | 1 | 2 | Video from text (Muse Video), 100% of the top score |
 | Zhipu (Z.ai) | 1 | 1 | Bulk work at the lowest price (GLM 5.3 Flash), 100% of the top score |
@@ -49,7 +47,7 @@ Agreement is the rank correlation between one source's view of every job and all
 | Microsoft | 0 | 0 | Image editing (MAI-Image-2.7), 88% of the top score |
 | xAI | 0 | 0 | Animate an image into video (Grok Imagine Video 1.5), 87% of the top score |
 | SpaceXSI | 0 | 0 | Business, finance and analysis (Grok 4.5), 86% of the top score |
-| Thinking Machines | 0 | 0 | Bulk work at the lowest price (Inkling 2 Mini), 86% of the top score |
+| Black Forest Labs | 0 | 0 | Animate an image into video (FLUX 3 Video), 86% of the top score |
 
 ## What it can't judge well yet
 

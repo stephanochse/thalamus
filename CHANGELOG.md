@@ -1,5 +1,13 @@
 # Weekly changes
 
+## 2026-12-14
+
+Sources: 6 ok.
+
+Pick changes:
+
+- Bulk work at the lowest price, budget: DeepSeek V4 Flash 0731 -> DeepSeek V4.1 Flash
+
 ## 2026-12-13
 
 Sources: 6 ok.

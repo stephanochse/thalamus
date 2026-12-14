@@ -1025,6 +1025,7 @@
 "openai/gpt-6.2-sol",
 "openai/gpt-6.2-sol@max",
 "openai/gpt-6.3-astra",
+"openai/gpt-6.3-astra@max",
 "openai/gpt-oss-120b",
 "openai/gpt-oss-120b@high",
 "openai/gpt-oss-20b",

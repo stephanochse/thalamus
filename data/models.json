@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-13",
- "count": 1134,
- "scored": 996,
+ "updated": "2026-12-14",
+ "count": 1135,
+ "scored": 997,
  "models": [
   {
    "id": "aion-labs/aion-2.0",
@@ -726,7 +726,7 @@
     "arena.diagram": 1343.6554763954377,
     "arena.ocr": 1328.9353665533974,
     "arena.document": 1513.9514954747979,
-    "arena.agent": 0.17108689815537,
+    "arena.agent": 0.17695187592561124,
     "llmstats.general": 51.16,
     "llmstats.agents": 37.03,
     "llmstats.code": 33.97,
@@ -855,7 +855,7 @@
     "arena.vision": 1309.695572669412,
     "arena.diagram": 1307.9665146444227,
     "arena.ocr": 1314.7917687107083,
-    "arena.agent": 0.33112667509148286,
+    "arena.agent": 0.32926081971629273,
     "llmstats.general": 59.92,
     "llmstats.agents": 46.77,
     "llmstats.code": 49.63,
@@ -988,7 +988,7 @@
     "arena.ocr": 1337.1208421921613,
     "arena.document": 1496.4792275586403,
     "arena.search": 1227.7499976567312,
-    "arena.agent": 0.07758306249164099,
+    "arena.agent": 0.07216011498112826,
     "llmstats.general": 51.01,
     "llmstats.agents": 36.77,
     "llmstats.code": 41.5,
@@ -1309,7 +1309,7 @@
     "arena.multilingual": 1406.2354964736858,
     "arena.factuality": 1425.936140949716,
     "arena.webdev": 1594.7467738731896,
-    "arena.agent": -0.00014334236210038028,
+    "arena.agent": -0.004065905377141389,
     "llmstats.general": 47.69,
     "llmstats.agents": 32.67,
     "llmstats.code": 36.84,
@@ -3070,7 +3070,7 @@
     "arena.vision": 1320.7307133518605,
     "arena.diagram": 1347.0390248280282,
     "arena.ocr": 1329.416528296407,
-    "arena.agent": 0.18145539819474535,
+    "arena.agent": 0.18123735040477035,
     "llmstats.general": 57.22,
     "llmstats.agents": 43.32,
     "llmstats.code": 47.05,
@@ -3129,7 +3129,7 @@
    "metrics": {
     "arena.webdev": 1817.3623296783314,
     "arena.image_to_webdev": 1764.7208014966627,
-    "arena.agent": 0.2599377205494742,
+    "arena.agent": 0.2596633778399915,
     "llmstats.general": 57.22,
     "llmstats.agents": 43.32,
     "llmstats.code": 47.05,
@@ -3338,7 +3338,7 @@
     "arena.factuality": 1487.651302868293,
     "arena.webdev": 1692.1918302536774,
     "arena.image_to_webdev": 1663.996046077682,
-    "arena.agent": 0.08304117471388109,
+    "arena.agent": 0.09501834996179671,
     "tau2.banking": 48.71134020618557,
     "llmstats.general": 51.6,
     "llmstats.agents": 36.62,
@@ -3986,7 +3986,7 @@
    "task_cost": null,
    "metrics": {
     "arena.webdev": 1711.383916123169,
-    "arena.agent": 0.10466314136360376,
+    "arena.agent": 0.1108962454384625,
     "llmstats.general": 55.52,
     "llmstats.agents": 41.57,
     "llmstats.code": 45.29,
@@ -4041,7 +4041,7 @@
    },
    "task_cost": null,
    "metrics": {
-    "arena.agent": 0.18422335426982217,
+    "arena.agent": 0.1747700118966848,
     "llmstats.general": 55.52,
     "llmstats.agents": 41.57,
     "llmstats.code": 45.29,
@@ -4193,7 +4193,7 @@
     "arena.diagram": 1293.2400181279709,
     "arena.ocr": 1285.5989233492728,
     "arena.document": 1459.3069073276884,
-    "arena.agent": 0.0066958367659475096,
+    "arena.agent": 0.012700354882322665,
     "llmstats.general": 45.38,
     "llmstats.agents": 28.06,
     "llmstats.code": 32.54,
@@ -6529,7 +6529,7 @@
    "task_cost": null,
    "metrics": {
     "arena.webdev": 1615.5140075130244,
-    "arena.agent": -0.050267008553245826
+    "arena.agent": -0.04068082800813336
    },
    "where": {
     "arena": "llm:Ergo"
@@ -11299,7 +11299,7 @@
     "arena.multilingual": 1442.5183792672467,
     "arena.factuality": 1448.2500914781208,
     "arena.webdev": 1506.9942416923916,
-    "arena.agent": -0.08253868123010943,
+    "arena.agent": -0.10106719551139572,
     "llmstats.general": 41.03,
     "llmstats.agents": 25.3,
     "llmstats.code": 30.16,
@@ -14257,7 +14257,7 @@
     "arena.multilingual": 1450.479535347462,
     "arena.factuality": 1464.3005196093056,
     "arena.webdev": 1479.5269957012918,
-    "arena.agent": -0.1335929470892989,
+    "arena.agent": -0.13470974975669484,
     "llmstats.general": 24.53,
     "llmstats.agents": 22.32,
     "llmstats.code": 30.73,
@@ -15190,7 +15190,7 @@
    "task_cost": null,
    "metrics": {
     "arena.webdev": 1645.542930090377,
-    "arena.agent": 0.02505563744164986,
+    "arena.agent": 0.016786950846392933,
     "llmstats.general": 44.71,
     "llmstats.agents": 34.2,
     "llmstats.reasoning": 40.43,
@@ -15427,7 +15427,7 @@
    "task_cost": null,
    "metrics": {
     "arena.webdev": 1722.5910485691238,
-    "arena.agent": 0.09804321200030239,
+    "arena.agent": 0.09594072568459183,
     "llmstats.general": 51.47,
     "llmstats.agents": 39.98,
     "llmstats.code": 42.1,
@@ -15734,7 +15734,7 @@
     "arena.vision": 1211.586970742789,
     "arena.diagram": 1226.1462705063436,
     "arena.ocr": 1221.5846361555411,
-    "arena.agent": -0.20806405188192795
+    "arena.agent": -0.2054009274268922
    },
    "where": {
     "arena": "llm:NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4)"
@@ -17971,7 +17971,7 @@
    "task_cost": null,
    "metrics": {
     "arena.webdev": 1625.4581577441875,
-    "arena.agent": -0.06432570879822998,
+    "arena.agent": -0.06465285669848234,
     "llmstats.general": 46.35,
     "llmstats.agents": 30.88,
     "llmstats.code": 31.15,
@@ -19559,7 +19559,7 @@
    "task_cost": null,
    "metrics": {
     "arena.webdev": 1485.8849631664027,
-    "arena.agent": -0.15657475655889774
+    "arena.agent": -0.1590195106481472
    },
    "where": {
     "arena": "llm:Spark-X2.6"
@@ -23196,7 +23196,7 @@
     "arena.multilingual": 1445.7519659423592,
     "arena.factuality": 1452.8534079121844,
     "arena.webdev": 1581.4798378114683,
-    "arena.agent": -0.024479094749331146,
+    "arena.agent": -0.02961068984980671,
     "epoch.eci": 150.21,
     "vectara.hallucination": 8.6,
     "vectara.answer_rate": 97.2,
@@ -23317,9 +23317,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.05,
-    "output": 0.48,
-    "blended": 0.1575,
+    "input": 0.0498,
+    "output": 0.1992,
+    "blended": 0.0872,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -23340,7 +23340,7 @@
     "vectara.hallucination": 4.2,
     "vectara.answer_rate": 99.9,
     "x.context": 1048576,
-    "x.price": 0.1575
+    "x.price": 0.0872
    },
    "where": {
     "openrouter": "deepseek/deepseek-v4.1-flash",
@@ -23376,9 +23376,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.15,
-    "output": 0.6,
-    "blended": 0.2625,
+    "input": 0.3,
+    "output": 1.2,
+    "blended": 0.525,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -23395,7 +23395,7 @@
     "llmstats.deepswe": 77.0,
     "epoch.eci": 158.85,
     "x.context": 1048576,
-    "x.price": 0.2625
+    "x.price": 0.525
    },
    "where": {
     "openrouter": "deepseek/deepseek-v4.1-flash-1017",
@@ -23468,16 +23468,16 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.15,
-    "output": 0.6,
-    "blended": 0.2625,
+    "input": 0.3,
+    "output": 1.2,
+    "blended": 0.525,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
    "metrics": {
     "arena.webdev": 1657.3595813963607,
     "arena.image_to_webdev": 1609.8395332025814,
-    "arena.agent": -0.00305406770585649,
+    "arena.agent": -0.004415430707576479,
     "llmstats.general": 49.31,
     "llmstats.agents": 37.44,
     "llmstats.code": 38.3,
@@ -23490,7 +23490,7 @@
     "llmstats.deepswe": 77.0,
     "epoch.eci": 158.85,
     "x.context": 1048576,
-    "x.price": 0.2625
+    "x.price": 0.525
    },
    "where": {
     "openrouter": "deepseek/deepseek-v4.1-flash-1017",
@@ -26209,7 +26209,7 @@
     "arena.diagram": 1311.5065979759802,
     "arena.ocr": 1304.3471276902135,
     "arena.document": 1443.1059938413853,
-    "arena.agent": -0.06696644872384752,
+    "arena.agent": -0.06562104265494843,
     "arena.search": 1211.4194507704894,
     "llmstats.general": 41.76,
     "llmstats.agents": 22.5,
@@ -26354,7 +26354,7 @@
     "arena.diagram": 1311.5065979759802,
     "arena.ocr": 1304.3471276902135,
     "arena.document": 1443.1059938413853,
-    "arena.agent": -0.06696644872384752,
+    "arena.agent": -0.06562104265494843,
     "arena.search": 1211.4194507704894,
     "llmstats.general": 41.76,
     "llmstats.agents": 22.5,
@@ -26977,7 +26977,7 @@
     "arena.diagram": 1329.8625661835438,
     "arena.ocr": 1321.2466153331961,
     "arena.document": 1478.6292736557075,
-    "arena.agent": -0.037281493261890175,
+    "arena.agent": -0.02808391623051129,
     "llmstats.general": 45.59,
     "llmstats.agents": 30.19,
     "llmstats.code": 29.78,
@@ -27117,7 +27117,7 @@
     "arena.diagram": 1347.9296890007404,
     "arena.ocr": 1329.8384617482857,
     "arena.document": 1483.861770245305,
-    "arena.agent": 0.022465221469052075,
+    "arena.agent": 0.02311632718718476,
     "llmstats.general": 47.12,
     "llmstats.agents": 32.49,
     "llmstats.code": 32.74,
@@ -27253,7 +27253,7 @@
     "arena.multilingual": 1511.8611067232855,
     "arena.factuality": 1492.881886913458,
     "arena.webdev": 1684.8234526720976,
-    "arena.agent": 0.1280019617572445,
+    "arena.agent": 0.12573937721737083,
     "llmstats.general": 52.27,
     "llmstats.agents": 39.45,
     "llmstats.code": 41.15,
@@ -27383,7 +27383,7 @@
     "arena.multilingual": 1518.0542080449675,
     "arena.factuality": 1521.9053369529909,
     "arena.webdev": 1758.3277684907805,
-    "arena.agent": 0.21003436732688516,
+    "arena.agent": 0.20705692190826322,
     "llmstats.general": 55.65,
     "llmstats.agents": 42.87,
     "llmstats.code": 44.16,
@@ -27557,7 +27557,7 @@
    "task_cost": null,
    "metrics": {
     "arena.webdev": 1700.480591867182,
-    "arena.agent": 0.16797220124954945,
+    "arena.agent": 0.16450031870947765,
     "llmstats.general": 47.01,
     "llmstats.agents": 34.9,
     "llmstats.code": 25.06,
@@ -27732,7 +27732,7 @@
    "task_cost": null,
    "metrics": {
     "arena.webdev": 1761.012838847995,
-    "arena.agent": 0.20893303929500542,
+    "arena.agent": 0.21684981622411825,
     "llmstats.general": 57.46,
     "llmstats.agents": 45.05,
     "llmstats.code": 43.22,
@@ -34965,7 +34965,7 @@
    "task_cost": null,
    "metrics": {
     "arena.webdev": 1581.982452867006,
-    "arena.agent": -0.007942723291841137,
+    "arena.agent": -0.012194097602717668,
     "llmstats.general": 43.62,
     "llmstats.agents": 30.42,
     "llmstats.code": 26.82,
@@ -35006,9 +35006,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.3,
-    "output": 1.2,
-    "blended": 0.525,
+    "input": 0.13,
+    "output": 0.9,
+    "blended": 0.3225,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -35042,7 +35042,7 @@
     "llmstats.lcr": 80.0,
     "llmstats.charxiv": 78.8,
     "x.context": 131072,
-    "x.price": 0.525
+    "x.price": 0.3225
    },
    "where": {
     "openrouter": "meta/muse-glimmer-30b",
@@ -35105,7 +35105,7 @@
     "arena.diagram": 1305.0870670777756,
     "arena.ocr": 1299.2034674159627,
     "arena.document": 1463.3983328361635,
-    "arena.agent": -0.12018447159976577,
+    "arena.agent": -0.11517905078375897,
     "llmstats.general": 46.77,
     "llmstats.agents": 31.26,
     "llmstats.code": 30.84,
@@ -35194,7 +35194,7 @@
     "arena.diagram": 1305.0870670777756,
     "arena.ocr": 1299.2034674159627,
     "arena.document": 1463.3983328361635,
-    "arena.agent": -0.12018447159976577,
+    "arena.agent": -0.11517905078375897,
     "llmstats.general": 46.77,
     "llmstats.agents": 31.26,
     "llmstats.code": 30.84,
@@ -35371,7 +35371,7 @@
     "arena.vision": 1303.9584316284586,
     "arena.diagram": 1314.1533650424753,
     "arena.ocr": 1311.111503521111,
-    "arena.agent": -0.12095311545805663,
+    "arena.agent": -0.11691659442084269,
     "llmstats.general": 35.13,
     "llmstats.agents": 22.5,
     "llmstats.code": 24.94,
@@ -35543,7 +35543,7 @@
     "arena.diagram": 1332.9504397808528,
     "arena.ocr": 1316.1113710684788,
     "arena.document": 1470.6568614189594,
-    "arena.agent": 0.011740323034694453,
+    "arena.agent": 0.010721712607817832,
     "llmstats.general": 50.36,
     "llmstats.agents": 36.27,
     "llmstats.code": 37.56,
@@ -35856,7 +35856,7 @@
     "arena.multilingual": 1499.8125594286353,
     "arena.factuality": 1493.968521164708,
     "arena.webdev": 1642.7570880343776,
-    "arena.agent": 0.0063329070648379384,
+    "arena.agent": 0.015648547075988017,
     "llmstats.general": 48.23,
     "llmstats.agents": 36.65,
     "llmstats.code": 39.62,
@@ -36220,7 +36220,7 @@
     "arena.diagram": 1265.198165555044,
     "arena.ocr": 1255.1282655769087,
     "arena.document": 1437.1179430727927,
-    "arena.agent": -0.13547487627259014,
+    "arena.agent": -0.13753646242673212,
     "llmstats.general": 39.78,
     "llmstats.agents": 24.75,
     "llmstats.code": 29.05,
@@ -36293,7 +36293,7 @@
    "task_cost": null,
    "metrics": {
     "arena.webdev": 1582.967215427919,
-    "arena.agent": -0.05411475089744581,
+    "arena.agent": -0.05742639727287166,
     "llmstats.general": 46.99,
     "llmstats.agents": 34.65,
     "llmstats.code": 36.36,
@@ -36353,7 +36353,7 @@
    "task_cost": null,
    "metrics": {
     "arena.webdev": 1732.3468855319468,
-    "arena.agent": 0.10993422888770232,
+    "arena.agent": 0.08512667825280798,
     "llmstats.general": 41.3,
     "llmstats.agents": 27.94,
     "llmstats.code": 29.44,
@@ -36700,7 +36700,7 @@
     "arena.vision": 1245.4135690995158,
     "arena.diagram": 1272.991796483951,
     "arena.ocr": 1259.066641814521,
-    "arena.agent": -0.08586516131215402,
+    "arena.agent": -0.08660641196140062,
     "llmstats.general": 45.07,
     "llmstats.agents": 32.98,
     "llmstats.code": 34.59,
@@ -36781,7 +36781,7 @@
     "arena.vision": 1222.0829225458626,
     "arena.diagram": 1254.897773284736,
     "arena.ocr": 1232.4307584580886,
-    "arena.agent": -0.15800210099006864,
+    "arena.agent": -0.16229554356427814,
     "llmstats.general": 25.1,
     "llmstats.agents": 6.67,
     "llmstats.code": 23.6,
@@ -37620,9 +37620,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.253,
+    "input": 0.23,
     "output": 8.1,
-    "blended": 2.2147,
+    "blended": 2.1975,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -37644,7 +37644,7 @@
     "llmstats.charxiv": 89.0,
     "epoch.eci": 160.93,
     "x.context": 1048576,
-    "x.price": 2.2147
+    "x.price": 2.1975
    },
    "where": {
     "openrouter": "moonshotai/kimi-k3.1-pro",
@@ -37679,9 +37679,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.253,
+    "input": 0.23,
     "output": 8.1,
-    "blended": 2.2147,
+    "blended": 2.1975,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -37704,7 +37704,7 @@
     "arena.factuality": 1479.3031695979448,
     "arena.webdev": 1681.3744236907082,
     "arena.image_to_webdev": 1632.7651892758881,
-    "arena.agent": 0.05300827648867596,
+    "arena.agent": 0.053266839898494754,
     "llmstats.general": 53.41,
     "llmstats.agents": 39.87,
     "llmstats.code": 40.36,
@@ -37722,7 +37722,7 @@
     "llmstats.charxiv": 89.0,
     "epoch.eci": 160.93,
     "x.context": 1048576,
-    "x.price": 2.2147
+    "x.price": 2.1975
    },
    "where": {
     "openrouter": "moonshotai/kimi-k3.1-pro",
@@ -37779,7 +37779,7 @@
     "arena.factuality": 1470.2602718676303,
     "arena.webdev": 1659.7634960569173,
     "arena.image_to_webdev": 1586.723930639803,
-    "arena.agent": -0.0027409660944944505,
+    "arena.agent": 0.004482116655389125,
     "tau2.banking": 37.11340206185567,
     "llmstats.general": 49.44,
     "llmstats.agents": 35.56,
@@ -37875,15 +37875,15 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.2403,
-    "output": 8.1523,
-    "blended": 2.2183,
+    "input": 0.23,
+    "output": 8.1,
+    "blended": 2.1975,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
    "metrics": {
     "x.context": 1048576,
-    "x.price": 2.2183
+    "x.price": 2.1975
    },
    "where": {
     "openrouter": "moonshotai/kimi-pro-latest"
@@ -38197,7 +38197,7 @@
    },
    "task_cost": null,
    "metrics": {
-    "arena.agent": -0.22055658104944112,
+    "arena.agent": -0.2319468688494383,
     "llmstats.general": 35.14,
     "llmstats.agents": 10.85,
     "llmstats.code": 19.03,
@@ -38260,9 +38260,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.05,
-    "output": 0.16,
-    "blended": 0.0775,
+    "input": 0.02,
+    "output": 0.09,
+    "blended": 0.0375,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -38290,7 +38290,7 @@
     "llmstats.ifbench": 71.88,
     "llmstats.lcr": 52.0,
     "x.context": 1048576,
-    "x.price": 0.0775
+    "x.price": 0.0375
    },
    "where": {
     "openrouter": "nvidia/nemotron-3.5-lightning",
@@ -42257,7 +42257,7 @@
     "arena.ocr": 1290.4082066130998,
     "arena.document": 1479.788553493031,
     "arena.search": 1256.1534304411045,
-    "arena.agent": 0.04082271036637506,
+    "arena.agent": 0.04152998023035124,
     "arena.webdev": 1615.693294398907,
     "arena.image_to_webdev": 1606.1309596086658,
     "tau2.banking": 46.90721649484536,
@@ -42450,7 +42450,7 @@
     "arena.diagram": 1291.613055642792,
     "arena.ocr": 1277.7241523439034,
     "arena.document": 1467.7003734910534,
-    "arena.agent": -0.03343724054440397,
+    "arena.agent": -0.034009580571376555,
     "arena.webdev": 1520.5665690186008,
     "arena.image_to_webdev": 1539.5733798440942,
     "llmstats.general": 47.24,
@@ -42995,7 +42995,7 @@
     "arena.ocr": 1288.5304430209333,
     "arena.document": 1466.6356019320754,
     "arena.search": 1230.529373971452,
-    "arena.agent": 0.1688367196510201,
+    "arena.agent": 0.159324115444746,
     "llmstats.general": 54.83,
     "llmstats.agents": 41.8,
     "llmstats.code": 42.73,
@@ -43144,7 +43144,7 @@
    },
    "task_cost": null,
    "metrics": {
-    "arena.agent": -0.08591332034389401,
+    "arena.agent": -0.0923489600008109,
     "llmstats.general": 41.06,
     "llmstats.agents": 28.41,
     "llmstats.code": 27.07,
@@ -43216,7 +43216,7 @@
     "arena.diagram": 1236.247620770443,
     "arena.ocr": 1220.487371562324,
     "arena.search": 1156.8068423500001,
-    "arena.agent": -0.0011696946238450535,
+    "arena.agent": -0.005610476636657067,
     "llmstats.general": 41.06,
     "llmstats.agents": 28.41,
     "llmstats.code": 27.07,
@@ -43266,7 +43266,7 @@
    },
    "task_cost": null,
    "metrics": {
-    "arena.agent": -0.04197999490125642,
+    "arena.agent": -0.04390449008040044,
     "llmstats.general": 41.06,
     "llmstats.agents": 28.41,
     "llmstats.code": 27.07,
@@ -43434,7 +43434,7 @@
     "arena.diagram": 1262.500975227009,
     "arena.ocr": 1251.2499017547912,
     "arena.search": 1173.8293732951793,
-    "arena.agent": 0.07910421946684695,
+    "arena.agent": 0.0814544849732135,
     "llmstats.general": 45.2,
     "llmstats.agents": 32.83,
     "llmstats.code": 31.49,
@@ -43604,7 +43604,7 @@
     "arena.diagram": 1315.162808434258,
     "arena.ocr": 1289.1831738319179,
     "arena.search": 1229.6379054830275,
-    "arena.agent": 0.1353715570537362,
+    "arena.agent": 0.13453271757987292,
     "llmstats.general": 51.83,
     "llmstats.agents": 35.9,
     "llmstats.code": 37.2,
@@ -43658,7 +43658,7 @@
    },
    "task_cost": null,
    "metrics": {
-    "arena.agent": 0.09646542986735927,
+    "arena.agent": 0.09477085889011543,
     "llmstats.general": 51.83,
     "llmstats.agents": 35.9,
     "llmstats.code": 37.2,
@@ -43823,7 +43823,7 @@
     "arena.vision": 1249.3473352792666,
     "arena.diagram": 1266.2759806888432,
     "arena.ocr": 1261.949119823151,
-    "arena.agent": 0.13447132369325965,
+    "arena.agent": 0.13502750829620658,
     "llmstats.general": 45.28,
     "llmstats.agents": 35.99,
     "llmstats.code": 34.65,
@@ -43871,7 +43871,7 @@
    },
    "task_cost": null,
    "metrics": {
-    "arena.agent": 0.05494065686550217,
+    "arena.agent": 0.05672454241738542,
     "llmstats.general": 45.28,
     "llmstats.agents": 35.99,
     "llmstats.code": 34.65,
@@ -44028,7 +44028,7 @@
     "arena.factuality": 1443.9219628511612,
     "arena.webdev": 1772.242950648959,
     "arena.search": 1191.3986839676506,
-    "arena.agent": 0.13007088682218398,
+    "arena.agent": 0.12981464344740093,
     "llmstats.general": 56.66,
     "llmstats.agents": 44.06,
     "llmstats.code": 45.51,
@@ -44186,7 +44186,7 @@
     "arena.factuality": 1444.4059067220849,
     "arena.webdev": 1752.6180143024728,
     "arena.search": 1179.1502621753448,
-    "arena.agent": 0.07750935633919231,
+    "arena.agent": 0.06696668912489485,
     "llmstats.general": 52.6,
     "llmstats.agents": 39.52,
     "llmstats.code": 41.05,
@@ -44256,6 +44256,58 @@
    "sources": [
     "openrouter",
     "llmstats"
+   ],
+   "access": [
+    "openrouter"
+   ]
+  },
+  {
+   "id": "openai/gpt-6.3-astra@max",
+   "base": "openai/gpt-6.3-astra",
+   "name": "GPT-6.3 Astra (Max)",
+   "variant": "max",
+   "lab": "OpenAI",
+   "lab_id": "openai",
+   "country": "US",
+   "kind": "llm",
+   "open_weights": false,
+   "released": "2026-12-11",
+   "context": 1050000,
+   "input": [
+    "file",
+    "image",
+    "text",
+    "audio"
+   ],
+   "reasoning": true,
+   "price": {
+    "input": 8.0,
+    "output": 40.0,
+    "blended": 16.0,
+    "unit": "usd_per_mtok"
+   },
+   "task_cost": null,
+   "metrics": {
+    "arena.agent": 0.28393903573407536,
+    "llmstats.general": 57.32,
+    "llmstats.agents": 46.07,
+    "llmstats.code": 47.58,
+    "llmstats.reasoning": 54.72,
+    "llmstats.long_context": 25.84,
+    "llmstats.tool_calling": 35.33,
+    "llmstats.vision": 28.19,
+    "llmstats.healthcare": 21.5,
+    "llmstats.multimodal": 29.58,
+    "llmstats.gpqa": 96.6,
+    "x.context": 1050000,
+    "x.price": 16.0
+   },
+   "where": {
+    "openrouter": "openai/gpt-6.3-astra",
+    "arena": "llm:GPT-6.3 Astra (Max)"
+   },
+   "sources": [
+    "arena"
    ],
    "access": [
     "openrouter"
@@ -47241,9 +47293,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.45,
-    "output": 3.0,
-    "blended": 1.0875,
+    "input": 0.6,
+    "output": 3.6,
+    "blended": 1.35,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -47301,7 +47353,7 @@
     "tau2.banking": 9.79,
     "tau2.classic": 87.91,
     "x.context": 262144,
-    "x.price": 1.0875
+    "x.price": 1.35
    },
    "where": {
     "openrouter": "qwen/qwen3.5-397b-a17b",
@@ -47340,9 +47392,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.083,
-    "output": 0.122,
-    "blended": 0.0927,
+    "input": 0.085,
+    "output": 0.125,
+    "blended": 0.095,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -47369,7 +47421,7 @@
     "llmstats.lcr": 63.0,
     "epoch.eci": 139.58,
     "x.context": 262144,
-    "x.price": 0.0927
+    "x.price": 0.095
    },
    "where": {
     "openrouter": "qwen/qwen3.5-9b",
@@ -47555,9 +47607,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.249,
-    "output": 2.43,
-    "blended": 0.7943,
+    "input": 0.32,
+    "output": 3.2,
+    "blended": 1.04,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -47589,7 +47641,7 @@
     "vectara.hallucination": 9.9,
     "vectara.answer_rate": 99.8,
     "x.context": 262144,
-    "x.price": 0.7943
+    "x.price": 1.04
    },
    "where": {
     "openrouter": "qwen/qwen3.6-27b",
@@ -47666,9 +47718,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.12,
-    "output": 0.9,
-    "blended": 0.315,
+    "input": 0.117,
+    "output": 0.878,
+    "blended": 0.3073,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -47701,7 +47753,7 @@
     "llmstats.charxiv": 78.0,
     "epoch.eci": 144.21,
     "x.context": 262144,
-    "x.price": 0.315
+    "x.price": 0.3073
    },
    "where": {
     "openrouter": "qwen/qwen3.6-35b-a3b",
@@ -47937,7 +47989,7 @@
     "arena.multilingual": 1469.1682291308405,
     "arena.factuality": 1479.72777256486,
     "arena.webdev": 1516.0813012595713,
-    "arena.agent": -0.11085849835801158,
+    "arena.agent": -0.11184860119603708,
     "llmstats.general": 43.53,
     "llmstats.agents": 26.63,
     "llmstats.code": 33.31,
@@ -48029,7 +48081,7 @@
     "arena.diagram": 1288.9568770097057,
     "arena.ocr": 1287.9474314165689,
     "arena.document": 1435.4811415936322,
-    "arena.agent": -0.11434357108023004,
+    "arena.agent": -0.11952206286682765,
     "llmstats.general": 40.82,
     "llmstats.agents": 22.39,
     "llmstats.code": 28.71,
@@ -48136,9 +48188,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.06,
-    "output": 1.96,
-    "blended": 0.535,
+    "input": 0.45,
+    "output": 3.0,
+    "blended": 1.0875,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -48164,7 +48216,7 @@
     "arena.vision": 1273.6418398011888,
     "arena.diagram": 1282.395741602946,
     "arena.ocr": 1281.8293410330728,
-    "arena.agent": -0.06800435684305552,
+    "arena.agent": -0.06672575144297284,
     "llmstats.general": 42.53,
     "llmstats.agents": 27.43,
     "llmstats.code": 27.31,
@@ -48185,7 +48237,7 @@
     "llmstats.charxiv": 90.2,
     "llmstats.deepswe": 42.2,
     "x.context": 1024000,
-    "x.price": 0.535
+    "x.price": 1.0875
    },
    "where": {
     "openrouter": "qwen/qwen3.8-27b",
@@ -48352,7 +48404,7 @@
     "arena.diagram": 1321.7592625009172,
     "arena.ocr": 1319.5723974360417,
     "arena.search": 1260.9194557612757,
-    "arena.agent": -0.012068119493360834,
+    "arena.agent": -0.010161660565182572,
     "llmstats.general": 48.86,
     "llmstats.agents": 34.2,
     "llmstats.code": 35.77,
@@ -48445,7 +48497,7 @@
     "arena.diagram": 1321.7592625009172,
     "arena.ocr": 1319.5723974360417,
     "arena.search": 1260.9194557612757,
-    "arena.agent": -0.012068119493360834,
+    "arena.agent": -0.010161660565182572,
     "llmstats.general": 48.86,
     "llmstats.agents": 34.2,
     "llmstats.code": 35.77,
@@ -48600,7 +48652,7 @@
    "task_cost": null,
    "metrics": {
     "arena.webdev": 1565.2181925660714,
-    "arena.agent": -0.01418360120297961,
+    "arena.agent": -0.0169365461160376,
     "llmstats.general": 40.72,
     "llmstats.agents": 29.26,
     "llmstats.code": 26.3,
@@ -48755,7 +48807,7 @@
    "metrics": {
     "arena.webdev": 1740.9468341694271,
     "arena.image_to_webdev": 1676.2453664588327,
-    "arena.agent": 0.057563335945113675,
+    "arena.agent": 0.0537546558198586,
     "llmstats.general": 49.62,
     "llmstats.agents": 37.55,
     "llmstats.code": 36.86,
@@ -48851,9 +48903,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.3,
+    "input": 0.25,
     "output": 1.0,
-    "blended": 0.475,
+    "blended": 0.4375,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -48875,9 +48927,9 @@
     "arena.multilingual": 1420.1692199240015,
     "arena.factuality": 1439.7031566630462,
     "arena.webdev": 1437.5292761323738,
-    "arena.agent": -0.1076615704415059,
+    "arena.agent": -0.11193392334696008,
     "x.context": 1048576,
-    "x.price": 0.475
+    "x.price": 0.4375
    },
    "where": {
     "openrouter": "reflection/beam-1.0-501b-a23b",
@@ -49465,7 +49517,7 @@
     "arena.vision": 1264.4833086872602,
     "arena.diagram": 1299.6985554917305,
     "arena.ocr": 1278.0383742132817,
-    "arena.agent": -0.06139681392101856,
+    "arena.agent": -0.05979788216637964,
     "llmstats.general": 38.33,
     "llmstats.agents": 27.83,
     "llmstats.code": 22.97,
@@ -49538,7 +49590,7 @@
     "arena.vision": 1264.4833086872602,
     "arena.diagram": 1299.6985554917305,
     "arena.ocr": 1278.0383742132817,
-    "arena.agent": -0.06139681392101856,
+    "arena.agent": -0.05979788216637964,
     "llmstats.general": 38.33,
     "llmstats.agents": 27.83,
     "llmstats.code": 22.97,
@@ -49750,7 +49802,7 @@
    "metrics": {
     "arena.webdev": 1654.8010080994547,
     "arena.image_to_webdev": 1620.7079279005827,
-    "arena.agent": 0.05968046205843651,
+    "arena.agent": 0.055549051404259156,
     "llmstats.general": 47.24,
     "llmstats.agents": 32.9,
     "llmstats.code": 35.44,
@@ -49990,7 +50042,7 @@
     "arena.multilingual": 1431.529447523562,
     "arena.factuality": 1452.1994280010729,
     "arena.webdev": 1414.319971390222,
-    "arena.agent": -0.2326066218506682,
+    "arena.agent": -0.24016762818006365,
     "llmstats.general": 35.61,
     "llmstats.agents": 17.91,
     "llmstats.code": 24.89,
@@ -50049,9 +50101,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.06,
-    "output": 0.24,
-    "blended": 0.105,
+    "input": 0.075,
+    "output": 0.3,
+    "blended": 0.1312,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -50074,7 +50126,7 @@
     "arena.diagram": 1205.417972719708,
     "arena.ocr": 1186.8001380227697,
     "arena.document": 1381.1378684334818,
-    "arena.agent": -0.09147631631196416,
+    "arena.agent": -0.07298306132411209,
     "llmstats.general": 38.76,
     "llmstats.agents": 24.44,
     "llmstats.code": 28.35,
@@ -50096,7 +50148,7 @@
     "llmstats.deepswe": 48.2,
     "epoch.eci": 151.58,
     "x.context": 1048576,
-    "x.price": 0.105
+    "x.price": 0.1312
    },
    "where": {
     "openrouter": "thinkingmachines/inkling-2-mini",
@@ -50197,7 +50249,7 @@
     "arena.diagram": 1276.4935307556675,
     "arena.ocr": 1253.0139241824509,
     "arena.document": 1432.1572028274666,
-    "arena.agent": -0.0016155580755773703,
+    "arena.agent": -0.0017640885698154856,
     "llmstats.general": 46.44,
     "llmstats.agents": 32.62,
     "llmstats.code": 36.14,
@@ -50284,7 +50336,7 @@
     "arena.vision": 1236.1352351250296,
     "arena.diagram": 1253.6988865052535,
     "arena.ocr": 1242.166882806609,
-    "arena.agent": -0.22366940799432944,
+    "arena.agent": -0.23657062419386166,
     "llmstats.general": 36.76,
     "llmstats.agents": 20.99,
     "llmstats.code": 27.49,
@@ -50375,7 +50427,7 @@
     "arena.multilingual": 1431.529447523562,
     "arena.factuality": 1452.1994280010729,
     "arena.webdev": 1414.319971390222,
-    "arena.agent": -0.2326066218506682,
+    "arena.agent": -0.24016762818006365,
     "llmstats.general": 35.61,
     "llmstats.agents": 17.91,
     "llmstats.code": 24.89,
@@ -50577,7 +50629,7 @@
     "arena.multilingual": 1358.7201030260858,
     "arena.factuality": 1414.711384622695,
     "arena.webdev": 1369.1156546236334,
-    "arena.agent": -0.2813876954278126,
+    "arena.agent": -0.27372100216799644,
     "llmstats.general": 33.01,
     "llmstats.agents": 9.66,
     "llmstats.code": 19.65,
@@ -51698,7 +51750,7 @@
    },
    "task_cost": null,
    "metrics": {
-    "arena.agent": 0.000581394410772639,
+    "arena.agent": 0.001581075266462823,
     "llmstats.general": 42.44,
     "llmstats.agents": 32.16,
     "llmstats.code": 30.95,
@@ -51821,7 +51873,7 @@
     "arena.vision": 1230.3173205958192,
     "arena.diagram": 1257.0499200121412,
     "arena.ocr": 1242.403522961167,
-    "arena.agent": 0.019955581709752215,
+    "arena.agent": 0.020354123244499284,
     "llmstats.general": 44.33,
     "llmstats.agents": 32.13,
     "llmstats.code": 32.48,
@@ -51933,7 +51985,7 @@
     "arena.vision": 1257.8926006755673,
     "arena.diagram": 1270.1394503913077,
     "arena.ocr": 1270.5906500623873,
-    "arena.agent": -0.01898156282060921,
+    "arena.agent": -0.02145238919076681,
     "llmstats.general": 43.29,
     "llmstats.agents": 30.75,
     "llmstats.code": 31.97,
@@ -52050,7 +52102,7 @@
     "arena.vision": 1265.4847474729388,
     "arena.diagram": 1285.508569877414,
     "arena.ocr": 1273.5751988711622,
-    "arena.agent": 0.0026234097229310893,
+    "arena.agent": -0.00034718620998730075,
     "llmstats.general": 47.13,
     "llmstats.agents": 34.97,
     "llmstats.code": 36.67,
@@ -52951,7 +53003,7 @@
     "arena.multilingual": 1461.7175663303963,
     "arena.factuality": 1462.6703305121907,
     "arena.webdev": 1607.7209992046542,
-    "arena.agent": -0.017753679068374023,
+    "arena.agent": -0.015781952712972457,
     "epoch.swebench": 0.787,
     "llmstats.general": 43.25,
     "llmstats.agents": 27.13,
@@ -53147,7 +53199,7 @@
     "arena.vision": 1296.3732509368374,
     "arena.diagram": 1319.741003404784,
     "arena.ocr": 1306.4552717599645,
-    "arena.agent": -0.05054822291248447,
+    "arena.agent": -0.0458780636600136,
     "llmstats.general": 47.19,
     "llmstats.agents": 32.82,
     "llmstats.code": 30.22,
@@ -53391,7 +53443,7 @@
     "arena.multilingual": 1468.206147019836,
     "arena.factuality": 1467.8455246102844,
     "arena.webdev": 1621.872408011038,
-    "arena.agent": -0.0075571540446426845,
+    "arena.agent": -0.003962062106529413,
     "llmstats.general": 48.83,
     "llmstats.agents": 35.18,
     "llmstats.code": 37.56,
@@ -53489,7 +53541,7 @@
    "task_cost": null,
    "metrics": {
     "arena.webdev": 1690.506196113254,
-    "arena.agent": -0.0001316227033346316,
+    "arena.agent": 0.005375011921425083,
     "epoch.eci": 156.77,
     "x.context": 1048576,
     "x.price": 2.15
@@ -53573,14 +53625,14 @@
    "reasoning": true,
    "price": {
     "input": 0.0356,
-    "output": 0.0784,
-    "blended": 0.0463,
+    "output": 0.0815,
+    "blended": 0.0471,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
    "metrics": {
     "x.context": 1048576,
-    "x.price": 0.0463
+    "x.price": 0.0471
    },
    "where": {
     "openrouter": "z-ai/glm-flash-latest"
