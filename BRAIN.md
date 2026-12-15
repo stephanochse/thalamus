@@ -1,4 +1,4 @@
-# The brain, week of 2026-12-14
+# The brain, week of 2026-12-15
 
 Thalamus checks its own inputs every week before it trusts them, keeps a memory of past weeks and writes down here what it learned. The weekly sync rewrites this page. How each check works is at the bottom.
 

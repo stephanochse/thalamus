@@ -1,5 +1,11 @@
 # Weekly changes
 
+## 2026-12-15
+
+Sources: 6 ok.
+
+No pick changes this week.
+
 ## 2026-12-14
 
 Sources: 6 ok.

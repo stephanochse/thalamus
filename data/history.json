@@ -14081,7 +14081,7 @@
    }
   },
   {
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "jobs": {
     "general": [
      [
@@ -14838,14 +14838,14 @@
       "GLM 5.3 (Max)"
      ],
      [
-      "openai/gpt-6.1-sol@max",
-      87.4,
-      "GPT-6.1 Sol (Max)"
-     ],
-     [
       "moonshotai/kimi-k3@max",
       87.4,
       "Kimi K3 (Max)"
+     ],
+     [
+      "openai/gpt-6.1-sol@max",
+      87.4,
+      "GPT-6.1 Sol (Max)"
      ],
      [
       "meta/muse-wonder@max",
