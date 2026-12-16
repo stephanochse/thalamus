@@ -1,5 +1,24 @@
 # Weekly changes
 
+## 2026-12-16
+
+Sources: 6 ok.
+
+Pick changes:
+
+- Negotiation, debate and persuasion, budget: GLM 5.3 Flash -> Gemma 4 26B A4B
+- Business, finance and analysis, budget: GLM 5.3 Flash -> DeepSeek V4 Flash 0423
+- Following instructions and structured output, budget: GLM 5.3 Flash -> Gemma 4 26B A4B
+- Backends, SaaS and system design, budget: GLM 5.3 Flash -> Gemma 4 26B A4B
+- Games, 3D and interactive scenes, best: GPT-6 Astra (Max) -> GPT-6.3 Astra (Max)
+- Games, 3D and interactive scenes, value: Qwen3.7 Plus -> GPT-6.3 Astra (Max)
+- Games, 3D and interactive scenes, budget: GLM 5.3 Flash -> Qwen3.7 Plus
+- Decks, slides and one-pagers, budget: GLM 5.3 Flash -> DeepSeek V4 Flash 0423
+- Bulk work at the lowest price, value: Gemini 4 Neon -> Gemini 4 Neon (High)
+- Bulk work at the lowest price, budget: GLM 5.3 Flash -> DeepSeek V4.1 Flash 1017
+
+Newly scored (2): Qwen3.8 Flash Next (Alibaba (Qwen)), Tencent Hy4 (Tencent)
+
 ## 2026-12-15
 
 Sources: 6 ok.

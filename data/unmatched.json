@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "note": "Add an entry to data/aliases.json to merge these.",
  "records": [
   {
@@ -1288,12 +1288,6 @@
   },
   {
    "source": "arena",
-   "source_id": "llm:Qwen3.8-Flash-Next",
-   "name": "Qwen3.8-Flash-Next",
-   "lab": "alibaba"
-  },
-  {
-   "source": "arena",
    "source_id": "llm:Ergo",
    "name": "Ergo",
    "lab": "amazon"
@@ -2314,6 +2308,12 @@
   },
   {
    "source": "epoch",
+   "source_id": "Tencent Hy4",
+   "name": "Tencent Hy4",
+   "lab": "Tencent"
+  },
+  {
+   "source": "epoch",
    "source_id": "GPT-5 Pro",
    "name": "GPT-5 Pro",
    "lab": "OpenAI"
@@ -2380,12 +2380,6 @@
   },
   {
    "source": "epoch",
-   "source_id": "phi-3-medium 14B",
-   "name": "phi-3-medium 14B",
-   "lab": "Microsoft"
-  },
-  {
-   "source": "epoch",
    "source_id": "Claude Instant",
    "name": "Claude Instant",
    "lab": "Anthropic"
@@ -2395,6 +2389,12 @@
    "source_id": "PaLM 2-L",
    "name": "PaLM 2-L",
    "lab": null
+  },
+  {
+   "source": "epoch",
+   "source_id": "phi-3-medium 14B",
+   "name": "phi-3-medium 14B",
+   "lab": "Microsoft"
   },
   {
    "source": "epoch",
@@ -2452,15 +2452,15 @@
   },
   {
    "source": "epoch",
-   "source_id": "Nemotron-4 15B",
-   "name": "Nemotron-4 15B",
-   "lab": "Nvidia"
-  },
-  {
-   "source": "epoch",
    "source_id": "Falcon 2 11B",
    "name": "Falcon 2 11B",
    "lab": "Technology Innovation Institute"
+  },
+  {
+   "source": "epoch",
+   "source_id": "Nemotron-4 15B",
+   "name": "Nemotron-4 15B",
+   "lab": "Nvidia"
   },
   {
    "source": "epoch",

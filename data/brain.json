@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "week": "2026-W51",
  "trust": {
   "arena": {
    "trust": 1.0,
-   "agreement": 0.567,
+   "agreement": 0.568,
    "baseline": 0.591,
    "previous": 1.0,
    "weeks": 7,
@@ -12,8 +12,8 @@
   },
   "epoch": {
    "trust": 1.0,
-   "agreement": 0.786,
-   "baseline": 0.809,
+   "agreement": 0.788,
+   "baseline": 0.81,
    "previous": 1.0,
    "weeks": 7,
    "flagged": 0
