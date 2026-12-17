@@ -1,5 +1,50 @@
 # Weekly changes
 
+## 2026-12-17
+
+Sources: 6 ok.
+
+Pick changes:
+
+- Everyday questions and chat, best: Gemini 4 Carbon (High) -> GPT-6.3 Astra (Max)
+- Everyday questions and chat, value: Gemini 4 Neon (High) -> Gemini 4 Neon (xHigh)
+- Everyday questions and chat, budget: GLM 5.3 Flash -> GLM 5.3 (Max)
+- Negotiation, debate and persuasion, value: Gemini 4 Neon (High) -> Gemini 4 Neon (xHigh)
+- Negotiation, debate and persuasion, budget: Gemma 4 26B A4B -> GLM 5.3 Flash
+- Learning a skill and being taught, value: Gemini 4 Neon (High) -> Gemini 4 Neon (xHigh)
+- Strategy, plans and decisions, value: GPT-6.1 Sol (Max) -> Gemini 4 Neon (xHigh)
+- Business, finance and analysis, best: Gemini 4 Carbon (High) -> GPT-6.3 Astra (Max)
+- Business, finance and analysis, value: Muse Spark 1.2 (xHigh) -> Gemini 4 Neon (xHigh)
+- Business, finance and analysis, budget: DeepSeek V4 Flash 0423 -> GLM 5.3 Flash
+- Legal and compliance, value: Gemini 4 Hydrogen (High) -> Gemini 4 Neon (xHigh)
+- Legal and compliance, budget: DeepSeek V3.1 Terminus (Thinking) -> Muse Ember (Max)
+- Health and medical, value: Gemini 4 Neon (High) -> Gemini 4 Neon (xHigh)
+- Health and medical, budget: GLM 5.3 (Max) -> Muse Ember (Max)
+- Research and facts, best: Claude Opus 5 (Max) -> Claude Opus 5 (High)
+- Math and hard reasoning, best: Claude Fable 5.1 (Max) -> Claude Fable 5.2 (Max)
+- Writing, copy and voice, best: Gemini 4 Argon (High) -> Gemini 4 Carbon (High)
+- Writing, copy and voice, value: Gemini 4 Neon (High) -> Gemini 4 Neon (xHigh)
+- Personality and conversation, best: Gemini 4 Carbon (High) -> GPT-6.3 Astra (Max)
+- Personality and conversation, value: Gemini 4 Neon (High) -> Gemini 4 Neon (xHigh)
+- Translation and other languages, best: Gemini 4 Carbon (High) -> GPT-6.3 Astra (Max)
+- Translation and other languages, value: Gemini 3.7 Flash (High) -> Gemini 4 Neon (xHigh)
+- Following instructions and structured output, value: Gemini 3.8 Flash (High) -> Gemini 4 Hydrogen (xHigh)
+- Writing code, best: Gemini 4 Carbon (High) -> GPT-6.3 Astra (Max)
+- Writing code, value: Claude Sonnet 5.5 (xHigh) -> GPT-6.3 Astra (Max)
+- Writing code, budget: GLM 5.3 Flash -> Kimi K3.1 Pro (Max)
+- Backends, SaaS and system design, best: Gemini 4 Carbon (High) -> GPT-6.3 Astra (Max)
+- Backends, SaaS and system design, value: MiMo-V2.6-Pro -> Gemini 4 Neon (xHigh)
+- Backends, SaaS and system design, budget: Gemma 4 26B A4B -> GLM 5.3 Flash
+- Code review and debugging, best: Gemini 4 Carbon (High) -> GPT-6.3 Astra (Max)
+- Code review and debugging, value: Gemini 4 Neon (High) -> Gemini 4 Carbon (High)
+- Code review and debugging, budget: GLM 5.3 Flash -> Muse Ember (Max)
+- Decks, slides and one-pagers, best: Gemini 4 Carbon (High) -> GPT-6.3 Astra (Max)
+- Decks, slides and one-pagers, value: Gemini 4 Hydrogen (High) -> Claude Opus 5.5 (High)
+- Decks, slides and one-pagers, budget: DeepSeek V4 Flash 0423 -> GLM 5.3 Flash
+- Bulk work at the lowest price, value: Gemini 4 Neon (High) -> Gemini 4 Neon
+
+Newly scored (4): Muse Ember 1.1 (Meta), Ampersand v0.1 (humans&), ERNIE 5.5 Flash Base (Baidu), Gemma 4 31B IT QAT (Google)
+
 ## 2026-12-16
 
 Sources: 6 ok.
