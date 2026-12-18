@@ -1,5 +1,17 @@
 # Weekly changes
 
+## 2026-12-18
+
+Sources: 6 ok.
+
+Pick changes:
+
+- Tool use and multi-step agents, budget: Claude Sonnet 5.5 (Max) -> Muse Spark 1.1 (xHigh)
+- Video editing, best: Wan 3.0 -> Muse Video 2
+- Bulk work at the lowest price, budget: DeepSeek V4.1 Flash 1017 -> GLM 5.3 Flash
+
+Newly scored (3): Muse Ember 1.0 (Meta), Muse Image 2 (Meta), Muse Video 2 (Meta)
+
 ## 2026-12-17
 
 Sources: 6 ok.

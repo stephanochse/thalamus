@@ -1,4 +1,4 @@
-# The brain, week of 2026-12-17
+# The brain, week of 2026-12-18
 
 Thalamus checks its own inputs every week before it trusts them, keeps a memory of past weeks and writes down here what it learned. The weekly sync rewrites this page. How each check works is at the bottom.
 
@@ -12,10 +12,11 @@ Thalamus checks its own inputs every week before it trusts them, keeps a memory 
 - Gemini 4 Neon (xHigh) up 8 places to #2 for games, 3d and interactive scenes
 - Claude Opus 4.7 (Max) up 7 places to #7 for writing code
 - Claude Opus 4.7 (Max) up 7 places to #2 for backends, saas and system design
+- Gemma 4 26B A4B up 7 places to #6 for bulk work at the lowest price
 - Muse Wonder (Max) up 5 places to #10 for math and hard reasoning
-- Claude Opus 4.7 (Max) up 5 places to #8 for autonomous coding agents
 - Gemini 4 Hydrogen (xHigh) up 4 places to #10 for business, finance and analysis
 - GPT-6.2 Sol (Max) up 4 places to #7 for math and hard reasoning
+- Claude Opus 4.7 (Max) up 4 places to #9 for autonomous coding agents
 - Gemini 4 Hydrogen (xHigh) up 4 places to #8 for decks, slides and one-pagers
 - Muse Spark 1.3 (Max) up 3 places to #8 for health and medical
 - Gemini 4 Hydrogen (xHigh) up 3 places to #9 for writing, copy and voice
@@ -26,10 +27,10 @@ Agreement is the rank correlation between one source's view of every job and all
 
 | Source | Agreement this week | Usual | Trust | Last week |
 |---|---|---|---|---|
-| arena | 0.584 | 0.596 | 1.0 | 1.0 |
+| arena | 0.585 | 0.596 | 1.0 | 1.0 |
 | epoch | 0.806 | 0.815 | 1.0 | 1.0 |
-| llmstats | 0.55 | 0.563 | 1.0 | 1.0 |
-| tau2 | 0.653 | 0.666 | 1.0 | 1.0 |
+| llmstats | 0.554 | 0.565 | 1.0 | 1.0 |
+| tau2 | 0.707 | 0.682 | 1.0 | 1.0 |
 | vectara | -0.248 | -0.239 | 1.0 | 1.0 |
 
 ## Left out this week
@@ -40,22 +41,22 @@ Agreement is the rank correlation between one source's view of every job and all
 
 | Lab | Jobs won | Top 3 in | Strongest at |
 |---|---|---|---|
-| OpenAI | 15 | 20 | Everyday questions and chat (GPT-6.3 Astra (Max)), 100% of the top score |
+| OpenAI | 15 | 21 | Everyday questions and chat (GPT-6.3 Astra (Max)), 100% of the top score |
 | Anthropic | 7 | 12 | Research and facts (Claude Opus 5 (High)), 100% of the top score |
-| Google | 5 | 18 | Negotiation, debate and persuasion (Gemini 4 Carbon (High)), 100% of the top score |
-| Alibaba (Qwen) | 2 | 4 | Following instructions and structured output (Qwen3.8 Max (xHigh)), 100% of the top score |
-| Meta | 1 | 3 | Video from text (Muse Video), 100% of the top score |
+| Google | 5 | 17 | Negotiation, debate and persuasion (Gemini 4 Carbon (High)), 100% of the top score |
+| Meta | 2 | 4 | Video from text (Muse Video), 100% of the top score |
+| Alibaba (Qwen) | 1 | 4 | Following instructions and structured output (Qwen3.8 Max (xHigh)), 100% of the top score |
 | Zhipu (Z.ai) | 1 | 1 | Bulk work at the lowest price (GLM 5.3 Flash), 100% of the top score |
 | Kuaishou (Kling) | 1 | 1 | Animate an image into video (kling-4.0-20261103), 100% of the top score |
-| ByteDance | 0 | 1 | Video editing (Dreamina Seedance 2.5), 98% of the top score |
-| DeepSeek | 0 | 1 | Bulk work at the lowest price (DeepSeek V4 Flash 0423), 92% of the top score |
+| Microsoft | 0 | 1 | Image editing (MAI-Image-2.7), 89% of the top score |
 | hidream | 0 | 1 | Animate an image into video (HiDream-O1-Video-1.0), 88% of the top score |
+| ByteDance | 0 | 1 | Video editing (Dreamina Seedance 2.5), 86% of the top score |
 | Moonshot AI | 0 | 0 | Research and facts (Kimi K3.1 Pro (Max)), 93% of the top score |
+| Thinking Machines | 0 | 0 | Bulk work at the lowest price (Inkling 2 Mini), 91% of the top score |
 | Xiaomi | 0 | 0 | Backends, SaaS and system design (MiMo-V2.6-Pro), 89% of the top score |
-| Microsoft | 0 | 0 | Image editing (MAI-Image-2.7), 88% of the top score |
-| Thinking Machines | 0 | 0 | Bulk work at the lowest price (Inkling 2 Small), 87% of the top score |
-| xAI | 0 | 0 | Animate an image into video (Grok Imagine Video 1.5), 87% of the top score |
-| Black Forest Labs | 0 | 0 | Animate an image into video (FLUX 3 Video), 86% of the top score |
+| DeepSeek | 0 | 0 | Bulk work at the lowest price (DeepSeek V4 Flash 0423), 89% of the top score |
+| xAI | 0 | 0 | Animate an image into video (Grok Imagine Video 1.5), 88% of the top score |
+| Black Forest Labs | 0 | 0 | Animate an image into video (FLUX 3 Video), 88% of the top score |
 
 ## What it can't judge well yet
 
@@ -84,7 +85,7 @@ Models a source scored that the brain couldn't tie to a callable model. An entry
 - Grok 4.20 Beta 1 (xAI): 17 signals, id `arena:grok-4.20-1`
 - GPT-5.5 Instant (OpenAI): 31 signals, id `arena:gpt-5.5-instant`
 - ERNIE 5.1 (Baidu): 17 signals, id `arena:ernie-5.1`
-- MiMo-V2.5-Pro (Xiaomi): 36 signals, id `arena:mimo-v-2.5-pro`
+- MiMo-V2.5-Pro (Xiaomi): 35 signals, id `arena:mimo-v-2.5-pro`
 - Qwen3.5-Max-Preview (Alibaba (Qwen)): 16 signals, id `arena:qwen-3.5-max`
 - Grok 4.1 (xAI): 20 signals, id `arena:grok-4.1`
 - Qwen3.6-Max-Preview (Alibaba (Qwen)): 19 signals, id `arena:qwen-3.6-max`

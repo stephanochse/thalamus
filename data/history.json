@@ -14081,7 +14081,7 @@
    }
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "jobs": {
     "general": [
      [
@@ -15198,14 +15198,14 @@
       "Qwen3-Max-Preview (Thinking)"
      ],
      [
+      "z-ai/glm-5.3-flash",
+      69.2,
+      "GLM 5.3 Flash"
+     ],
+     [
       "z-ai/glm-5.3@max",
       68.4,
       "GLM 5.3 (Max)"
-     ],
-     [
-      "z-ai/glm-5.3-flash",
-      68.3,
-      "GLM 5.3 Flash"
      ],
      [
       "openai/gpt-6.3-astra@max",
@@ -15216,6 +15216,11 @@
       "google/gemini-4-neon@xhigh",
       67.8,
       "Gemini 4 Neon (xHigh)"
+     ],
+     [
+      "google/gemma-4-26b-a4b-it",
+      67.5,
+      "Gemma 4 26B A4B"
      ],
      [
       "google/gemini-3.8-flash@high",
@@ -15231,11 +15236,6 @@
       "meta/muse-ember@max",
       66.8,
       "Muse Ember (Max)"
-     ],
-     [
-      "xiaomi/mimo-v2.6-pro",
-      66.8,
-      "MiMo-V2.6-Pro"
      ]
     ],
     "code-build": [
@@ -15399,18 +15399,18 @@
       "Claude Fable 5.2 (Max)"
      ],
      [
-      "anthropic/claude-opus-5.5@max",
-      84.8,
-      "Claude Opus 5.5 (Max)"
-     ],
-     [
       "openai/gpt-6.3-astra@max",
-      83.3,
+      89.2,
       "GPT-6.3 Astra (Max)"
      ],
      [
+      "anthropic/claude-opus-5.5@max",
+      85.6,
+      "Claude Opus 5.5 (Max)"
+     ],
+     [
       "google/gemini-4-neon@xhigh",
-      81.3,
+      82.0,
       "Gemini 4 Neon (xHigh)"
      ],
      [
@@ -15420,13 +15420,18 @@
      ],
      [
       "anthropic/claude-sonnet-5.5@max",
-      72.2,
+      72.4,
       "Claude Sonnet 5.5 (Max)"
      ],
      [
       "openai/gpt-6-astra@max",
-      71.3,
+      71.2,
       "GPT-6 Astra (Max)"
+     ],
+     [
+      "openai/gpt-6.2-astra@max",
+      68.9,
+      "GPT-6.2 Astra (Max)"
      ],
      [
       "anthropic/claude-opus-4.7@max",
@@ -15434,39 +15439,34 @@
       "Claude Opus 4.7 (Max)"
      ],
      [
+      "google/gemini-4-argon@high",
+      67.0,
+      "Gemini 4 Argon (High)"
+     ],
+     [
       "openai/gpt-5.5@xhigh",
       66.8,
       "GPT-5.5 (xHigh)"
      ],
      [
-      "openai/gpt-6.2-astra@max",
-      66.8,
-      "GPT-6.2 Astra (Max)"
-     ],
-     [
-      "google/gemini-4-argon@high",
-      66.6,
-      "Gemini 4 Argon (High)"
-     ],
-     [
       "anthropic/claude-fable-5.1@max",
-      66.3,
+      66.1,
       "Claude Fable 5.1 (Max)"
      ],
      [
       "google/gemini-4-hydrogen@xhigh",
-      64.7,
+      64.5,
       "Gemini 4 Hydrogen (xHigh)"
      ],
      [
       "openai/gpt-6.1-sol@max",
-      64.1,
+      64.3,
       "GPT-6.1 Sol (Max)"
      ],
      [
-      "arena:muse-wonder-full@max",
-      63.5,
-      "Muse Wonder Full (Max)"
+      "anthropic/claude-opus-5@max",
+      62.1,
+      "Claude Opus 5 (Max)"
      ]
     ],
     "code-review": [
@@ -15707,19 +15707,19 @@
       "Claude Fable 5.2 (Max)"
      ],
      [
+      "openai/gpt-6.3-astra@max",
+      87.1,
+      "GPT-6.3 Astra (Max)"
+     ],
+     [
       "google/gemini-4-neon@xhigh",
-      82.5,
+      83.1,
       "Gemini 4 Neon (xHigh)"
      ],
      [
       "anthropic/claude-opus-5.5@max",
-      82.4,
+      83.1,
       "Claude Opus 5.5 (Max)"
-     ],
-     [
-      "openai/gpt-6.3-astra@max",
-      82.1,
-      "GPT-6.3 Astra (Max)"
      ],
      [
       "google/gemini-4-carbon@high",
@@ -15728,18 +15728,23 @@
      ],
      [
       "anthropic/claude-sonnet-5.5@max",
-      73.2,
+      73.3,
       "Claude Sonnet 5.5 (Max)"
      ],
      [
       "openai/gpt-6-astra@max",
-      72.7,
+      72.6,
       "GPT-6 Astra (Max)"
      ],
      [
       "openai/gpt-6.2-astra@max",
-      70.5,
+      72.3,
       "GPT-6.2 Astra (Max)"
+     ],
+     [
+      "meta/muse-spark-1.1@xhigh",
+      71.9,
+      "Muse Spark 1.1 (xHigh)"
      ],
      [
       "anthropic/claude-opus-4.8@max",
@@ -15747,34 +15752,29 @@
       "Claude Opus 4.8 (Max)"
      ],
      [
+      "anthropic/claude-opus-5@max",
+      65.4,
+      "Claude Opus 5 (Max)"
+     ],
+     [
       "google/gemini-4-hydrogen@xhigh",
-      65.5,
+      65.3,
       "Gemini 4 Hydrogen (xHigh)"
      ],
      [
       "anthropic/claude-fable-5.1@max",
-      65.5,
+      65.3,
       "Claude Fable 5.1 (Max)"
      ],
      [
-      "anthropic/claude-opus-5@max",
-      64.7,
-      "Claude Opus 5 (Max)"
-     ],
-     [
-      "openai/gpt-6.1-terra@max",
-      64.5,
-      "GPT-6.1 Terra (Max)"
-     ],
-     [
       "google/gemini-4-argon@high",
-      64.2,
+      64.5,
       "Gemini 4 Argon (High)"
      ],
      [
-      "openai/gpt-5.5@xhigh",
-      64.0,
-      "GPT-5.5 (xHigh)"
+      "openai/gpt-6.1-terra@max",
+      64.4,
+      "GPT-6.1 Terra (Max)"
      ]
     ],
     "vision": [
@@ -15939,12 +15939,12 @@
      ],
      [
       "arena:gpt-image-2@medium",
-      91.4,
+      91.3,
       "GPT-Image-2 (Medium)"
      ],
      [
       "arena:gpt-image-2.6-flare@medium",
-      89.9,
+      90.2,
       "GPT-Image-2.6 Flare (Medium)"
      ],
      [
@@ -15959,7 +15959,7 @@
      ],
      [
       "arena:ideogram-4.0",
-      45.9,
+      45.7,
       "Ideogram 4.0"
      ],
      [
@@ -15969,12 +15969,12 @@
      ],
      [
       "arena:recraft-v-4.1-utility-pro",
-      39.0,
+      39.1,
       "Recraft V4.1 Utility Pro"
      ],
      [
       "arena:cosmos-3-super-text-2image",
-      37.7,
+      37.8,
       "Cosmos3-Super-Text2Image"
      ],
      [
@@ -15999,7 +15999,7 @@
      ],
      [
       "arena:krea-2-medium",
-      29.3,
+      29.5,
       "Krea 2 Medium"
      ],
      [
@@ -16021,12 +16021,12 @@
      ],
      [
       "arena:gpt-image-2.6-flare@medium",
-      90.8,
+      90.7,
       "GPT-Image-2.6 Flare (Medium)"
      ],
      [
       "arena:qwen-image-3.0-pro",
-      62.3,
+      62.4,
       "Qwen-Image-3.0-Pro"
      ],
      [
@@ -16036,7 +16036,7 @@
      ],
      [
       "arena:ideogram-4.0",
-      50.9,
+      50.7,
       "Ideogram 4.0"
      ],
      [
@@ -16051,12 +16051,12 @@
      ],
      [
       "arena:grok-imagine-image-pro",
-      39.8,
+      39.9,
       "Grok Imagine Image Pro"
      ],
      [
       "arena:recraft-v-4.1-utility-pro",
-      37.8,
+      37.9,
       "Recraft V4.1 Utility Pro"
      ],
      [
@@ -16071,7 +16071,7 @@
      ],
      [
       "arena:recraft-v-4.1-pro",
-      33.3,
+      33.4,
       "Recraft V4.1 Pro"
      ],
      [
@@ -16093,27 +16093,27 @@
      ],
      [
       "arena:gpt-image-2.6-flare@medium",
-      91.1,
+      91.8,
       "GPT-Image-2.6 Flare (Medium)"
      ],
      [
       "arena:gpt-image-2@medium",
-      90.5,
+      90.4,
       "GPT-Image-2 (Medium)"
      ],
      [
       "arena:qwen-image-3.0-pro",
-      61.5,
+      61.3,
       "Qwen-Image-3.0-Pro"
      ],
      [
       "arena:gpt-image-1.5@high",
-      58.1,
+      58.0,
       "GPT-Image-1.5 (High Fidelity)"
      ],
      [
       "arena:ideogram-4.0",
-      47.4,
+      47.1,
       "Ideogram 4.0"
      ],
      [
@@ -16128,12 +16128,12 @@
      ],
      [
       "arena:grok-imagine-image-pro",
-      39.6,
+      39.5,
       "Grok Imagine Image Pro"
      ],
      [
       "arena:cosmos-3-super-text-2image",
-      39.1,
+      39.2,
       "Cosmos3-Super-Text2Image"
      ],
      [
@@ -16153,12 +16153,12 @@
      ],
      [
       "arena:krea-2-medium",
-      31.9,
+      32.1,
       "Krea 2 Medium"
      ],
      [
       "arena:imagen-4",
-      31.3,
+      31.2,
       "Imagen 4"
      ]
     ],
@@ -16174,28 +16174,33 @@
       "GPT-Image-2.5 Flare"
      ],
      [
-      "arena:gemini-nano-banana-3",
-      90.0,
-      "Gemini Nano Banana 3"
-     ],
-     [
       "arena:mai-image-2.7",
-      88.2,
+      88.6,
       "MAI-Image-2.7"
      ],
      [
+      "arena:gemini-nano-banana-3",
+      87.4,
+      "Gemini Nano Banana 3"
+     ],
+     [
+      "arena:muse-image-2",
+      84.4,
+      "Muse Image 2"
+     ],
+     [
       "arena:grok-imagine-image-2.0",
-      78.8,
+      78.9,
       "Grok Imagine Image 2.0"
      ],
      [
       "arena:mai-image-2.6",
-      75.9,
+      76.0,
       "MAI-Image-2.6"
      ],
      [
       "arena:seedream-5.5",
-      73.2,
+      74.0,
       "Seedream 5.5"
      ],
      [
@@ -16205,7 +16210,7 @@
      ],
      [
       "arena:krea-3-ultra",
-      71.5,
+      71.6,
       "Krea 3 Ultra"
      ],
      [
@@ -16215,7 +16220,7 @@
      ],
      [
       "arena:muse-image",
-      68.7,
+      68.6,
       "Muse Image"
      ],
      [
@@ -16225,18 +16230,13 @@
      ],
      [
       "arena:grok-imagine-image",
-      66.6,
+      66.5,
       "Grok Imagine Image"
      ],
      [
       "arena:gemini-3-pro-image",
       66.4,
       "Gemini 3 Pro Image"
-     ],
-     [
-      "arena:chatgpt-image@high",
-      65.5,
-      "ChatGPT Image Latest (High Fidelity, 20251216)"
      ]
     ],
     "video-gen": [
@@ -16247,22 +16247,22 @@
      ],
      [
       "arena:sora-2-pro",
-      79.9,
+      80.1,
       "Sora 2 Pro"
      ],
      [
       "arena:sora-2",
-      74.3,
+      74.5,
       "Sora 2"
      ],
      [
       "arena:runway-gen-4.5",
-      48.0,
+      48.1,
       "Runway Gen-4.5"
      ],
      [
       "arena:kandinsky-5.0-video-pro",
-      36.8,
+      36.9,
       "Kandinsky 5.0 Video Pro"
      ],
      [
@@ -16289,124 +16289,129 @@
      ],
      [
       "arena:gemini-omni-1.1-flash",
-      97.0,
+      97.5,
       "Gemini Omni 1.1 Flash"
      ],
      [
       "arena:hidream-o-1-video-1.0",
-      87.8,
+      88.0,
       "HiDream-O1-Video-1.0"
      ],
      [
       "arena:grok-imagine-video-1.5",
-      86.7,
+      87.7,
       "Grok Imagine Video 1.5"
      ],
      [
       "arena:flux-3-video",
-      86.2,
+      87.5,
       "FLUX 3 Video"
      ],
      [
       "arena:wan-2.7",
-      79.6,
+      79.9,
       "Wan 2.7"
      ],
      [
       "arena:veo-3.1",
-      70.6,
+      70.9,
       "Veo 3.1"
      ],
      [
       "arena:veo-3.1-fast",
-      66.8,
+      67.2,
       "Veo 3.1 Fast"
      ],
      [
       "arena:vidu-q-3-pro",
-      60.0,
+      60.3,
       "Vidu Q3 Pro"
      ],
      [
       "arena:kling-3.0-pro",
-      56.9,
+      57.3,
       "Kling 3.0 Pro"
      ],
      [
       "arena:veo-3",
-      50.6,
+      50.8,
       "Veo 3"
      ],
      [
       "arena:veo-3-fast",
-      49.4,
+      49.7,
       "Veo 3 Fast"
      ],
      [
       "arena:wan-2.5",
-      47.8,
+      47.9,
       "Wan 2.5 Preview"
      ],
      [
       "arena:wan-2.6",
-      44.1,
+      44.2,
       "Wan 2.6"
      ],
      [
       "arena:seedance-1.5-pro",
-      43.2,
+      43.5,
       "Seedance 1.5 Pro"
      ]
     ],
     "video-edit": [
      [
-      "arena:wan-3.0",
+      "arena:muse-video-2",
       100.0,
+      "Muse Video 2"
+     ],
+     [
+      "arena:wan-3.0",
+      89.9,
       "Wan 3.0"
      ],
      [
       "arena:dreamina-seedance-2.5",
-      97.9,
+      85.5,
       "Dreamina Seedance 2.5"
      ],
      [
       "arena:gemini-omni-1.2-flash",
-      88.0,
+      77.0,
       "Gemini Omni 1.2 Flash"
      ],
      [
-      "arena:gemini-omni-flash",
-      81.5,
-      "gemini-omni-flash"
-     ],
-     [
       "arena:minimax-h-3",
-      80.7,
+      76.8,
       "MiniMax H3"
      ],
      [
-      "arena:dreamina-seedance-2.0",
-      76.2,
-      "Dreamina Seedance 2.0"
+      "arena:gemini-omni-flash",
+      74.4,
+      "Gemini Omni Flash"
      ],
      [
       "arena:skyreels-v-4",
-      74.3,
+      66.5,
       "SkyReels V4"
      ],
      [
+      "arena:dreamina-seedance-2.0",
+      66.4,
+      "Dreamina Seedance 2.0"
+     ],
+     [
       "arena:happyhorse-1.0",
-      49.6,
+      44.4,
       "HappyHorse 1.0"
      ],
      [
       "arena:kling-o-3-pro",
-      32.5,
+      30.7,
       "Kling O3 Pro"
      ],
      [
       "arena:grok-imagine-video",
-      25.7,
+      22.3,
       "Grok Imagine Video"
      ],
      [
@@ -16440,13 +16445,18 @@
      ],
      [
       "z-ai/glm-5.3-flash",
-      63.6,
+      65.8,
       "GLM 5.3 Flash"
      ],
      [
       "arena:claude-opus-4@thinking",
       62.4,
       "Claude Opus 4 (Thinking 16K, 20250514)"
+     ],
+     [
+      "google/gemma-4-26b-a4b-it",
+      62.1,
+      "Gemma 4 26B A4B"
      ],
      [
       "arena:qwen-3-max",
@@ -16469,6 +16479,11 @@
       "GPT-4.5 Preview"
      ],
      [
+      "thinkingmachines/inkling-2-mini",
+      59.7,
+      "Inkling 2 Mini"
+     ],
+     [
       "arena:grok-4",
       59.2,
       "Grok 4"
@@ -16487,16 +16502,6 @@
       "openai/gpt-6-luna@max",
       58.3,
       "GPT-6 Luna (Max)"
-     ],
-     [
-      "google/gemma-4-26b-a4b-it",
-      58.1,
-      "Gemma 4 26B A4B"
-     ],
-     [
-      "z-ai/glm-5.3@max",
-      58.1,
-      "GLM 5.3 (Max)"
      ]
     ],
     "fast": []

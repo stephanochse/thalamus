@@ -6869,21 +6869,6 @@
   }
  },
  "current": {
-  "qwen/qwen4-35b-a3b": {
-   "arena.webdev": 1564.7600394954102,
-   "arena.agent": -0.01449801531691452,
-   "llmstats.general": 40.14,
-   "llmstats.agents": 26.75,
-   "llmstats.code": 21.99,
-   "llmstats.reasoning": 38.26,
-   "llmstats.tool_calling": 19.76,
-   "llmstats.vision": 1.54,
-   "llmstats.healthcare": 5.45,
-   "llmstats.multimodal": -0.56,
-   "llmstats.gpqa": 86.9,
-   "llmstats.deepswe": 61.8,
-   "epoch.eci": 151.21
-  },
   "minimax/minimax-m4": {
    "arena.text": 1457.979013628222,
    "arena.coding": 1514.5934578523797,
@@ -6898,7 +6883,7 @@
    "arena.multilingual": 1452.845859292254,
    "arena.factuality": 1459.8043752182089,
    "arena.webdev": 1731.6049438389607,
-   "arena.agent": 0.0832322206864292,
+   "arena.agent": 0.10749439537394785,
    "llmstats.general": 40.82,
    "llmstats.agents": 25.81,
    "llmstats.code": 26.14,
@@ -6936,7 +6921,7 @@
    "arena.vision": 1264.4833086872602,
    "arena.diagram": 1299.6985554917305,
    "arena.ocr": 1278.0383742132817,
-   "arena.agent": -0.053186515980022116,
+   "arena.agent": -0.0607031814873821,
    "llmstats.general": 37.85,
    "llmstats.agents": 25.53,
    "llmstats.code": 19.75,
@@ -6945,6 +6930,51 @@
    "llmstats.vision": 13.51,
    "llmstats.multimodal": 14.55,
    "llmstats.mmmu_pro": 76.0
+  },
+  "thinkingmachines/inkling-2-mini": {
+   "arena.text": 1366.1199864009761,
+   "arena.coding": 1452.2269048242495,
+   "arena.creative": 1254.2610374879825,
+   "arena.expert": 1440.4914316783272,
+   "arena.hard": 1399.930039618895,
+   "arena.business": 1383.4739887812668,
+   "arena.legal": 1364.19662611914,
+   "arena.health": 1359.8165026369545,
+   "arena.software": 1439.1578083450536,
+   "arena.writing": 1301.2790562576288,
+   "arena.if": 1373.8286058018982,
+   "arena.longer": 1361.7836993455655,
+   "arena.math": 1419.9855815031947,
+   "arena.multiturn": 1364.9848744907058,
+   "arena.multilingual": 1350.7253054537864,
+   "arena.factuality": 1390.460100512983,
+   "arena.webdev": 1559.8484752872305,
+   "arena.image_to_webdev": 1550.013540084219,
+   "arena.vision": 1181.1988909347697,
+   "arena.diagram": 1205.417972719708,
+   "arena.ocr": 1186.8001380227697,
+   "arena.document": 1381.1378684334818,
+   "arena.agent": -0.1003512628493388,
+   "llmstats.general": 38.46,
+   "llmstats.agents": 22.27,
+   "llmstats.code": 25.39,
+   "llmstats.reasoning": 38.06,
+   "llmstats.long_context": 23.71,
+   "llmstats.tool_calling": 19.39,
+   "llmstats.vision": 23.68,
+   "llmstats.structured_output": 26.2,
+   "llmstats.search": 20.89,
+   "llmstats.frontend_development": 26.41,
+   "llmstats.math": 32.05,
+   "llmstats.multimodal": 24.06,
+   "llmstats.swe_verified": 79.2,
+   "llmstats.mmmu_pro": 74.9,
+   "llmstats.browsecomp": 79.0,
+   "llmstats.terminal_bench": 71.6,
+   "llmstats.mcp_atlas": 82.7,
+   "llmstats.mrcr": 46.4,
+   "llmstats.deepswe": 48.2,
+   "epoch.eci": 151.55
   },
   "baidu/ernie-5.5-flash-preview": {
    "arena.webdev": 1617.0098463452016,
@@ -6979,7 +7009,7 @@
    "arena.diagram": 1276.4935307556675,
    "arena.ocr": 1253.0139241824509,
    "arena.document": 1432.1572028274666,
-   "arena.agent": 0.000983060990059233,
+   "arena.agent": -0.0005207378953251122,
    "llmstats.general": 46.29,
    "llmstats.agents": 31.07,
    "llmstats.code": 34.83,
@@ -7004,7 +7034,7 @@
   "tencent/hy4": {
    "arena.webdev": 1651.7204230865902,
    "arena.image_to_webdev": 1620.7079279005827,
-   "arena.agent": 0.058432299198484215,
+   "arena.agent": 0.04277167181041773,
    "llmstats.general": 46.82,
    "llmstats.agents": 30.63,
    "llmstats.code": 32.07,
@@ -7023,7 +7053,7 @@
   },
   "minimax/minimax-m3.1-flash": {
    "arena.webdev": 1581.6868507838267,
-   "arena.agent": -0.05516596178660992,
+   "arena.agent": -0.05797999337026682,
    "llmstats.general": 46.42,
    "llmstats.agents": 32.37,
    "llmstats.code": 32.68,
@@ -7056,7 +7086,7 @@
    "arena.multilingual": 1419.3463630662447,
    "arena.factuality": 1438.7839699579363,
    "arena.webdev": 1437.9285881772985,
-   "arena.agent": -0.10808114718689606
+   "arena.agent": -0.13565243194372328
   },
   "google/gemini-4-argon": {
    "llmstats.general": 51.69,
@@ -7096,7 +7126,7 @@
    "arena.vision": 1245.4135690995158,
    "arena.diagram": 1272.991796483951,
    "arena.ocr": 1259.066641814521,
-   "arena.agent": -0.08693365990601917,
+   "arena.agent": -0.08798810107775427,
    "llmstats.general": 44.57,
    "llmstats.agents": 30.89,
    "llmstats.code": 30.94,
@@ -7135,7 +7165,7 @@
    "arena.vision": 1257.8926006755673,
    "arena.diagram": 1270.1394503913077,
    "arena.ocr": 1270.5906500623873,
-   "arena.agent": -0.022298760224362606,
+   "arena.agent": -0.015279551340035545,
    "llmstats.general": 42.65,
    "llmstats.agents": 28.39,
    "llmstats.code": 28.09,
@@ -7169,7 +7199,7 @@
    "arena.vision": 1265.4847474729388,
    "arena.diagram": 1285.508569877414,
    "arena.ocr": 1273.5751988711622,
-   "arena.agent": -0.0003571967708406029,
+   "arena.agent": 0.004571432423996141,
    "llmstats.general": 46.49,
    "llmstats.agents": 32.64,
    "llmstats.code": 32.88,
@@ -7204,7 +7234,7 @@
    "arena.diagram": 1321.7592625009172,
    "arena.ocr": 1319.5723974360417,
    "arena.search": 1260.9194557612757,
-   "arena.agent": -0.009074921184239563,
+   "arena.agent": -0.00420061419886297,
    "llmstats.general": 48.44,
    "llmstats.agents": 31.78,
    "llmstats.code": 31.98,
@@ -7269,7 +7299,7 @@
    "arena.vision": 1296.3732509368374,
    "arena.diagram": 1319.741003404784,
    "arena.ocr": 1306.4552717599645,
-   "arena.agent": -0.04579739469919457,
+   "arena.agent": -0.03943872749551734,
    "llmstats.general": 46.64,
    "llmstats.agents": 30.38,
    "llmstats.code": 26.13,
@@ -7311,7 +7341,7 @@
    "arena.vision": 1273.6418398011888,
    "arena.diagram": 1282.395741602946,
    "arena.ocr": 1281.8293410330728,
-   "arena.agent": -0.06413113454707278,
+   "arena.agent": -0.06610065854648353,
    "llmstats.general": 42.14,
    "llmstats.agents": 24.93,
    "llmstats.code": 23.56,
@@ -7350,7 +7380,7 @@
    "arena.multilingual": 1358.0611178214187,
    "arena.factuality": 1414.159915015498,
    "arena.webdev": 1369.4038714814626,
-   "arena.agent": -0.2919208035902745,
+   "arena.agent": -0.286088327178251,
    "llmstats.general": 33.1,
    "llmstats.agents": 8.73,
    "llmstats.code": 18.9,
@@ -7392,7 +7422,7 @@
    "arena.vision": 1236.1352351250296,
    "arena.diagram": 1253.6988865052535,
    "arena.ocr": 1242.166882806609,
-   "arena.agent": -0.24601011957718538,
+   "arena.agent": -0.31854998550715025,
    "llmstats.general": 36.64,
    "llmstats.agents": 19.36,
    "llmstats.code": 25.41,
@@ -7439,7 +7469,7 @@
    "arena.multilingual": 1430.028055349651,
    "arena.factuality": 1451.7846554885855,
    "arena.webdev": 1414.3073093813548,
-   "arena.agent": -0.23543850720826784,
+   "arena.agent": -0.3041478308062679,
    "llmstats.general": 35.5,
    "llmstats.agents": 16.31,
    "llmstats.code": 23.25,
@@ -7485,7 +7515,6 @@
    "arena.diagram": 1305.0870670777756,
    "arena.ocr": 1299.2034674159627,
    "arena.document": 1463.3983328361635,
-   "arena.agent": -0.11298739687150203,
    "llmstats.general": 46.22,
    "llmstats.agents": 28.67,
    "llmstats.code": 26.86,
@@ -7567,7 +7596,7 @@
    "llmstats.swe_pro": 64.7
   },
   "nvidia/nemotron-3-ultra-550b-a55b": {
-   "arena.agent": -0.23262514173804794,
+   "arena.agent": -0.24615313285509524,
    "llmstats.general": 35.11,
    "llmstats.agents": 9.75,
    "llmstats.code": 17.88,
@@ -7616,7 +7645,7 @@
    "arena.diagram": 1288.9568770097057,
    "arena.ocr": 1287.9474314165689,
    "arena.document": 1435.4811415936322,
-   "arena.agent": -0.11948160918532301,
+   "arena.agent": -0.14527340040428113,
    "llmstats.general": 40.68,
    "llmstats.agents": 20.62,
    "llmstats.code": 26.55,
@@ -7671,7 +7700,7 @@
    "arena.diagram": 1265.198165555044,
    "arena.ocr": 1255.1282655769087,
    "arena.document": 1437.1179430727927,
-   "arena.agent": -0.13562384151999823,
+   "arena.agent": -0.15565022932329647,
    "llmstats.general": 39.54,
    "llmstats.agents": 22.86,
    "llmstats.code": 26.47,
@@ -7764,7 +7793,7 @@
    "arena.multilingual": 1469.8122802974456,
    "arena.factuality": 1479.988300387307,
    "arena.webdev": 1515.9547234140407,
-   "arena.agent": -0.10819004861822003,
+   "arena.agent": -0.12941852004838764,
    "llmstats.general": 43.39,
    "llmstats.agents": 24.75,
    "llmstats.code": 31.03,
@@ -7814,7 +7843,7 @@
    "arena.vision": 1222.0829225458626,
    "arena.diagram": 1254.897773284736,
    "arena.ocr": 1232.4307584580886,
-   "arena.agent": -0.16520842175699632,
+   "arena.agent": -0.19799986499736644,
    "llmstats.general": 25.16,
    "llmstats.agents": 5.93,
    "llmstats.code": 23.6,
@@ -8404,6 +8433,28 @@
    "vectara.hallucination": 11.2,
    "vectara.answer_rate": 99.8
   },
+  "qwen/qwen3.5-flash-02-23": {
+   "arena.text": 1396.432869455677,
+   "arena.coding": 1436.019228192657,
+   "arena.creative": 1338.1883923743455,
+   "arena.expert": 1420.0675445545623,
+   "arena.hard": 1416.0199230018065,
+   "arena.business": 1403.9772562850644,
+   "arena.legal": 1399.823238452448,
+   "arena.health": 1413.958393030002,
+   "arena.software": 1430.8300632636367,
+   "arena.writing": 1367.9570230925226,
+   "arena.if": 1382.1230279395836,
+   "arena.longer": 1400.7067620338596,
+   "arena.math": 1401.6404397957199,
+   "arena.multiturn": 1395.913910869749,
+   "arena.multilingual": 1381.2118546119389,
+   "arena.factuality": 1413.9434290371796,
+   "arena.webdev": 1242.6231030399144,
+   "epoch.eci": 143.96,
+   "vectara.hallucination": 10.5,
+   "vectara.answer_rate": 99.8
+  },
   "google/gemini-3.1-pro-preview": {
    "arena.text": 1486.9721774105956,
    "arena.coding": 1520.2886381996148,
@@ -8427,7 +8478,7 @@
    "arena.diagram": 1311.5065979759802,
    "arena.ocr": 1304.3471276902135,
    "arena.document": 1443.1059938413853,
-   "arena.agent": -0.06433762201987497,
+   "arena.agent": -0.09985126140853659,
    "arena.search": 1211.4194507704894,
    "llmstats.general": 41.58,
    "llmstats.agents": 20.7,
@@ -8964,7 +9015,7 @@
    "arena.multilingual": 1535.5703427414185,
    "arena.factuality": 1541.4821233300677,
    "arena.webdev": 1948.9930092413672,
-   "arena.agent": 0.24003233478775948,
+   "arena.agent": 0.29081179696603926,
    "llmstats.general": 56.88,
    "llmstats.agents": 44.14,
    "llmstats.code": 44.56,
@@ -8995,7 +9046,7 @@
    "arena.multilingual": 1519.359687312377,
    "arena.factuality": 1517.3371791706454,
    "arena.webdev": 1758.3599595018327,
-   "arena.agent": 0.20979415765213005,
+   "arena.agent": 0.21102862277230527,
    "llmstats.general": 55.12,
    "llmstats.agents": 40.84,
    "llmstats.code": 40.94,
@@ -9026,7 +9077,7 @@
    "arena.multilingual": 1514.9799550273844,
    "arena.factuality": 1491.0842624090997,
    "arena.webdev": 1683.569805227348,
-   "arena.agent": 0.12830871318445192,
+   "arena.agent": 0.12501816492140463,
    "llmstats.general": 51.69,
    "llmstats.agents": 37.25,
    "llmstats.code": 37.69,
@@ -9061,7 +9112,7 @@
    "arena.multilingual": 1500.3142954110504,
    "arena.factuality": 1492.9647689859526,
    "arena.webdev": 1642.1558689981246,
-   "arena.agent": 0.01923362085328707,
+   "arena.agent": 0.012172656551156265,
    "llmstats.general": 47.6,
    "llmstats.agents": 34.43,
    "llmstats.code": 35.94,
@@ -9093,7 +9144,7 @@
    "arena.multilingual": 1505.0135917050588,
    "arena.factuality": 1504.141620127043,
    "arena.webdev": 1758.3505307175342,
-   "arena.agent": 0.23104574017189516,
+   "arena.agent": 0.24015015685750823,
    "llmstats.general": 56.97,
    "llmstats.agents": 43.13,
    "llmstats.code": 40.41,
@@ -9125,7 +9176,7 @@
    "arena.vision": 1309.695572669412,
    "arena.diagram": 1307.9665146444227,
    "arena.ocr": 1314.7917687107083,
-   "arena.agent": 0.3327803427152597,
+   "arena.agent": 0.34517903959385476,
    "llmstats.general": 59.32,
    "llmstats.agents": 44.48,
    "llmstats.code": 45.97,
@@ -9161,7 +9212,7 @@
    "arena.vision": 1320.7307133518605,
    "arena.diagram": 1347.0390248280282,
    "arena.ocr": 1329.416528296407,
-   "arena.agent": 0.18092283768396505,
+   "arena.agent": 0.1798431841684257,
    "llmstats.general": 56.6,
    "llmstats.agents": 40.98,
    "llmstats.code": 43.28,
@@ -9203,7 +9254,7 @@
    "arena.ocr": 1337.1208421921613,
    "arena.document": 1496.4792275586403,
    "arena.search": 1227.7499976567312,
-   "arena.agent": 0.07336087566852466,
+   "arena.agent": 0.0754875047088837,
    "llmstats.general": 50.47,
    "llmstats.agents": 34.36,
    "llmstats.code": 37.75,
@@ -9352,7 +9403,7 @@
    "arena.diagram": 1343.6554763954377,
    "arena.ocr": 1328.9353665533974,
    "arena.document": 1513.9514954747979,
-   "arena.agent": 0.16734195387513223,
+   "arena.agent": 0.16275328621601887,
    "llmstats.general": 50.7,
    "llmstats.agents": 34.97,
    "llmstats.code": 30.95,
@@ -9389,7 +9440,7 @@
    "arena.diagram": 1332.9504397808528,
    "arena.ocr": 1316.1113710684788,
    "arena.document": 1470.6568614189594,
-   "arena.agent": 0.014937038817866798,
+   "arena.agent": 0.010781573868295471,
    "llmstats.general": 49.79,
    "llmstats.agents": 34.01,
    "llmstats.code": 33.74,
@@ -9429,7 +9480,7 @@
    "arena.diagram": 1347.9296890007404,
    "arena.ocr": 1329.8384617482857,
    "arena.document": 1483.861770245305,
-   "arena.agent": 0.026408180782626176,
+   "arena.agent": 0.00433365576572866,
    "llmstats.general": 46.49,
    "llmstats.agents": 30.16,
    "llmstats.code": 28.71,
@@ -9463,7 +9514,7 @@
    "arena.multilingual": 1484.006624346547,
    "arena.factuality": 1494.0088608585002,
    "arena.webdev": 1700.5374789237903,
-   "arena.agent": 0.16677329447438272,
+   "arena.agent": 0.16175915804050192,
    "llmstats.general": 46.49,
    "llmstats.agents": 33.02,
    "llmstats.code": 22.64,
@@ -9494,7 +9545,7 @@
    "arena.vision": 1303.9584316284586,
    "arena.diagram": 1314.1533650424753,
    "arena.ocr": 1311.111503521111,
-   "arena.agent": -0.11323886887058628,
+   "arena.agent": -0.12556294663859255,
    "llmstats.general": 34.05,
    "llmstats.agents": 19.42,
    "llmstats.code": 20.45,
@@ -9527,7 +9578,7 @@
    "arena.diagram": 1329.8625661835438,
    "arena.ocr": 1321.2466153331961,
    "arena.document": 1478.6292736557075,
-   "arena.agent": -0.028953321896627103,
+   "arena.agent": -0.05398203743355889,
    "llmstats.general": 44.98,
    "llmstats.agents": 27.79,
    "llmstats.code": 25.64,
@@ -9643,7 +9694,7 @@
    "arena.factuality": 1488.1777036298186,
    "arena.webdev": 1691.9843924771494,
    "arena.image_to_webdev": 1663.996046077682,
-   "arena.agent": 0.09683127618723421,
+   "arena.agent": 0.0963135514346038,
    "tau2.banking": 48.71134020618557,
    "llmstats.general": 51.04,
    "llmstats.agents": 34.48,
@@ -9680,7 +9731,7 @@
    "arena.factuality": 1470.4365771322696,
    "arena.webdev": 1660.1381677244947,
    "arena.image_to_webdev": 1586.723930639803,
-   "arena.agent": 0.00677176410804201,
+   "arena.agent": -0.00613247787328508,
    "tau2.banking": 37.11340206185567,
    "llmstats.general": 49.01,
    "llmstats.agents": 33.37,
@@ -9775,7 +9826,7 @@
    "arena.ocr": 1290.4082066130998,
    "arena.document": 1479.788553493031,
    "arena.search": 1256.1534304411045,
-   "arena.agent": 0.046040121433345,
+   "arena.agent": 0.04092662482698878,
    "arena.webdev": 1615.6563795617408,
    "arena.image_to_webdev": 1606.1309596086658,
    "tau2.banking": 46.90721649484536,
@@ -9822,7 +9873,7 @@
    "arena.factuality": 1480.4304963999853,
    "arena.webdev": 1683.2896390483181,
    "arena.image_to_webdev": 1632.7651892758881,
-   "arena.agent": 0.05513628967188622,
+   "arena.agent": 0.053298317998209555,
    "llmstats.general": 52.89,
    "llmstats.agents": 37.68,
    "llmstats.code": 36.73,
@@ -9902,7 +9953,7 @@
    "arena.diagram": 1315.162808434258,
    "arena.ocr": 1289.1831738319179,
    "arena.search": 1229.6379054830275,
-   "arena.agent": 0.13404036960398452,
+   "arena.agent": 0.13040223085595207,
    "llmstats.general": 51.27,
    "llmstats.agents": 33.64,
    "llmstats.code": 33.5,
@@ -9984,7 +10035,7 @@
    "arena.multilingual": 1467.0420010453674,
    "arena.factuality": 1467.4791086659025,
    "arena.webdev": 1621.690993561731,
-   "arena.agent": -0.0005827711554634747,
+   "arena.agent": -0.006118193517848326,
    "llmstats.general": 48.27,
    "llmstats.agents": 32.84,
    "llmstats.code": 33.8,
@@ -10121,7 +10172,7 @@
    "arena.ocr": 1288.5304430209333,
    "arena.document": 1466.6356019320754,
    "arena.search": 1230.529373971452,
-   "arena.agent": 0.16058936247005878,
+   "arena.agent": 0.15589853099380743,
    "llmstats.general": 54.34,
    "llmstats.agents": 39.76,
    "llmstats.code": 39.14,
@@ -10157,7 +10208,6 @@
    "arena.multilingual": 1467.6679333021732,
    "arena.factuality": 1463.214853047346,
    "arena.webdev": 1581.5075310017621,
-   "arena.agent": -0.010920416563738596,
    "llmstats.general": 43.07,
    "llmstats.agents": 28.33,
    "llmstats.code": 23.76,
@@ -10252,7 +10302,7 @@
    "arena.multilingual": 1461.6687864490552,
    "arena.factuality": 1463.0241094135604,
    "arena.webdev": 1607.9402791781638,
-   "arena.agent": -0.013433092472289593,
+   "arena.agent": -0.02245058736526277,
    "epoch.swebench": 0.787,
    "llmstats.general": 42.87,
    "llmstats.agents": 24.73,
@@ -10437,7 +10487,7 @@
    "arena.vision": 1249.3473352792666,
    "arena.diagram": 1266.2759806888432,
    "arena.ocr": 1261.949119823151,
-   "arena.agent": 0.1365157683659015,
+   "arena.agent": 0.13067968016978754,
    "llmstats.general": 44.8,
    "llmstats.agents": 34.03,
    "llmstats.code": 31.59,
@@ -10534,7 +10584,7 @@
    "arena.diagram": 1291.613055642792,
    "arena.ocr": 1277.7241523439034,
    "arena.document": 1467.7003734910534,
-   "arena.agent": -0.03260607132539609,
+   "arena.agent": -0.03516592272035073,
    "arena.webdev": 1520.6028284315917,
    "arena.image_to_webdev": 1539.5733798440942,
    "llmstats.general": 46.74,
@@ -10597,7 +10647,7 @@
    "arena.factuality": 1463.139688703277,
    "arena.webdev": 1755.1152960648121,
    "arena.search": 1179.1502621753448,
-   "arena.agent": 0.07676922806762795,
+   "arena.agent": 0.11443032690289072,
    "llmstats.general": 52.15,
    "llmstats.agents": 37.48,
    "llmstats.code": 37.78,
@@ -10643,7 +10693,6 @@
    "arena.multilingual": 1446.8626791518889,
    "arena.factuality": 1453.0219536689547,
    "arena.webdev": 1581.7772286614186,
-   "arena.agent": -0.027969223167817407,
    "epoch.eci": 150.2,
    "vectara.hallucination": 8.6,
    "vectara.answer_rate": 97.2
@@ -10667,7 +10716,7 @@
    "arena.factuality": 1460.857075591981,
    "arena.webdev": 1776.3140426800921,
    "arena.search": 1191.3986839676506,
-   "arena.agent": 0.13135538962647722,
+   "arena.agent": 0.1416260067275106,
    "llmstats.general": 56.21,
    "llmstats.agents": 42.08,
    "llmstats.code": 42.44,
@@ -10700,7 +10749,7 @@
    "arena.diagram": 1293.2400181279709,
    "arena.ocr": 1285.5989233492728,
    "arena.document": 1459.3069073276884,
-   "arena.agent": 0.015671737824762635,
+   "arena.agent": -0.005148662321639118,
    "llmstats.general": 44.91,
    "llmstats.agents": 25.76,
    "llmstats.code": 29.19,
@@ -10767,7 +10816,7 @@
    "arena.diagram": 1262.500975227009,
    "arena.ocr": 1251.2499017547912,
    "arena.search": 1173.8293732951793,
-   "arena.agent": 0.08517668872399092,
+   "arena.agent": 0.07450063488091745,
    "llmstats.general": 44.4,
    "llmstats.agents": 30.36,
    "llmstats.code": 27.07,
@@ -10955,7 +11004,7 @@
    "arena.vision": 1230.3173205958192,
    "arena.diagram": 1257.0499200121412,
    "arena.ocr": 1242.403522961167,
-   "arena.agent": 0.018765428972291803,
+   "arena.agent": 0.0005636708617990614,
    "llmstats.general": 43.6,
    "llmstats.agents": 29.75,
    "llmstats.code": 28.58,
@@ -10989,7 +11038,7 @@
    "arena.diagram": 1236.247620770443,
    "arena.ocr": 1220.487371562324,
    "arena.search": 1156.8068423500001,
-   "arena.agent": -0.0035835964427733394,
+   "arena.agent": -0.011804951601334391,
    "llmstats.general": 40.26,
    "llmstats.agents": 25.87,
    "llmstats.code": 22.65,
@@ -11170,7 +11219,7 @@
    "arena.multilingual": 1406.3281262708038,
    "arena.factuality": 1428.3457764532689,
    "arena.webdev": 1594.822420519598,
-   "arena.agent": -0.00786636186433954,
+   "arena.agent": -0.003012397440894994,
    "llmstats.general": 47.07,
    "llmstats.agents": 30.27,
    "llmstats.code": 33.15,
@@ -11638,7 +11687,7 @@
   "anthropic/claude-opus-5.5@max": {
    "arena.webdev": 1817.5561685956013,
    "arena.image_to_webdev": 1764.7208014966627,
-   "arena.agent": 0.26160666124733983,
+   "arena.agent": 0.27429796277232676,
    "llmstats.general": 56.6,
    "llmstats.agents": 40.98,
    "llmstats.code": 43.28,
@@ -11676,7 +11725,7 @@
   "qwen/qwen4-max@xhigh": {
    "arena.webdev": 1739.1787118319521,
    "arena.image_to_webdev": 1676.2453664588327,
-   "arena.agent": 0.056428182943455925,
+   "arena.agent": 0.06269556862046866,
    "llmstats.general": 49.06,
    "llmstats.agents": 35.27,
    "llmstats.code": 33.1,
@@ -11696,7 +11745,6 @@
   },
   "arena:muse-wonder-full@max": {
    "arena.webdev": 1721.7474660830744,
-   "arena.agent": 0.09809224184644176,
    "llmstats.general": 50.84,
    "llmstats.agents": 37.77,
    "llmstats.code": 38.48,
@@ -11711,7 +11759,7 @@
   },
   "anthropic/claude-sonnet-5.5@high": {
    "arena.webdev": 1710.9319699793825,
-   "arena.agent": 0.11867501779406979,
+   "arena.agent": 0.1260654345548018,
    "llmstats.general": 54.89,
    "llmstats.agents": 39.22,
    "llmstats.code": 41.49,
@@ -11729,6 +11777,7 @@
   },
   "deepseek/deepseek-v4.1-flash-1214@max": {
    "arena.webdev": 1709.6192795804363,
+   "arena.agent": 0.052121100987658354,
    "llmstats.general": 32.21,
    "llmstats.agents": 22.06,
    "llmstats.code": 21.69,
@@ -11737,13 +11786,13 @@
   },
   "z-ai/glm-5.4@max": {
    "arena.webdev": 1690.6610126274422,
-   "arena.agent": 0.005186691402217037,
+   "arena.agent": 0.03194004201438448,
    "epoch.eci": 156.66
   },
   "deepseek/deepseek-v4.1-flash-1017@max": {
    "arena.webdev": 1656.2348435254182,
    "arena.image_to_webdev": 1609.8395332025814,
-   "arena.agent": -0.0043819021721363295,
+   "arena.agent": -0.0006291393602377969,
    "llmstats.general": 48.79,
    "llmstats.agents": 35.17,
    "llmstats.code": 34.55,
@@ -11845,7 +11894,7 @@
    "arena.vision": 1264.4833086872602,
    "arena.diagram": 1299.6985554917305,
    "arena.ocr": 1278.0383742132817,
-   "arena.agent": -0.053186515980022116,
+   "arena.agent": -0.0607031814873821,
    "llmstats.general": 37.85,
    "llmstats.agents": 25.53,
    "llmstats.code": 19.75,
@@ -12391,8 +12440,22 @@
    "vectara.hallucination": 12.0,
    "vectara.answer_rate": 91.0
   },
+  "openai/gpt-6.3-astra@medium": {
+   "arena.agent": 0.21042472274335763,
+   "llmstats.general": 56.88,
+   "llmstats.agents": 44.14,
+   "llmstats.code": 44.56,
+   "llmstats.reasoning": 54.78,
+   "llmstats.long_context": 25.84,
+   "llmstats.tool_calling": 35.36,
+   "llmstats.vision": 28.19,
+   "llmstats.healthcare": 21.49,
+   "llmstats.multimodal": 29.58,
+   "llmstats.gpqa": 96.6,
+   "epoch.eci": 175.08
+  },
   "anthropic/claude-sonnet-5.5@max": {
-   "arena.agent": 0.1775560450423895,
+   "arena.agent": 0.17698867557026723,
    "llmstats.general": 54.89,
    "llmstats.agents": 39.22,
    "llmstats.code": 41.49,
@@ -12409,7 +12472,7 @@
    "llmstats.swe_pro": 81.3
   },
   "openai/gpt-6.1-sol@medium": {
-   "arena.agent": 0.09697920387006159,
+   "arena.agent": 0.10323589641745629,
    "llmstats.general": 51.27,
    "llmstats.agents": 33.64,
    "llmstats.code": 33.5,
@@ -12425,7 +12488,7 @@
    "epoch.eci": 167.9
   },
   "openai/gpt-6.1-terra@medium": {
-   "arena.agent": 0.05417401362137212,
+   "arena.agent": 0.06108687496317134,
    "llmstats.general": 44.8,
    "llmstats.agents": 34.03,
    "llmstats.code": 31.59,
@@ -12435,540 +12498,543 @@
    "epoch.eci": 166.77
   },
   "arena:gpt-image-2.5-sunburst": {
-   "arena.image_edit": 1518.4119032218696
+   "arena.image_edit": 1518.4133182958515
   },
   "arena:gpt-image-2.6-sunburst@medium": {
-   "arena.t2i": 1415.4870189906956,
-   "arena.t2i_design": 1405.2708125827714,
-   "arena.t2i_photo": 1418.1865771690589,
-   "arena.t2i_text": 1445.9811259963828,
-   "arena.image_edit": 1481.0087141357585
+   "arena.t2i": 1415.376967352213,
+   "arena.t2i_design": 1406.1048982676564,
+   "arena.t2i_photo": 1418.371408553942,
+   "arena.t2i_text": 1445.063871659183,
+   "arena.image_edit": 1480.1852981756851
   },
   "arena:gpt-image-2.5-flare": {
-   "arena.image_edit": 1485.3036292226057
+   "arena.image_edit": 1485.3006735030065
   },
   "arena:gpt-image-2@medium": {
-   "arena.t2i": 1380.7808547278978,
-   "arena.t2i_design": 1384.098263465741,
-   "arena.t2i_photo": 1376.975772313038,
-   "arena.t2i_text": 1423.7207478822363,
-   "arena.image_edit": 1460.7986732045529
+   "arena.t2i": 1380.2843889907688,
+   "arena.t2i_design": 1384.2144706551796,
+   "arena.t2i_photo": 1376.9684689513238,
+   "arena.t2i_text": 1423.5462511301089,
+   "arena.image_edit": 1460.238804137935
   },
   "arena:mai-image-2.7": {
-   "arena.image_edit": 1473.6075626677302
+   "arena.image_edit": 1475.222400115853
   },
   "arena:gpt-image-2.6-flare@medium": {
-   "arena.t2i": 1374.7992240528336,
-   "arena.t2i_design": 1371.018616909075,
-   "arena.t2i_photo": 1382.796202808381,
-   "arena.t2i_text": 1403.8697601828553,
-   "arena.image_edit": 1458.410416148236
+   "arena.t2i": 1375.7949485537533,
+   "arena.t2i_design": 1371.272113923005,
+   "arena.t2i_photo": 1386.061659266685,
+   "arena.t2i_text": 1402.527408680516,
+   "arena.image_edit": 1454.7810896332508
+  },
+  "arena:muse-image-2": {
+   "arena.image_edit": 1459.059714229193
   },
   "arena:gemini-nano-banana-3": {
-   "arena.image_edit": 1480.4395607576826
+   "arena.image_edit": 1470.5496960154326
   },
   "arena:mai-image-2.6": {
-   "arena.image_edit": 1427.173483191135
+   "arena.image_edit": 1427.2516303752307
   },
   "arena:grok-imagine-image-2.0": {
-   "arena.image_edit": 1438.1019413966824
+   "arena.image_edit": 1438.4333726473465
   },
   "arena:gemini-nano-banana-2.1": {
-   "arena.image_edit": 1416.1836560698375
+   "arena.image_edit": 1416.4554412686107
   },
   "arena:reve-2.1": {
-   "arena.image_edit": 1372.8183459269535
+   "arena.image_edit": 1372.8315796677846
   },
   "arena:seedream-5.5": {
-   "arena.image_edit": 1416.8666005427226
+   "arena.image_edit": 1419.954084340552
   },
   "arena:reve-2.0": {
-   "arena.image_edit": 1359.1732129476177
+   "arena.image_edit": 1359.2004979010558
   },
   "arena:muse-image": {
-   "arena.image_edit": 1399.6393414757713
+   "arena.image_edit": 1399.2351129052445
   },
   "arena:gemini-3.1-flash-image": {
-   "arena.image_edit": 1387.180323263614
+   "arena.image_edit": 1387.2487048592016
   },
   "arena:qwen-image-3.0-pro": {
-   "arena.t2i": 1253.768053229018,
-   "arena.t2i_design": 1255.3279155738894,
-   "arena.t2i_photo": 1259.0194684808112,
-   "arena.t2i_text": 1280.9029868229193
+   "arena.t2i": 1253.4530904778815,
+   "arena.t2i_design": 1255.47570361831,
+   "arena.t2i_photo": 1258.162973107082,
+   "arena.t2i_text": 1281.067374065136
   },
   "arena:mai-image-2.5": {
-   "arena.image_edit": 1400.2356433316645
+   "arena.image_edit": 1400.2320153816604
   },
   "arena:gemini-3.1-flash-lite-image": {
-   "arena.image_edit": 1312.8284216598543
+   "arena.image_edit": 1312.8913434098283
   },
   "arena:seedream-5.0-pro": {
-   "arena.image_edit": 1391.5851924161257
+   "arena.image_edit": 1391.8513879884633
   },
   "arena:gemini-3-pro-image": {
-   "arena.image_edit": 1391.0782763152388
+   "arena.image_edit": 1391.0068217994028
   },
   "arena:gpt-image-1.5@high": {
-   "arena.t2i": 1235.9061814280421,
-   "arena.t2i_design": 1237.5649735401705,
-   "arena.t2i_photo": 1246.1985070776072,
-   "arena.t2i_text": 1250.6960715388175,
-   "arena.image_edit": 1367.453973741682
+   "arena.t2i": 1235.8873518639953,
+   "arena.t2i_design": 1237.497977217037,
+   "arena.t2i_photo": 1246.1701958461356,
+   "arena.t2i_text": 1250.75061797487,
+   "arena.image_edit": 1367.3400680782624
   },
   "arena:qwen-image-2.1": {
-   "arena.image_edit": 1363.4691424398402
+   "arena.image_edit": 1363.3877024086187
   },
   "arena:minimax-h-3-image": {
-   "arena.image_edit": 1358.0809918191928
+   "arena.image_edit": 1357.710882993012
   },
   "arena:ideogram-4.0": {
-   "arena.t2i": 1197.21327584338,
-   "arena.t2i_design": 1214.5136137251661,
-   "arena.t2i_photo": 1200.074938672635,
-   "arena.t2i_text": 1229.603407400023
+   "arena.t2i": 1196.4340866221091,
+   "arena.t2i_design": 1213.555736241574,
+   "arena.t2i_photo": 1198.819508619919,
+   "arena.t2i_text": 1228.5397937590933
   },
   "arena:qwen-image-2.0-pro": {
-   "arena.image_edit": 1302.316945537651
+   "arena.image_edit": 1302.489913820578
   },
   "arena:uni-1.1-max": {
-   "arena.image_edit": 1333.06558713142
+   "arena.image_edit": 1333.0469624482512
   },
   "arena:mai-image-2": {
-   "arena.t2i": 1182.91032027242,
-   "arena.t2i_design": 1175.1580750283915,
-   "arena.t2i_photo": 1203.1142432817128,
-   "arena.t2i_text": 1175.6625949212464
+   "arena.t2i": 1182.9677514309756,
+   "arena.t2i_design": 1174.998949099106,
+   "arena.t2i_photo": 1203.264436480622,
+   "arena.t2i_text": 1175.7208113096467
   },
   "arena:uni-1.1": {
-   "arena.image_edit": 1317.3226073675064
+   "arena.image_edit": 1317.3760650366926
   },
   "arena:recraft-v-4.1-utility-pro": {
-   "arena.t2i": 1169.2264325224448,
-   "arena.t2i_design": 1165.4512129997147,
-   "arena.t2i_photo": 1180.9302078287594,
-   "arena.t2i_text": 1159.7110511557148
+   "arena.t2i": 1169.7791598226743,
+   "arena.t2i_design": 1165.4424291390396,
+   "arena.t2i_photo": 1181.20003973354,
+   "arena.t2i_text": 1160.1342409747813
   },
   "arena:grok-imagine-image": {
-   "arena.image_edit": 1391.551028270172
+   "arena.image_edit": 1391.5004773104442
   },
   "arena:cosmos-3-super-text-2image": {
-   "arena.t2i": 1164.1270549019994,
-   "arena.t2i_design": 1155.3317624655558,
-   "arena.t2i_photo": 1165.2908755516519,
-   "arena.t2i_text": 1143.4715406607277
+   "arena.t2i": 1164.549689882557,
+   "arena.t2i_design": 1155.2462656462094,
+   "arena.t2i_photo": 1165.8014971225532,
+   "arena.t2i_text": 1143.3712020937176
   },
   "arena:flux.2-max": {
-   "arena.image_edit": 1261.7340635692474
+   "arena.image_edit": 1261.7302964291548
   },
   "arena:grok-imagine-image-pro": {
-   "arena.t2i": 1160.0953358343231,
-   "arena.t2i_design": 1167.0621681781195,
-   "arena.t2i_photo": 1169.153836133591,
-   "arena.t2i_text": 1180.1229738276363
-  },
-  "arena:flux.2-flex": {
-   "arena.image_edit": 1224.4133569651801
+   "arena.t2i": 1160.1253394475852,
+   "arena.t2i_design": 1167.072944427264,
+   "arena.t2i_photo": 1169.0325834983669,
+   "arena.t2i_text": 1180.0716447508794
   },
   "arena:reve-v-1.5": {
-   "arena.t2i": 1153.8527150198142,
-   "arena.t2i_design": 1181.8168770904126,
-   "arena.t2i_photo": 1147.049998779967,
-   "arena.t2i_text": 1186.2097742006138
+   "arena.t2i": 1153.776724995227,
+   "arena.t2i_design": 1181.6513691913517,
+   "arena.t2i_photo": 1147.040461656349,
+   "arena.t2i_text": 1186.1693684310196
   },
   "arena:flux.2-pro": {
-   "arena.image_edit": 1247.4202071101763
+   "arena.image_edit": 1247.534345048687
   },
   "arena:hunyuanimage-3.0": {
-   "arena.image_edit": 1301.3484841454197
+   "arena.image_edit": 1301.3523823638793
   },
   "arena:gemini-2.5-flash-image": {
-   "arena.image_edit": 1291.6185901867889
+   "arena.image_edit": 1291.6700563300224
   },
   "arena:seedream-4.5": {
-   "arena.image_edit": 1302.2772374816484
+   "arena.image_edit": 1302.3211715046505
   },
   "arena:imagen-4-ultra": {
-   "arena.t2i": 1145.7714716510413,
-   "arena.t2i_design": 1151.254649971328,
-   "arena.t2i_photo": 1152.5369828342316,
-   "arena.t2i_text": 1147.5038930856265
+   "arena.t2i": 1145.7698892141577,
+   "arena.t2i_design": 1151.2494428906775,
+   "arena.t2i_photo": 1152.5195705568938,
+   "arena.t2i_text": 1147.5264482197592
   },
   "arena:seedream-5.0-lite": {
-   "arena.image_edit": 1293.8004030632314
+   "arena.image_edit": 1293.9250911895929
   },
   "arena:wan-2.6": {
-   "arena.i2v": 1309.5295958248184
+   "arena.i2v": 1309.4059571230378
   },
   "arena:seedream-4.0": {
-   "arena.image_edit": 1267.0579122727265
+   "arena.image_edit": 1267.0602543052273
   },
   "arena:recraft-v-4.1-pro": {
-   "arena.t2i": 1131.1520577618503,
-   "arena.t2i_design": 1137.5326778321983,
-   "arena.t2i_photo": 1146.0065786056896,
-   "arena.t2i_text": 1154.743104600818
+   "arena.t2i": 1131.1720003132643,
+   "arena.t2i_design": 1137.5069732499783,
+   "arena.t2i_photo": 1145.6643652186945,
+   "arena.t2i_text": 1154.8417016782537
   },
   "arena:krea-2-medium": {
-   "arena.t2i": 1129.969847185283,
-   "arena.t2i_design": 1128.2880969731734,
-   "arena.t2i_photo": 1136.9733351898649,
-   "arena.t2i_text": 1131.0231472077526
+   "arena.t2i": 1130.9422360938547,
+   "arena.t2i_design": 1128.414252453583,
+   "arena.t2i_photo": 1137.5180879685527,
+   "arena.t2i_text": 1130.9653167422334
   },
   "arena:imagen-4": {
-   "arena.t2i": 1127.596986419046,
-   "arena.t2i_design": 1129.0136949645162,
-   "arena.t2i_photo": 1133.9372994796306,
-   "arena.t2i_text": 1122.1918418611879
+   "arena.t2i": 1127.6478414424225,
+   "arena.t2i_design": 1129.078875559387,
+   "arena.t2i_photo": 1133.9693553282716,
+   "arena.t2i_text": 1122.1580718409487
   },
   "arena:qwen-image": {
-   "arena.t2i": 1124.048923146477,
-   "arena.t2i_design": 1128.142856155981,
-   "arena.t2i_photo": 1133.1381425159416,
-   "arena.t2i_text": 1122.5029172945406
-  },
-  "arena:wan-2.5": {
-   "arena.i2v": 1321.9966140114154
+   "arena.t2i": 1124.1391980175385,
+   "arena.t2i_design": 1128.2120821930268,
+   "arena.t2i_photo": 1133.2356635948686,
+   "arena.t2i_text": 1122.7326971199955
   },
   "arena:recraft-v-4": {
-   "arena.t2i": 1116.8079607337463,
-   "arena.t2i_design": 1131.1956563751157,
-   "arena.t2i_photo": 1121.1947144457226,
-   "arena.t2i_text": 1140.313853152086
+   "arena.t2i": 1117.0191609033322,
+   "arena.t2i_design": 1131.2867622245326,
+   "arena.t2i_photo": 1121.756621174448,
+   "arena.t2i_text": 1140.2311559925595
+  },
+  "arena:wan-2.5": {
+   "arena.i2v": 1321.8522055036592
   },
   "arena:krea-2-turbo": {
-   "arena.t2i": 1114.582931671051,
-   "arena.t2i_design": 1115.0202293469436,
-   "arena.t2i_photo": 1116.7991245628716,
-   "arena.t2i_text": 1101.060379008532
+   "arena.t2i": 1114.7623590583437,
+   "arena.t2i_design": 1115.4097578281508,
+   "arena.t2i_photo": 1116.899095660928,
+   "arena.t2i_text": 1101.3186214345615
   },
   "arena:hidream-o-1-image": {
-   "arena.t2i": 1113.942397486389,
-   "arena.t2i_design": 1129.3948831874948,
-   "arena.t2i_photo": 1107.5890101076407,
-   "arena.t2i_text": 1133.7005201821348
+   "arena.t2i": 1113.9601917962323,
+   "arena.t2i_design": 1129.4120828453038,
+   "arena.t2i_photo": 1107.5456555285498,
+   "arena.t2i_text": 1133.5665198213321
   },
   "arena:krea-2-large": {
-   "arena.t2i": 1113.6191873072185,
-   "arena.t2i_design": 1110.3581968503725,
-   "arena.t2i_photo": 1125.701974234395,
-   "arena.t2i_text": 1115.256264670039
+   "arena.t2i": 1113.5360737745373,
+   "arena.t2i_design": 1110.4812362383195,
+   "arena.t2i_photo": 1125.9429756557822,
+   "arena.t2i_text": 1115.3893770042528
   },
   "arena:seedream-4.0@high": {
-   "arena.t2i": 1112.6867734755706,
-   "arena.t2i_design": 1112.493148050036,
-   "arena.t2i_photo": 1129.5988185358583,
-   "arena.t2i_text": 1109.8747470416126,
-   "arena.image_edit": 1215.6319664649602
+   "arena.t2i": 1112.6682427220894,
+   "arena.t2i_design": 1112.3708248659277,
+   "arena.t2i_photo": 1129.5107974849925,
+   "arena.t2i_text": 1109.827651838868,
+   "arena.image_edit": 1215.5712715090567
   },
   "arena:wan-2.7-image-pro": {
-   "arena.image_edit": 1302.1213913461918
+   "arena.image_edit": 1302.0675723813742
   },
   "arena:wan-2.7-image": {
-   "arena.image_edit": 1300.8623087445728
+   "arena.image_edit": 1300.780751993088
   },
   "arena:recraft-v-4.1-flash-v-2": {
-   "arena.t2i": 1099.2112538798658,
-   "arena.t2i_design": 1112.960281035973,
-   "arena.t2i_photo": 1118.8545869479913,
-   "arena.t2i_text": 1110.5783429698972
+   "arena.t2i": 1098.971074714176,
+   "arena.t2i_design": 1110.984612396258,
+   "arena.t2i_photo": 1115.6659387914558,
+   "arena.t2i_text": 1109.3965743005588
   },
   "arena:recraft-v-4.1-flash": {
-   "arena.t2i": 1098.473463789703,
-   "arena.t2i_design": 1102.000485847498,
-   "arena.t2i_photo": 1113.5338497467212,
-   "arena.t2i_text": 1112.3177892846093
+   "arena.t2i": 1098.567764656022,
+   "arena.t2i_design": 1102.0859812975318,
+   "arena.t2i_photo": 1113.701305483856,
+   "arena.t2i_text": 1112.6306726816047
   },
   "arena:mai-image-1": {
-   "arena.t2i": 1092.8337830684766,
-   "arena.t2i_design": 1085.6620180614857,
-   "arena.t2i_photo": 1103.7735564477289,
-   "arena.t2i_text": 1069.6475656547636
+   "arena.t2i": 1092.858381449807,
+   "arena.t2i_design": 1085.6662811023891,
+   "arena.t2i_photo": 1103.8851709901458,
+   "arena.t2i_text": 1069.63049497786
   },
   "arena:z-image-turbo": {
-   "arena.t2i": 1081.6331854717241,
-   "arena.t2i_design": 1061.6746029522124,
-   "arena.t2i_photo": 1115.5384580987757,
-   "arena.t2i_text": 1059.680954652861
+   "arena.t2i": 1081.4516577006032,
+   "arena.t2i_design": 1061.5922062066443,
+   "arena.t2i_photo": 1115.188510828928,
+   "arena.t2i_text": 1059.4065097681093
   },
   "arena:seedream-3.0": {
-   "arena.t2i": 1081.1803021734847,
-   "arena.t2i_design": 1069.8886435139752,
-   "arena.t2i_photo": 1102.7310649914307,
-   "arena.t2i_text": 1051.9063439718132
+   "arena.t2i": 1081.259259600676,
+   "arena.t2i_design": 1069.9284515870197,
+   "arena.t2i_photo": 1102.8135423853946,
+   "arena.t2i_text": 1051.9535313421106
   },
   "arena:imagen-3": {
-   "arena.t2i": 1056.8614401506056,
-   "arena.t2i_design": 1055.875620443785,
-   "arena.t2i_photo": 1073.5601631616314,
-   "arena.t2i_text": 1043.2624868045025
+   "arena.t2i": 1056.8744358767628,
+   "arena.t2i_design": 1055.8771229923527,
+   "arena.t2i_photo": 1073.5813056786055,
+   "arena.t2i_text": 1043.2693241924997
   },
   "arena:ideogram-3.0": {
-   "arena.t2i": 1048.8940532794074,
-   "arena.t2i_design": 1082.0005220684902,
-   "arena.t2i_photo": 1051.3664845487253,
-   "arena.t2i_text": 1071.2439617544776
+   "arena.t2i": 1049.0347528712127,
+   "arena.t2i_design": 1082.1931461607533,
+   "arena.t2i_photo": 1051.373408135059,
+   "arena.t2i_text": 1071.4589450114602
   },
   "arena:luma-photon": {
-   "arena.t2i": 1035.7082252273312,
-   "arena.t2i_design": 1051.3963066752497,
-   "arena.t2i_photo": 1034.8809833538282,
-   "arena.t2i_text": 1040.2317380130366
+   "arena.t2i": 1035.7331654813395,
+   "arena.t2i_design": 1051.3219435288943,
+   "arena.t2i_photo": 1034.9974374335122,
+   "arena.t2i_text": 1040.2800001223864
   },
   "arena:p-image": {
-   "arena.t2i": 1032.6829125980244,
-   "arena.t2i_design": 1030.2454064669419,
-   "arena.t2i_photo": 1072.2466496020284,
-   "arena.t2i_text": 1021.5126449684327
+   "arena.t2i": 1032.7415937255619,
+   "arena.t2i_design": 1030.2184604678228,
+   "arena.t2i_photo": 1072.3067557946417,
+   "arena.t2i_text": 1021.5759382572212
   },
   "arena:runway-gen-4": {
-   "arena.t2i": 1024.3836480522539,
-   "arena.t2i_design": 1026.5154472558258,
-   "arena.t2i_photo": 1040.2507035551153,
-   "arena.t2i_text": 1018.1531208046306
+   "arena.t2i": 1024.3985664490358,
+   "arena.t2i_design": 1026.4508053011375,
+   "arena.t2i_photo": 1040.3588879368483,
+   "arena.t2i_text": 1018.1917649460979
   },
   "arena:recraft-v-3": {
-   "arena.t2i": 1021.8285954601517,
-   "arena.t2i_design": 1026.1837485866517,
-   "arena.t2i_photo": 1056.082607244531,
-   "arena.t2i_text": 1004.5816072416852
+   "arena.t2i": 1021.7563091807058,
+   "arena.t2i_design": 1026.009262638464,
+   "arena.t2i_photo": 1056.069710388323,
+   "arena.t2i_text": 1004.7359524622852
   },
   "arena:flux-1.1-pro": {
-   "arena.t2i": 1015.5964871110236,
-   "arena.t2i_design": 1011.893369580116,
-   "arena.t2i_photo": 1043.7090094648415,
-   "arena.t2i_text": 994.2138159409683
+   "arena.t2i": 1015.5921911331125,
+   "arena.t2i_design": 1011.8646172478218,
+   "arena.t2i_photo": 1043.733202915239,
+   "arena.t2i_text": 994.3000486651581
   },
   "arena:ideogram-2.0": {
-   "arena.t2i": 1013.3077706545175,
-   "arena.t2i_design": 1053.2496204372333,
-   "arena.t2i_photo": 1019.5400283500187,
-   "arena.t2i_text": 1045.4197259313403
+   "arena.t2i": 1013.3034764643166,
+   "arena.t2i_design": 1053.22031453553,
+   "arena.t2i_photo": 1019.5640177765669,
+   "arena.t2i_text": 1045.5052879173818
   },
   "arena:lucid-origin": {
-   "arena.t2i": 1012.9007749022413,
-   "arena.t2i_design": 1019.3992551994219,
-   "arena.t2i_photo": 1034.8713634360745,
-   "arena.t2i_text": 1004.8734362732432
+   "arena.t2i": 1012.9898352693749,
+   "arena.t2i_design": 1019.4464406233919,
+   "arena.t2i_photo": 1034.9940700742256,
+   "arena.t2i_text": 1004.9655978521764
   },
   "arena:glm-image": {
-   "arena.t2i": 1011.8255745227933,
-   "arena.t2i_design": 1036.7941078800409,
-   "arena.t2i_photo": 999.474276300842,
-   "arena.t2i_text": 1033.0022299307789
+   "arena.t2i": 1011.8881135110491,
+   "arena.t2i_design": 1037.0650987541044,
+   "arena.t2i_photo": 999.5716002866134,
+   "arena.t2i_text": 1033.012730990204
   },
   "arena:flux.1-dev": {
-   "arena.t2i": 969.3622004798049,
-   "arena.t2i_design": 990.9135407852173,
-   "arena.t2i_photo": 990.4281744322365,
-   "arena.t2i_text": 962.1414290721967
+   "arena.t2i": 969.3579400969259,
+   "arena.t2i_design": 990.8850741340323,
+   "arena.t2i_photo": 990.4519059665472,
+   "arena.t2i_text": 962.2280717773215
   },
   "arena:dall-e-3": {
-   "arena.t2i": 967.6217612134492,
-   "arena.t2i_design": 986.8220180849634,
-   "arena.t2i_photo": 940.5421666705114,
-   "arena.t2i_text": 968.7345597314161
+   "arena.t2i": 967.6395554512435,
+   "arena.t2i_design": 986.9541866935981,
+   "arena.t2i_photo": 940.5109743630941,
+   "arena.t2i_text": 968.8677899799563
   },
   "arena:stable-diffusion-3.5-large": {
-   "arena.t2i": 938.2545910170643,
-   "arena.t2i_design": 936.5828502088453,
-   "arena.t2i_photo": 928.3277315946776,
-   "arena.t2i_text": 920.7356337218653
+   "arena.t2i": 938.2503837689467,
+   "arena.t2i_design": 936.5551185236245,
+   "arena.t2i_photo": 928.3508900966003,
+   "arena.t2i_text": 920.8227637596231
   },
   "arena:krea-3-ultra": {
-   "arena.image_edit": 1410.4760188679338
+   "arena.image_edit": 1410.6949424512984
   },
   "arena:chatgpt-image@high": {
-   "arena.image_edit": 1387.6231974274087
+   "arena.image_edit": 1387.5924057253403
   },
   "arena:ideogram-4.5": {
-   "arena.image_edit": 1342.5370296232827
+   "arena.image_edit": 1342.0353851241453
   },
   "arena:reve-v-1.1": {
-   "arena.image_edit": 1261.459091404285
+   "arena.image_edit": 1261.4305449051685
   },
   "arena:kling-image-o-1": {
-   "arena.image_edit": 1250.290974506795
+   "arena.image_edit": 1250.2433005121952
   },
   "arena:qwen-image-edit": {
-   "arena.image_edit": 1240.9647611142395
+   "arena.image_edit": 1240.9514186463362
   },
   "arena:reve-v-1": {
-   "arena.image_edit": 1234.753061852457
+   "arena.image_edit": 1234.7213607948972
   },
   "arena:wan-2.6-image": {
-   "arena.image_edit": 1231.043916592164
+   "arena.image_edit": 1230.9714643649165
   },
   "arena:p-image-edit": {
-   "arena.image_edit": 1209.642318466902
+   "arena.image_edit": 1209.5815602769376
   },
   "arena:step-1x-edit": {
-   "arena.image_edit": 996.0544374265268
+   "arena.image_edit": 996.0524451432965
+  },
+  "arena:muse-video-2": {
+   "arena.video_edit": 1450.8692589819022
   },
   "arena:gemini-omni-1.2-flash": {
-   "arena.video_edit": 1395.6437478978598
+   "arena.video_edit": 1390.6804334361686
   },
   "arena:gemini-omni-1.1-flash": {
-   "arena.i2v": 1487.6998361352007
+   "arena.i2v": 1488.3415461406516
   },
   "arena:gemini-omni-flash": {
-   "arena.video_edit": 1380.4652216675597
+   "arena.video_edit": 1383.7527425742417
   },
   "arena:kling-4.0": {
-   "arena.i2v": 1497.8472935769187
+   "arena.i2v": 1496.5670978590365
   },
   "arena:grok-imagine-video-1.5": {
-   "arena.i2v": 1452.9939864822795
+   "arena.i2v": 1455.2267184392485
   },
   "arena:dreamina-seedance-2.5": {
-   "arena.video_edit": 1418.782187516684
+   "arena.video_edit": 1412.9432466300746
   },
   "arena:dreamina-seedance-2.0": {
-   "arena.video_edit": 1368.0401905386868
+   "arena.video_edit": 1362.9193057278421
   },
   "arena:wan-3.0": {
-   "arena.video_edit": 1423.6790981613326
-  },
-  "arena:muse-video": {
-   "arena.t2v": 1458.3032533571807
+   "arena.video_edit": 1424.3620301446645
   },
   "arena:skyreels-v-4": {
-   "arena.video_edit": 1363.5240891960332
-  },
-  "arena:minimax-h-3": {
-   "arena.video_edit": 1378.414319580833
+   "arena.video_edit": 1363.0532352118896
   },
   "arena:flux-3-video": {
-   "arena.i2v": 1451.3953442375368
+   "arena.i2v": 1454.4786618739104
+  },
+  "arena:muse-video": {
+   "arena.t2v": 1457.1468053863284
+  },
+  "arena:minimax-h-3": {
+   "arena.video_edit": 1389.948615891583
   },
   "arena:happyhorse-1.0": {
-   "arena.video_edit": 1305.6902329743698
+   "arena.video_edit": 1305.29437948214
   },
   "arena:sora-2-pro": {
-   "arena.t2v": 1367.5848857756203
+   "arena.t2v": 1367.7443842871226
   },
   "arena:veo-3.1": {
-   "arena.i2v": 1398.78082895512
+   "arena.i2v": 1399.0726525933424
   },
   "arena:veo-3.1-fast": {
-   "arena.i2v": 1386.1840651802422
+   "arena.i2v": 1386.3832203163652
   },
   "arena:veo-3-fast": {
-   "arena.i2v": 1327.4660058162226
-  },
-  "arena:sora-2": {
-   "arena.t2v": 1342.4609901679833
+   "arena.i2v": 1327.6806890720773
   },
   "arena:grok-imagine-video": {
-   "arena.video_edit": 1249.844001846882
+   "arena.video_edit": 1247.235459862208
+  },
+  "arena:sora-2": {
+   "arena.t2v": 1342.5121558006022
   },
   "arena:veo-3": {
-   "arena.i2v": 1331.376731802664
+   "arena.i2v": 1331.583842665049
   },
   "arena:wan-2.7": {
-   "arena.i2v": 1429.1948410027294
+   "arena.i2v": 1429.0014302068448
   },
   "arena:seedance-1.5-pro": {
-   "arena.i2v": 1306.7036404344203
+   "arena.i2v": 1307.0122999142943
   },
   "arena:pixverse-v-5.6": {
-   "arena.i2v": 1298.3602379950369
+   "arena.i2v": 1298.6945187545361
   },
   "arena:runway-gen-4.5": {
-   "arena.t2v": 1223.5144945259153
+   "arena.t2v": 1223.6288695990286
   },
   "arena:kling-2.5-turbo": {
-   "arena.i2v": 1276.2258999461142
+   "arena.i2v": 1276.5665353643435
   },
   "arena:kling-2.6-pro": {
-   "arena.i2v": 1293.9168707720546
+   "arena.i2v": 1294.1835263285684
   },
   "arena:p-video": {
-   "arena.i2v": 1240.4005818738135
+   "arena.i2v": 1240.598684946887
   },
   "arena:luma-ray-3": {
-   "arena.i2v": 1227.1286847184929
+   "arena.i2v": 1227.324053237013
   },
   "arena:hailuo-2.3": {
-   "arena.i2v": 1262.8244276722953
+   "arena.i2v": 1262.9309657662316
   },
   "arena:kling-o-1-pro": {
-   "arena.video_edit": 1189.6633394716794
+   "arena.video_edit": 1188.8381581278177
   },
   "arena:hailuo-02-pro": {
-   "arena.i2v": 1229.8067782548176
+   "arena.i2v": 1230.0042255334547
   },
   "arena:seedance-1.0-pro": {
-   "arena.i2v": 1273.917647248568
+   "arena.i2v": 1274.1168452551221
   },
   "arena:hailuo-02-standard": {
-   "arena.i2v": 1224.9091188149134
+   "arena.i2v": 1225.1066071691946
   },
   "arena:kandinsky-5.0-video-pro": {
-   "arena.t2v": 1173.0891143120323
+   "arena.t2v": 1173.4347813731297
   },
   "arena:hunyuanvideo-1.5": {
-   "arena.i2v": 1198.8438805172452
+   "arena.i2v": 1198.987225861641
   },
   "arena:veo-2": {
-   "arena.i2v": 1167.0912768745902
+   "arena.i2v": 1167.3095933966497
   },
   "arena:kling-2.1-master": {
-   "arena.i2v": 1236.1362345347352
+   "arena.i2v": 1236.3336295907352
   },
   "arena:ltx-2-19b": {
-   "arena.i2v": 1161.1200808731885
+   "arena.i2v": 1161.1000391276925
   },
   "arena:wan-2.2-a-14b": {
-   "arena.i2v": 1171.4724846192873
+   "arena.i2v": 1171.6685095088028
   },
   "arena:seedance-1.0-lite": {
-   "arena.i2v": 1186.392265628931
+   "arena.i2v": 1186.5945236688435
   },
   "arena:kandinsky-5.0-video-lite": {
-   "arena.t2v": 1112.4741193997193
+   "arena.t2v": 1112.7002501917118
   },
   "arena:sora": {
-   "arena.t2v": 1069.3426176214844
+   "arena.t2v": 1069.583269601932
   },
   "arena:luma-ray-2": {
-   "arena.i2v": 1109.914226477865
+   "arena.i2v": 1110.1317526361336
   },
   "arena:pika-2.2": {
-   "arena.i2v": 998.395362257897
+   "arena.i2v": 998.6122998771076
   },
   "arena:mochi-1": {
-   "arena.t2v": 1007.0962638469096
+   "arena.t2v": 1007.3384717434951
   },
   "arena:hidream-o-1-video-1.0": {
-   "arena.i2v": 1456.6508441368983
+   "arena.i2v": 1456.1739565540179
   },
   "arena:vidu-q-3-pro": {
-   "arena.i2v": 1363.207778837194
+   "arena.i2v": 1363.267593311929
   },
   "arena:kling-3.0-pro": {
-   "arena.i2v": 1352.779472668479
+   "arena.i2v": 1353.2695870452224
   },
   "arena:vidu-q-2-turbo": {
-   "arena.i2v": 1244.5848625095218
+   "arena.i2v": 1244.7707098605429
   },
   "arena:kling-2.1-standard": {
-   "arena.i2v": 1229.795421633324
+   "arena.i2v": 1229.9928690065417
   },
   "arena:vidu-q-2-pro": {
-   "arena.i2v": 1224.384436017848
+   "arena.i2v": 1224.5718739187032
   },
   "arena:hailuo-02-fast": {
-   "arena.i2v": 1195.0811986049505
+   "arena.i2v": 1195.278948712029
   },
   "arena:runway-gen-4-turbo": {
-   "arena.i2v": 1053.7276818997861
+   "arena.i2v": 1053.944969237898
   },
   "arena:kling-o-3-pro": {
-   "arena.video_edit": 1265.682460451023
+   "arena.video_edit": 1269.3729591783238
   },
   "arena:runway-gen-4-aleph": {
-   "arena.video_edit": 1181.578495321052
+   "arena.video_edit": 1180.7936637320292
   },
   "deepseek/deepseek-v4-pro@max": {
    "llmstats.general": 41.6,
@@ -13421,7 +13487,7 @@
    "arena.diagram": 1311.5065979759802,
    "arena.ocr": 1304.3471276902135,
    "arena.document": 1443.1059938413853,
-   "arena.agent": -0.06433762201987497,
+   "arena.agent": -0.09985126140853659,
    "arena.search": 1211.4194507704894,
    "llmstats.general": 41.58,
    "llmstats.agents": 20.7,
@@ -13582,7 +13648,6 @@
    "arena.diagram": 1305.0870670777756,
    "arena.ocr": 1299.2034674159627,
    "arena.document": 1463.3983328361635,
-   "arena.agent": -0.11298739687150203,
    "llmstats.general": 46.22,
    "llmstats.agents": 28.67,
    "llmstats.code": 26.86,
@@ -13663,7 +13728,7 @@
    "arena.diagram": 1321.7592625009172,
    "arena.ocr": 1319.5723974360417,
    "arena.search": 1260.9194557612757,
-   "arena.agent": -0.009074921184239563,
+   "arena.agent": -0.00420061419886297,
    "llmstats.general": 48.44,
    "llmstats.agents": 31.78,
    "llmstats.code": 31.98,

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "note": "Add an entry to data/aliases.json to merge these.",
  "records": [
   {
@@ -1276,6 +1276,12 @@
   },
   {
    "source": "arena",
+   "source_id": "llm:Qwen3.8-Flash-Next",
+   "name": "Qwen3.8-Flash-Next",
+   "lab": "alibaba"
+  },
+  {
+   "source": "arena",
    "source_id": "llm:Ergo",
    "name": "Ergo",
    "lab": "amazon"
@@ -1489,6 +1495,12 @@
    "source_id": "llm:Diffbot-Small-XL",
    "name": "Diffbot-Small-XL",
    "lab": "diffbot"
+  },
+  {
+   "source": "arena",
+   "source_id": "llm:Muse Ember 1.0 (Max)",
+   "name": "Muse Ember 1.0 (Max)",
+   "lab": "meta"
   },
   {
    "source": "llmstats",
@@ -2062,15 +2074,15 @@
   },
   {
    "source": "llmstats",
-   "source_id": "hermes-3-70b",
-   "name": "Hermes 3 70B",
-   "lab": "Nous Research"
-  },
-  {
-   "source": "llmstats",
    "source_id": "mistral-small-24b-instruct-2501",
    "name": "Mistral Small 3 24B Instruct",
    "lab": "Mistral AI"
+  },
+  {
+   "source": "llmstats",
+   "source_id": "hermes-3-70b",
+   "name": "Hermes 3 70B",
+   "lab": "Nous Research"
   },
   {
    "source": "llmstats",
@@ -2254,15 +2266,15 @@
   },
   {
    "source": "llmstats",
-   "source_id": "north-micro-vision-instruct",
-   "name": "North Micro Vision Instruct",
-   "lab": "Cohere"
-  },
-  {
-   "source": "llmstats",
    "source_id": "gemini-1.0-pro",
    "name": "Gemini 1.0 Pro",
    "lab": "Google"
+  },
+  {
+   "source": "llmstats",
+   "source_id": "north-micro-vision-instruct",
+   "name": "North Micro Vision Instruct",
+   "lab": "Cohere"
   },
   {
    "source": "llmstats",

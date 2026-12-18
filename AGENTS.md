@@ -75,7 +75,7 @@ Run `doctor`. It names the failed lane and the fix (`codex login`, `claude` then
 ## 8. This week's picks
 
 <!-- thalamus:picks:start -->
-Current picks, week of 2026-12-17 (ids are OpenRouter slugs):
+Current picks, week of 2026-12-18 (ids are OpenRouter slugs):
 
 | Job | Best | Value | Budget | Other lab | Mix saves |
 |---|---|---|---|---|---|
@@ -86,7 +86,7 @@ Current picks, week of 2026-12-17 (ids are OpenRouter slugs):
 | Health and medical | Gemini 4 Carbon (High) `google/gemini-4-carbon` | Gemini 4 Neon (xHigh) `google/gemini-4-neon` | Muse Ember (Max) `meta/muse-ember` | Claude Fable 5.1 (Max) `anthropic/claude-fable-5.1` | 66% |
 | Research and facts | Claude Opus 5 (High) `anthropic/claude-opus-5` | Kimi K3.1 Pro (Max) `moonshotai/kimi-k3.1-pro` | Muse Spark 1.3 (Max) `meta/muse-spark-1.3` | Qwen3.8 Max (0902) `qwen/qwen3.8-max-0902` | 71% |
 | Deep research and investigations | Qwen3.8 Max (0902) `qwen/qwen3.8-max-0902` | Qwen3.8 Max (0902) `qwen/qwen3.8-max-0902` | Qwen3.8 Max (0902) `qwen/qwen3.8-max-0902` | Claude Opus 5 (High) `anthropic/claude-opus-5` | 0% |
-| Math and hard reasoning | Claude Fable 5.2 (Max) `anthropic/claude-fable-5.2` | Gemini 3.8 Flash (High) `google/gemini-3.8-flash` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Gemini 4 Hydrogen (xHigh) `google/gemini-4-hydrogen` | 86% |
+| Math and hard reasoning | Claude Fable 5.2 (Max) `anthropic/claude-fable-5.2` | Gemini 3.8 Flash (High) `google/gemini-3.8-flash` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Gemini 4 Hydrogen (xHigh) `google/gemini-4-hydrogen` | 87% |
 | Long documents and big codebases | Claude Fable 5.1 (Max) `anthropic/claude-fable-5.1` | Claude Opus 5 (High) `anthropic/claude-opus-5` | Mistral Small 4 `mistralai/mistral-small-2603` |  | 74% |
 | Negotiation, debate and persuasion | Gemini 4 Carbon (High) `google/gemini-4-carbon` | Gemini 4 Neon (xHigh) `google/gemini-4-neon` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | 67% |
 | Learning a skill and being taught | Gemini 4 Carbon (High) `google/gemini-4-carbon` | Gemini 4 Neon (xHigh) `google/gemini-4-neon` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | 67% |
@@ -100,17 +100,17 @@ Current picks, week of 2026-12-17 (ids are OpenRouter slugs):
 | Code review and debugging | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | Gemini 4 Carbon (High) `google/gemini-4-carbon` | Muse Ember (Max) `meta/muse-ember` | Gemini 4 Carbon (High) `google/gemini-4-carbon` | 74% |
 | Websites, UI and screenshot-to-code | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | Claude Sonnet 5.5 (xHigh) `anthropic/claude-sonnet-5.5` | Claude Opus 5.5 (Max) `anthropic/claude-opus-5.5` | 45% |
 | Games, 3D and interactive scenes | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | Qwen3.7 Plus `qwen/qwen3.7-plus` | Gemini 4 Neon (xHigh) `google/gemini-4-neon` | 58% |
-| Tool use and multi-step agents | Claude Fable 5.2 (Max) `anthropic/claude-fable-5.2` | Claude Fable 5.2 (Max) `anthropic/claude-fable-5.2` | Claude Sonnet 5.5 (Max) `anthropic/claude-sonnet-5.5` | Gemini 4 Neon (xHigh) `google/gemini-4-neon` | 45% |
+| Tool use and multi-step agents | Claude Fable 5.2 (Max) `anthropic/claude-fable-5.2` | Claude Fable 5.2 (Max) `anthropic/claude-fable-5.2` | Muse Spark 1.1 (xHigh) `meta/muse-spark-1.1` | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | 52% |
 | Reading images, screenshots and documents | Claude Fable 5 (High) `anthropic/claude-fable-5` | Gemini 3.8 Flash (High) `google/gemini-3.8-flash` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Gemini 3.8 Flash (High) `google/gemini-3.8-flash` | 87% |
 | Decks, slides and one-pagers | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | Claude Opus 5.5 (High) `anthropic/claude-opus-5.5` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Gemini 4 Carbon (High) `google/gemini-4-carbon` | 75% |
 | Image generation | GPT-Image-2.6 Sunburst (Medium) |  |  |  |  |
 | Ads, posters and images with text | GPT-Image-2.6 Sunburst (Medium) |  |  |  |  |
 | Photoreal images and product shots | GPT-Image-2.6 Sunburst (Medium) |  |  |  |  |
-| Image editing | GPT-Image-2.5 Sunburst |  |  | Gemini Nano Banana 3 |  |
-| Video from text | Muse Video |  |  |  |  |
+| Image editing | GPT-Image-2.5 Sunburst |  |  | MAI-Image-2.7 |  |
+| Video from text | Muse Video |  |  | Sora 2 Pro |  |
 | Animate an image into video | kling-4.0-20261103 |  |  | Gemini Omni 1.1 Flash |  |
-| Video editing | Wan 3.0 |  |  | Dreamina Seedance 2.5 |  |
-| Bulk work at the lowest price | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Gemini 4 Neon `google/gemini-4-neon` | DeepSeek V4.1 Flash 1017 `deepseek/deepseek-v4.1-flash-1017` | Muse Ember (Max) `meta/muse-ember` |  |
+| Video editing | Muse Video 2 |  |  | Wan 3.0 |  |
+| Bulk work at the lowest price | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Gemini 4 Neon `google/gemini-4-neon` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Gemma 4 26B A4B `google/gemma-4-26b-a4b-it` |  |
 <!-- thalamus:picks:end -->
 
 Full tables, prices and the signals behind every score: `ROUTES.md` in the repo, or the `leaderboard` tool.
