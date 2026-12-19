@@ -1,4 +1,4 @@
-# The brain, week of 2026-12-18
+# The brain, week of 2026-12-19
 
 Thalamus checks its own inputs every week before it trusts them, keeps a memory of past weeks and writes down here what it learned. The weekly sync rewrites this page. How each check works is at the bottom.
 
@@ -12,7 +12,6 @@ Thalamus checks its own inputs every week before it trusts them, keeps a memory 
 - Gemini 4 Neon (xHigh) up 8 places to #2 for games, 3d and interactive scenes
 - Claude Opus 4.7 (Max) up 7 places to #7 for writing code
 - Claude Opus 4.7 (Max) up 7 places to #2 for backends, saas and system design
-- Gemma 4 26B A4B up 7 places to #6 for bulk work at the lowest price
 - Muse Wonder (Max) up 5 places to #10 for math and hard reasoning
 - Gemini 4 Hydrogen (xHigh) up 4 places to #10 for business, finance and analysis
 - GPT-6.2 Sol (Max) up 4 places to #7 for math and hard reasoning
@@ -43,16 +42,16 @@ Agreement is the rank correlation between one source's view of every job and all
 |---|---|---|---|
 | OpenAI | 15 | 21 | Everyday questions and chat (GPT-6.3 Astra (Max)), 100% of the top score |
 | Anthropic | 7 | 12 | Research and facts (Claude Opus 5 (High)), 100% of the top score |
-| Google | 5 | 17 | Negotiation, debate and persuasion (Gemini 4 Carbon (High)), 100% of the top score |
+| Google | 5 | 16 | Negotiation, debate and persuasion (Gemini 4 Carbon (High)), 100% of the top score |
 | Meta | 2 | 4 | Video from text (Muse Video), 100% of the top score |
 | Alibaba (Qwen) | 1 | 4 | Following instructions and structured output (Qwen3.8 Max (xHigh)), 100% of the top score |
 | Zhipu (Z.ai) | 1 | 1 | Bulk work at the lowest price (GLM 5.3 Flash), 100% of the top score |
 | Kuaishou (Kling) | 1 | 1 | Animate an image into video (kling-4.0-20261103), 100% of the top score |
+| Thinking Machines | 0 | 1 | Bulk work at the lowest price (Inkling 2 Mini), 91% of the top score |
 | Microsoft | 0 | 1 | Image editing (MAI-Image-2.7), 89% of the top score |
 | hidream | 0 | 1 | Animate an image into video (HiDream-O1-Video-1.0), 88% of the top score |
 | ByteDance | 0 | 1 | Video editing (Dreamina Seedance 2.5), 86% of the top score |
 | Moonshot AI | 0 | 0 | Research and facts (Kimi K3.1 Pro (Max)), 93% of the top score |
-| Thinking Machines | 0 | 0 | Bulk work at the lowest price (Inkling 2 Mini), 91% of the top score |
 | Xiaomi | 0 | 0 | Backends, SaaS and system design (MiMo-V2.6-Pro), 89% of the top score |
 | DeepSeek | 0 | 0 | Bulk work at the lowest price (DeepSeek V4 Flash 0423), 89% of the top score |
 | xAI | 0 | 0 | Animate an image into video (Grok Imagine Video 1.5), 88% of the top score |

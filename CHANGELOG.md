@@ -1,5 +1,16 @@
 # Weekly changes
 
+## 2026-12-19
+
+Sources: 6 ok.
+
+Pick changes:
+
+- Everyday questions and chat, budget: GLM 5.3 (Max) -> Muse Ember (Max)
+- Following instructions and structured output, budget: Gemma 4 26B A4B -> GLM 5.3 Flash
+
+Newly scored (3): Mistral 5 Flash (Mistral), GLM-4.5 (Zhipu (Z.ai)), GLM-4.5V (Zhipu (Z.ai))
+
 ## 2026-12-18
 
 Sources: 6 ok.

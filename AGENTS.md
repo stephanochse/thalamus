@@ -75,11 +75,11 @@ Run `doctor`. It names the failed lane and the fix (`codex login`, `claude` then
 ## 8. This week's picks
 
 <!-- thalamus:picks:start -->
-Current picks, week of 2026-12-18 (ids are OpenRouter slugs):
+Current picks, week of 2026-12-19 (ids are OpenRouter slugs):
 
 | Job | Best | Value | Budget | Other lab | Mix saves |
 |---|---|---|---|---|---|
-| Everyday questions and chat | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | Gemini 4 Neon (xHigh) `google/gemini-4-neon` | GLM 5.3 (Max) `z-ai/glm-5.3` | Gemini 4 Carbon (High) `google/gemini-4-carbon` | 77% |
+| Everyday questions and chat | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | Gemini 4 Neon (xHigh) `google/gemini-4-neon` | Muse Ember (Max) `meta/muse-ember` | Gemini 4 Carbon (High) `google/gemini-4-carbon` | 78% |
 | Strategy, plans and decisions | Gemini 4 Carbon (High) `google/gemini-4-carbon` | Gemini 4 Neon (xHigh) `google/gemini-4-neon` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | 67% |
 | Business, finance and analysis | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | Gemini 4 Neon (xHigh) `google/gemini-4-neon` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Gemini 4 Carbon (High) `google/gemini-4-carbon` | 78% |
 | Legal and compliance | Gemini 4 Carbon (High) `google/gemini-4-carbon` | Gemini 4 Neon (xHigh) `google/gemini-4-neon` | Muse Ember (Max) `meta/muse-ember` | Muse Wonder (Max) `meta/muse-wonder` | 66% |
@@ -93,7 +93,7 @@ Current picks, week of 2026-12-18 (ids are OpenRouter slugs):
 | Writing, copy and voice | Gemini 4 Carbon (High) `google/gemini-4-carbon` | Gemini 4 Neon (xHigh) `google/gemini-4-neon` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | 67% |
 | Personality and conversation | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | Gemini 4 Neon (xHigh) `google/gemini-4-neon` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Gemini 4 Carbon (High) `google/gemini-4-carbon` | 78% |
 | Translation and other languages | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | Gemini 4 Neon (xHigh) `google/gemini-4-neon` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Gemini 4 Carbon (High) `google/gemini-4-carbon` | 78% |
-| Following instructions and structured output | Qwen3.8 Max (xHigh) `qwen/qwen3.8-max-0902` | Gemini 4 Hydrogen (xHigh) `google/gemini-4-hydrogen` | Gemma 4 26B A4B `google/gemma-4-26b-a4b-it` | Gemini 4 Carbon (High) `google/gemini-4-carbon` |  |
+| Following instructions and structured output | Qwen3.8 Max (xHigh) `qwen/qwen3.8-max-0902` | Gemini 4 Hydrogen (xHigh) `google/gemini-4-hydrogen` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Gemini 4 Carbon (High) `google/gemini-4-carbon` |  |
 | Writing code | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | Kimi K3.1 Pro (Max) `moonshotai/kimi-k3.1-pro` | Gemini 4 Carbon (High) `google/gemini-4-carbon` | 52% |
 | Backends, SaaS and system design | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | Gemini 4 Neon (xHigh) `google/gemini-4-neon` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Claude Opus 4.7 (Max) `anthropic/claude-opus-4.7` | 78% |
 | Autonomous coding agents | Claude Fable 5.2 (Max) `anthropic/claude-fable-5.2` | Claude Fable 5.2 (Max) `anthropic/claude-fable-5.2` | Claude Sonnet 5.5 (Max) `anthropic/claude-sonnet-5.5` | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | 45% |
@@ -110,7 +110,7 @@ Current picks, week of 2026-12-18 (ids are OpenRouter slugs):
 | Video from text | Muse Video |  |  | Sora 2 Pro |  |
 | Animate an image into video | kling-4.0-20261103 |  |  | Gemini Omni 1.1 Flash |  |
 | Video editing | Muse Video 2 |  |  | Wan 3.0 |  |
-| Bulk work at the lowest price | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Gemini 4 Neon `google/gemini-4-neon` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Gemma 4 26B A4B `google/gemma-4-26b-a4b-it` |  |
+| Bulk work at the lowest price | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Gemini 4 Neon `google/gemini-4-neon` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Muse Ember (Max) `meta/muse-ember` |  |
 <!-- thalamus:picks:end -->
 
 Full tables, prices and the signals behind every score: `ROUTES.md` in the repo, or the `leaderboard` tool.

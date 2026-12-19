@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "note": "Add an entry to data/aliases.json to merge these.",
  "records": [
   {
@@ -202,6 +202,12 @@
   },
   {
    "source": "arena",
+   "source_id": "llm:GLM-4.5",
+   "name": "GLM-4.5",
+   "lab": "zai"
+  },
+  {
+   "source": "arena",
    "source_id": "llm:Grok 4 (0709)",
    "name": "Grok 4 (0709)",
    "lab": "xai"
@@ -349,6 +355,12 @@
    "source_id": "llm:Gemini 2.0 Flash-Lite Preview (02-05)",
    "name": "Gemini 2.0 Flash-Lite Preview (02-05)",
    "lab": "google"
+  },
+  {
+   "source": "arena",
+   "source_id": "llm:GLM-4.5V",
+   "name": "GLM-4.5V",
+   "lab": "zai"
   },
   {
    "source": "arena",
@@ -2416,14 +2428,14 @@
   },
   {
    "source": "epoch",
-   "source_id": "Qwen2.5-Coder-14B",
-   "name": "Qwen2.5-Coder-14B",
+   "source_id": "PaLM 2-L",
+   "name": "PaLM 2-L",
    "lab": null
   },
   {
    "source": "epoch",
-   "source_id": "PaLM 2-L",
-   "name": "PaLM 2-L",
+   "source_id": "Qwen2.5-Coder-14B",
+   "name": "Qwen2.5-Coder-14B",
    "lab": null
   },
   {
@@ -2476,15 +2488,15 @@
   },
   {
    "source": "epoch",
-   "source_id": "Falcon 2 11B",
-   "name": "Falcon 2 11B",
-   "lab": "Technology Innovation Institute"
-  },
-  {
-   "source": "epoch",
    "source_id": "Nemotron-4 15B",
    "name": "Nemotron-4 15B",
    "lab": "Nvidia"
+  },
+  {
+   "source": "epoch",
+   "source_id": "Falcon 2 11B",
+   "name": "Falcon 2 11B",
+   "lab": "Technology Innovation Institute"
   },
   {
    "source": "epoch",

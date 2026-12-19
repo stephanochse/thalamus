@@ -6869,6 +6869,24 @@
   }
  },
  "current": {
+  "mistralai/mistral-5-flash": {
+   "epoch.eci": 160.37
+  },
+  "qwen/qwen4-35b-a3b": {
+   "arena.webdev": 1564.7600394954102,
+   "arena.agent": -0.013581190867325128,
+   "llmstats.general": 40.14,
+   "llmstats.agents": 26.75,
+   "llmstats.code": 21.99,
+   "llmstats.reasoning": 38.26,
+   "llmstats.tool_calling": 19.76,
+   "llmstats.vision": 1.54,
+   "llmstats.healthcare": 5.45,
+   "llmstats.multimodal": -0.56,
+   "llmstats.gpqa": 86.9,
+   "llmstats.deepswe": 61.8,
+   "epoch.eci": 151.28
+  },
   "minimax/minimax-m4": {
    "arena.text": 1457.979013628222,
    "arena.coding": 1514.5934578523797,
@@ -6899,7 +6917,7 @@
    "llmstats.code": 30.2,
    "llmstats.reasoning": 41.57,
    "llmstats.tool_calling": 26.8,
-   "epoch.eci": 157.71
+   "epoch.eci": 157.17
   },
   "stepfun/step-5": {
    "arena.text": 1448.1868327658578,
@@ -6974,7 +6992,7 @@
    "llmstats.mcp_atlas": 82.7,
    "llmstats.mrcr": 46.4,
    "llmstats.deepswe": 48.2,
-   "epoch.eci": 151.55
+   "epoch.eci": 151.51
   },
   "baidu/ernie-5.5-flash-preview": {
    "arena.webdev": 1617.0098463452016,
@@ -7029,7 +7047,7 @@
    "llmstats.browsecomp": 90.2,
    "llmstats.mcp_atlas": 85.0,
    "llmstats.charxiv": 85.6,
-   "epoch.eci": 158.87
+   "epoch.eci": 159.02
   },
   "tencent/hy4": {
    "arena.webdev": 1651.7204230865902,
@@ -7101,7 +7119,7 @@
    "llmstats.math": -1.52,
    "llmstats.multimodal": 34.47,
    "llmstats.deepswe": 77.9,
-   "epoch.eci": 166.1,
+   "epoch.eci": 166.47,
    "vectara.hallucination": 12.1,
    "vectara.answer_rate": 99.1
   },
@@ -7141,7 +7159,7 @@
    "llmstats.browsecomp": 84.5,
    "llmstats.finance_agent": 54.7,
    "llmstats.deepswe": 61.7,
-   "epoch.eci": 154.91
+   "epoch.eci": 154.98
   },
   "xiaomi/mimo-v2.6-flash": {
    "arena.text": 1449.7513134384114,
@@ -7257,7 +7275,7 @@
    "llmstats.ifbench": 82.8,
    "llmstats.mrcr": 92.9,
    "llmstats.deepswe": 56.6,
-   "epoch.eci": 157.42,
+   "epoch.eci": 157.56,
    "llmstats.swe_pro": 67.7
   },
   "ibm-granite/granite-4.2-8b": {
@@ -7315,7 +7333,7 @@
    "llmstats.toolathlon": 78.4,
    "llmstats.charxiv": 89.4,
    "llmstats.deepswe": 63.4,
-   "epoch.eci": 153.64,
+   "epoch.eci": 153.66,
    "vectara.hallucination": 8.5,
    "vectara.answer_rate": 99.8
   },
@@ -7448,7 +7466,7 @@
    "llmstats.mcp_atlas": 79.6,
    "llmstats.ifbench": 82.2,
    "llmstats.charxiv": 77.4,
-   "epoch.eci": 150.73,
+   "epoch.eci": 150.68,
    "llmstats.swe_pro": 55.9
   },
   "thinkingmachines/inkling": {
@@ -7490,7 +7508,7 @@
    "llmstats.mcp_atlas": 76.0,
    "llmstats.ifbench": 79.8,
    "llmstats.charxiv": 78.1,
-   "epoch.eci": 148.46
+   "epoch.eci": 148.41
   },
   "meta/muse-spark-1.1": {
    "arena.text": 1491.2505646763288,
@@ -7532,7 +7550,7 @@
    "llmstats.finance_agent": 57.2,
    "llmstats.charxiv": 88.4,
    "llmstats.deepswe": 53.0,
-   "epoch.eci": 154.75,
+   "epoch.eci": 154.84,
    "llmstats.swe_pro": 61.5
   },
   "openai/gpt-5.6-sol": {
@@ -7555,7 +7573,7 @@
    "llmstats.toolathlon": 58.0,
    "llmstats.mrcr": 91.5,
    "llmstats.deepswe": 73.0,
-   "epoch.eci": 162.77,
+   "epoch.eci": 163.03,
    "vectara.hallucination": 12.4,
    "vectara.answer_rate": 99.1,
    "llmstats.swe_pro": 64.6
@@ -7592,7 +7610,7 @@
    "llmstats.gpqa": 93.0,
    "llmstats.terminal_bench": 83.3,
    "llmstats.deepswe": 54.0,
-   "epoch.eci": 154.86,
+   "epoch.eci": 154.89,
    "llmstats.swe_pro": 64.7
   },
   "nvidia/nemotron-3-ultra-550b-a55b": {
@@ -7622,7 +7640,7 @@
    "llmstats.ifbench": 81.7,
    "llmstats.lcr": 65.4,
    "llmstats.finance_agent": 37.53,
-   "epoch.eci": 147.32
+   "epoch.eci": 147.31
   },
   "qwen/qwen3.7-plus": {
    "arena.text": 1455.022447621864,
@@ -7674,7 +7692,7 @@
    "llmstats.ifbench": 79.1,
    "llmstats.finance_agent": 38.22,
    "llmstats.charxiv": 85.9,
-   "epoch.eci": 148.01,
+   "epoch.eci": 148.04,
    "llmstats.swe_pro": 57.6
   },
   "minimax/minimax-m3": {
@@ -7721,7 +7739,7 @@
    "llmstats.mcp_atlas": 74.2,
    "llmstats.osworld": 70.06,
    "llmstats.finance_agent": 48.27,
-   "epoch.eci": 148.82,
+   "epoch.eci": 148.87,
    "vectara.hallucination": 11.2,
    "vectara.answer_rate": 100.0,
    "llmstats.swe_pro": 59.0
@@ -7772,7 +7790,7 @@
    "llmstats.finance_agent": 53.92,
    "llmstats.charxiv": 89.9,
    "llmstats.deepswe": 59.0,
-   "epoch.eci": 159.64,
+   "epoch.eci": 159.81,
    "llmstats.swe_pro": 69.2
   },
   "qwen/qwen3.7-max": {
@@ -7818,7 +7836,7 @@
    "llmstats.mcp_atlas": 76.4,
    "llmstats.ifbench": 79.1,
    "llmstats.finance_agent": 48.35,
-   "epoch.eci": 154.39,
+   "epoch.eci": 154.47,
    "epoch.swebench": 0.7727272727272727,
    "llmstats.swe_pro": 60.6
   },
@@ -7861,7 +7879,7 @@
    "llmstats.browsecomp": 48.6,
    "llmstats.ifbench": 69.0,
    "llmstats.finance_agent": 32.1,
-   "epoch.eci": 140.27
+   "epoch.eci": 140.23
   },
   "openai/gpt-5.5": {
    "arena.text": 1476.0577812225376,
@@ -7908,7 +7926,7 @@
    "llmstats.mrcr": 74.0,
    "llmstats.finance_agent": 51.76,
    "llmstats.deepswe": 67.0,
-   "epoch.eci": 159.94,
+   "epoch.eci": 160.13,
    "vectara.hallucination": 9.3,
    "vectara.answer_rate": 100.0,
    "llmstats.swe_pro": 58.6
@@ -7931,7 +7949,7 @@
    "arena.multilingual": 1445.1128343641512,
    "arena.factuality": 1455.3406140538482,
    "arena.webdev": 1448.761590527382,
-   "epoch.eci": 150.2,
+   "epoch.eci": 150.22,
    "vectara.hallucination": 8.6,
    "vectara.answer_rate": 97.2
   },
@@ -7974,7 +7992,7 @@
    "llmstats.toolathlon": 43.5,
    "llmstats.mcp_atlas": 67.4,
    "llmstats.simpleqa": 28.9,
-   "epoch.eci": 146.79,
+   "epoch.eci": 146.89,
    "vectara.hallucination": 6.4,
    "vectara.answer_rate": 97.7,
    "llmstats.swe_pro": 52.3
@@ -8023,7 +8041,7 @@
    "llmstats.osworld": 73.1,
    "llmstats.finance_agent": 44.87,
    "llmstats.charxiv": 86.7,
-   "epoch.eci": 151.85,
+   "epoch.eci": 151.91,
    "epoch.swebench": 0.7665289256198347,
    "vectara.hallucination": 10.8,
    "vectara.answer_rate": 99.7,
@@ -8076,7 +8094,7 @@
    "llmstats.osworld": 78.0,
    "llmstats.finance_agent": 51.51,
    "llmstats.charxiv": 91.0,
-   "epoch.eci": 157.28,
+   "epoch.eci": 157.37,
    "vectara.hallucination": 12.0,
    "vectara.answer_rate": 98.0,
    "llmstats.swe_pro": 64.3
@@ -8114,7 +8132,7 @@
    "llmstats.toolathlon": 40.7,
    "llmstats.mcp_atlas": 71.8,
    "llmstats.finance_agent": 44.79,
-   "epoch.eci": 150.67,
+   "epoch.eci": 150.7,
    "epoch.swebench": 0.7417,
    "llmstats.swe_pro": 58.4
   },
@@ -8156,7 +8174,7 @@
    "llmstats.mmmu_pro": 73.8,
    "llmstats.livecodebench": 77.1,
    "llmstats.mrcr": 44.1,
-   "epoch.eci": 141.77,
+   "epoch.eci": 141.83,
    "vectara.hallucination": 5.2,
    "vectara.answer_rate": 99.8
   },
@@ -8199,7 +8217,7 @@
    "llmstats.mmmu_pro": 76.9,
    "llmstats.livecodebench": 80.0,
    "llmstats.mrcr": 66.4,
-   "epoch.eci": 146.47,
+   "epoch.eci": 146.48,
    "vectara.hallucination": 7.4,
    "vectara.answer_rate": 100.0
   },
@@ -8253,7 +8271,7 @@
    "llmstats.lcr": 68.3,
    "llmstats.finance_agent": 40.85,
    "llmstats.charxiv": 81.5,
-   "epoch.eci": 148.92,
+   "epoch.eci": 148.99,
    "epoch.swebench": 0.5785123966942148,
    "llmstats.swe_pro": 56.6
   },
@@ -8375,7 +8393,7 @@
    "llmstats.mcp_atlas": 67.2,
    "llmstats.osworld": 75.0,
    "llmstats.deepswe": 52.0,
-   "epoch.eci": 157.71,
+   "epoch.eci": 157.82,
    "vectara.hallucination": 7.0,
    "vectara.answer_rate": 99.9,
    "llmstats.swe_pro": 57.7
@@ -8433,28 +8451,6 @@
    "vectara.hallucination": 11.2,
    "vectara.answer_rate": 99.8
   },
-  "qwen/qwen3.5-flash-02-23": {
-   "arena.text": 1396.432869455677,
-   "arena.coding": 1436.019228192657,
-   "arena.creative": 1338.1883923743455,
-   "arena.expert": 1420.0675445545623,
-   "arena.hard": 1416.0199230018065,
-   "arena.business": 1403.9772562850644,
-   "arena.legal": 1399.823238452448,
-   "arena.health": 1413.958393030002,
-   "arena.software": 1430.8300632636367,
-   "arena.writing": 1367.9570230925226,
-   "arena.if": 1382.1230279395836,
-   "arena.longer": 1400.7067620338596,
-   "arena.math": 1401.6404397957199,
-   "arena.multiturn": 1395.913910869749,
-   "arena.multilingual": 1381.2118546119389,
-   "arena.factuality": 1413.9434290371796,
-   "arena.webdev": 1242.6231030399144,
-   "epoch.eci": 143.96,
-   "vectara.hallucination": 10.5,
-   "vectara.answer_rate": 99.8
-  },
   "google/gemini-3.1-pro-preview": {
    "arena.text": 1486.9721774105956,
    "arena.coding": 1520.2886381996148,
@@ -8504,7 +8500,7 @@
    "llmstats.mrcr": 26.3,
    "llmstats.finance_agent": 42.98,
    "llmstats.deepswe": 12.0,
-   "epoch.eci": 156.02,
+   "epoch.eci": 156.25,
    "epoch.swebench": 0.756198347107438,
    "vectara.hallucination": 10.4,
    "vectara.answer_rate": 99.4,
@@ -8556,7 +8552,7 @@
    "llmstats.mcp_atlas": 61.3,
    "llmstats.finance_agent": 51.03,
    "llmstats.deepswe": 30.0,
-   "epoch.eci": 152.77,
+   "epoch.eci": 152.72,
    "epoch.swebench": 0.7520661157024794,
    "vectara.hallucination": 10.6,
    "vectara.answer_rate": 99.9
@@ -8611,7 +8607,7 @@
    "llmstats.toolathlon": 38.3,
    "llmstats.ifbench": 76.5,
    "llmstats.lcr": 68.7,
-   "epoch.eci": 147.89,
+   "epoch.eci": 147.9,
    "tau2.banking": 9.79,
    "tau2.classic": 87.91
   },
@@ -8643,7 +8639,7 @@
    "llmstats.swe_verified": 77.8,
    "llmstats.browsecomp": 75.9,
    "llmstats.mcp_atlas": 67.8,
-   "epoch.eci": 146.48,
+   "epoch.eci": 146.5,
    "epoch.swebench": 0.7207792207792207,
    "vectara.hallucination": 10.1,
    "vectara.answer_rate": 99.7,
@@ -8697,7 +8693,7 @@
    "llmstats.mcp_atlas": 62.7,
    "llmstats.mrcr": 76.0,
    "llmstats.charxiv": 77.4,
-   "epoch.eci": 156.13,
+   "epoch.eci": 156.21,
    "epoch.swebench": 0.7871900826446281,
    "vectara.hallucination": 12.2,
    "vectara.answer_rate": 99.8
@@ -8749,7 +8745,7 @@
    "llmstats.livecodebench": 85.0,
    "llmstats.lcr": 70.0,
    "llmstats.charxiv": 77.5,
-   "epoch.eci": 148.8,
+   "epoch.eci": 148.77,
    "epoch.swebench": 0.737603305785124,
    "vectara.hallucination": 14.2,
    "vectara.answer_rate": 92.2,
@@ -8788,7 +8784,7 @@
    "llmstats.factuality": 8.76,
    "llmstats.gpqa": 43.9,
    "llmstats.simpleqa": 23.8,
-   "epoch.eci": 120.14,
+   "epoch.eci": 120.09,
    "vectara.hallucination": 4.5,
    "vectara.answer_rate": 99.9
   },
@@ -8825,7 +8821,7 @@
    "llmstats.gpqa": 87.0,
    "llmstats.swe_verified": 80.9,
    "llmstats.mcp_atlas": 62.3,
-   "epoch.eci": 151.68,
+   "epoch.eci": 151.67,
    "epoch.swebench": 0.7665289256198347,
    "vectara.hallucination": 10.9,
    "vectara.answer_rate": 98.7
@@ -8866,7 +8862,7 @@
    "llmstats.swe_verified": 31.6,
    "llmstats.hle": 5.1,
    "llmstats.simpleqa": 10.7,
-   "epoch.eci": 133.15,
+   "epoch.eci": 133.16,
    "vectara.hallucination": 3.3,
    "vectara.answer_rate": 99.5
   },
@@ -8912,7 +8908,7 @@
    "llmstats.hle": 5.4,
    "llmstats.ifeval": 87.4,
    "llmstats.charxiv": 56.7,
-   "epoch.eci": 136.21,
+   "epoch.eci": 136.32,
    "epoch.swebench": 0.48541666666666666,
    "vectara.hallucination": 5.6,
    "vectara.answer_rate": 99.9
@@ -8969,7 +8965,7 @@
    "llmstats.gpqa": 56.1,
    "llmstats.ifeval": 63.0,
    "llmstats.simpleqa": 3.0,
-   "epoch.eci": 129.36,
+   "epoch.eci": 129.4,
    "vectara.hallucination": 3.7,
    "vectara.answer_rate": 80.7
   },
@@ -8989,17 +8985,6 @@
    "arena.math": 1208.024301876786,
    "arena.multiturn": 1213.148325261221,
    "arena.multilingual": 1235.2944042558743
-  },
-  "mistralai/mistral-nemo": {
-   "llmstats.general": -5.51,
-   "llmstats.reasoning": -5.72,
-   "llmstats.legal": -7.96,
-   "llmstats.finance": -7.96,
-   "llmstats.search": 13.84,
-   "llmstats.math": -5.96,
-   "llmstats.healthcare": -7.97,
-   "llmstats.language": -1.92,
-   "epoch.eci": 113.98
   },
   "openai/gpt-6.3-astra@max": {
    "arena.text": 1549.191310668476,
@@ -9026,7 +9011,7 @@
    "llmstats.healthcare": 21.49,
    "llmstats.multimodal": 29.58,
    "llmstats.gpqa": 96.6,
-   "epoch.eci": 175.08
+   "epoch.eci": 174.7
   },
   "google/gemini-4-carbon@high": {
    "arena.text": 1528.0148237395456,
@@ -9057,7 +9042,7 @@
    "llmstats.frontend_development": 13.8,
    "llmstats.math": 6.33,
    "llmstats.multimodal": 33.6,
-   "epoch.eci": 168.64
+   "epoch.eci": 169.05
   },
   "google/gemini-4-argon@high": {
    "arena.text": 1522.699053841587,
@@ -9090,7 +9075,7 @@
    "llmstats.math": -1.52,
    "llmstats.multimodal": 34.47,
    "llmstats.deepswe": 77.9,
-   "epoch.eci": 166.1,
+   "epoch.eci": 166.47,
    "vectara.hallucination": 12.1,
    "vectara.answer_rate": 99.1
   },
@@ -9124,7 +9109,7 @@
    "llmstats.healthcare": 13.35,
    "llmstats.multimodal": 23.69,
    "llmstats.deepswe": 78.8,
-   "epoch.eci": 161.26
+   "epoch.eci": 161.45
   },
   "google/gemini-4-neon@xhigh": {
    "arena.text": 1511.384448367059,
@@ -9154,7 +9139,7 @@
    "llmstats.vision": 35.76,
    "llmstats.math": 11.46,
    "llmstats.multimodal": 35.68,
-   "epoch.eci": 170.48
+   "epoch.eci": 170.46
   },
   "anthropic/claude-fable-5.2@max": {
    "arena.text": 1506.6353180971612,
@@ -9189,7 +9174,7 @@
    "llmstats.multimodal": 41.03,
    "llmstats.hle": 73.2,
    "llmstats.deepswe": 74.3,
-   "epoch.eci": 172.06,
+   "epoch.eci": 172.51,
    "llmstats.swe_pro": 93.0
   },
   "anthropic/claude-opus-5.5@high": {
@@ -9225,7 +9210,7 @@
    "llmstats.language": 19.43,
    "llmstats.multimodal": 39.6,
    "llmstats.deepswe": 74.2,
-   "epoch.eci": 167.79,
+   "epoch.eci": 168.18,
    "vectara.hallucination": 9.9,
    "vectara.answer_rate": 99.7,
    "llmstats.swe_pro": 89.9
@@ -9273,7 +9258,7 @@
    "llmstats.osworld": 85.0,
    "llmstats.finance_agent": 56.31,
    "llmstats.deepswe": 70.0,
-   "epoch.eci": 163.68,
+   "epoch.eci": 164.02,
    "llmstats.swe_pro": 80.0
   },
   "anthropic/claude-opus-4.6@high": {
@@ -9323,7 +9308,7 @@
    "llmstats.mcp_atlas": 62.7,
    "llmstats.mrcr": 76.0,
    "llmstats.charxiv": 77.4,
-   "epoch.eci": 156.13,
+   "epoch.eci": 156.21,
    "epoch.swebench": 0.7871900826446281,
    "vectara.hallucination": 12.2,
    "vectara.answer_rate": 99.8
@@ -9375,7 +9360,7 @@
    "llmstats.osworld": 78.0,
    "llmstats.finance_agent": 51.51,
    "llmstats.charxiv": 91.0,
-   "epoch.eci": 157.28,
+   "epoch.eci": 157.37,
    "vectara.hallucination": 12.0,
    "vectara.answer_rate": 98.0,
    "llmstats.swe_pro": 64.3
@@ -9415,7 +9400,7 @@
    "llmstats.math": 44.1,
    "llmstats.multimodal": 31.2,
    "llmstats.hle": 65.0,
-   "epoch.eci": 166.05
+   "epoch.eci": 166.36
   },
   "meta/muse-spark-1.3@max": {
    "arena.text": 1497.334124043465,
@@ -9455,7 +9440,7 @@
    "llmstats.terminal_bench": 88.8,
    "llmstats.mrcr": 98.5,
    "llmstats.deepswe": 75.4,
-   "epoch.eci": 158.2
+   "epoch.eci": 158.33
   },
   "google/gemini-3.8-flash@high": {
    "arena.text": 1496.3279695849506,
@@ -9494,7 +9479,7 @@
    "llmstats.terminal_bench": 89.4,
    "llmstats.charxiv": 86.2,
    "llmstats.deepswe": 73.7,
-   "epoch.eci": 158.55
+   "epoch.eci": 158.95
   },
   "google/gemini-4-hydrogen@xhigh": {
    "arena.text": 1494.9436956868553,
@@ -9522,7 +9507,7 @@
    "llmstats.tool_calling": 29.45,
    "llmstats.vision": 26.51,
    "llmstats.multimodal": 25.97,
-   "epoch.eci": 165.58
+   "epoch.eci": 165.85
   },
   "meta/muse-spark-1.2@xhigh": {
    "arena.text": 1493.9895048119936,
@@ -9553,7 +9538,7 @@
    "llmstats.tool_calling": 17.26,
    "llmstats.terminal_bench": 82.9,
    "llmstats.deepswe": 59.3,
-   "epoch.eci": 154.94
+   "epoch.eci": 155.05
   },
   "google/gemini-3.7-flash@high": {
    "arena.text": 1490.2165862612835,
@@ -9594,7 +9579,7 @@
    "llmstats.mrcr": 97.0,
    "llmstats.charxiv": 88.7,
    "llmstats.deepswe": 65.3,
-   "epoch.eci": 158.11
+   "epoch.eci": 158.27
   },
   "arena:muse-spark": {
    "arena.text": 1489.7965328080465,
@@ -9633,7 +9618,7 @@
    "llmstats.hle": 58.4,
    "llmstats.mmmu_pro": 80.4,
    "llmstats.charxiv": 86.4,
-   "epoch.eci": 153.1,
+   "epoch.eci": 153.06,
    "llmstats.swe_pro": 52.4
   },
   "anthropic/claude-opus-5@high": {
@@ -9673,7 +9658,7 @@
    "llmstats.hle": 64.7,
    "llmstats.browsecomp": 90.8,
    "llmstats.deepswe": 68.8,
-   "epoch.eci": 164.11
+   "epoch.eci": 164.4
   },
   "anthropic/claude-opus-5@max": {
    "arena.text": 1488.7041980553618,
@@ -9710,7 +9695,7 @@
    "llmstats.hle": 64.7,
    "llmstats.browsecomp": 90.8,
    "llmstats.deepswe": 68.8,
-   "epoch.eci": 164.11
+   "epoch.eci": 164.4
   },
   "moonshotai/kimi-k3@max": {
    "arena.text": 1487.9472937787064,
@@ -9751,7 +9736,7 @@
    "llmstats.mcp_atlas": 84.2,
    "llmstats.charxiv": 91.3,
    "llmstats.deepswe": 69.0,
-   "epoch.eci": 158.38
+   "epoch.eci": 158.48
   },
   "arena:gemini-3-pro": {
    "arena.text": 1485.7886209562582,
@@ -9849,7 +9834,7 @@
    "llmstats.toolathlon": 58.0,
    "llmstats.mrcr": 91.5,
    "llmstats.deepswe": 73.0,
-   "epoch.eci": 162.77,
+   "epoch.eci": 163.03,
    "vectara.hallucination": 12.4,
    "vectara.answer_rate": 99.1,
    "llmstats.swe_pro": 64.6
@@ -9889,7 +9874,7 @@
    "llmstats.mmmu_pro": 84.1,
    "llmstats.browsecomp": 92.1,
    "llmstats.charxiv": 89.0,
-   "epoch.eci": 160.9
+   "epoch.eci": 161.1
   },
   "google/gemini-3.6-flash@high": {
    "arena.text": 1482.3298469217705,
@@ -9927,7 +9912,7 @@
    "llmstats.mrcr": 54.0,
    "llmstats.charxiv": 89.4,
    "llmstats.deepswe": 49.0,
-   "epoch.eci": 155.09,
+   "epoch.eci": 155.12,
    "llmstats.swe_pro": 58.7
   },
   "openai/gpt-6.1-sol@max": {
@@ -9966,7 +9951,7 @@
    "llmstats.multimodal": 35.37,
    "llmstats.mmmu_pro": 85.95,
    "llmstats.deepswe": 75.22,
-   "epoch.eci": 167.9
+   "epoch.eci": 168.29
   },
   "anthropic/claude-opus-4.8@high": {
    "arena.text": 1481.8643722571978,
@@ -10014,7 +9999,7 @@
    "llmstats.finance_agent": 53.92,
    "llmstats.charxiv": 89.9,
    "llmstats.deepswe": 59.0,
-   "epoch.eci": 159.64,
+   "epoch.eci": 159.81,
    "llmstats.swe_pro": 69.2
   },
   "z-ai/glm-5.3@max": {
@@ -10049,7 +10034,7 @@
    "llmstats.terminal_bench": 88.2,
    "llmstats.toolathlon": 73.0,
    "llmstats.deepswe": 66.9,
-   "epoch.eci": 156.97
+   "epoch.eci": 157.06
   },
   "openai/gpt-5.5@high": {
    "arena.text": 1481.323715958381,
@@ -10096,7 +10081,7 @@
    "llmstats.mrcr": 74.0,
    "llmstats.finance_agent": 51.76,
    "llmstats.deepswe": 67.0,
-   "epoch.eci": 159.94,
+   "epoch.eci": 160.13,
    "vectara.hallucination": 9.3,
    "vectara.answer_rate": 100.0,
    "llmstats.swe_pro": 58.6
@@ -10145,7 +10130,7 @@
    "llmstats.finance_agent": 57.86,
    "llmstats.charxiv": 84.2,
    "llmstats.deepswe": 37.0,
-   "epoch.eci": 155.29,
+   "epoch.eci": 155.38,
    "llmstats.swe_pro": 55.1
   },
   "openai/gpt-6-astra@max": {
@@ -10186,7 +10171,7 @@
    "llmstats.gpqa": 96.0,
    "llmstats.browsecomp": 91.5,
    "llmstats.deepswe": 74.1,
-   "epoch.eci": 168.71,
+   "epoch.eci": 169.14,
    "vectara.hallucination": 8.7,
    "vectara.answer_rate": 100.0
   },
@@ -10215,7 +10200,7 @@
    "llmstats.tool_calling": 29.26,
    "llmstats.vision": 23.17,
    "llmstats.multimodal": 23.47,
-   "epoch.eci": 158.16
+   "epoch.eci": 158.31
   },
   "google/gemini-3.5-flash@medium": {
    "arena.text": 1476.0550511128906,
@@ -10260,7 +10245,7 @@
    "llmstats.finance_agent": 57.86,
    "llmstats.charxiv": 84.2,
    "llmstats.deepswe": 37.0,
-   "epoch.eci": 155.29,
+   "epoch.eci": 155.38,
    "llmstats.swe_pro": 55.1
   },
   "arena:gpt-5.2": {
@@ -10387,7 +10372,7 @@
    "llmstats.mcp_atlas": 67.2,
    "llmstats.osworld": 75.0,
    "llmstats.deepswe": 52.0,
-   "epoch.eci": 157.71,
+   "epoch.eci": 157.82,
    "vectara.hallucination": 7.0,
    "vectara.answer_rate": 99.9,
    "llmstats.swe_pro": 57.7
@@ -10427,7 +10412,7 @@
    "llmstats.gpqa": 87.0,
    "llmstats.swe_verified": 80.9,
    "llmstats.mcp_atlas": 62.3,
-   "epoch.eci": 151.68,
+   "epoch.eci": 151.67,
    "epoch.swebench": 0.7665289256198347,
    "vectara.hallucination": 10.9,
    "vectara.answer_rate": 98.7
@@ -10494,7 +10479,7 @@
    "llmstats.reasoning": 46.04,
    "llmstats.tool_calling": 32.27,
    "llmstats.healthcare": 23.69,
-   "epoch.eci": 166.77
+   "epoch.eci": 167.06
   },
   "anthropic/claude-sonnet-5.5@xhigh": {
    "arena.text": 1472.9460316608809,
@@ -10530,7 +10515,7 @@
    "llmstats.language": 15.18,
    "llmstats.multimodal": 36.12,
    "llmstats.deepswe": 71.0,
-   "epoch.eci": 165.74,
+   "epoch.eci": 166.01,
    "llmstats.swe_pro": 81.3
   },
   "x-ai/grok-4.20@reasoning": {
@@ -10561,7 +10546,7 @@
    "llmstats.finance": 2.04,
    "llmstats.long_context": 13.07,
    "llmstats.finance_agent": 28.49,
-   "epoch.eci": 152.2
+   "epoch.eci": 152.17
   },
   "openai/gpt-5.6-terra@xhigh": {
    "arena.text": 1468.2456740986283,
@@ -10606,7 +10591,7 @@
    "llmstats.toolathlon": 53.1,
    "llmstats.mrcr": 89.6,
    "llmstats.deepswe": 70.0,
-   "epoch.eci": 160.64,
+   "epoch.eci": 160.8,
    "llmstats.swe_pro": 63.4
   },
   "arena:ernie-5.1": {
@@ -10655,7 +10640,7 @@
    "llmstats.tool_calling": 32.85,
    "llmstats.healthcare": 20.76,
    "llmstats.gpqa": 96.0,
-   "epoch.eci": 168.18
+   "epoch.eci": 168.53
   },
   "arena:qwen-3.5-max": {
    "arena.text": 1465.4083474809167,
@@ -10693,7 +10678,7 @@
    "arena.multilingual": 1446.8626791518889,
    "arena.factuality": 1453.0219536689547,
    "arena.webdev": 1581.7772286614186,
-   "epoch.eci": 150.2,
+   "epoch.eci": 150.22,
    "vectara.hallucination": 8.6,
    "vectara.answer_rate": 97.2
   },
@@ -10724,7 +10709,7 @@
    "llmstats.tool_calling": 37.65,
    "llmstats.healthcare": 23.19,
    "llmstats.gpqa": 97.0,
-   "epoch.eci": 170.54
+   "epoch.eci": 170.9
   },
   "anthropic/claude-sonnet-5@high": {
    "arena.text": 1460.8738896438276,
@@ -10769,7 +10754,7 @@
    "llmstats.osworld": 81.2,
    "llmstats.charxiv": 88.3,
    "llmstats.deepswe": 54.0,
-   "epoch.eci": 156.74,
+   "epoch.eci": 156.82,
    "llmstats.swe_pro": 63.2
   },
   "arena:qwen-3.6-max": {
@@ -10790,7 +10775,7 @@
    "arena.multilingual": 1446.73498166145,
    "arena.factuality": 1452.478902595537,
    "arena.webdev": 1481.62043079949,
-   "epoch.eci": 149.8,
+   "epoch.eci": 149.78,
    "epoch.swebench": 0.7665289256198347
   },
   "openai/gpt-6-sol@max": {
@@ -10825,7 +10810,7 @@
    "llmstats.vision": 25.1,
    "llmstats.multimodal": 24.76,
    "llmstats.deepswe": 68.8,
-   "epoch.eci": 163.32,
+   "epoch.eci": 163.55,
    "vectara.hallucination": 6.5,
    "vectara.answer_rate": 100.0
   },
@@ -10860,7 +10845,7 @@
    "llmstats.finance": 18.91,
    "llmstats.tool_calling": 18.28,
    "llmstats.deepswe": 65.9,
-   "epoch.eci": 157.68
+   "epoch.eci": 157.81
   },
   "openai/gpt-5.6-luna@xhigh": {
    "arena.text": 1453.2631529629655,
@@ -10904,7 +10889,7 @@
    "llmstats.toolathlon": 53.4,
    "llmstats.mrcr": 41.3,
    "llmstats.deepswe": 67.0,
-   "epoch.eci": 156.77,
+   "epoch.eci": 156.85,
    "llmstats.swe_pro": 62.7
   },
   "arena:ernie-5.0": {
@@ -10980,7 +10965,7 @@
    "llmstats.ifeval": 88.2,
    "llmstats.simpleqa": 62.5,
    "llmstats.charxiv": 55.4,
-   "epoch.eci": 136.5
+   "epoch.eci": 136.61
   },
   "x-ai/grok-4.7@xhigh": {
    "arena.text": 1442.2208756257112,
@@ -11013,7 +10998,7 @@
    "llmstats.tool_calling": 19.46,
    "llmstats.healthcare": 8.7,
    "llmstats.deepswe": 71.0,
-   "epoch.eci": 156.51
+   "epoch.eci": 156.57
   },
   "openai/gpt-6-luna@max": {
    "arena.text": 1441.1429087187657,
@@ -11047,7 +11032,7 @@
    "llmstats.vision": 21.05,
    "llmstats.multimodal": 21.2,
    "llmstats.deepswe": 66.6,
-   "epoch.eci": 156.65
+   "epoch.eci": 156.74
   },
   "arena:qwen-3-max": {
    "arena.text": 1434.377849262403,
@@ -11081,7 +11066,7 @@
    "llmstats.aime": 81.6,
    "llmstats.swe_verified": 69.6,
    "llmstats.livecodebench": 69.0,
-   "epoch.eci": 142.44
+   "epoch.eci": 142.48
   },
   "arena:o-3": {
    "arena.text": 1431.6869985109945,
@@ -11123,7 +11108,7 @@
    "llmstats.mmmu_pro": 76.4,
    "llmstats.browsecomp": 49.7,
    "llmstats.charxiv": 78.6,
-   "epoch.eci": 147.04
+   "epoch.eci": 147.01
   },
   "arena:claude-opus-4": {
    "arena.text": 1414.3924930695805,
@@ -11158,7 +11143,7 @@
    "llmstats.gpqa": 79.6,
    "llmstats.aime": 75.5,
    "llmstats.swe_verified": 72.5,
-   "epoch.eci": 142.78,
+   "epoch.eci": 142.8,
    "epoch.swebench": 0.7066115702479339,
    "vectara.hallucination": 12.0,
    "vectara.answer_rate": 91.0
@@ -11196,7 +11181,7 @@
    "llmstats.gpqa": 79.6,
    "llmstats.aime": 75.5,
    "llmstats.swe_verified": 72.5,
-   "epoch.eci": 142.78,
+   "epoch.eci": 142.8,
    "epoch.swebench": 0.7066115702479339,
    "vectara.hallucination": 12.0,
    "vectara.answer_rate": 91.0
@@ -11230,7 +11215,7 @@
    "llmstats.healthcare": 26.23,
    "llmstats.language": 9.8,
    "llmstats.multimodal": 29.87,
-   "epoch.eci": 160.1,
+   "epoch.eci": 160.25,
    "llmstats.swe_pro": 64.8
   },
   "arena:grok-4-fast": {
@@ -11262,7 +11247,7 @@
    "llmstats.hle": 20.0,
    "llmstats.browsecomp": 44.9,
    "llmstats.simpleqa": 95.0,
-   "epoch.eci": 144.28
+   "epoch.eci": 144.22
   },
   "arena:kimi-k-2": {
    "arena.text": 1418.4359511447703,
@@ -11304,7 +11289,7 @@
    "llmstats.simpleqa": 31.0,
    "llmstats.frontend_development": 7.07,
    "llmstats.swe_verified": 65.8,
-   "epoch.eci": 141.19,
+   "epoch.eci": 141.24,
    "vectara.hallucination": 13.9,
    "vectara.answer_rate": 97.0
   },
@@ -11349,7 +11334,7 @@
    "llmstats.multimodal": 16.06,
    "llmstats.gpqa": 84.6,
    "llmstats.aime": 93.3,
-   "epoch.eci": 137.68,
+   "epoch.eci": 137.82,
    "vectara.hallucination": 5.8,
    "vectara.answer_rate": 93.0
   },
@@ -11381,7 +11366,7 @@
    "llmstats.gpqa": 87.5,
    "llmstats.aime": 91.7,
    "llmstats.hle": 40.0,
-   "epoch.eci": 146.93
+   "epoch.eci": 146.88
   },
   "arena:gemini-2.5-flash": {
    "arena.text": 1409.129995342679,
@@ -11419,7 +11404,7 @@
    "llmstats.swe_verified": 60.4,
    "llmstats.hle": 11.0,
    "llmstats.simpleqa": 26.9,
-   "epoch.eci": 141.99,
+   "epoch.eci": 141.95,
    "vectara.hallucination": 7.8,
    "vectara.answer_rate": 99.0
   },
@@ -11456,7 +11441,7 @@
    "llmstats.hle": 20.0,
    "llmstats.browsecomp": 44.9,
    "llmstats.simpleqa": 95.0,
-   "epoch.eci": 144.28
+   "epoch.eci": 144.22
   },
   "arena:o-1": {
    "arena.text": 1402.3501301681576,
@@ -11491,7 +11476,7 @@
    "llmstats.gpqa": 78.0,
    "llmstats.swe_verified": 41.0,
    "llmstats.simpleqa": 47.0,
-   "epoch.eci": 141.24
+   "epoch.eci": 141.27
   },
   "arena:claude-sonnet-4": {
    "arena.text": 1390.827469115362,
@@ -11526,7 +11511,7 @@
    "llmstats.gpqa": 75.4,
    "llmstats.aime": 70.5,
    "llmstats.swe_verified": 72.7,
-   "epoch.eci": 141.86,
+   "epoch.eci": 141.87,
    "vectara.hallucination": 10.3,
    "vectara.answer_rate": 98.6
   },
@@ -11563,48 +11548,9 @@
    "llmstats.gpqa": 75.4,
    "llmstats.aime": 70.5,
    "llmstats.swe_verified": 72.7,
-   "epoch.eci": 141.86,
+   "epoch.eci": 141.87,
    "vectara.hallucination": 10.3,
    "vectara.answer_rate": 98.6
-  },
-  "arena:o-4-mini": {
-   "arena.text": 1390.8357142406758,
-   "arena.coding": 1433.1372402125703,
-   "arena.creative": 1337.0714084625408,
-   "arena.expert": 1406.8407126949696,
-   "arena.hard": 1405.913877636642,
-   "arena.business": 1379.3401632054833,
-   "arena.legal": 1399.0862949360567,
-   "arena.health": 1418.5774926916538,
-   "arena.software": 1421.9444972031772,
-   "arena.writing": 1354.1964719760526,
-   "arena.if": 1368.2080741507955,
-   "arena.longer": 1369.3305421034047,
-   "arena.math": 1417.4210328060162,
-   "arena.multiturn": 1382.763062671999,
-   "arena.multilingual": 1374.7548108562705,
-   "arena.factuality": 1366.1677680632129,
-   "arena.vision": 1193.929746434198,
-   "arena.diagram": 1196.6961151703397,
-   "arena.ocr": 1196.7291090235137,
-   "llmstats.general": 26.3,
-   "llmstats.agents": 5.24,
-   "llmstats.code": 11.48,
-   "llmstats.reasoning": 26.37,
-   "llmstats.tool_calling": 11.3,
-   "llmstats.vision": 15.22,
-   "llmstats.search": 5.24,
-   "llmstats.frontend_development": 9.81,
-   "llmstats.math": 27.24,
-   "llmstats.healthcare": 25.07,
-   "llmstats.multimodal": 21.12,
-   "llmstats.gpqa": 81.4,
-   "llmstats.aime": 92.7,
-   "llmstats.swe_verified": 68.1,
-   "llmstats.hle": 14.7,
-   "llmstats.browsecomp": 51.5,
-   "llmstats.charxiv": 72.0,
-   "epoch.eci": 145.3
   },
   "arena:claude-3.7-sonnet@thinking": {
    "arena.text": 1388.4114903221212,
@@ -11642,7 +11588,7 @@
    "llmstats.aime": 54.8,
    "llmstats.swe_verified": 70.3,
    "llmstats.ifeval": 93.2,
-   "epoch.eci": 141.06
+   "epoch.eci": 141.08
   },
   "google/gemini-2.5-flash-lite@thinking": {
    "arena.text": 1375.034265021627,
@@ -11680,7 +11626,7 @@
    "llmstats.swe_verified": 31.6,
    "llmstats.hle": 5.1,
    "llmstats.simpleqa": 10.7,
-   "epoch.eci": 133.15,
+   "epoch.eci": 133.16,
    "vectara.hallucination": 3.3,
    "vectara.answer_rate": 99.5
   },
@@ -11700,7 +11646,7 @@
    "llmstats.language": 19.43,
    "llmstats.multimodal": 39.6,
    "llmstats.deepswe": 74.2,
-   "epoch.eci": 167.79,
+   "epoch.eci": 168.18,
    "vectara.hallucination": 9.9,
    "vectara.answer_rate": 99.7,
    "llmstats.swe_pro": 89.9
@@ -11719,7 +11665,7 @@
    "llmstats.multimodal": 41.03,
    "llmstats.hle": 73.2,
    "llmstats.deepswe": 74.3,
-   "epoch.eci": 172.06,
+   "epoch.eci": 172.51,
    "llmstats.swe_pro": 93.0
   },
   "qwen/qwen4-max@xhigh": {
@@ -11738,7 +11684,7 @@
    "llmstats.multimodal": 8.57,
    "llmstats.hle": 51.7,
    "llmstats.deepswe": 75.7,
-   "epoch.eci": 159.75
+   "epoch.eci": 159.89
   },
   "arena:mai-code-2.1": {
    "arena.webdev": 1737.4377221752213
@@ -11772,7 +11718,7 @@
    "llmstats.language": 15.18,
    "llmstats.multimodal": 36.12,
    "llmstats.deepswe": 71.0,
-   "epoch.eci": 165.74,
+   "epoch.eci": 166.01,
    "llmstats.swe_pro": 81.3
   },
   "deepseek/deepseek-v4.1-flash-1214@max": {
@@ -11787,7 +11733,7 @@
   "z-ai/glm-5.4@max": {
    "arena.webdev": 1690.6610126274422,
    "arena.agent": 0.03194004201438448,
-   "epoch.eci": 156.66
+   "epoch.eci": 157.17
   },
   "deepseek/deepseek-v4.1-flash-1017@max": {
    "arena.webdev": 1656.2348435254182,
@@ -11803,7 +11749,7 @@
    "llmstats.multimodal": 33.72,
    "llmstats.hle": 42.6,
    "llmstats.deepswe": 77.0,
-   "epoch.eci": 158.89
+   "epoch.eci": 159.03
   },
   "meta/muse-spark-1.3@xhigh": {
    "arena.webdev": 1618.132929068459,
@@ -11825,7 +11771,7 @@
    "llmstats.terminal_bench": 88.8,
    "llmstats.mrcr": 98.5,
    "llmstats.deepswe": 75.4,
-   "epoch.eci": 158.2
+   "epoch.eci": 158.33
   },
   "deepseek/deepseek-v4-flash@high": {
    "arena.webdev": 1582.4335293155482,
@@ -11867,7 +11813,7 @@
    "llmstats.toolathlon": 43.5,
    "llmstats.mcp_atlas": 67.4,
    "llmstats.simpleqa": 28.9,
-   "epoch.eci": 146.79,
+   "epoch.eci": 146.89,
    "vectara.hallucination": 6.4,
    "vectara.answer_rate": 97.7,
    "llmstats.swe_pro": 52.3
@@ -11951,7 +11897,7 @@
    "llmstats.mrcr": 74.0,
    "llmstats.finance_agent": 51.76,
    "llmstats.deepswe": 67.0,
-   "epoch.eci": 159.94,
+   "epoch.eci": 160.13,
    "vectara.hallucination": 9.3,
    "vectara.answer_rate": 100.0,
    "llmstats.swe_pro": 58.6
@@ -12001,7 +11947,7 @@
    "llmstats.mcp_atlas": 67.2,
    "llmstats.osworld": 75.0,
    "llmstats.deepswe": 52.0,
-   "epoch.eci": 157.71,
+   "epoch.eci": 157.82,
    "vectara.hallucination": 7.0,
    "vectara.answer_rate": 99.9,
    "llmstats.swe_pro": 57.7
@@ -12054,7 +12000,7 @@
    "llmstats.mcp_atlas": 62.7,
    "llmstats.mrcr": 76.0,
    "llmstats.charxiv": 77.4,
-   "epoch.eci": 156.13,
+   "epoch.eci": 156.21,
    "epoch.swebench": 0.7871900826446281,
    "vectara.hallucination": 12.2,
    "vectara.answer_rate": 99.8
@@ -12105,7 +12051,7 @@
    "llmstats.mrcr": 74.0,
    "llmstats.finance_agent": 51.76,
    "llmstats.deepswe": 67.0,
-   "epoch.eci": 159.94,
+   "epoch.eci": 160.13,
    "vectara.hallucination": 9.3,
    "vectara.answer_rate": 100.0,
    "llmstats.swe_pro": 58.6
@@ -12157,7 +12103,7 @@
    "llmstats.mcp_atlas": 61.3,
    "llmstats.finance_agent": 51.03,
    "llmstats.deepswe": 30.0,
-   "epoch.eci": 152.77,
+   "epoch.eci": 152.72,
    "epoch.swebench": 0.7520661157024794,
    "vectara.hallucination": 10.6,
    "vectara.answer_rate": 99.9
@@ -12176,7 +12122,7 @@
    "llmstats.language": 19.43,
    "llmstats.multimodal": 39.6,
    "llmstats.deepswe": 74.2,
-   "epoch.eci": 167.79,
+   "epoch.eci": 168.18,
    "vectara.hallucination": 9.9,
    "vectara.answer_rate": 99.7,
    "llmstats.swe_pro": 89.9
@@ -12227,7 +12173,7 @@
    "llmstats.mcp_atlas": 67.2,
    "llmstats.osworld": 75.0,
    "llmstats.deepswe": 52.0,
-   "epoch.eci": 157.71,
+   "epoch.eci": 157.82,
    "vectara.hallucination": 7.0,
    "vectara.answer_rate": 99.9,
    "llmstats.swe_pro": 57.7
@@ -12253,7 +12199,7 @@
    "llmstats.osworld": 81.2,
    "llmstats.charxiv": 88.3,
    "llmstats.deepswe": 54.0,
-   "epoch.eci": 156.74,
+   "epoch.eci": 156.82,
    "llmstats.swe_pro": 63.2
   },
   "anthropic/claude-opus-4.5@search": {
@@ -12290,7 +12236,7 @@
    "llmstats.gpqa": 87.0,
    "llmstats.swe_verified": 80.9,
    "llmstats.mcp_atlas": 62.3,
-   "epoch.eci": 151.68,
+   "epoch.eci": 151.67,
    "epoch.swebench": 0.7665289256198347,
    "vectara.hallucination": 10.9,
    "vectara.answer_rate": 98.7
@@ -12325,7 +12271,7 @@
    "llmstats.hle": 20.0,
    "llmstats.browsecomp": 44.9,
    "llmstats.simpleqa": 95.0,
-   "epoch.eci": 144.28
+   "epoch.eci": 144.22
   },
   "arena:o-3@search": {
    "arena.search": 1144.4258539585835,
@@ -12368,7 +12314,7 @@
    "llmstats.mmmu_pro": 76.4,
    "llmstats.browsecomp": 49.7,
    "llmstats.charxiv": 78.6,
-   "epoch.eci": 147.04
+   "epoch.eci": 147.01
   },
   "arena:grok-4@search": {
    "arena.search": 1141.729460538147,
@@ -12399,7 +12345,7 @@
    "llmstats.gpqa": 87.5,
    "llmstats.aime": 91.7,
    "llmstats.hle": 40.0,
-   "epoch.eci": 146.93
+   "epoch.eci": 146.88
   },
   "arena:claude-opus-4@search": {
    "arena.search": 1126.8563837230408,
@@ -12435,7 +12381,7 @@
    "llmstats.gpqa": 79.6,
    "llmstats.aime": 75.5,
    "llmstats.swe_verified": 72.5,
-   "epoch.eci": 142.78,
+   "epoch.eci": 142.8,
    "epoch.swebench": 0.7066115702479339,
    "vectara.hallucination": 12.0,
    "vectara.answer_rate": 91.0
@@ -12452,7 +12398,7 @@
    "llmstats.healthcare": 21.49,
    "llmstats.multimodal": 29.58,
    "llmstats.gpqa": 96.6,
-   "epoch.eci": 175.08
+   "epoch.eci": 174.7
   },
   "anthropic/claude-sonnet-5.5@max": {
    "arena.agent": 0.17698867557026723,
@@ -12468,7 +12414,7 @@
    "llmstats.language": 15.18,
    "llmstats.multimodal": 36.12,
    "llmstats.deepswe": 71.0,
-   "epoch.eci": 165.74,
+   "epoch.eci": 166.01,
    "llmstats.swe_pro": 81.3
   },
   "openai/gpt-6.1-sol@medium": {
@@ -12485,7 +12431,7 @@
    "llmstats.multimodal": 35.37,
    "llmstats.mmmu_pro": 85.95,
    "llmstats.deepswe": 75.22,
-   "epoch.eci": 167.9
+   "epoch.eci": 168.29
   },
   "openai/gpt-6.1-terra@medium": {
    "arena.agent": 0.06108687496317134,
@@ -12495,7 +12441,7 @@
    "llmstats.reasoning": 46.04,
    "llmstats.tool_calling": 32.27,
    "llmstats.healthcare": 23.69,
-   "epoch.eci": 166.77
+   "epoch.eci": 167.06
   },
   "arena:gpt-image-2.5-sunburst": {
    "arena.image_edit": 1518.4133182958515
@@ -13077,7 +13023,7 @@
    "arena.multilingual": 1445.1128343641512,
    "arena.factuality": 1455.3406140538482,
    "arena.webdev": 1448.761590527382,
-   "epoch.eci": 150.2,
+   "epoch.eci": 150.22,
    "vectara.hallucination": 8.6,
    "vectara.answer_rate": 97.2,
    "llmstats.swe_pro": 55.4
@@ -13124,7 +13070,7 @@
    "arena.multilingual": 1422.336188526686,
    "arena.factuality": 1441.4262950450989,
    "llmstats.aime": 81.6,
-   "epoch.eci": 142.44
+   "epoch.eci": 142.48
   },
   "microsoft/phi-4@reasoning": {
    "llmstats.general": 11.24,
@@ -13159,7 +13105,7 @@
    "arena.multilingual": 1233.2272410676333,
    "llmstats.factuality": -1.95,
    "llmstats.simpleqa": 3.0,
-   "epoch.eci": 129.36,
+   "epoch.eci": 129.4,
    "vectara.hallucination": 3.7,
    "vectara.answer_rate": 80.7
   },
@@ -13212,7 +13158,7 @@
    "llmstats.osworld": 78.0,
    "llmstats.finance_agent": 51.51,
    "llmstats.charxiv": 91.0,
-   "epoch.eci": 157.28,
+   "epoch.eci": 157.37,
    "vectara.hallucination": 12.0,
    "vectara.answer_rate": 98.0,
    "llmstats.swe_pro": 64.3
@@ -13258,7 +13204,7 @@
    "llmstats.mmmu_pro": 76.4,
    "llmstats.browsecomp": 49.7,
    "llmstats.charxiv": 78.6,
-   "epoch.eci": 147.04
+   "epoch.eci": 147.01
   },
   "arena:gpt-5.2@low": {
    "vectara.hallucination": 8.4,
@@ -13405,7 +13351,7 @@
    "llmstats.mcp_atlas": 67.2,
    "llmstats.osworld": 75.0,
    "llmstats.deepswe": 52.0,
-   "epoch.eci": 157.71,
+   "epoch.eci": 157.82,
    "vectara.hallucination": 7.0,
    "vectara.answer_rate": 99.9,
    "llmstats.swe_pro": 57.7
@@ -13458,7 +13404,7 @@
    "llmstats.mcp_atlas": 62.7,
    "llmstats.mrcr": 76.0,
    "llmstats.charxiv": 77.4,
-   "epoch.eci": 156.13,
+   "epoch.eci": 156.21,
    "epoch.swebench": 0.7871900826446281,
    "vectara.hallucination": 12.2,
    "vectara.answer_rate": 99.8
@@ -13513,7 +13459,7 @@
    "llmstats.mrcr": 26.3,
    "llmstats.finance_agent": 42.98,
    "llmstats.deepswe": 12.0,
-   "epoch.eci": 156.02,
+   "epoch.eci": 156.25,
    "epoch.swebench": 0.756198347107438,
    "vectara.hallucination": 10.4,
    "vectara.answer_rate": 99.4,
@@ -13549,7 +13495,7 @@
    "llmstats.hle": 20.0,
    "llmstats.browsecomp": 44.9,
    "llmstats.simpleqa": 95.0,
-   "epoch.eci": 144.28
+   "epoch.eci": 144.22
   },
   "anthropic/claude-opus-4.8@max": {
    "tau2.banking": 39.69072164948454,
@@ -13598,7 +13544,7 @@
    "llmstats.finance_agent": 53.92,
    "llmstats.charxiv": 89.9,
    "llmstats.deepswe": 59.0,
-   "epoch.eci": 159.64,
+   "epoch.eci": 159.81,
    "llmstats.swe_pro": 69.2
   },
   "anthropic/claude-fable-5@max": {
@@ -13621,7 +13567,7 @@
    "llmstats.osworld": 85.0,
    "llmstats.finance_agent": 56.31,
    "llmstats.deepswe": 70.0,
-   "epoch.eci": 163.68,
+   "epoch.eci": 164.02,
    "llmstats.swe_pro": 80.0
   },
   "meta/muse-spark-1.1@xhigh": {
@@ -13665,7 +13611,7 @@
    "llmstats.finance_agent": 57.2,
    "llmstats.charxiv": 88.4,
    "llmstats.deepswe": 53.0,
-   "epoch.eci": 154.75,
+   "epoch.eci": 154.84,
    "llmstats.swe_pro": 61.5
   },
   "x-ai/grok-4.5@high": {
@@ -13701,7 +13647,7 @@
    "llmstats.gpqa": 93.0,
    "llmstats.terminal_bench": 83.3,
    "llmstats.deepswe": 54.0,
-   "epoch.eci": 154.86,
+   "epoch.eci": 154.89,
    "llmstats.swe_pro": 64.7
   },
   "qwen/qwen3.8-max-0902@xhigh": {
@@ -13751,7 +13697,7 @@
    "llmstats.ifbench": 82.8,
    "llmstats.mrcr": 92.9,
    "llmstats.deepswe": 56.6,
-   "epoch.eci": 157.42,
+   "epoch.eci": 157.56,
    "llmstats.swe_pro": 67.7
   }
  }
