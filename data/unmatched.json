@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "note": "Add an entry to data/aliases.json to merge these.",
  "records": [
   {
@@ -13,6 +13,12 @@
    "source_id": "llm:Gemini 3 Pro",
    "name": "Gemini 3 Pro",
    "lab": "google"
+  },
+  {
+   "source": "arena",
+   "source_id": "llm:Muse Ember 1.0 (Max)",
+   "name": "Muse Ember 1.0 (Max)",
+   "lab": "meta"
   },
   {
    "source": "arena",
@@ -46,15 +52,15 @@
   },
   {
    "source": "arena",
-   "source_id": "llm:Qwen3.5-Max-Preview",
-   "name": "Qwen3.5-Max-Preview",
-   "lab": "alibaba"
-  },
-  {
-   "source": "arena",
    "source_id": "llm:Grok 4.1 (Thinking)",
    "name": "Grok 4.1 (Thinking)",
    "lab": "xai"
+  },
+  {
+   "source": "arena",
+   "source_id": "llm:Qwen3.5-Max-Preview",
+   "name": "Qwen3.5-Max-Preview",
+   "lab": "alibaba"
   },
   {
    "source": "arena",
@@ -154,15 +160,15 @@
   },
   {
    "source": "arena",
-   "source_id": "llm:amazon-nova-experimental-chat (26-02-10)",
-   "name": "amazon-nova-experimental-chat (26-02-10)",
-   "lab": "amazon"
-  },
-  {
-   "source": "arena",
    "source_id": "llm:NVIDIA-Nemotron-3-Ultra-550B-A55B (NVFP4)",
    "name": "NVIDIA-Nemotron-3-Ultra-550B-A55B (NVFP4)",
    "lab": "nvidia"
+  },
+  {
+   "source": "arena",
+   "source_id": "llm:amazon-nova-experimental-chat (26-02-10)",
+   "name": "amazon-nova-experimental-chat (26-02-10)",
+   "lab": "amazon"
   },
   {
    "source": "arena",
@@ -178,15 +184,15 @@
   },
   {
    "source": "arena",
-   "source_id": "llm:Grok 4 Fast (Non-Reasoning)",
-   "name": "Grok 4 Fast (Non-Reasoning)",
-   "lab": "xai"
-  },
-  {
-   "source": "arena",
    "source_id": "llm:Kimi K2 Preview (0905)",
    "name": "Kimi K2 Preview (0905)",
    "lab": "moonshot"
+  },
+  {
+   "source": "arena",
+   "source_id": "llm:Grok 4 Fast (Non-Reasoning)",
+   "name": "Grok 4 Fast (Non-Reasoning)",
+   "lab": "xai"
   },
   {
    "source": "arena",
@@ -316,15 +322,15 @@
   },
   {
    "source": "arena",
-   "source_id": "llm:MiniMax-M1",
-   "name": "MiniMax-M1",
-   "lab": "minimax"
-  },
-  {
-   "source": "arena",
    "source_id": "llm:o3-mini (High)",
    "name": "o3-mini (High)",
    "lab": "openai"
+  },
+  {
+   "source": "arena",
+   "source_id": "llm:MiniMax-M1",
+   "name": "MiniMax-M1",
+   "lab": "minimax"
   },
   {
    "source": "arena",
@@ -394,15 +400,15 @@
   },
   {
    "source": "arena",
-   "source_id": "llm:Llama 3.3 Nemotron Super 49B v1.5",
-   "name": "Llama 3.3 Nemotron Super 49B v1.5",
-   "lab": "nvidia"
-  },
-  {
-   "source": "arena",
    "source_id": "llm:Ling-flash-2.0",
    "name": "Ling-flash-2.0",
    "lab": "ant-group"
+  },
+  {
+   "source": "arena",
+   "source_id": "llm:Llama 3.3 Nemotron Super 49B v1.5",
+   "name": "Llama 3.3 Nemotron Super 49B v1.5",
+   "lab": "nvidia"
   },
   {
    "source": "arena",
@@ -520,15 +526,15 @@
   },
   {
    "source": "arena",
-   "source_id": "llm:Claude 3 Opus (20240229)",
-   "name": "Claude 3 Opus (20240229)",
-   "lab": "anthropic"
-  },
-  {
-   "source": "arena",
    "source_id": "llm:Ring-flash-2.0",
    "name": "Ring-flash-2.0",
    "lab": "ant-group"
+  },
+  {
+   "source": "arena",
+   "source_id": "llm:Claude 3 Opus (20240229)",
+   "name": "Claude 3 Opus (20240229)",
+   "lab": "anthropic"
   },
   {
    "source": "arena",
@@ -1288,6 +1294,12 @@
   },
   {
    "source": "arena",
+   "source_id": "llm:Seed-2.2-turbo",
+   "name": "Seed-2.2-turbo",
+   "lab": "bytedance"
+  },
+  {
+   "source": "arena",
    "source_id": "llm:Qwen3.8-Flash-Next",
    "name": "Qwen3.8-Flash-Next",
    "lab": "alibaba"
@@ -1507,12 +1519,6 @@
    "source_id": "llm:Diffbot-Small-XL",
    "name": "Diffbot-Small-XL",
    "lab": "diffbot"
-  },
-  {
-   "source": "arena",
-   "source_id": "llm:Muse Ember 1.0 (Max)",
-   "name": "Muse Ember 1.0 (Max)",
-   "lab": "meta"
   },
   {
    "source": "llmstats",

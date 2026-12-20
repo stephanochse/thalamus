@@ -1,5 +1,29 @@
 # Weekly changes
 
+## 2026-12-20
+
+Sources: 6 ok.
+
+Pick changes:
+
+- Everyday questions and chat, budget: Muse Ember (Max) -> GLM 5.3 (Max)
+- Negotiation, debate and persuasion, best: Gemini 4 Carbon (High) -> GPT-6.3 Astra (Max)
+- Learning a skill and being taught, best: Gemini 4 Carbon (High) -> GPT-6.3 Astra (Max)
+- Strategy, plans and decisions, best: Gemini 4 Carbon (High) -> GPT-6.3 Astra (Max)
+- Business, finance and analysis, value: Gemini 4 Neon (xHigh) -> Gemini 4 Carbon (High)
+- Business, finance and analysis, budget: GLM 5.3 Flash -> MiMo-V2.6-Flash
+- Legal and compliance, best: Gemini 4 Carbon (High) -> GPT-6.3 Astra (Max)
+- Legal and compliance, value: Gemini 4 Neon (xHigh) -> Gemini 4 Carbon (High)
+- Legal and compliance, budget: Muse Ember (Max) -> Muse Spark 1.2 (xHigh)
+- Health and medical, budget: Muse Ember (Max) -> GLM 5.3 (Max)
+- Deep research and investigations, best: Qwen3.8 Max (0902) -> Claude Opus 5 (High)
+- Math and hard reasoning, best: Claude Fable 5.2 (Max) -> GPT-6.3 Astra (Max)
+- Math and hard reasoning, value: Gemini 3.8 Flash (High) -> GPT-6.3 Astra (Max)
+- Code review and debugging, budget: Muse Ember (Max) -> MiMo-V2.6-Pro
+- Decks, slides and one-pagers, budget: GLM 5.3 Flash -> GLM 5.3 (Max)
+
+Newly scored (1): Seed-2.2-turbo (ByteDance)
+
 ## 2026-12-19
 
 Sources: 6 ok.
