@@ -6,9 +6,9 @@
    "url": "https://openrouter.ai/api/v1/models",
    "attribution": "Model ids, prices and context windows from OpenRouter (openrouter.ai).",
    "ok": true,
-   "rows": 365,
+   "rows": 367,
    "fetched": "2026-12-21",
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "arena": {
    "name": "Arena (lmarena-ai/leaderboard-dataset)",
@@ -17,7 +17,7 @@
    "ok": true,
    "rows": 820,
    "fetched": "2026-12-21",
-   "seconds": 3.8
+   "seconds": 1.8
   },
   "llmstats": {
    "name": "llm-stats",
@@ -26,7 +26,7 @@
    "ok": true,
    "rows": 442,
    "fetched": "2026-12-21",
-   "seconds": 5.3
+   "seconds": 2.8
   },
   "epoch": {
    "name": "Epoch AI benchmarking hub",
@@ -35,7 +35,7 @@
    "ok": true,
    "rows": 306,
    "fetched": "2026-12-21",
-   "seconds": 0.3
+   "seconds": 0.2
   },
   "vectara": {
    "name": "Vectara hallucination leaderboard",
@@ -44,7 +44,7 @@
    "ok": true,
    "rows": 120,
    "fetched": "2026-12-21",
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "tau2": {
    "name": "tau2-bench (Sierra)",
@@ -53,7 +53,7 @@
    "ok": true,
    "rows": 27,
    "fetched": "2026-12-21",
-   "seconds": 0.9
+   "seconds": 0.4
   }
  },
  "personal": false,
@@ -548,7 +548,7 @@
      "open_weights": true,
      "score": 80.3,
      "coverage": 1.0,
-     "price": 2.1803,
+     "price": 2.4201,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -1151,7 +1151,7 @@
      "open_weights": true,
      "score": 76.5,
      "coverage": 1.0,
-     "price": 0.4023,
+     "price": 0.4466,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -1224,7 +1224,7 @@
      "rank": 18,
      "place": 18,
      "of_best": 81,
-     "price": 2.1803,
+     "price": 2.4201,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -1246,7 +1246,7 @@
      "rank": 40,
      "place": 40,
      "of_best": 77,
-     "price": 0.4023,
+     "price": 0.4466,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -1412,7 +1412,7 @@
      "name": "GLM 5.3 (Max)",
      "lab": "Zhipu (Z.ai)",
      "score": 76.5,
-     "price": 0.4023,
+     "price": 0.4466,
      "price_unit": "usd_per_mtok",
      "openrouter": "z-ai/glm-5.3",
      "access": [
@@ -1424,7 +1424,7 @@
      "name": "Kimi K3.1 Pro (Max)",
      "lab": "Moonshot AI",
      "score": 80.3,
-     "price": 2.1803,
+     "price": 2.4201,
      "price_unit": "usd_per_mtok",
      "openrouter": "moonshotai/kimi-k3.1-pro",
      "access": [
@@ -1445,7 +1445,7 @@
     }
    },
    "mix": {
-    "mixed_per_mtok": 3.641,
+    "mixed_per_mtok": 3.668,
     "all_best_per_mtok": 16.0,
     "unit": "M",
     "saves_pct": 77
@@ -2405,7 +2405,7 @@
      "open_weights": true,
      "score": 83.0,
      "coverage": 1.0,
-     "price": 0.4023,
+     "price": 0.4466,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -2486,7 +2486,7 @@
      "open_weights": true,
      "score": 83.0,
      "coverage": 1.0,
-     "price": 2.1803,
+     "price": 2.4201,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -2635,7 +2635,7 @@
      "rank": 35,
      "place": 35,
      "of_best": 83,
-     "price": 0.4023,
+     "price": 0.4466,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -3547,7 +3547,7 @@
      "open_weights": true,
      "score": 81.1,
      "coverage": 1.0,
-     "price": 2.1803,
+     "price": 2.4201,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -3743,7 +3743,7 @@
      "open_weights": true,
      "score": 80.0,
      "coverage": 1.0,
-     "price": 0.4023,
+     "price": 0.4466,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -4063,7 +4063,7 @@
      "rank": 32,
      "place": 32,
      "of_best": 80,
-     "price": 0.4023,
+     "price": 0.4466,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -4873,7 +4873,7 @@
      "open_weights": true,
      "score": 84.7,
      "coverage": 1.0,
-     "price": 2.1803,
+     "price": 2.4201,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -5143,7 +5143,7 @@
      "open_weights": true,
      "score": 82.9,
      "coverage": 1.0,
-     "price": 0.4023,
+     "price": 0.4466,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -5441,7 +5441,7 @@
      "rank": 32,
      "place": 32,
      "of_best": 83,
-     "price": 0.4023,
+     "price": 0.4466,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -5793,7 +5793,7 @@
      "open_weights": true,
      "score": 82.3,
      "coverage": 0.73,
-     "price": 2.1803,
+     "price": 2.4201,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -6710,7 +6710,7 @@
      "rank": 5,
      "place": 5,
      "of_best": 86,
-     "price": 2.1803,
+     "price": 2.4201,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -6765,7 +6765,7 @@
      "rank": 67,
      "place": 57,
      "of_best": 77,
-     "price": 0.4023,
+     "price": 0.4466,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -6921,7 +6921,7 @@
      "name": "Kimi K3.1 Pro (Max)",
      "lab": "Moonshot AI",
      "score": 82.3,
-     "price": 2.1803,
+     "price": 2.4201,
      "price_unit": "usd_per_mtok",
      "openrouter": "moonshotai/kimi-k3.1-pro",
      "access": [
@@ -8045,7 +8045,7 @@
      "rank": 43,
      "place": 38,
      "of_best": 69,
-     "price": 0.4023,
+     "price": 0.4466,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -8565,7 +8565,7 @@
      "open_weights": true,
      "score": 76.4,
      "coverage": 0.67,
-     "price": 0.4023,
+     "price": 0.4466,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -9281,7 +9281,7 @@
      "rank": 14,
      "place": 13,
      "of_best": 85,
-     "price": 0.4023,
+     "price": 0.4466,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -9447,7 +9447,7 @@
      "name": "GLM 5.3 (Max)",
      "lab": "Zhipu (Z.ai)",
      "score": 76.4,
-     "price": 0.4023,
+     "price": 0.4466,
      "price_unit": "usd_per_mtok",
      "openrouter": "z-ai/glm-5.3",
      "access": [
@@ -9480,7 +9480,7 @@
     }
    },
    "mix": {
-    "mixed_per_mtok": 2.841,
+    "mixed_per_mtok": 2.868,
     "all_best_per_mtok": 8.0,
     "unit": "M",
     "saves_pct": 64
@@ -9720,7 +9720,7 @@
      "open_weights": true,
      "score": 65.7,
      "coverage": 0.64,
-     "price": 2.1803,
+     "price": 2.4201,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -10627,7 +10627,7 @@
      "rank": 8,
      "place": 8,
      "of_best": 92,
-     "price": 2.1803,
+     "price": 2.4201,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -10759,7 +10759,7 @@
      "name": "Kimi K3.1 Pro (Max)",
      "lab": "Moonshot AI",
      "score": 65.7,
-     "price": 2.1803,
+     "price": 2.4201,
      "price_unit": "usd_per_mtok",
      "openrouter": "moonshotai/kimi-k3.1-pro",
      "access": [
@@ -10783,7 +10783,7 @@
      "name": "Kimi K3.1 Pro (Max)",
      "lab": "Moonshot AI",
      "score": 65.7,
-     "price": 2.1803,
+     "price": 2.4201,
      "price_unit": "usd_per_mtok",
      "openrouter": "moonshotai/kimi-k3.1-pro",
      "access": [
@@ -10804,7 +10804,7 @@
     }
    },
    "mix": {
-    "mixed_per_mtok": 2.854,
+    "mixed_per_mtok": 2.926,
     "all_best_per_mtok": 10.0,
     "unit": "M",
     "saves_pct": 71
@@ -12493,7 +12493,7 @@
      "open_weights": true,
      "score": 81.0,
      "coverage": 1.0,
-     "price": 0.4023,
+     "price": 0.4466,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -12571,7 +12571,7 @@
      "open_weights": true,
      "score": 80.5,
      "coverage": 1.0,
-     "price": 2.1803,
+     "price": 2.4201,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -13220,7 +13220,7 @@
      "rank": 15,
      "place": 15,
      "of_best": 82,
-     "price": 0.4023,
+     "price": 0.4466,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -15732,7 +15732,7 @@
      "rank": 48,
      "place": 44,
      "of_best": 79,
-     "price": 0.4023,
+     "price": 0.4466,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -17031,7 +17031,7 @@
      "rank": 42,
      "place": 39,
      "of_best": 81,
-     "price": 0.4023,
+     "price": 0.4466,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -18126,7 +18126,7 @@
      "open_weights": true,
      "score": 82.4,
      "coverage": 0.8,
-     "price": 2.1803,
+     "price": 2.4201,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -18263,7 +18263,7 @@
      "rank": 44,
      "place": 40,
      "of_best": 84,
-     "price": 0.4023,
+     "price": 0.4466,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -18769,9 +18769,9 @@
      "name": "GLM 5.3 (Max)",
      "lab": "Zhipu (Z.ai)",
      "open_weights": true,
-     "score": 68.7,
+     "score": 68.4,
      "coverage": 0.57,
-     "price": 0.4023,
+     "price": 0.4466,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -18781,7 +18781,7 @@
      ],
      "basis": {
       "arena.if": 86,
-      "x.price": 35
+      "x.price": 34
      },
      "pickable": true,
      "unreleased": false,
@@ -18930,31 +18930,6 @@
      "rank": 17
     },
     {
-     "quality": 75.7,
-     "id": "google/gemma-4-26b-a4b-it",
-     "name": "Gemma 4 26B A4B",
-     "lab": "Google",
-     "open_weights": true,
-     "score": 66.6,
-     "coverage": 0.64,
-     "price": 0.0844,
-     "price_unit": "usd_per_mtok",
-     "task_cost": null,
-     "context": 262144,
-     "openrouter": "google/gemma-4-26b-a4b-it",
-     "access": [
-      "openrouter"
-     ],
-     "basis": {
-      "arena.if": 76,
-      "x.price": 52,
-      "vectara.hallucination": 73
-     },
-     "pickable": true,
-     "unreleased": false,
-     "rank": 18
-    },
-    {
      "quality": 90.6,
      "id": "google/gemini-4-hydrogen@xhigh",
      "name": "Gemini 4 Hydrogen (xHigh)",
@@ -18973,6 +18948,31 @@
      "basis": {
       "arena.if": 91,
       "x.price": 13
+     },
+     "pickable": true,
+     "unreleased": false,
+     "rank": 18
+    },
+    {
+     "quality": 75.7,
+     "id": "google/gemma-4-26b-a4b-it",
+     "name": "Gemma 4 26B A4B",
+     "lab": "Google",
+     "open_weights": true,
+     "score": 66.0,
+     "coverage": 0.64,
+     "price": 0.1125,
+     "price_unit": "usd_per_mtok",
+     "task_cost": null,
+     "context": 262144,
+     "openrouter": "google/gemma-4-26b-a4b-it",
+     "access": [
+      "openrouter"
+     ],
+     "basis": {
+      "arena.if": 76,
+      "x.price": 49,
+      "vectara.hallucination": 73
      },
      "pickable": true,
      "unreleased": false,
@@ -19084,9 +19084,9 @@
      "name": "Kimi K3.1 Pro (Max)",
      "lab": "Moonshot AI",
      "open_weights": true,
-     "score": 65.4,
+     "score": 65.1,
      "coverage": 0.57,
-     "price": 2.1803,
+     "price": 2.4201,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -19096,7 +19096,7 @@
      ],
      "basis": {
       "arena.if": 88,
-      "x.price": 17
+      "x.price": 15
      },
      "pickable": true,
      "unreleased": false,
@@ -19582,11 +19582,11 @@
      "lab": "Moonshot AI",
      "id": "moonshotai/kimi-k3.1-pro@max",
      "name": "Kimi K3.1 Pro (Max)",
-     "score": 65.4,
+     "score": 65.1,
      "rank": 24,
      "place": 20,
      "of_best": 84,
-     "price": 2.1803,
+     "price": 2.4201,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -20144,7 +20144,7 @@
      "open_weights": true,
      "score": 72.8,
      "coverage": 0.71,
-     "price": 2.1803,
+     "price": 2.4201,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -20683,7 +20683,7 @@
      "open_weights": true,
      "score": 66.7,
      "coverage": 0.71,
-     "price": 0.4023,
+     "price": 0.4466,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -20874,7 +20874,7 @@
      "rank": 14,
      "place": 14,
      "of_best": 77,
-     "price": 2.1803,
+     "price": 2.4201,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -21040,7 +21040,7 @@
      "name": "Kimi K3.1 Pro (Max)",
      "lab": "Moonshot AI",
      "score": 72.8,
-     "price": 2.1803,
+     "price": 2.4201,
      "price_unit": "usd_per_mtok",
      "openrouter": "moonshotai/kimi-k3.1-pro",
      "access": [
@@ -21052,7 +21052,7 @@
      "name": "Kimi K3.1 Pro (Max)",
      "lab": "Moonshot AI",
      "score": 72.8,
-     "price": 2.1803,
+     "price": 2.4201,
      "price_unit": "usd_per_mtok",
      "openrouter": "moonshotai/kimi-k3.1-pro",
      "access": [
@@ -21073,10 +21073,10 @@
     }
    },
    "mix": {
-    "mixed_per_mtok": 7.708,
+    "mixed_per_mtok": 7.852,
     "all_best_per_mtok": 16.0,
     "unit": "M",
-    "saves_pct": 52
+    "saves_pct": 51
    },
    "median_price": 3.0
   },
@@ -21633,7 +21633,7 @@
      "open_weights": true,
      "score": 83.4,
      "coverage": 0.71,
-     "price": 2.1803,
+     "price": 2.4201,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -22060,7 +22060,7 @@
      "open_weights": true,
      "score": 80.9,
      "coverage": 0.71,
-     "price": 0.4023,
+     "price": 0.4466,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -22193,7 +22193,7 @@
      "rank": 21,
      "place": 21,
      "of_best": 87,
-     "price": 2.1803,
+     "price": 2.4201,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -23151,7 +23151,7 @@
      "open_weights": true,
      "score": 53.6,
      "coverage": 0.75,
-     "price": 2.1803,
+     "price": 2.4201,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -23378,7 +23378,7 @@
      "open_weights": true,
      "score": 51.4,
      "coverage": 0.96,
-     "price": 0.4023,
+     "price": 0.4466,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -23523,7 +23523,7 @@
      "rank": 29,
      "place": 29,
      "of_best": 56,
-     "price": 2.1803,
+     "price": 2.4201,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -23556,7 +23556,7 @@
      "rank": 38,
      "place": 38,
      "of_best": 53,
-     "price": 0.4023,
+     "price": 0.4466,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -23716,7 +23716,7 @@
     "unit": "M",
     "saves_pct": 45
    },
-   "median_price": 2.1651499999999997
+   "median_price": 2.18125
   },
   "code-review": {
    "title": "Code review and debugging",
@@ -24360,7 +24360,7 @@
      "open_weights": true,
      "score": 76.8,
      "coverage": 0.75,
-     "price": 2.1803,
+     "price": 2.4201,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -24790,7 +24790,7 @@
      "rank": 26,
      "place": 26,
      "of_best": 80,
-     "price": 2.1803,
+     "price": 2.4201,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -25555,7 +25555,7 @@
      "open_weights": true,
      "score": 60.9,
      "coverage": 0.8,
-     "price": 2.1803,
+     "price": 2.4201,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -25602,7 +25602,7 @@
      "open_weights": true,
      "score": 60.7,
      "coverage": 0.53,
-     "price": 0.1115,
+     "price": 0.1755,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -26044,7 +26044,7 @@
      "rank": 23,
      "place": 21,
      "of_best": 65,
-     "price": 2.1803,
+     "price": 2.4201,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -26055,7 +26055,7 @@
      "rank": 25,
      "place": 23,
      "of_best": 65,
-     "price": 0.1115,
+     "price": 0.1755,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -26222,7 +26222,7 @@
      "name": "Kimi K3.1 Pro (Max)",
      "lab": "Moonshot AI",
      "score": 60.9,
-     "price": 2.1803,
+     "price": 2.4201,
      "price_unit": "usd_per_mtok",
      "openrouter": "moonshotai/kimi-k3.1-pro",
      "access": [
@@ -26748,7 +26748,7 @@
      "open_weights": true,
      "score": 71.5,
      "coverage": 0.88,
-     "price": 2.1803,
+     "price": 2.4201,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -27167,7 +27167,7 @@
      "open_weights": true,
      "score": 65.2,
      "coverage": 0.88,
-     "price": 0.4023,
+     "price": 0.4466,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -27361,7 +27361,7 @@
      "rank": 19,
      "place": 18,
      "of_best": 73,
-     "price": 2.1803,
+     "price": 2.4201,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -27405,7 +27405,7 @@
      "rank": 35,
      "place": 34,
      "of_best": 66,
-     "price": 0.4023,
+     "price": 0.4466,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -27539,7 +27539,7 @@
      "name": "Kimi K3.1 Pro (Max)",
      "lab": "Moonshot AI",
      "score": 71.5,
-     "price": 2.1803,
+     "price": 2.4201,
      "price_unit": "usd_per_mtok",
      "openrouter": "moonshotai/kimi-k3.1-pro",
      "access": [
@@ -28263,7 +28263,7 @@
      "open_weights": true,
      "score": 59.0,
      "coverage": 0.75,
-     "price": 2.1803,
+     "price": 2.4201,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -28579,7 +28579,7 @@
      "open_weights": true,
      "score": 51.1,
      "coverage": 0.78,
-     "price": 0.4023,
+     "price": 0.4466,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -28724,7 +28724,7 @@
      "rank": 26,
      "place": 26,
      "of_best": 62,
-     "price": 2.1803,
+     "price": 2.4201,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -28757,7 +28757,7 @@
      "rank": 38,
      "place": 38,
      "of_best": 54,
-     "price": 0.4023,
+     "price": 0.4466,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -28880,7 +28880,7 @@
      "name": "Kimi K3.1 Pro (Max)",
      "lab": "Moonshot AI",
      "score": 59.0,
-     "price": 2.1803,
+     "price": 2.4201,
      "price_unit": "usd_per_mtok",
      "openrouter": "moonshotai/kimi-k3.1-pro",
      "access": [
@@ -30668,7 +30668,7 @@
      "open_weights": true,
      "score": 78.9,
      "coverage": 0.94,
-     "price": 2.1803,
+     "price": 2.4201,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -31373,7 +31373,7 @@
      "rank": 16,
      "place": 16,
      "of_best": 81,
-     "price": 2.1803,
+     "price": 2.4201,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -31395,7 +31395,7 @@
      "rank": 41,
      "place": 35,
      "of_best": 76,
-     "price": 0.4023,
+     "price": 0.4466,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -31561,7 +31561,7 @@
      "name": "GLM 5.3 (Max)",
      "lab": "Zhipu (Z.ai)",
      "score": 74.7,
-     "price": 0.4023,
+     "price": 0.4466,
      "price_unit": "usd_per_mtok",
      "openrouter": "z-ai/glm-5.3",
      "access": [
@@ -31573,7 +31573,7 @@
      "name": "Kimi K3.1 Pro (Max)",
      "lab": "Moonshot AI",
      "score": 78.9,
-     "price": 2.1803,
+     "price": 2.4201,
      "price_unit": "usd_per_mtok",
      "openrouter": "moonshotai/kimi-k3.1-pro",
      "access": [
@@ -31594,7 +31594,7 @@
     }
    },
    "mix": {
-    "mixed_per_mtok": 4.241,
+    "mixed_per_mtok": 4.268,
     "all_best_per_mtok": 16.0,
     "unit": "M",
     "saves_pct": 73
@@ -38127,32 +38127,6 @@
      "rank": 13
     },
     {
-     "quality": 67.8,
-     "id": "google/gemma-4-26b-a4b-it",
-     "name": "Gemma 4 26B A4B",
-     "lab": "Google",
-     "open_weights": true,
-     "score": 59.8,
-     "coverage": 1.0,
-     "price": 0.0844,
-     "price_unit": "usd_per_mtok",
-     "task_cost": null,
-     "context": 262144,
-     "openrouter": "google/gemma-4-26b-a4b-it",
-     "access": [
-      "openrouter"
-     ],
-     "basis": {
-      "epoch.eci": 56,
-      "arena.text": 71,
-      "x.price": 52,
-      "arena.if": 76
-     },
-     "pickable": true,
-     "unreleased": false,
-     "rank": 14
-    },
-    {
      "quality": 64.2,
      "id": "arena:claude-opus-4",
      "name": "Claude Opus 4",
@@ -38173,7 +38147,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 15
+     "rank": 14
     },
     {
      "quality": 64.2,
@@ -38196,7 +38170,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 16
+     "rank": 15
     },
     {
      "quality": 64.2,
@@ -38219,7 +38193,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 17
+     "rank": 16
     },
     {
      "quality": 64.2,
@@ -38242,7 +38216,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 18
+     "rank": 17
     },
     {
      "quality": 69.0,
@@ -38268,7 +38242,7 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 19
+     "rank": 18
     },
     {
      "quality": 69.0,
@@ -38294,7 +38268,7 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 20
+     "rank": 19
     },
     {
      "quality": 63.5,
@@ -38317,7 +38291,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 21
+     "rank": 20
     },
     {
      "quality": 63.5,
@@ -38340,7 +38314,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 22
+     "rank": 21
     },
     {
      "quality": 63.5,
@@ -38363,7 +38337,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 23
+     "rank": 22
     },
     {
      "quality": 74.3,
@@ -38389,33 +38363,33 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 24
+     "rank": 23
     },
     {
-     "quality": 81.8,
-     "id": "z-ai/glm-5.3@max",
-     "name": "GLM 5.3 (Max)",
-     "lab": "Zhipu (Z.ai)",
+     "quality": 67.8,
+     "id": "google/gemma-4-26b-a4b-it",
+     "name": "Gemma 4 26B A4B",
+     "lab": "Google",
      "open_weights": true,
      "score": 58.3,
      "coverage": 1.0,
-     "price": 0.4023,
+     "price": 0.1125,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
-     "context": 1048576,
-     "openrouter": "z-ai/glm-5.3",
+     "context": 262144,
+     "openrouter": "google/gemma-4-26b-a4b-it",
      "access": [
       "openrouter"
      ],
      "basis": {
-      "epoch.eci": 77,
-      "arena.text": 83,
-      "x.price": 35,
-      "arena.if": 86
+      "epoch.eci": 56,
+      "arena.text": 71,
+      "x.price": 49,
+      "arena.if": 76
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 25
+     "rank": 24
     },
     {
      "quality": 62.8,
@@ -38438,7 +38412,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 26
+     "rank": 25
     },
     {
      "quality": 73.3,
@@ -38461,6 +38435,32 @@
       "arena.text": 67,
       "x.price": 42,
       "arena.if": 72
+     },
+     "pickable": true,
+     "unreleased": false,
+     "rank": 26
+    },
+    {
+     "quality": 81.8,
+     "id": "z-ai/glm-5.3@max",
+     "name": "GLM 5.3 (Max)",
+     "lab": "Zhipu (Z.ai)",
+     "open_weights": true,
+     "score": 57.8,
+     "coverage": 1.0,
+     "price": 0.4466,
+     "price_unit": "usd_per_mtok",
+     "task_cost": null,
+     "context": 1048576,
+     "openrouter": "z-ai/glm-5.3",
+     "access": [
+      "openrouter"
+     ],
+     "basis": {
+      "epoch.eci": 77,
+      "arena.text": 83,
+      "x.price": 34,
+      "arena.if": 86
      },
      "pickable": true,
      "unreleased": false,
@@ -38802,23 +38802,12 @@
      "price_unit": "usd_per_mtok"
     },
     {
-     "lab": "Google",
-     "id": "google/gemma-4-26b-a4b-it",
-     "name": "Gemma 4 26B A4B",
-     "score": 59.8,
-     "rank": 14,
-     "place": 3,
-     "of_best": 91,
-     "price": 0.0844,
-     "price_unit": "usd_per_mtok"
-    },
-    {
      "lab": "DeepSeek",
      "id": "deepseek/deepseek-v4-flash",
      "name": "DeepSeek V4 Flash 0423",
      "score": 58.8,
-     "rank": 19,
-     "place": 4,
+     "rank": 18,
+     "place": 3,
      "of_best": 89,
      "price": 0.1125,
      "price_unit": "usd_per_mtok"
@@ -38828,10 +38817,21 @@
      "id": "openai/gpt-6-luna@max",
      "name": "GPT-6 Luna (Max)",
      "score": 58.4,
-     "rank": 24,
-     "place": 6,
+     "rank": 23,
+     "place": 5,
      "of_best": 89,
      "price": 0.2,
+     "price_unit": "usd_per_mtok"
+    },
+    {
+     "lab": "Google",
+     "id": "google/gemma-4-26b-a4b-it",
+     "name": "Gemma 4 26B A4B",
+     "score": 58.3,
+     "rank": 24,
+     "place": 6,
+     "of_best": 88,
+     "price": 0.1125,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -38839,8 +38839,8 @@
      "id": "anthropic/claude-haiku-5.5@high",
      "name": "Claude Haiku 5.5 (High)",
      "score": 57.9,
-     "rank": 27,
-     "place": 8,
+     "rank": 26,
+     "place": 7,
      "of_best": 88,
      "price": 0.2,
      "price_unit": "usd_per_mtok"
@@ -38915,11 +38915,11 @@
      "lab": "Moonshot AI",
      "id": "moonshotai/kimi-k3.1-pro@max",
      "name": "Kimi K3.1 Pro (Max)",
-     "score": 50.4,
-     "rank": 74,
-     "place": 43,
+     "score": 49.8,
+     "rank": 77,
+     "place": 45,
      "of_best": 76,
-     "price": 2.1803,
+     "price": 2.4201,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -38971,8 +38971,8 @@
      "id": "microsoft/phi-4",
      "name": "Phi 4",
      "score": 40.9,
-     "rank": 229,
-     "place": 187,
+     "rank": 228,
+     "place": 186,
      "of_best": 62,
      "price": 0.0875,
      "price_unit": "usd_per_mtok"
@@ -38993,8 +38993,8 @@
      "id": "amazon/ergo-1.0",
      "name": "Amazon Ergo",
      "score": 32.9,
-     "rank": 282,
-     "place": 233,
+     "rank": 283,
+     "place": 234,
      "of_best": 50,
      "price": 1.5,
      "price_unit": "usd_per_mtok"
@@ -39004,8 +39004,8 @@
      "id": "cohere/command-r-08-2024",
      "name": "Command R (08-2024)",
      "score": 32.4,
-     "rank": 284,
-     "place": 235,
+     "rank": 285,
+     "place": 236,
      "of_best": 49,
      "price": 0.2625,
      "price_unit": "usd_per_mtok"
@@ -39061,20 +39061,20 @@
      ]
     },
     "rival": {
-     "id": "google/gemma-4-26b-a4b-it",
-     "name": "Gemma 4 26B A4B",
-     "lab": "Google",
-     "score": 59.8,
-     "price": 0.0844,
+     "id": "deepseek/deepseek-v4-flash",
+     "name": "DeepSeek V4 Flash 0423",
+     "lab": "DeepSeek",
+     "score": 58.8,
+     "price": 0.1125,
      "price_unit": "usd_per_mtok",
-     "openrouter": "google/gemma-4-26b-a4b-it",
+     "openrouter": "deepseek/deepseek-v4-flash",
      "access": [
       "openrouter"
      ]
     }
    },
    "mix": null,
-   "median_price": 1.66875
+   "median_price": 1.65
   },
   "fast": {
    "title": "Instant answers (lowest latency)",

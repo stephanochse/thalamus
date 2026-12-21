@@ -94,7 +94,7 @@ Current picks, week of 2026-12-21 (ids are OpenRouter slugs):
 | Personality and conversation | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | Gemini 4 Neon (xHigh) `google/gemini-4-neon` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Gemini 4 Carbon (High) `google/gemini-4-carbon` | 78% |
 | Translation and other languages | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | Gemini 4 Neon (xHigh) `google/gemini-4-neon` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Gemini 4 Carbon (High) `google/gemini-4-carbon` | 78% |
 | Following instructions and structured output | Qwen3.8 Max (xHigh) `qwen/qwen3.8-max-0902` | Gemini 4 Hydrogen (xHigh) `google/gemini-4-hydrogen` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Gemini 4 Carbon (High) `google/gemini-4-carbon` |  |
-| Writing code | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | Kimi K3.1 Pro (Max) `moonshotai/kimi-k3.1-pro` | Gemini 4 Carbon (High) `google/gemini-4-carbon` | 52% |
+| Writing code | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | Kimi K3.1 Pro (Max) `moonshotai/kimi-k3.1-pro` | Gemini 4 Carbon (High) `google/gemini-4-carbon` | 51% |
 | Backends, SaaS and system design | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | Gemini 4 Neon (xHigh) `google/gemini-4-neon` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Claude Opus 4.7 (Max) `anthropic/claude-opus-4.7` | 78% |
 | Autonomous coding agents | Claude Fable 5.2 (Max) `anthropic/claude-fable-5.2` | Claude Fable 5.2 (Max) `anthropic/claude-fable-5.2` | Claude Sonnet 5.5 (Max) `anthropic/claude-sonnet-5.5` | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | 45% |
 | Code review and debugging | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | Gemini 4 Carbon (High) `google/gemini-4-carbon` | MiMo-V2.6-Pro `xiaomi/mimo-v2.6-pro` | Gemini 4 Carbon (High) `google/gemini-4-carbon` | 73% |
@@ -110,7 +110,7 @@ Current picks, week of 2026-12-21 (ids are OpenRouter slugs):
 | Video from text | Muse Video |  |  | Sora 2 Pro |  |
 | Animate an image into video | kling-4.0-20261103 |  |  | Gemini Omni 1.1 Flash |  |
 | Video editing | Muse Video 2 |  |  | Wan 3.0 |  |
-| Bulk work at the lowest price | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Gemini 4 Neon `google/gemini-4-neon` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Gemma 4 26B A4B `google/gemma-4-26b-a4b-it` |  |
+| Bulk work at the lowest price | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Gemini 4 Neon `google/gemini-4-neon` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | DeepSeek V4 Flash 0423 `deepseek/deepseek-v4-flash` |  |
 <!-- thalamus:picks:end -->
 
 Full tables, prices and the signals behind every score: `ROUTES.md` in the repo, or the `leaderboard` tool.

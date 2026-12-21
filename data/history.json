@@ -17636,7 +17636,7 @@
      ],
      [
       "z-ai/glm-5.3@max",
-      68.7,
+      68.4,
       "GLM 5.3 (Max)"
      ],
      [
@@ -18901,11 +18901,6 @@
       "Inkling 2 Mini"
      ],
      [
-      "google/gemma-4-26b-a4b-it",
-      59.8,
-      "Gemma 4 26B A4B"
-     ],
-     [
       "arena:grok-4",
       59.4,
       "Grok 4"
@@ -18926,9 +18921,14 @@
       "GPT-6 Luna (Max)"
      ],
      [
-      "z-ai/glm-5.3@max",
+      "google/gemma-4-26b-a4b-it",
       58.3,
-      "GLM 5.3 (Max)"
+      "Gemma 4 26B A4B"
+     ],
+     [
+      "arena:claude-sonnet-4@thinking",
+      58.1,
+      "Claude Sonnet 4 (Thinking 32K, 20250514)"
      ]
     ],
     "fast": []

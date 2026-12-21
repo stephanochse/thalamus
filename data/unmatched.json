@@ -2092,15 +2092,15 @@
   },
   {
    "source": "llmstats",
-   "source_id": "mistral-small-24b-instruct-2501",
-   "name": "Mistral Small 3 24B Instruct",
-   "lab": "Mistral AI"
-  },
-  {
-   "source": "llmstats",
    "source_id": "hermes-3-70b",
    "name": "Hermes 3 70B",
    "lab": "Nous Research"
+  },
+  {
+   "source": "llmstats",
+   "source_id": "mistral-small-24b-instruct-2501",
+   "name": "Mistral Small 3 24B Instruct",
+   "lab": "Mistral AI"
   },
   {
    "source": "llmstats",

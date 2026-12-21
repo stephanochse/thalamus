@@ -32,17 +32,17 @@ Agreement is the rank correlation between one source's view of every job and all
 |---|---|---|---|
 | OpenAI | 19 | 23 | Everyday questions and chat (GPT-6.3 Astra (Max)), 100% of the top score |
 | Anthropic | 6 | 12 | Research and facts (Claude Opus 5 (High)), 100% of the top score |
-| Google | 2 | 16 | Health and medical (Gemini 4 Carbon (High)), 100% of the top score |
+| Google | 2 | 15 | Health and medical (Gemini 4 Carbon (High)), 100% of the top score |
 | Meta | 2 | 3 | Video from text (Muse Video), 100% of the top score |
 | Alibaba (Qwen) | 1 | 4 | Following instructions and structured output (Qwen3.8 Max (xHigh)), 100% of the top score |
 | Zhipu (Z.ai) | 1 | 1 | Bulk work at the lowest price (GLM 5.3 Flash), 100% of the top score |
 | Kuaishou (Kling) | 1 | 1 | Animate an image into video (kling-4.0-20261103), 100% of the top score |
 | Thinking Machines | 0 | 1 | Bulk work at the lowest price (Inkling 2 Mini), 91% of the top score |
+| DeepSeek | 0 | 1 | Bulk work at the lowest price (DeepSeek V4 Flash 0423), 89% of the top score |
 | Microsoft | 0 | 1 | Image editing (MAI-Image-2.7), 89% of the top score |
 | hidream | 0 | 1 | Animate an image into video (HiDream-O1-Video-1.0), 88% of the top score |
 | ByteDance | 0 | 1 | Video editing (Dreamina Seedance 2.5), 86% of the top score |
 | Moonshot AI | 0 | 0 | Research and facts (Kimi K3.1 Pro (Max)), 92% of the top score |
-| DeepSeek | 0 | 0 | Bulk work at the lowest price (DeepSeek V4 Flash 0423), 89% of the top score |
 | xAI | 0 | 0 | Animate an image into video (Grok Imagine Video 1.5), 88% of the top score |
 | Black Forest Labs | 0 | 0 | Animate an image into video (FLUX 3 Video), 88% of the top score |
 | Xiaomi | 0 | 0 | Backends, SaaS and system design (MiMo-V2.6-Pro), 87% of the top score |

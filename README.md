@@ -93,7 +93,7 @@ In your brain, the thalamus sits in the middle and relays almost every signal to
 | Personality and conversation | GPT-6.3 Astra (Max) | Gemini 4 Neon (xHigh) | GLM 5.3 Flash | Gemini 4 Carbon (High) | 78% |
 | Translation and other languages | GPT-6.3 Astra (Max) | Gemini 4 Neon (xHigh) | GLM 5.3 Flash | Gemini 4 Carbon (High) | 78% |
 | Following instructions and structured output | Qwen3.8 Max (xHigh) | Gemini 4 Hydrogen (xHigh) | GLM 5.3 Flash | Gemini 4 Carbon (High) |  |
-| Writing code | GPT-6.3 Astra (Max) | GPT-6.3 Astra (Max) | Kimi K3.1 Pro (Max) | Gemini 4 Carbon (High) | 52% |
+| Writing code | GPT-6.3 Astra (Max) | GPT-6.3 Astra (Max) | Kimi K3.1 Pro (Max) | Gemini 4 Carbon (High) | 51% |
 | Backends, SaaS and system design | GPT-6.3 Astra (Max) | Gemini 4 Neon (xHigh) | GLM 5.3 Flash | Claude Opus 4.7 (Max) | 78% |
 | Autonomous coding agents | Claude Fable 5.2 (Max) | Claude Fable 5.2 (Max) | Claude Sonnet 5.5 (Max) | GPT-6.3 Astra (Max) | 45% |
 | Code review and debugging | GPT-6.3 Astra (Max) | Gemini 4 Carbon (High) | MiMo-V2.6-Pro | Gemini 4 Carbon (High) | 73% |
@@ -109,7 +109,7 @@ In your brain, the thalamus sits in the middle and relays almost every signal to
 | Video from text | Muse Video |  |  | Sora 2 Pro |  |
 | Animate an image into video | kling-4.0-20261103 |  |  | Gemini Omni 1.1 Flash |  |
 | Video editing | Muse Video 2 |  |  | Wan 3.0 |  |
-| Bulk work at the lowest price | GLM 5.3 Flash | Gemini 4 Neon | GLM 5.3 Flash | Gemma 4 26B A4B |  |
+| Bulk work at the lowest price | GLM 5.3 Flash | Gemini 4 Neon | GLM 5.3 Flash | DeepSeek V4 Flash 0423 |  |
 
 _Updated 2026-12-21 by the weekly sync. Full tables: [ROUTES.md](ROUTES.md)._
 <!-- thalamus:picks:end -->
@@ -134,17 +134,17 @@ How each lab did across all 35 jobs this week. "Strongest at" is the job where i
 |---|---|---|---|
 | OpenAI | 19 | 23 | Everyday questions and chat (GPT-6.3 Astra (Max)), 100% of the top |
 | Anthropic | 6 | 12 | Research and facts (Claude Opus 5 (High)), 100% of the top |
-| Google | 2 | 16 | Health and medical (Gemini 4 Carbon (High)), 100% of the top |
+| Google | 2 | 15 | Health and medical (Gemini 4 Carbon (High)), 100% of the top |
 | Meta | 2 | 3 | Video from text (Muse Video), 100% of the top |
 | Alibaba (Qwen) | 1 | 4 | Following instructions and structured output (Qwen3.8 Max (xHigh)), 100% of the top |
 | Zhipu (Z.ai) | 1 | 1 | Bulk work at the lowest price (GLM 5.3 Flash), 100% of the top |
 | Kuaishou (Kling) | 1 | 1 | Animate an image into video (kling-4.0-20261103), 100% of the top |
 | Thinking Machines | 0 | 1 | Bulk work at the lowest price (Inkling 2 Mini), 91% of the top |
+| DeepSeek | 0 | 1 | Bulk work at the lowest price (DeepSeek V4 Flash 0423), 89% of the top |
 | Microsoft | 0 | 1 | Image editing (MAI-Image-2.7), 89% of the top |
 | hidream | 0 | 1 | Animate an image into video (HiDream-O1-Video-1.0), 88% of the top |
 | ByteDance | 0 | 1 | Video editing (Dreamina Seedance 2.5), 86% of the top |
 | Moonshot AI | 0 | 0 | Research and facts (Kimi K3.1 Pro (Max)), 92% of the top |
-| DeepSeek | 0 | 0 | Bulk work at the lowest price (DeepSeek V4 Flash 0423), 89% of the top |
 | xAI | 0 | 0 | Animate an image into video (Grok Imagine Video 1.5), 88% of the top |
 <!-- thalamus:labs:end -->
 
