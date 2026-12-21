@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "sources": {
   "openrouter": {
    "name": "OpenRouter models",
    "url": "https://openrouter.ai/api/v1/models",
    "attribution": "Model ids, prices and context windows from OpenRouter (openrouter.ai).",
    "ok": true,
-   "rows": 364,
-   "fetched": "2026-12-20",
+   "rows": 365,
+   "fetched": "2026-12-21",
    "seconds": 0.1
   },
   "arena": {
@@ -16,8 +16,8 @@
    "attribution": "Human-preference ratings from Arena (arena.ai), dataset CC BY 4.0.",
    "ok": true,
    "rows": 820,
-   "fetched": "2026-12-20",
-   "seconds": 0.9
+   "fetched": "2026-12-21",
+   "seconds": 3.8
   },
   "llmstats": {
    "name": "llm-stats",
@@ -25,8 +25,8 @@
    "attribution": "Category indexes from llm-stats.com.",
    "ok": true,
    "rows": 442,
-   "fetched": "2026-12-20",
-   "seconds": 1.6
+   "fetched": "2026-12-21",
+   "seconds": 5.3
   },
   "epoch": {
    "name": "Epoch AI benchmarking hub",
@@ -34,8 +34,8 @@
    "attribution": "Benchmark data from Epoch AI (epoch.ai), CC BY 4.0.",
    "ok": true,
    "rows": 306,
-   "fetched": "2026-12-20",
-   "seconds": 0.1
+   "fetched": "2026-12-21",
+   "seconds": 0.3
   },
   "vectara": {
    "name": "Vectara hallucination leaderboard",
@@ -43,8 +43,8 @@
    "attribution": "Hallucination rates from Vectara's HHEM leaderboard (github.com/vectara/hallucination-leaderboard), Apache-2.0.",
    "ok": true,
    "rows": 120,
-   "fetched": "2026-12-20",
-   "seconds": 0.0
+   "fetched": "2026-12-21",
+   "seconds": 0.1
   },
   "tau2": {
    "name": "tau2-bench (Sierra)",
@@ -52,8 +52,8 @@
    "attribution": "Agent results from tau2-bench by Sierra (github.com/sierra-research/tau2-bench), MIT.",
    "ok": true,
    "rows": 27,
-   "fetched": "2026-12-20",
-   "seconds": 0.3
+   "fetched": "2026-12-21",
+   "seconds": 0.9
   }
  },
  "personal": false,
@@ -1279,7 +1279,7 @@
      "rank": 79,
      "place": 76,
      "of_best": 69,
-     "price": 1.038,
+     "price": 1.0432,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -2668,7 +2668,7 @@
      "rank": 91,
      "place": 78,
      "of_best": 77,
-     "price": 1.038,
+     "price": 1.0432,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -2839,7 +2839,7 @@
     "unit": "M",
     "saves_pct": 78
    },
-   "median_price": 1.47125
+   "median_price": 1.4917500000000001
   },
   "tutor": {
    "title": "Learning a skill and being taught",
@@ -4096,7 +4096,7 @@
      "rank": 87,
      "place": 75,
      "of_best": 73,
-     "price": 1.038,
+     "price": 1.0432,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -4267,7 +4267,7 @@
     "unit": "M",
     "saves_pct": 78
    },
-   "median_price": 1.47125
+   "median_price": 1.4917500000000001
   },
   "strategy": {
    "title": "Strategy, plans and decisions",
@@ -5485,7 +5485,7 @@
      "rank": 87,
      "place": 76,
      "of_best": 74,
-     "price": 1.038,
+     "price": 1.0432,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -6743,7 +6743,7 @@
      "rank": 58,
      "place": 49,
      "of_best": 78,
-     "price": 1.038,
+     "price": 1.0432,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -6947,7 +6947,7 @@
     "unit": "M",
     "saves_pct": 74
    },
-   "median_price": 1.47125
+   "median_price": 1.4917500000000001
   },
   "legal": {
    "title": "Legal and compliance",
@@ -9143,7 +9143,7 @@
      "open_weights": true,
      "score": 71.0,
      "coverage": 0.67,
-     "price": 1.4425,
+     "price": 1.4835,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 204800,
@@ -10463,7 +10463,7 @@
      "open_weights": true,
      "score": 51.8,
      "coverage": 0.93,
-     "price": 1.038,
+     "price": 1.0432,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -10660,7 +10660,7 @@
      "rank": 36,
      "place": 35,
      "of_best": 73,
-     "price": 1.038,
+     "price": 1.0432,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -10682,7 +10682,7 @@
      "rank": 45,
      "place": 42,
      "of_best": 68,
-     "price": 1.4425,
+     "price": 1.4835,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -11634,7 +11634,7 @@
      "open_weights": true,
      "score": 54.8,
      "coverage": 0.8,
-     "price": 1.038,
+     "price": 1.0432,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -11964,7 +11964,7 @@
      "rank": 30,
      "place": 29,
      "of_best": 72,
-     "price": 1.038,
+     "price": 1.0432,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -12054,7 +12054,7 @@
      "name": "DeepSeek V4 Pro (Max)",
      "lab": "DeepSeek",
      "score": 54.8,
-     "price": 1.038,
+     "price": 1.0432,
      "price_unit": "usd_per_mtok",
      "openrouter": "deepseek/deepseek-v4-pro",
      "access": [
@@ -13275,7 +13275,7 @@
      "rank": 78,
      "place": 74,
      "of_best": 72,
-     "price": 1.038,
+     "price": 1.0432,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -14560,7 +14560,7 @@
      "rank": 42,
      "place": 42,
      "of_best": 56,
-     "price": 1.038,
+     "price": 1.0432,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -15765,7 +15765,7 @@
      "rank": 68,
      "place": 62,
      "of_best": 77,
-     "price": 1.038,
+     "price": 1.0432,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -15936,7 +15936,7 @@
     "unit": "M",
     "saves_pct": 67
    },
-   "median_price": 1.47125
+   "median_price": 1.4917500000000001
   },
   "personality": {
    "title": "Personality and conversation",
@@ -17064,7 +17064,7 @@
      "rank": 84,
      "place": 73,
      "of_best": 78,
-     "price": 1.038,
+     "price": 1.0432,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -17235,7 +17235,7 @@
     "unit": "M",
     "saves_pct": 78
    },
-   "median_price": 1.47125
+   "median_price": 1.4917500000000001
   },
   "translation": {
    "title": "Translation and other languages",
@@ -18296,7 +18296,7 @@
      "rank": 66,
      "place": 57,
      "of_best": 82,
-     "price": 1.038,
+     "price": 1.0432,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -18467,7 +18467,7 @@
     "unit": "M",
     "saves_pct": 78
    },
-   "median_price": 1.47125
+   "median_price": 1.4917500000000001
   },
   "extraction": {
    "title": "Following instructions and structured output",
@@ -20962,7 +20962,7 @@
      "rank": 55,
      "place": 54,
      "of_best": 65,
-     "price": 1.038,
+     "price": 1.0432,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -22237,7 +22237,7 @@
      "rank": 76,
      "place": 67,
      "of_best": 80,
-     "price": 1.038,
+     "price": 1.0432,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -22408,7 +22408,7 @@
     "unit": "M",
     "saves_pct": 78
    },
-   "median_price": 1.47125
+   "median_price": 1.4917500000000001
   },
   "code-agent": {
    "title": "Autonomous coding agents",
@@ -24812,7 +24812,7 @@
      "rank": 72,
      "place": 66,
      "of_best": 73,
-     "price": 1.038,
+     "price": 1.0432,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -24994,7 +24994,7 @@
     "unit": "M",
     "saves_pct": 73
    },
-   "median_price": 1.47125
+   "median_price": 1.4917500000000001
   },
   "frontend": {
    "title": "Websites, UI and screenshot-to-code",
@@ -25602,7 +25602,7 @@
      "open_weights": true,
      "score": 60.7,
      "coverage": 0.53,
-     "price": 0.1755,
+     "price": 0.1115,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -26055,7 +26055,7 @@
      "rank": 25,
      "place": 23,
      "of_best": 65,
-     "price": 0.1755,
+     "price": 0.1115,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -31450,7 +31450,7 @@
      "rank": 66,
      "place": 54,
      "of_best": 71,
-     "price": 1.038,
+     "price": 1.0432,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -31599,7 +31599,7 @@
     "unit": "M",
     "saves_pct": 73
    },
-   "median_price": 1.47125
+   "median_price": 1.4917500000000001
   },
   "image-gen": {
    "title": "Image generation",
@@ -38894,8 +38894,8 @@
      "id": "meta/muse-ember-1.1",
      "name": "Muse Ember 1.1",
      "score": 52.3,
-     "rank": 52,
-     "place": 22,
+     "rank": 51,
+     "place": 21,
      "of_best": 79,
      "price": 0.14,
      "price_unit": "usd_per_mtok"
@@ -38905,8 +38905,8 @@
      "id": "minimax/minimax-m3",
      "name": "MiniMax M3",
      "score": 50.6,
-     "rank": 70,
-     "place": 39,
+     "rank": 68,
+     "place": 37,
      "of_best": 77,
      "price": 0.525,
      "price_unit": "usd_per_mtok"
@@ -38916,8 +38916,8 @@
      "id": "moonshotai/kimi-k3.1-pro@max",
      "name": "Kimi K3.1 Pro (Max)",
      "score": 50.4,
-     "rank": 75,
-     "place": 44,
+     "rank": 74,
+     "place": 43,
      "of_best": 76,
      "price": 2.1803,
      "price_unit": "usd_per_mtok"
@@ -38938,8 +38938,8 @@
      "id": "upstage/solar-pro4",
      "name": "Solar Pro 4",
      "score": 46.2,
-     "rank": 136,
-     "place": 98,
+     "rank": 137,
+     "place": 99,
      "of_best": 70,
      "price": 0.2625,
      "price_unit": "usd_per_mtok"
@@ -38992,11 +38992,11 @@
      "lab": "Amazon",
      "id": "amazon/ergo-1.0",
      "name": "Amazon Ergo",
-     "score": 34.8,
-     "rank": 275,
-     "place": 226,
-     "of_best": 53,
-     "price": 1.17,
+     "score": 32.9,
+     "rank": 282,
+     "place": 233,
+     "of_best": 50,
+     "price": 1.5,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -39004,8 +39004,8 @@
      "id": "cohere/command-r-08-2024",
      "name": "Command R (08-2024)",
      "score": 32.4,
-     "rank": 285,
-     "place": 236,
+     "rank": 284,
+     "place": 235,
      "of_best": 49,
      "price": 0.2625,
      "price_unit": "usd_per_mtok"
@@ -39074,7 +39074,7 @@
     }
    },
    "mix": null,
-   "median_price": 1.65
+   "median_price": 1.66875
   },
   "fast": {
    "title": "Instant answers (lowest latency)",

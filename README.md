@@ -33,7 +33,7 @@ Thalamus reads open AI leaderboards each week, ranks every model from every lab 
 <!-- thalamus:example:start -->
 ```console
 $ thalamus top general --labs
-Everyday questions and chat (week of 2026-12-20)
+Everyday questions and chat (week of 2026-12-21)
 OpenAI           GPT-6.3 Astra (Max)          #1    100% of the top
 Google           Gemini 4 Carbon (High)       #2     92% of the top
 Anthropic        Claude Fable 5.2 (Max)       #4     90% of the top
@@ -111,7 +111,7 @@ In your brain, the thalamus sits in the middle and relays almost every signal to
 | Video editing | Muse Video 2 |  |  | Wan 3.0 |  |
 | Bulk work at the lowest price | GLM 5.3 Flash | Gemini 4 Neon | GLM 5.3 Flash | Gemma 4 26B A4B |  |
 
-_Updated 2026-12-20 by the weekly sync. Full tables: [ROUTES.md](ROUTES.md)._
+_Updated 2026-12-21 by the weekly sync. Full tables: [ROUTES.md](ROUTES.md)._
 <!-- thalamus:picks:end -->
 
 </details>

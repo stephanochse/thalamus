@@ -1,4 +1,4 @@
-# The brain, week of 2026-12-20
+# The brain, week of 2026-12-21
 
 Thalamus checks its own inputs every week before it trusts them, keeps a memory of past weeks and writes down here what it learned. The weekly sync rewrites this page. How each check works is at the bottom.
 
@@ -8,15 +8,7 @@ Thalamus checks its own inputs every week before it trusts them, keeps a memory 
 
 ## Rising this week
 
-- Gemini 4 Neon (xHigh) up 8 places to #2 for games, 3d and interactive scenes
-- Claude Opus 4.7 (Max) up 7 places to #2 for backends, saas and system design
-- Claude Opus 4.7 (Max) up 6 places to #8 for writing code
-- Gemini 4 Hydrogen (xHigh) up 4 places to #10 for business, finance and analysis
-- Kimi K3 (Max) up 4 places to #9 for math and hard reasoning
-- Gemini 4 Hydrogen (xHigh) up 4 places to #8 for writing, copy and voice
-- Claude Opus 4.7 (Max) up 4 places to #9 for autonomous coding agents
-- Gemini 4 Hydrogen (xHigh) up 3 places to #9 for decks, slides and one-pagers
-- Gemma 4 26B A4B up 3 places to #10 for bulk work at the lowest price
+- Nothing moved three places or more (or this is the first week on record).
 
 ## How much it trusts each source
 
@@ -24,11 +16,11 @@ Agreement is the rank correlation between one source's view of every job and all
 
 | Source | Agreement this week | Usual | Trust | Last week |
 |---|---|---|---|---|
-| arena | 0.585 | 0.596 | 1.0 | 1.0 |
-| epoch | 0.814 | 0.817 | 1.0 | 1.0 |
-| llmstats | 0.554 | 0.565 | 1.0 | 1.0 |
-| tau2 | 0.704 | 0.681 | 1.0 | 1.0 |
-| vectara | -0.249 | -0.239 | 1.0 | 1.0 |
+| arena | 0.585 | 0.593 | 1.0 | 1.0 |
+| epoch | 0.814 | 0.816 | 1.0 | 1.0 |
+| llmstats | 0.554 | 0.562 | 1.0 | 1.0 |
+| tau2 | 0.704 | 0.688 | 1.0 | 1.0 |
+| vectara | -0.249 | -0.242 | 1.0 | 1.0 |
 
 ## Left out this week
 

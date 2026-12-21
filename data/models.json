@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20",
- "count": 1155,
+ "updated": "2026-12-21",
+ "count": 1156,
  "scored": 1011,
  "models": [
   {
@@ -248,9 +248,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.78,
-    "output": 2.34,
-    "blended": 1.17,
+    "input": 1.0,
+    "output": 3.0,
+    "blended": 1.5,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -262,7 +262,7 @@
     "llmstats.tool_calling": 26.8,
     "epoch.eci": 157.17,
     "x.context": 1048576,
-    "x.price": 1.17
+    "x.price": 1.5
    },
    "where": {
     "openrouter": "amazon/ergo-1.0",
@@ -22286,15 +22286,15 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.034,
-    "output": 0.6,
-    "blended": 0.1755,
+    "input": 0.032,
+    "output": 0.35,
+    "blended": 0.1115,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
    "metrics": {
     "x.context": 1048576,
-    "x.price": 0.1755
+    "x.price": 0.1115
    },
    "where": {
     "openrouter": "deepseek/deepseek-flash-latest"
@@ -22363,15 +22363,15 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.66,
-    "output": 1.98,
-    "blended": 0.99,
+    "input": 1.32,
+    "output": 3.96,
+    "blended": 1.98,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
    "metrics": {
     "x.context": 1048576,
-    "x.price": 0.99
+    "x.price": 1.98
    },
    "where": {
     "openrouter": "deepseek/deepseek-pro-latest"
@@ -23213,9 +23213,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.8812,
+    "input": 0.8882,
     "output": 1.5082,
-    "blended": 1.038,
+    "blended": 1.0432,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -23241,7 +23241,7 @@
     "vectara.hallucination": 8.6,
     "vectara.answer_rate": 97.2,
     "x.context": 1048576,
-    "x.price": 1.038
+    "x.price": 1.0432
    },
    "where": {
     "openrouter": "deepseek/deepseek-v4-pro",
@@ -23276,9 +23276,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.66,
-    "output": 1.98,
-    "blended": 0.99,
+    "input": 1.32,
+    "output": 3.96,
+    "blended": 1.98,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -23295,7 +23295,7 @@
     "llmstats.toolathlon": 74.1,
     "epoch.eci": 155.89,
     "x.context": 1048576,
-    "x.price": 0.99
+    "x.price": 1.98
    },
    "where": {
     "openrouter": "deepseek/deepseek-v4-pro-0813",
@@ -23328,9 +23328,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.8812,
+    "input": 0.8882,
     "output": 1.5082,
-    "blended": 1.038,
+    "blended": 1.0432,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -23356,7 +23356,7 @@
     "vectara.hallucination": 8.6,
     "vectara.answer_rate": 97.2,
     "x.context": 1048576,
-    "x.price": 1.038
+    "x.price": 1.0432
    },
    "where": {
     "openrouter": "deepseek/deepseek-v4-pro",
@@ -23386,9 +23386,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.8812,
+    "input": 0.8882,
     "output": 1.5082,
-    "blended": 1.038,
+    "blended": 1.0432,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -23437,7 +23437,7 @@
     "vectara.hallucination": 8.6,
     "vectara.answer_rate": 97.2,
     "x.context": 1048576,
-    "x.price": 1.038
+    "x.price": 1.0432
    },
    "where": {
     "openrouter": "deepseek/deepseek-v4-pro",
@@ -23471,9 +23471,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.05,
-    "output": 0.48,
-    "blended": 0.1575,
+    "input": 0.13,
+    "output": 0.59,
+    "blended": 0.245,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -23494,7 +23494,7 @@
     "vectara.hallucination": 4.2,
     "vectara.answer_rate": 99.9,
     "x.context": 1048576,
-    "x.price": 0.1575
+    "x.price": 0.245
    },
    "where": {
     "openrouter": "deepseek/deepseek-v4.1-flash",
@@ -23675,9 +23675,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.034,
-    "output": 0.6,
-    "blended": 0.1755,
+    "input": 0.032,
+    "output": 0.35,
+    "blended": 0.1115,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -23688,7 +23688,7 @@
     "llmstats.reasoning": 31.82,
     "llmstats.tool_calling": 19.71,
     "x.context": 1048576,
-    "x.price": 0.1755
+    "x.price": 0.1115
    },
    "where": {
     "openrouter": "deepseek/deepseek-v4.1-flash-1214",
@@ -23759,9 +23759,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.034,
-    "output": 0.6,
-    "blended": 0.1755,
+    "input": 0.032,
+    "output": 0.35,
+    "blended": 0.1115,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -23774,7 +23774,7 @@
     "llmstats.reasoning": 31.82,
     "llmstats.tool_calling": 19.71,
     "x.context": 1048576,
-    "x.price": 0.1755
+    "x.price": 0.1115
    },
    "where": {
     "openrouter": "deepseek/deepseek-v4.1-flash-1214",
@@ -28637,8 +28637,8 @@
    "reasoning": false,
    "price": {
     "input": 0.08,
-    "output": 0.45,
-    "blended": 0.1725,
+    "output": 0.16,
+    "blended": 0.1,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -28684,7 +28684,7 @@
     "vectara.hallucination": 7.4,
     "vectara.answer_rate": 98.8,
     "x.context": 131072,
-    "x.price": 0.1725
+    "x.price": 0.1
    },
    "where": {
     "openrouter": "google/gemma-3-27b-it",
@@ -38976,9 +38976,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.02,
-    "output": 0.096,
-    "blended": 0.039,
+    "input": 0.025,
+    "output": 0.1,
+    "blended": 0.0437,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -39006,7 +39006,7 @@
     "llmstats.ifbench": 71.88,
     "llmstats.lcr": 52.0,
     "x.context": 262144,
-    "x.price": 0.039
+    "x.price": 0.0437
    },
    "where": {
     "openrouter": "nvidia/nemotron-3.5-lightning",
@@ -46569,9 +46569,9 @@
    ],
    "reasoning": false,
    "price": {
-    "input": 0.09,
-    "output": 0.55,
-    "blended": 0.205,
+    "input": 0.14,
+    "output": 0.8,
+    "blended": 0.305,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -46619,7 +46619,7 @@
     "vectara.hallucination": 9.3,
     "vectara.answer_rate": 94.9,
     "x.context": 262144,
-    "x.price": 0.205
+    "x.price": 0.305
    },
    "where": {
     "openrouter": "qwen/qwen3-235b-a22b-2507",
@@ -46656,9 +46656,9 @@
    ],
    "reasoning": false,
    "price": {
-    "input": 0.09,
-    "output": 0.55,
-    "blended": 0.205,
+    "input": 0.14,
+    "output": 0.8,
+    "blended": 0.305,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -46706,7 +46706,7 @@
     "vectara.hallucination": 9.3,
     "vectara.answer_rate": 94.9,
     "x.context": 262144,
-    "x.price": 0.205
+    "x.price": 0.305
    },
    "where": {
     "openrouter": "qwen/qwen3-235b-a22b-2507",
@@ -48002,9 +48002,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.15,
-    "output": 1.0,
-    "blended": 0.3625,
+    "input": 0.065,
+    "output": 0.75,
+    "blended": 0.2363,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -48059,7 +48059,7 @@
     "vectara.hallucination": 10.5,
     "vectara.answer_rate": 99.8,
     "x.context": 262144,
-    "x.price": 0.3625
+    "x.price": 0.2363
    },
    "where": {
     "openrouter": "qwen/qwen3.5-35b-a3b",
@@ -48197,9 +48197,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.06,
-    "output": 0.088,
-    "blended": 0.067,
+    "input": 0.085,
+    "output": 0.125,
+    "blended": 0.095,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -48226,7 +48226,7 @@
     "llmstats.lcr": 63.0,
     "epoch.eci": 139.66,
     "x.context": 262144,
-    "x.price": 0.067
+    "x.price": 0.095
    },
    "where": {
     "openrouter": "qwen/qwen3.5-9b",
@@ -49071,15 +49071,15 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.075,
-    "output": 1.56,
-    "blended": 0.4463,
+    "input": 0.04,
+    "output": 1.25,
+    "blended": 0.3425,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
    "metrics": {
     "x.context": 262144,
-    "x.price": 0.4463
+    "x.price": 0.3425
    },
    "where": {
     "openrouter": "qwen/qwen3.8-27b:tee"
@@ -51090,6 +51090,45 @@
    "access": [
     "openrouter"
    ]
+  },
+  {
+   "id": "thinkingmachines/inkling-2-small:tee",
+   "base": "thinkingmachines/inkling-2-small:tee",
+   "name": "Inkling 2 Small (TEE)",
+   "variant": null,
+   "lab": "Thinking Machines",
+   "lab_id": "thinkingmachines",
+   "country": null,
+   "kind": "llm",
+   "open_weights": true,
+   "released": "2026-11-09",
+   "context": 524288,
+   "input": [
+    "text",
+    "image"
+   ],
+   "reasoning": true,
+   "price": {
+    "input": 0.3,
+    "output": 1.0,
+    "blended": 0.475,
+    "unit": "usd_per_mtok"
+   },
+   "task_cost": null,
+   "metrics": {
+    "x.context": 524288,
+    "x.price": 0.475
+   },
+   "where": {
+    "openrouter": "thinkingmachines/inkling-2-small:tee"
+   },
+   "sources": [
+    "openrouter"
+   ],
+   "access": [
+    "openrouter"
+   ],
+   "catalog_only": true
   },
   {
    "id": "thinkingmachines/inkling-small",
@@ -53432,9 +53471,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.94,
-    "output": 2.95,
-    "blended": 1.4425,
+    "input": 0.966,
+    "output": 3.036,
+    "blended": 1.4835,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -53474,7 +53513,7 @@
     "epoch.eci": 150.7,
     "epoch.swebench": 0.7417,
     "x.context": 204800,
-    "x.price": 1.4425
+    "x.price": 1.4835
    },
    "where": {
     "openrouter": "z-ai/glm-5.1",
@@ -53509,15 +53548,15 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.94,
-    "output": 2.95,
-    "blended": 1.4425,
+    "input": 1.25,
+    "output": 4.0,
+    "blended": 1.9375,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
    "metrics": {
     "x.context": 202752,
-    "x.price": 1.4425
+    "x.price": 1.9375
    },
    "where": {
     "openrouter": "z-ai/glm-5.1:tee"
