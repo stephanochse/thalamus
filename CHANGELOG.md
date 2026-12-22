@@ -1,5 +1,22 @@
 # Weekly changes
 
+## 2026-12-22
+
+Sources: 6 ok.
+
+Pick changes:
+
+- Strategy, plans and decisions, budget: GLM 5.3 Flash -> MiMo-V2.6-Flash
+- Translation and other languages, budget: GLM 5.3 Flash -> MiMo-V2.6-Flash
+- Following instructions and structured output, budget: GLM 5.3 Flash -> Gemma 4 26B A4B
+- Writing code, budget: Kimi K3.1 Pro (Max) -> GPT-6.1 Terra (Max)
+- Backends, SaaS and system design, budget: GLM 5.3 Flash -> MiMo-V2.6-Flash
+- Games, 3D and interactive scenes, budget: Qwen3.7 Plus -> GPT-6.1 Sol (Max)
+- Bulk work at the lowest price, value: Gemini 4 Neon -> Gemini 4 Neon (xHigh)
+- Bulk work at the lowest price, budget: GLM 5.3 Flash -> Mistral 5 Nano
+
+Newly scored (13): GPT-6.2 Cyber (OpenAI), Claude Opus 5.6 (Anthropic), Claude Sonnet 5.6 (Anthropic), SubQ Savant 1.5 (Subquadratic), INTELLECT-4 (Prime Intellect), Muse Glimmer 1.5 (Meta), Gemini Helium (Google), Mistral 5 Nano (Mistral), GPT-Ada (OpenAI), Nemotron Labs Cascade-3 (NVIDIA), Muse Glimmer 1.5 INT4 (Meta), Doubao-Seed-2.0 Pro (ByteDance), Doubao Seed 2.0 Lite (ByteDance)
+
 ## 2026-12-21
 
 Sources: 6 ok.
