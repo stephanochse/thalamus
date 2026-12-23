@@ -1,5 +1,23 @@
 # Weekly changes
 
+## 2026-12-23
+
+Sources: 6 ok.
+
+Pick changes:
+
+- Strategy, plans and decisions, budget: MiMo-V2.6-Flash -> Mistral 5 Nano (Max)
+- Business, finance and analysis, value: Gemini 4 Carbon (High) -> Gemini 4 Neon (xHigh)
+- Business, finance and analysis, budget: MiMo-V2.6-Flash -> GLM 5.3 Flash
+- Legal and compliance, budget: Muse Spark 1.2 (xHigh) -> DeepSeek V3.1 Terminus (Thinking)
+- Writing, copy and voice, budget: GLM 5.3 Flash -> GLM 5.3 (Max)
+- Translation and other languages, budget: MiMo-V2.6-Flash -> GLM 5.3 Flash
+- Following instructions and structured output, value: Gemini 4 Hydrogen (xHigh) -> Gemini 4 Neon (xHigh)
+- Backends, SaaS and system design, budget: MiMo-V2.6-Flash -> Mistral 5 Nano (Max)
+- Autonomous coding agents, value: Claude Fable 5.2 (Max) -> Claude Opus 5.5 (Max)
+
+Newly scored (3): Kimi K3.2 Flash (Moonshot AI), Ling 3.0 Flash (InclusionAI), Nemotron-3-Nano-30B-A3B (NVIDIA)
+
 ## 2026-12-22
 
 Sources: 6 ok.
