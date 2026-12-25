@@ -1,40 +1,40 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-25",
  "sources": {
   "openrouter": {
    "name": "OpenRouter models",
    "url": "https://openrouter.ai/api/v1/models",
    "attribution": "Model ids, prices and context windows from OpenRouter (openrouter.ai).",
    "ok": true,
-   "rows": 370,
-   "fetched": "2026-12-23",
-   "seconds": 0.1
+   "rows": 371,
+   "fetched": "2026-12-25",
+   "seconds": 0.2
   },
   "arena": {
    "name": "Arena (lmarena-ai/leaderboard-dataset)",
    "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
    "attribution": "Human-preference ratings from Arena (arena.ai), dataset CC BY 4.0.",
    "ok": true,
-   "rows": 821,
-   "fetched": "2026-12-23",
-   "seconds": 4.0
+   "rows": 825,
+   "fetched": "2026-12-25",
+   "seconds": 4.6
   },
   "llmstats": {
    "name": "llm-stats",
    "url": "https://llm-stats.com",
    "attribution": "Category indexes from llm-stats.com.",
    "ok": true,
-   "rows": 451,
-   "fetched": "2026-12-23",
-   "seconds": 4.6
+   "rows": 453,
+   "fetched": "2026-12-25",
+   "seconds": 4.2
   },
   "epoch": {
    "name": "Epoch AI benchmarking hub",
    "url": "https://epoch.ai/data/benchmark_data.zip",
    "attribution": "Benchmark data from Epoch AI (epoch.ai), CC BY 4.0.",
    "ok": true,
-   "rows": 322,
-   "fetched": "2026-12-23",
+   "rows": 325,
+   "fetched": "2026-12-25",
    "seconds": 0.2
   },
   "vectara": {
@@ -43,7 +43,7 @@
    "attribution": "Hallucination rates from Vectara's HHEM leaderboard (github.com/vectara/hallucination-leaderboard), Apache-2.0.",
    "ok": true,
    "rows": 120,
-   "fetched": "2026-12-23",
+   "fetched": "2026-12-25",
    "seconds": 0.1
   },
   "tau2": {
@@ -52,8 +52,8 @@
    "attribution": "Agent results from tau2-bench by Sierra (github.com/sierra-research/tau2-bench), MIT.",
    "ok": true,
    "rows": 27,
-   "fetched": "2026-12-23",
-   "seconds": 0.9
+   "fetched": "2026-12-25",
+   "seconds": 0.5
   }
  }
 }

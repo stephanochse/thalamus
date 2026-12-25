@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-25",
  "note": "Add an entry to data/aliases.json to merge these.",
  "records": [
   {
@@ -82,6 +82,12 @@
   },
   {
    "source": "arena",
+   "source_id": "llm:Kimi K3.2 Flash (Max)",
+   "name": "Kimi K3.2 Flash (Max)",
+   "lab": "moonshot"
+  },
+  {
+   "source": "arena",
    "source_id": "llm:GPT-5.3 Chat",
    "name": "GPT-5.3 Chat",
    "lab": "openai"
@@ -160,15 +166,15 @@
   },
   {
    "source": "arena",
-   "source_id": "llm:NVIDIA-Nemotron-3-Ultra-550B-A55B (NVFP4)",
-   "name": "NVIDIA-Nemotron-3-Ultra-550B-A55B (NVFP4)",
-   "lab": "nvidia"
-  },
-  {
-   "source": "arena",
    "source_id": "llm:amazon-nova-experimental-chat (26-02-10)",
    "name": "amazon-nova-experimental-chat (26-02-10)",
    "lab": "amazon"
+  },
+  {
+   "source": "arena",
+   "source_id": "llm:NVIDIA-Nemotron-3-Ultra-550B-A55B (NVFP4)",
+   "name": "NVIDIA-Nemotron-3-Ultra-550B-A55B (NVFP4)",
+   "lab": "nvidia"
   },
   {
    "source": "arena",
@@ -184,8 +190,8 @@
   },
   {
    "source": "arena",
-   "source_id": "llm:Kimi K2 Preview (0905)",
-   "name": "Kimi K2 Preview (0905)",
+   "source_id": "llm:Kimi K2 Preview (0711)",
+   "name": "Kimi K2 Preview (0711)",
    "lab": "moonshot"
   },
   {
@@ -229,6 +235,12 @@
    "source_id": "llm:Mistral Medium 3.1 (2508)",
    "name": "Mistral Medium 3.1 (2508)",
    "lab": "mistral"
+  },
+  {
+   "source": "arena",
+   "source_id": "llm:Inkling-Small",
+   "name": "Inkling-Small",
+   "lab": "thinky"
   },
   {
    "source": "arena",
@@ -316,6 +328,12 @@
   },
   {
    "source": "arena",
+   "source_id": "llm:o3-mini (High)",
+   "name": "o3-mini (High)",
+   "lab": "openai"
+  },
+  {
+   "source": "arena",
    "source_id": "llm:Grok 3 Mini (High)",
    "name": "Grok 3 Mini (High)",
    "lab": "xai"
@@ -325,12 +343,6 @@
    "source_id": "llm:MiniMax-M1",
    "name": "MiniMax-M1",
    "lab": "minimax"
-  },
-  {
-   "source": "arena",
-   "source_id": "llm:o3-mini (High)",
-   "name": "o3-mini (High)",
-   "lab": "openai"
   },
   {
    "source": "arena",
@@ -622,15 +634,15 @@
   },
   {
    "source": "arena",
-   "source_id": "llm:Mercury",
-   "name": "Mercury",
-   "lab": "inception-ai"
-  },
-  {
-   "source": "arena",
    "source_id": "llm:Magistral Medium (2506)",
    "name": "Magistral Medium (2506)",
    "lab": "mistral"
+  },
+  {
+   "source": "arena",
+   "source_id": "llm:Mercury",
+   "name": "Mercury",
+   "lab": "inception-ai"
   },
   {
    "source": "arena",
@@ -1282,12 +1294,6 @@
   },
   {
    "source": "arena",
-   "source_id": "llm:Kimi K3.2 Flash (Max)",
-   "name": "Kimi K3.2 Flash (Max)",
-   "lab": "moonshot"
-  },
-  {
-   "source": "arena",
    "source_id": "llm:MAI-Code-2.1",
    "name": "MAI-Code-2.1",
    "lab": "microsoft-ai"
@@ -1369,12 +1375,6 @@
    "source_id": "llm:Devstral Medium (2507)",
    "name": "Devstral Medium (2507)",
    "lab": "mistral"
-  },
-  {
-   "source": "arena",
-   "source_id": "llm:DeepSeek-V4.1-Flash-20260910 (Max)",
-   "name": "DeepSeek-V4.1-Flash-20260910 (Max)",
-   "lab": "deepseek"
   },
   {
    "source": "arena",
@@ -1558,15 +1558,15 @@
   },
   {
    "source": "llmstats",
-   "source_id": "swe-2-flash",
-   "name": "SWE-2 Flash",
-   "lab": "Cognition"
-  },
-  {
-   "source": "llmstats",
    "source_id": "beam-1.0-501b-a23b",
    "name": "Beam 1.0",
    "lab": "Reflection AI"
+  },
+  {
+   "source": "llmstats",
+   "source_id": "swe-2-flash",
+   "name": "SWE-2 Flash",
+   "lab": "Cognition"
   },
   {
    "source": "llmstats",
@@ -1576,15 +1576,15 @@
   },
   {
    "source": "llmstats",
-   "source_id": "grok-4-heavy",
-   "name": "Grok-4 Heavy",
-   "lab": "xAI"
-  },
-  {
-   "source": "llmstats",
    "source_id": "mai-code-2",
    "name": "MAI Code 2",
    "lab": "Microsoft"
+  },
+  {
+   "source": "llmstats",
+   "source_id": "grok-4-heavy",
+   "name": "Grok-4 Heavy",
+   "lab": "xAI"
   },
   {
    "source": "llmstats",
@@ -1618,12 +1618,6 @@
   },
   {
    "source": "llmstats",
-   "source_id": "gemini-3.8-flash-cyber",
-   "name": "Gemini 3.8 Flash Cyber",
-   "lab": "Google"
-  },
-  {
-   "source": "llmstats",
    "source_id": "k2-horizon-375b-a23b",
    "name": "K2 Horizon 375B-A23B",
    "lab": "Institute of Foundation Models"
@@ -1633,6 +1627,18 @@
    "source_id": "laguna-s-2.1",
    "name": "Laguna S 2.1",
    "lab": "Poolside"
+  },
+  {
+   "source": "llmstats",
+   "source_id": "gemini-3.8-flash-cyber",
+   "name": "Gemini 3.8 Flash Cyber",
+   "lab": "Google"
+  },
+  {
+   "source": "llmstats",
+   "source_id": "mercury-3",
+   "name": "Mercury 3",
+   "lab": "Inception"
   },
   {
    "source": "llmstats",
@@ -1648,21 +1654,15 @@
   },
   {
    "source": "llmstats",
-   "source_id": "gemini-3.5-flash-cyber",
-   "name": "Gemini 3.5 Flash Cyber",
-   "lab": "Google"
-  },
-  {
-   "source": "llmstats",
    "source_id": "ampersand-v0.1",
    "name": "Ampersand v0.1",
    "lab": "humans&"
   },
   {
    "source": "llmstats",
-   "source_id": "mercury-3",
-   "name": "Mercury 3",
-   "lab": "Inception"
+   "source_id": "gemini-3.5-flash-cyber",
+   "name": "Gemini 3.5 Flash Cyber",
+   "lab": "Google"
   },
   {
    "source": "llmstats",
@@ -1708,12 +1708,6 @@
   },
   {
    "source": "llmstats",
-   "source_id": "nova-2-pro",
-   "name": "Nova 2 Pro",
-   "lab": "Amazon"
-  },
-  {
-   "source": "llmstats",
    "source_id": "gpt-rosalind-research",
    "name": "GPT-Rosalind",
    "lab": "OpenAI"
@@ -1723,6 +1717,12 @@
    "source_id": "k2-horizon-32b",
    "name": "K2 Horizon 32B",
    "lab": "Institute of Foundation Models"
+  },
+  {
+   "source": "llmstats",
+   "source_id": "nova-2-pro",
+   "name": "Nova 2 Pro",
+   "lab": "Amazon"
   },
   {
    "source": "llmstats",
@@ -1876,15 +1876,15 @@
   },
   {
    "source": "llmstats",
-   "source_id": "o1-pro",
-   "name": "o1-pro",
-   "lab": "OpenAI"
-  },
-  {
-   "source": "llmstats",
    "source_id": "granite-4.2-8b",
    "name": "IBM Granite 4.2 8B",
    "lab": "IBM"
+  },
+  {
+   "source": "llmstats",
+   "source_id": "o1-pro",
+   "name": "o1-pro",
+   "lab": "OpenAI"
   },
   {
    "source": "llmstats",
@@ -2122,15 +2122,15 @@
   },
   {
    "source": "llmstats",
-   "source_id": "mistral-small-24b-instruct-2501",
-   "name": "Mistral Small 3 24B Instruct",
-   "lab": "Mistral AI"
-  },
-  {
-   "source": "llmstats",
    "source_id": "hermes-3-70b",
    "name": "Hermes 3 70B",
    "lab": "Nous Research"
+  },
+  {
+   "source": "llmstats",
+   "source_id": "mistral-small-24b-instruct-2501",
+   "name": "Mistral Small 3 24B Instruct",
+   "lab": "Mistral AI"
   },
   {
    "source": "llmstats",
@@ -2260,15 +2260,15 @@
   },
   {
    "source": "llmstats",
-   "source_id": "deepseek-r1-distill-qwen-1.5b",
-   "name": "DeepSeek R1 Distill Qwen 1.5B",
-   "lab": "DeepSeek"
-  },
-  {
-   "source": "llmstats",
    "source_id": "grok-4.20-beta-0309-non-reasoning",
    "name": "Grok-4.20 Beta Non-Reasoning",
    "lab": "xAI"
+  },
+  {
+   "source": "llmstats",
+   "source_id": "deepseek-r1-distill-qwen-1.5b",
+   "name": "DeepSeek R1 Distill Qwen 1.5B",
+   "lab": "DeepSeek"
   },
   {
    "source": "llmstats",
@@ -2482,26 +2482,26 @@
   },
   {
    "source": "epoch",
-   "source_id": "phi-3-medium 14B",
-   "name": "phi-3-medium 14B",
-   "lab": "Microsoft"
-  },
-  {
-   "source": "epoch",
    "source_id": "Claude Instant",
    "name": "Claude Instant",
    "lab": "Anthropic"
   },
   {
    "source": "epoch",
-   "source_id": "Qwen2.5-Coder-14B",
-   "name": "Qwen2.5-Coder-14B",
-   "lab": null
+   "source_id": "phi-3-medium 14B",
+   "name": "phi-3-medium 14B",
+   "lab": "Microsoft"
   },
   {
    "source": "epoch",
    "source_id": "PaLM 2-L",
    "name": "PaLM 2-L",
+   "lab": null
+  },
+  {
+   "source": "epoch",
+   "source_id": "Qwen2.5-Coder-14B",
+   "name": "Qwen2.5-Coder-14B",
    "lab": null
   },
   {
@@ -2554,15 +2554,15 @@
   },
   {
    "source": "epoch",
-   "source_id": "Falcon 2 11B",
-   "name": "Falcon 2 11B",
-   "lab": "Technology Innovation Institute"
-  },
-  {
-   "source": "epoch",
    "source_id": "Nemotron-4 15B",
    "name": "Nemotron-4 15B",
    "lab": "Nvidia"
+  },
+  {
+   "source": "epoch",
+   "source_id": "Falcon 2 11B",
+   "name": "Falcon 2 11B",
+   "lab": "Technology Innovation Institute"
   },
   {
    "source": "epoch",
@@ -2584,15 +2584,15 @@
   },
   {
    "source": "epoch",
-   "source_id": "LLaMA-33B",
-   "name": "LLaMA-33B",
-   "lab": "Meta AI"
-  },
-  {
-   "source": "epoch",
    "source_id": "Phi-2",
    "name": "Phi-2",
    "lab": "Microsoft"
+  },
+  {
+   "source": "epoch",
+   "source_id": "LLaMA-33B",
+   "name": "LLaMA-33B",
+   "lab": "Meta AI"
   },
   {
    "source": "epoch",

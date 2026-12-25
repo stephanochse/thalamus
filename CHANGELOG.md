@@ -1,5 +1,29 @@
 # Weekly changes
 
+## 2026-12-25
+
+Sources: 6 ok.
+
+Pick changes:
+
+- Everyday questions and chat, budget: GLM 5.3 (Max) -> MiMo-V2.6-Pro
+- Health and medical, budget: GLM 5.3 (Max) -> DeepSeek V3.1 Terminus (Thinking)
+- Long documents and big codebases, best: Claude Fable 5.1 (Max) -> GPT-6.3 Astra (Max)
+- Long documents and big codebases, value: Claude Opus 5 (High) -> GPT-6.3 Astra (Max)
+- Writing, copy and voice, value: Gemini 4 Neon (xHigh) -> Gemini Helium (xHigh)
+- Writing, copy and voice, budget: GLM 5.3 (Max) -> GLM 5.3 Flash
+- Writing code, budget: GPT-6.1 Terra (Max) -> Kimi K3.1 Pro (Max)
+- Autonomous coding agents, value: Claude Opus 5.5 (Max) -> Claude Fable 5.2 (Max)
+- Autonomous coding agents, budget: Claude Sonnet 5.5 (Max) -> Claude Sonnet 5.6 (Max)
+- Code review and debugging, value: Gemini 4 Carbon (High) -> GPT-6.3 Astra (Max)
+- Games, 3D and interactive scenes, budget: GPT-6.1 Sol (Max) -> Gemini Helium (xHigh)
+- Reading images, screenshots and documents, best: Claude Fable 5 (High) -> GPT-6.3 Astra (Max)
+- Reading images, screenshots and documents, value: Gemini 3.8 Flash (High) -> GPT-6.3 Astra (Max)
+- Reading images, screenshots and documents, budget: GLM 5.3 Flash -> GPT-6.3 Astra (Max)
+- Decks, slides and one-pagers, budget: GLM 5.3 (Max) -> Qwen3.7 Plus
+
+Newly scored (1): Dreamina Seedance 2.6 (ByteDance)
+
 ## 2026-12-23
 
 Sources: 6 ok.

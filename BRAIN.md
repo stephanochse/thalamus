@@ -1,14 +1,20 @@
-# The brain, week of 2026-12-23
+# The brain, week of 2026-12-25
 
 Thalamus checks its own inputs every week before it trusts them, keeps a memory of past weeks and writes down here what it learned. The weekly sync rewrites this page. How each check works is at the bottom.
 
 ## Picks it held steady
 
-- Bulk work at the lowest price: GLM 5.3 Flash (within 1.0 of the top score, kept from last week)
+- None. Every best pick this week won by a clear margin or didn't change.
 
 ## Rising this week
 
-- Gemini Helium (xHigh) up 7 places to #8 for autonomous coding agents
+- GPT-5.6 Sol up 5 places to #4 for long documents and big codebases
+- Gemini Helium (xHigh) up 5 places to #10 for autonomous coding agents
+- GPT-6.2 Astra (Max) up 4 places to #4 for websites, ui and screenshot-to-code
+- GPT-6 Astra (Max) up 3 places to #5 for business, finance and analysis
+- GPT-6.1 Sol (Max) up 3 places to #11 for research and facts
+- Gemini Helium (xHigh) up 3 places to #7 for writing, copy and voice
+- GPT-6.2 Sol (Max) up 3 places to #9 for websites, ui and screenshot-to-code
 
 ## How much it trusts each source
 
@@ -16,11 +22,11 @@ Agreement is the rank correlation between one source's view of every job and all
 
 | Source | Agreement this week | Usual | Trust | Last week |
 |---|---|---|---|---|
-| arena | 0.586 | 0.593 | 1.0 | 1.0 |
-| epoch | 0.816 | 0.817 | 1.0 | 1.0 |
-| llmstats | 0.557 | 0.563 | 1.0 | 1.0 |
-| tau2 | 0.705 | 0.688 | 1.0 | 1.0 |
-| vectara | -0.249 | -0.242 | 1.0 | 1.0 |
+| arena | 0.589 | 0.594 | 1.0 | 1.0 |
+| epoch | 0.811 | 0.815 | 1.0 | 1.0 |
+| llmstats | 0.559 | 0.563 | 1.0 | 1.0 |
+| tau2 | 0.7 | 0.687 | 1.0 | 1.0 |
+| vectara | -0.25 | -0.242 | 1.0 | 1.0 |
 
 ## Left out this week
 
@@ -30,20 +36,20 @@ Agreement is the rank correlation between one source's view of every job and all
 
 | Lab | Jobs won | Top 3 in | Strongest at |
 |---|---|---|---|
-| OpenAI | 19 | 24 | Everyday questions and chat (GPT-6.3 Astra (Max)), 100% of the top score |
-| Anthropic | 6 | 12 | Research and facts (Claude Opus 5 (High)), 100% of the top score |
+| OpenAI | 21 | 26 | Everyday questions and chat (GPT-6.3 Astra (Max)), 100% of the top score |
+| Anthropic | 4 | 12 | Research and facts (Claude Opus 5 (High)), 100% of the top score |
 | Google | 2 | 16 | Health and medical (Gemini 4 Carbon (High)), 100% of the top score |
-| Meta | 2 | 3 | Video from text (Muse Video), 100% of the top score |
+| Meta | 2 | 4 | Video from text (Muse Video), 100% of the top score |
 | Alibaba (Qwen) | 1 | 4 | Following instructions and structured output (Qwen3.8 Max (xHigh)), 100% of the top score |
-| Mistral | 1 | 1 | Bulk work at the lowest price (Mistral 5 Nano (Max)), 100% of the top score |
+| Zhipu (Z.ai) | 1 | 1 | Bulk work at the lowest price (GLM 5.3 Flash), 100% of the top score |
 | Kuaishou (Kling) | 1 | 1 | Animate an image into video (kling-4.0-20261103), 100% of the top score |
-| Zhipu (Z.ai) | 0 | 1 | Bulk work at the lowest price (GLM 5.3 Flash), 100% of the top score |
+| Mistral | 0 | 1 | Bulk work at the lowest price (Mistral 5 Nano (Max)), 99% of the top score |
+| ByteDance | 0 | 1 | Video editing (Dreamina Seedance 2.6), 96% of the top score |
 | Microsoft | 0 | 1 | Image editing (MAI-Image-2.7), 89% of the top score |
 | hidream | 0 | 1 | Animate an image into video (HiDream-O1-Video-1.0), 88% of the top score |
-| ByteDance | 0 | 1 | Video editing (Dreamina Seedance 2.5), 83% of the top score |
 | Thinking Machines | 0 | 0 | Bulk work at the lowest price (Inkling 2 Mini), 94% of the top score |
-| Moonshot AI | 0 | 0 | Research and facts (Kimi K3.1 Pro (Max)), 93% of the top score |
 | DeepSeek | 0 | 0 | Bulk work at the lowest price (DeepSeek V4 Flash 0423), 93% of the top score |
+| Moonshot AI | 0 | 0 | Research and facts (Kimi K3.1 Pro (Max)), 91% of the top score |
 | Black Forest Labs | 0 | 0 | Animate an image into video (FLUX 3 Video), 88% of the top score |
 | Xiaomi | 0 | 0 | Backends, SaaS and system design (MiMo-V2.6-Pro), 87% of the top score |
 
@@ -51,18 +57,18 @@ Agreement is the rank correlation between one source's view of every job and all
 
 Strong models ranked on far less evidence than the others in the same table, usually because they're new and most leaderboards haven't tested them. Try them on low-stakes work (`thalamus scout <job>`) and file a verdict.
 
-- GPT-6.3 Astra (Max): #1 for websites, ui and screenshot-to-code on 1 signal (53% of the evidence)
+- GPT-6.3 Astra (Max): #1 for websites, ui and screenshot-to-code on 2 signals (60% of the evidence)
 - Claude Opus 5.5 (High): #3 for decks, slides and one-pagers on 4 signals (71% of the evidence)
 - Claude Fable 5.2 (Max): #6 for decks, slides and one-pagers on 4 signals (71% of the evidence)
-- Claude Fable 5.1 (Max): #1 for long documents and big codebases on 1 signal (67% of the evidence)
-- Gemini 4 Hydrogen (xHigh): #9 for math and hard reasoning on 2 signals (80% of the evidence)
-- Claude Opus 5 (High): #2 for long documents and big codebases on 1 signal (67% of the evidence)
+- Claude Opus 5.6 (High): #2 for games, 3d and interactive scenes on 2 signals (59% of the evidence)
+- Gemini 4 Hydrogen (xHigh): #8 for math and hard reasoning on 2 signals (80% of the evidence)
 - Claude Fable 5.2 (xHigh): #5 for games, 3d and interactive scenes on 2 signals (59% of the evidence)
-- Claude Opus 5.5 (Max): #6 for games, 3d and interactive scenes on 2 signals (59% of the evidence)
-- Claude Fable 5 (High): #4 for long documents and big codebases on 1 signal (67% of the evidence)
-- GPT-6.2 Astra (Max): #8 for websites, ui and screenshot-to-code on 1 signal (53% of the evidence)
+- Claude Opus 5.5 (Max): #7 for games, 3d and interactive scenes on 2 signals (59% of the evidence)
 - Claude Opus 5 (Max): #2 for research and facts on 4 signals (64% of the evidence)
-- Gemini 4 Neon (xHigh): #10 for websites, ui and screenshot-to-code on 1 signal (53% of the evidence)
+- Gemini 4 Neon (xHigh): #12 for websites, ui and screenshot-to-code on 1 signal (53% of the evidence)
+- Claude Opus 4.7 (Max): #13 for autonomous coding agents on 3 signals (50% of the evidence)
+- GPT-5.5 (xHigh): #15 for autonomous coding agents on 4 signals (58% of the evidence)
+- Kimi K3.1 Pro (Max): #8 for research and facts on 4 signals (64% of the evidence)
 
 ## Names it couldn't match
 
