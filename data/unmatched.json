@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-27",
  "note": "Add an entry to data/aliases.json to merge these.",
  "records": [
   {
@@ -79,12 +79,6 @@
    "source_id": "llm:Hy3",
    "name": "Hy3",
    "lab": "tencent"
-  },
-  {
-   "source": "arena",
-   "source_id": "llm:Kimi K3.2 Flash (Max)",
-   "name": "Kimi K3.2 Flash (Max)",
-   "lab": "moonshot"
   },
   {
    "source": "arena",
@@ -190,8 +184,8 @@
   },
   {
    "source": "arena",
-   "source_id": "llm:Kimi K2 Preview (0711)",
-   "name": "Kimi K2 Preview (0711)",
+   "source_id": "llm:Kimi K2 Preview (0905)",
+   "name": "Kimi K2 Preview (0905)",
    "lab": "moonshot"
   },
   {
@@ -334,15 +328,15 @@
   },
   {
    "source": "arena",
-   "source_id": "llm:Grok 3 Mini (High)",
-   "name": "Grok 3 Mini (High)",
-   "lab": "xai"
-  },
-  {
-   "source": "arena",
    "source_id": "llm:MiniMax-M1",
    "name": "MiniMax-M1",
    "lab": "minimax"
+  },
+  {
+   "source": "arena",
+   "source_id": "llm:Grok 3 Mini (High)",
+   "name": "Grok 3 Mini (High)",
+   "lab": "xai"
   },
   {
    "source": "arena",
@@ -424,15 +418,15 @@
   },
   {
    "source": "arena",
-   "source_id": "llm:GLM-4-Plus (0111)",
-   "name": "GLM-4-Plus (0111)",
-   "lab": "zai"
-  },
-  {
-   "source": "arena",
    "source_id": "llm:Mercury 2",
    "name": "Mercury 2",
    "lab": "inception-ai"
+  },
+  {
+   "source": "arena",
+   "source_id": "llm:GLM-4-Plus (0111)",
+   "name": "GLM-4-Plus (0111)",
+   "lab": "zai"
   },
   {
    "source": "arena",
@@ -634,15 +628,15 @@
   },
   {
    "source": "arena",
-   "source_id": "llm:Magistral Medium (2506)",
-   "name": "Magistral Medium (2506)",
-   "lab": "mistral"
-  },
-  {
-   "source": "arena",
    "source_id": "llm:Mercury",
    "name": "Mercury",
    "lab": "inception-ai"
+  },
+  {
+   "source": "arena",
+   "source_id": "llm:Magistral Medium (2506)",
+   "name": "Magistral Medium (2506)",
+   "lab": "mistral"
   },
   {
    "source": "arena",
@@ -664,15 +658,15 @@
   },
   {
    "source": "arena",
-   "source_id": "llm:Amazon Nova Pro 1.0",
-   "name": "Amazon Nova Pro 1.0",
-   "lab": "amazon"
-  },
-  {
-   "source": "arena",
    "source_id": "llm:Granite 4.2 3B",
    "name": "Granite 4.2 3B",
    "lab": "ibm"
+  },
+  {
+   "source": "arena",
+   "source_id": "llm:Amazon Nova Pro 1.0",
+   "name": "Amazon Nova Pro 1.0",
+   "lab": "amazon"
   },
   {
    "source": "arena",
@@ -1798,6 +1792,12 @@
   },
   {
    "source": "llmstats",
+   "source_id": "gpt-oss-120b-high",
+   "name": "GPT OSS 120B High",
+   "lab": "OpenAI"
+  },
+  {
+   "source": "llmstats",
    "source_id": "laguna-xs-2.1",
    "name": "Laguna XS 2.1",
    "lab": "Poolside"
@@ -1921,6 +1921,12 @@
    "source_id": "nvidia-nemotron-nano-9b-v2",
    "name": "Nemotron Nano 9B v2",
    "lab": "NVIDIA"
+  },
+  {
+   "source": "llmstats",
+   "source_id": "qwen3-vl-30b-a3b-thinking",
+   "name": "Qwen3 VL 30B A3B Thinking",
+   "lab": "Alibaba Cloud / Qwen Team"
   },
   {
    "source": "llmstats",
@@ -2296,6 +2302,12 @@
   },
   {
    "source": "llmstats",
+   "source_id": "mistral-nemo-instruct-2407",
+   "name": "Mistral NeMo Instruct",
+   "lab": "Mistral AI"
+  },
+  {
+   "source": "llmstats",
    "source_id": "gemma-3n-e4b-it",
    "name": "Gemma 3n E4B Instructed",
    "lab": "Google"
@@ -2425,6 +2437,12 @@
    "source_id": "Doubao Seed 1.8",
    "name": "Doubao Seed 1.8",
    "lab": "ByteDance"
+  },
+  {
+   "source": "epoch",
+   "source_id": "Qwen3-30B-A3B-Thinking (Jul 2025)",
+   "name": "Qwen3-30B-A3B-Thinking (Jul 2025)",
+   "lab": "Alibaba"
   },
   {
    "source": "epoch",

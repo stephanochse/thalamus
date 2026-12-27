@@ -1,4 +1,4 @@
-# The brain, week of 2026-12-25
+# The brain, week of 2026-12-27
 
 Thalamus checks its own inputs every week before it trusts them, keeps a memory of past weeks and writes down here what it learned. The weekly sync rewrites this page. How each check works is at the bottom.
 
@@ -13,8 +13,8 @@ Thalamus checks its own inputs every week before it trusts them, keeps a memory 
 - GPT-6.2 Astra (Max) up 4 places to #4 for websites, ui and screenshot-to-code
 - GPT-6 Astra (Max) up 3 places to #5 for business, finance and analysis
 - GPT-6.1 Sol (Max) up 3 places to #11 for research and facts
-- Gemini Helium (xHigh) up 3 places to #7 for writing, copy and voice
 - GPT-6.2 Sol (Max) up 3 places to #9 for websites, ui and screenshot-to-code
+- Gemini 4 Carbon (High) up 3 places to #7 for games, 3d and interactive scenes
 
 ## How much it trusts each source
 
@@ -22,11 +22,11 @@ Agreement is the rank correlation between one source's view of every job and all
 
 | Source | Agreement this week | Usual | Trust | Last week |
 |---|---|---|---|---|
-| arena | 0.589 | 0.594 | 1.0 | 1.0 |
+| arena | 0.586 | 0.593 | 1.0 | 1.0 |
 | epoch | 0.811 | 0.815 | 1.0 | 1.0 |
-| llmstats | 0.559 | 0.563 | 1.0 | 1.0 |
-| tau2 | 0.7 | 0.687 | 1.0 | 1.0 |
-| vectara | -0.25 | -0.242 | 1.0 | 1.0 |
+| llmstats | 0.556 | 0.562 | 1.0 | 1.0 |
+| tau2 | 0.679 | 0.68 | 1.0 | 1.0 |
+| vectara | -0.273 | -0.249 | 1.0 | 1.0 |
 
 ## Left out this week
 
@@ -38,7 +38,7 @@ Agreement is the rank correlation between one source's view of every job and all
 |---|---|---|---|
 | OpenAI | 21 | 26 | Everyday questions and chat (GPT-6.3 Astra (Max)), 100% of the top score |
 | Anthropic | 4 | 12 | Research and facts (Claude Opus 5 (High)), 100% of the top score |
-| Google | 2 | 16 | Health and medical (Gemini 4 Carbon (High)), 100% of the top score |
+| Google | 2 | 17 | Health and medical (Gemini 4 Carbon (High)), 100% of the top score |
 | Meta | 2 | 4 | Video from text (Muse Video), 100% of the top score |
 | Alibaba (Qwen) | 1 | 4 | Following instructions and structured output (Qwen3.8 Max (xHigh)), 100% of the top score |
 | Zhipu (Z.ai) | 1 | 1 | Bulk work at the lowest price (GLM 5.3 Flash), 100% of the top score |
@@ -60,15 +60,15 @@ Strong models ranked on far less evidence than the others in the same table, usu
 - GPT-6.3 Astra (Max): #1 for websites, ui and screenshot-to-code on 2 signals (60% of the evidence)
 - Claude Opus 5.5 (High): #3 for decks, slides and one-pagers on 4 signals (71% of the evidence)
 - Claude Fable 5.2 (Max): #6 for decks, slides and one-pagers on 4 signals (71% of the evidence)
+- Claude Opus 5.6 (Medium): #8 for decks, slides and one-pagers on 4 signals (71% of the evidence)
 - Claude Opus 5.6 (High): #2 for games, 3d and interactive scenes on 2 signals (59% of the evidence)
 - Gemini 4 Hydrogen (xHigh): #8 for math and hard reasoning on 2 signals (80% of the evidence)
-- Claude Fable 5.2 (xHigh): #5 for games, 3d and interactive scenes on 2 signals (59% of the evidence)
-- Claude Opus 5.5 (Max): #7 for games, 3d and interactive scenes on 2 signals (59% of the evidence)
+- Claude Sonnet 5.6 (Medium): #9 for decks, slides and one-pagers on 4 signals (71% of the evidence)
+- Claude Fable 5.2 (xHigh): #6 for games, 3d and interactive scenes on 2 signals (59% of the evidence)
+- Claude Opus 5.5 (Max): #8 for games, 3d and interactive scenes on 2 signals (59% of the evidence)
+- Kimi K3.2 Flash (Max): #15 for games, 3d and interactive scenes on 2 signals (71% of the evidence)
 - Claude Opus 5 (Max): #2 for research and facts on 4 signals (64% of the evidence)
 - Gemini 4 Neon (xHigh): #12 for websites, ui and screenshot-to-code on 1 signal (53% of the evidence)
-- Claude Opus 4.7 (Max): #13 for autonomous coding agents on 3 signals (50% of the evidence)
-- GPT-5.5 (xHigh): #15 for autonomous coding agents on 4 signals (58% of the evidence)
-- Kimi K3.1 Pro (Max): #8 for research and facts on 4 signals (64% of the evidence)
 
 ## Names it couldn't match
 

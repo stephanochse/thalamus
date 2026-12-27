@@ -1,5 +1,22 @@
 # Weekly changes
 
+## 2026-12-27
+
+Sources: 6 ok.
+
+Pick changes:
+
+- Strategy, plans and decisions, budget: Mistral 5 Nano (Max) -> GLM 5.3 Flash
+- Writing, copy and voice, budget: GLM 5.3 Flash -> MiMo-V2.6-Pro
+- Writing code, budget: Kimi K3.1 Pro (Max) -> Kimi K3.2 Flash (Max)
+- Code review and debugging, value: GPT-6.3 Astra (Max) -> Gemini 4 Carbon (High)
+- Websites, UI and screenshot-to-code, budget: Claude Sonnet 5.5 (xHigh) -> Kimi K3.2 Flash (Max)
+- Games, 3D and interactive scenes, budget: Gemini Helium (xHigh) -> Kimi K3.2 Flash (Max)
+- Tool use and multi-step agents, budget: Muse Spark 1.1 (xHigh) -> Gemini Helium (xHigh)
+- Decks, slides and one-pagers, budget: Qwen3.7 Plus -> MiMo-V2.6-Pro
+
+Newly scored (3): Qwen3 VL 30B A3B Thinking (Alibaba (Qwen)), Mistral NeMo Instruct (Mistral), Qwen3-30B-A3B-Thinking (Alibaba (Qwen))
+
 ## 2026-12-25
 
 Sources: 6 ok.
