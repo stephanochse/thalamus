@@ -864,6 +864,7 @@
 "llmstats:mistral-small-3-24b",
 "llmstats:mistral-small-3-24b-base",
 "llmstats:mistral-small-3.1-24b-base",
+"llmstats:muse-glimmer-1.5",
 "llmstats:nemotron-3-nano",
 "llmstats:nemotron-3.5-bolt",
 "llmstats:nemotron-labs-cascade-3",

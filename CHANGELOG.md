@@ -1,5 +1,18 @@
 # Weekly changes
 
+## 2026-12-28
+
+Sources: 6 ok.
+
+Pick changes:
+
+- Negotiation, debate and persuasion, budget: GLM 5.3 Flash -> Gemma 4 31B
+- Translation and other languages, budget: GLM 5.3 Flash -> Gemma 4 31B
+- Following instructions and structured output, budget: Gemma 4 26B A4B -> Gemma 4 31B
+- Tool use and multi-step agents, budget: Gemini Helium (xHigh) -> Muse Spark 1.1 (xHigh)
+
+Newly scored (1): Muse Glimmer 1.5 (Meta)
+
 ## 2026-12-27
 
 Sources: 6 ok.

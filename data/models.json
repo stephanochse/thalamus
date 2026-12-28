@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27",
- "count": 1184,
- "scored": 1033,
+ "updated": "2026-12-28",
+ "count": 1188,
+ "scored": 1036,
  "models": [
   {
    "id": "aion-labs/aion-2.0",
@@ -295,15 +295,15 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.85,
-    "output": 2.65,
-    "blended": 1.3,
+    "input": 1.6,
+    "output": 5.05,
+    "blended": 2.4625,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
    "metrics": {
     "x.context": 1048576,
-    "x.price": 1.3
+    "x.price": 2.4625
    },
    "where": {
     "openrouter": "amazon/ergo-1.0:tee"
@@ -3626,6 +3626,8 @@
     "epoch.swebench": 0.7128099173553719,
     "vectara.hallucination": 12.0,
     "vectara.answer_rate": 95.6,
+    "tau2.banking": 25.26,
+    "tau2.classic": 76.41,
     "x.context": 1000000,
     "x.price": 6.0
    },
@@ -3634,14 +3636,16 @@
     "arena": "llm:Claude Sonnet 4.5 (20250929)",
     "llmstats": "claude-sonnet-4-5-20250929",
     "epoch": "Claude Sonnet 4.5",
-    "vectara": "anthropic/claude-sonnet-4-5-20250929"
+    "vectara": "anthropic/claude-sonnet-4-5-20250929",
+    "tau2": "claude-sonnet-4-5_sierra_2026-02-26"
    },
    "sources": [
     "openrouter",
     "arena",
     "llmstats",
     "epoch",
-    "vectara"
+    "vectara",
+    "tau2"
    ],
    "access": [
     "openrouter"
@@ -3708,6 +3712,8 @@
     "epoch.swebench": 0.7128099173553719,
     "vectara.hallucination": 12.0,
     "vectara.answer_rate": 95.6,
+    "tau2.banking": 25.26,
+    "tau2.classic": 76.41,
     "x.context": 1000000,
     "x.price": 6.0
    },
@@ -3784,6 +3790,8 @@
     "epoch.swebench": 0.7128099173553719,
     "vectara.hallucination": 12.0,
     "vectara.answer_rate": 95.6,
+    "tau2.banking": 25.26,
+    "tau2.classic": 76.41,
     "x.context": 1000000,
     "x.price": 6.0
    },
@@ -22720,15 +22728,15 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.2,
-    "output": 1.05,
-    "blended": 0.4125,
+    "input": 0.21,
+    "output": 1.1,
+    "blended": 0.4325,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
    "metrics": {
     "x.context": 1048576,
-    "x.price": 0.4125
+    "x.price": 0.4325
    },
    "where": {
     "openrouter": "deepseek/deepseek-flash-latest:tee"
@@ -23228,15 +23236,15 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.26,
-    "output": 0.42,
-    "blended": 0.3,
+    "input": 1.42,
+    "output": 4.7,
+    "blended": 2.24,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
    "metrics": {
     "x.context": 163840,
-    "x.price": 0.3
+    "x.price": 2.24
    },
    "where": {
     "openrouter": "deepseek/deepseek-v3.2:tee"
@@ -23963,9 +23971,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.04,
-    "output": 0.3,
-    "blended": 0.105,
+    "input": 0.098,
+    "output": 0.294,
+    "blended": 0.147,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -23982,7 +23990,7 @@
     "llmstats.deepswe": 77.0,
     "epoch.eci": 158.75,
     "x.context": 1048576,
-    "x.price": 0.105
+    "x.price": 0.147
    },
    "where": {
     "openrouter": "deepseek/deepseek-v4.1-flash-1017",
@@ -24055,9 +24063,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.04,
-    "output": 0.3,
-    "blended": 0.105,
+    "input": 0.098,
+    "output": 0.294,
+    "blended": 0.147,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -24077,7 +24085,7 @@
     "llmstats.deepswe": 77.0,
     "epoch.eci": 158.75,
     "x.context": 1048576,
-    "x.price": 0.105
+    "x.price": 0.147
    },
    "where": {
     "openrouter": "deepseek/deepseek-v4.1-flash-1017",
@@ -24159,15 +24167,15 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.2,
-    "output": 1.05,
-    "blended": 0.4125,
+    "input": 0.21,
+    "output": 1.1,
+    "blended": 0.4325,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
    "metrics": {
     "x.context": 1048576,
-    "x.price": 0.4125
+    "x.price": 0.4325
    },
    "where": {
     "openrouter": "deepseek/deepseek-v4.1-flash-1214:tee"
@@ -29612,9 +29620,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.2,
-    "output": 0.4,
-    "blended": 0.25,
+    "input": 0.07,
+    "output": 0.117,
+    "blended": 0.0818,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -29661,7 +29669,7 @@
     "vectara.hallucination": 7.4,
     "vectara.answer_rate": 100.0,
     "x.context": 262144,
-    "x.price": 0.25
+    "x.price": 0.0818
    },
    "where": {
     "openrouter": "google/gemma-4-31b-it",
@@ -29700,15 +29708,15 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.096,
-    "output": 0.296,
-    "blended": 0.146,
+    "input": 0.095,
+    "output": 0.29,
+    "blended": 0.1437,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
    "metrics": {
     "x.context": 262144,
-    "x.price": 0.146
+    "x.price": 0.1437
    },
    "where": {
     "openrouter": "google/gemma-4-31b-it:tee"
@@ -33921,6 +33929,42 @@
    "access": []
   },
   {
+   "id": "llmstats:muse-glimmer-1.5",
+   "base": "llmstats:muse-glimmer-1.5",
+   "name": "Muse Glimmer 1.5",
+   "variant": null,
+   "lab": "Meta",
+   "lab_id": "meta",
+   "country": "US",
+   "kind": "llm",
+   "open_weights": null,
+   "released": null,
+   "context": null,
+   "input": null,
+   "reasoning": null,
+   "price": null,
+   "task_cost": null,
+   "metrics": {
+    "llmstats.general": 40.31,
+    "llmstats.agents": 27.78,
+    "llmstats.code": 23.34,
+    "llmstats.reasoning": 39.15,
+    "llmstats.tool_calling": 20.75,
+    "llmstats.vision": 24.3,
+    "llmstats.search": 19.79,
+    "llmstats.multimodal": 24.41,
+    "llmstats.mmmu_pro": 80.0,
+    "llmstats.deepswe": 74.1
+   },
+   "where": {
+    "llmstats": "muse-glimmer-1.5-30b"
+   },
+   "sources": [
+    "llmstats"
+   ],
+   "access": []
+  },
+  {
    "id": "llmstats:nemotron-3-nano",
    "base": "llmstats:nemotron-3-nano",
    "name": "Nemotron 3 Nano",
@@ -36409,6 +36453,48 @@
    ],
    "reasoning": true,
    "price": {
+    "input": 0.29,
+    "output": 1.2,
+    "blended": 0.5175,
+    "unit": "usd_per_mtok"
+   },
+   "task_cost": null,
+   "metrics": {
+    "epoch.eci": 156.81,
+    "x.context": 1048576,
+    "x.price": 0.5175
+   },
+   "where": {
+    "openrouter": "meta/muse-glimmer-1.5",
+    "epoch": "Muse Glimmer 1.5"
+   },
+   "sources": [
+    "openrouter",
+    "epoch"
+   ],
+   "access": [
+    "openrouter"
+   ]
+  },
+  {
+   "id": "meta/muse-glimmer-1.5:tee",
+   "base": "meta/muse-glimmer-1.5:tee",
+   "name": "Muse Glimmer 1.5 (TEE)",
+   "variant": null,
+   "lab": "Meta",
+   "lab_id": "meta",
+   "country": "US",
+   "kind": "llm",
+   "open_weights": true,
+   "released": "2026-12-18",
+   "context": 1048576,
+   "input": [
+    "text",
+    "image",
+    "video"
+   ],
+   "reasoning": true,
+   "price": {
     "input": 0.3,
     "output": 1.2,
     "blended": 0.525,
@@ -36416,33 +36502,19 @@
    },
    "task_cost": null,
    "metrics": {
-    "llmstats.general": 40.31,
-    "llmstats.agents": 27.78,
-    "llmstats.code": 23.34,
-    "llmstats.reasoning": 39.15,
-    "llmstats.tool_calling": 20.75,
-    "llmstats.vision": 24.3,
-    "llmstats.search": 19.79,
-    "llmstats.multimodal": 24.41,
-    "llmstats.mmmu_pro": 80.0,
-    "llmstats.deepswe": 74.1,
-    "epoch.eci": 156.81,
     "x.context": 1048576,
     "x.price": 0.525
    },
    "where": {
-    "openrouter": "meta/muse-glimmer-1.5",
-    "llmstats": "muse-glimmer-1.5-30b",
-    "epoch": "Muse Glimmer 1.5"
+    "openrouter": "meta/muse-glimmer-1.5:tee"
    },
    "sources": [
-    "openrouter",
-    "llmstats",
-    "epoch"
+    "openrouter"
    ],
    "access": [
     "openrouter"
-   ]
+   ],
+   "catalog_only": true
   },
   {
    "id": "meta/muse-glimmer-30b",
@@ -36592,6 +36664,91 @@
     "arena",
     "llmstats",
     "epoch"
+   ],
+   "access": [
+    "openrouter"
+   ]
+  },
+  {
+   "id": "meta/muse-spark-1.1@xhigh",
+   "base": "meta/muse-spark-1.1",
+   "name": "Muse Spark 1.1 (xHigh)",
+   "variant": "xhigh",
+   "lab": "Meta",
+   "lab_id": "meta",
+   "country": "US",
+   "kind": "llm",
+   "open_weights": false,
+   "released": "2026-07-16",
+   "context": 1048576,
+   "input": [
+    "text",
+    "image",
+    "video",
+    "file"
+   ],
+   "reasoning": true,
+   "price": {
+    "input": 1.25,
+    "output": 4.25,
+    "blended": 2.0,
+    "unit": "usd_per_mtok"
+   },
+   "task_cost": null,
+   "metrics": {
+    "tau2.banking": 40.4639175257732,
+    "arena.text": 1491.3403910232862,
+    "arena.coding": 1534.2863216578824,
+    "arena.creative": 1443.6686235571397,
+    "arena.expert": 1503.171428427188,
+    "arena.hard": 1511.3686473545226,
+    "arena.business": 1490.5934442704424,
+    "arena.legal": 1497.4774091700247,
+    "arena.health": 1502.2124101203653,
+    "arena.software": 1526.2328157596526,
+    "arena.writing": 1458.409711788396,
+    "arena.if": 1473.1716610275018,
+    "arena.longer": 1480.91870677803,
+    "arena.math": 1492.337972829996,
+    "arena.multiturn": 1496.5663850107908,
+    "arena.multilingual": 1484.0423422632207,
+    "arena.factuality": 1464.2632235288852,
+    "arena.webdev": 1541.1930682057127,
+    "arena.image_to_webdev": 1538.842322572656,
+    "arena.vision": 1291.2992002945844,
+    "arena.diagram": 1305.646518895712,
+    "arena.ocr": 1299.6429890558563,
+    "arena.document": 1462.6606895717036,
+    "llmstats.general": 45.42,
+    "llmstats.agents": 28.32,
+    "llmstats.code": 26.54,
+    "llmstats.reasoning": 47.14,
+    "llmstats.finance": 27.85,
+    "llmstats.tool_calling": 29.31,
+    "llmstats.vision": 34.52,
+    "llmstats.math": 41.41,
+    "llmstats.multimodal": 31.88,
+    "llmstats.hle": 62.1,
+    "llmstats.terminal_bench": 80.0,
+    "llmstats.toolathlon": 75.6,
+    "llmstats.mcp_atlas": 88.1,
+    "llmstats.osworld": 80.8,
+    "llmstats.finance_agent": 57.2,
+    "llmstats.charxiv": 88.4,
+    "llmstats.deepswe": 53.0,
+    "epoch.eci": 154.59,
+    "x.context": 1048576,
+    "x.price": 2.0
+   },
+   "where": {
+    "openrouter": "meta/muse-spark-1.1",
+    "arena": "llm:Muse Spark 1.1",
+    "llmstats": "muse-spark-1.1",
+    "epoch": "Muse Spark 1.1",
+    "tau2": "muse-spark-1-1_sierra_2026-08-04"
+   },
+   "sources": [
+    "tau2"
    ],
    "access": [
     "openrouter"
@@ -39266,15 +39423,15 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 2.0,
-    "output": 10.0,
-    "blended": 4.0,
+    "input": 2.7,
+    "output": 13.5,
+    "blended": 5.4,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
    "metrics": {
     "x.context": 1048576,
-    "x.price": 4.0
+    "x.price": 5.4
    },
    "where": {
     "openrouter": "moonshotai/kimi-k3.1-pro:tee"
@@ -39643,15 +39800,15 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 2.0,
-    "output": 10.0,
-    "blended": 4.0,
+    "input": 2.7,
+    "output": 13.5,
+    "blended": 5.4,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
    "metrics": {
     "x.context": 1048576,
-    "x.price": 4.0
+    "x.price": 5.4
    },
    "where": {
     "openrouter": "moonshotai/kimi-pro-latest:tee"
@@ -39967,9 +40124,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.025,
-    "output": 0.1,
-    "blended": 0.0437,
+    "input": 0.05,
+    "output": 0.16,
+    "blended": 0.0775,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -39997,7 +40154,7 @@
     "llmstats.ifbench": 71.88,
     "llmstats.lcr": 52.0,
     "x.context": 262144,
-    "x.price": 0.0437
+    "x.price": 0.0775
    },
    "where": {
     "openrouter": "nvidia/nemotron-3.5-lightning",
@@ -46458,15 +46615,15 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.09,
-    "output": 0.36,
-    "blended": 0.1575,
+    "input": 0.12,
+    "output": 0.5,
+    "blended": 0.215,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
    "metrics": {
     "x.context": 131072,
-    "x.price": 0.1575
+    "x.price": 0.215
    },
    "where": {
     "openrouter": "openai/gpt-oss-120b:tee"
@@ -49994,9 +50151,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.04,
-    "output": 2.3,
-    "blended": 0.605,
+    "input": 0.06,
+    "output": 1.96,
+    "blended": 0.535,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -50042,7 +50199,7 @@
     "llmstats.charxiv": 90.2,
     "llmstats.deepswe": 42.2,
     "x.context": 1024000,
-    "x.price": 0.605
+    "x.price": 0.535
    },
    "where": {
     "openrouter": "qwen/qwen3.8-27b",
@@ -51830,15 +51987,15 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.15,
-    "output": 0.6,
-    "blended": 0.2625,
+    "input": 0.6,
+    "output": 2.4,
+    "blended": 1.05,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
    "metrics": {
     "x.context": 1048576,
-    "x.price": 0.2625
+    "x.price": 1.05
    },
    "where": {
     "openrouter": "tencent/hy4.1-flash:tee"
@@ -52297,6 +52454,89 @@
     "openrouter"
    ],
    "catalog_only": true
+  },
+  {
+   "id": "thinkingmachines/inkling@max",
+   "base": "thinkingmachines/inkling",
+   "name": "Inkling (Max)",
+   "variant": "max",
+   "lab": "Thinking Machines",
+   "lab_id": "thinkingmachines",
+   "country": null,
+   "kind": "llm",
+   "open_weights": true,
+   "released": "2026-07-17",
+   "context": 1048576,
+   "input": [
+    "text",
+    "image",
+    "audio"
+   ],
+   "reasoning": true,
+   "price": {
+    "input": 1.2,
+    "output": 5.0,
+    "blended": 2.15,
+    "unit": "usd_per_mtok"
+   },
+   "task_cost": null,
+   "metrics": {
+    "tau2.banking": 25.0,
+    "arena.text": 1442.4392754529501,
+    "arena.coding": 1494.3659283153786,
+    "arena.creative": 1388.6963185598884,
+    "arena.expert": 1473.4490226125695,
+    "arena.hard": 1461.7650260218907,
+    "arena.business": 1441.9142985013386,
+    "arena.legal": 1442.9094125231354,
+    "arena.health": 1458.5628105428827,
+    "arena.software": 1483.507279956018,
+    "arena.writing": 1407.8205452321465,
+    "arena.if": 1427.935165721715,
+    "arena.longer": 1441.2307689846148,
+    "arena.math": 1481.2931881806594,
+    "arena.multiturn": 1444.825309751304,
+    "arena.multilingual": 1430.675720968294,
+    "arena.factuality": 1451.7630298689296,
+    "arena.webdev": 1414.575979267257,
+    "arena.agent": -0.3036755264250578,
+    "llmstats.general": 35.72,
+    "llmstats.agents": 16.07,
+    "llmstats.code": 23.16,
+    "llmstats.reasoning": 35.58,
+    "llmstats.legal": 10.09,
+    "llmstats.finance": 10.09,
+    "llmstats.tool_calling": 14.89,
+    "llmstats.vision": 15.21,
+    "llmstats.frontend_development": 23.44,
+    "llmstats.factuality": 15.2,
+    "llmstats.instruction_following": 26.19,
+    "llmstats.math": 28.19,
+    "llmstats.language": 17.74,
+    "llmstats.multimodal": 18.25,
+    "llmstats.swe_verified": 77.6,
+    "llmstats.mmmu_pro": 73.5,
+    "llmstats.terminal_bench": 63.8,
+    "llmstats.mcp_atlas": 76.0,
+    "llmstats.ifbench": 79.8,
+    "llmstats.charxiv": 78.1,
+    "epoch.eci": 147.92,
+    "x.context": 1048576,
+    "x.price": 2.15
+   },
+   "where": {
+    "openrouter": "thinkingmachines/inkling",
+    "arena": "llm:Inkling",
+    "llmstats": "inkling",
+    "epoch": "Inkling",
+    "tau2": "inkling_sierra_2026-08-04"
+   },
+   "sources": [
+    "tau2"
+   ],
+   "access": [
+    "openrouter"
+   ]
   },
   {
    "id": "tngtech/deepseek-r1t2-chimera",
@@ -54491,9 +54731,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.966,
-    "output": 3.036,
-    "blended": 1.4835,
+    "input": 1.95,
+    "output": 6.2,
+    "blended": 3.0125,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -54533,7 +54773,7 @@
     "epoch.eci": 150.35,
     "epoch.swebench": 0.7417,
     "x.context": 204800,
-    "x.price": 1.4835
+    "x.price": 3.0125
    },
    "where": {
     "openrouter": "z-ai/glm-5.1",
@@ -54568,15 +54808,15 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 1.25,
-    "output": 4.0,
-    "blended": 1.9375,
+    "input": 1.95,
+    "output": 6.2,
+    "blended": 3.0125,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
    "metrics": {
     "x.context": 202752,
-    "x.price": 1.9375
+    "x.price": 3.0125
    },
    "where": {
     "openrouter": "z-ai/glm-5.1:tee"

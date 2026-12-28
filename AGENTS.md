@@ -75,7 +75,7 @@ Run `doctor`. It names the failed lane and the fix (`codex login`, `claude` then
 ## 8. This week's picks
 
 <!-- thalamus:picks:start -->
-Current picks, week of 2026-12-27 (ids are OpenRouter slugs):
+Current picks, week of 2026-12-28 (ids are OpenRouter slugs):
 
 | Job | Best | Value | Budget | Other lab | Mix saves |
 |---|---|---|---|---|---|
@@ -88,19 +88,19 @@ Current picks, week of 2026-12-27 (ids are OpenRouter slugs):
 | Deep research and investigations | Claude Opus 5 (High) `anthropic/claude-opus-5` | Qwen3.8 Max (0902) `qwen/qwen3.8-max-0902` | Qwen3.8 Max (0902) `qwen/qwen3.8-max-0902` | Qwen3.8 Max (0902) `qwen/qwen3.8-max-0902` | 63% |
 | Math and hard reasoning | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Claude Fable 5.2 (Max) `anthropic/claude-fable-5.2` | 60% |
 | Long documents and big codebases | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | Mistral Small 4 `mistralai/mistral-small-2603` |  | 59% |
-| Negotiation, debate and persuasion | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | Gemini 4 Neon (xHigh) `google/gemini-4-neon` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Gemini 4 Carbon (High) `google/gemini-4-carbon` | 78% |
+| Negotiation, debate and persuasion | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | Gemini 4 Neon (xHigh) `google/gemini-4-neon` | Gemma 4 31B `google/gemma-4-31b-it` | Gemini 4 Carbon (High) `google/gemini-4-carbon` | 78% |
 | Learning a skill and being taught | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | Gemini 4 Neon (xHigh) `google/gemini-4-neon` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Gemini 4 Carbon (High) `google/gemini-4-carbon` | 78% |
 | Writing, copy and voice | Gemini 4 Carbon (High) `google/gemini-4-carbon` | Gemini Helium (xHigh) `google/gemini-helium` | MiMo-V2.6-Pro `xiaomi/mimo-v2.6-pro` | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | 75% |
 | Personality and conversation | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | Gemini 4 Neon (xHigh) `google/gemini-4-neon` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Gemini 4 Carbon (High) `google/gemini-4-carbon` | 78% |
-| Translation and other languages | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | Gemini 4 Neon (xHigh) `google/gemini-4-neon` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Gemini 4 Carbon (High) `google/gemini-4-carbon` | 78% |
-| Following instructions and structured output | Qwen3.8 Max (xHigh) `qwen/qwen3.8-max-0902` | Gemini 4 Neon (xHigh) `google/gemini-4-neon` | Gemma 4 26B A4B `google/gemma-4-26b-a4b-it` | Gemini 4 Carbon (High) `google/gemini-4-carbon` |  |
+| Translation and other languages | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | Gemini 4 Neon (xHigh) `google/gemini-4-neon` | Gemma 4 31B `google/gemma-4-31b-it` | Gemini 4 Carbon (High) `google/gemini-4-carbon` | 78% |
+| Following instructions and structured output | Qwen3.8 Max (xHigh) `qwen/qwen3.8-max-0902` | Gemini 4 Neon (xHigh) `google/gemini-4-neon` | Gemma 4 31B `google/gemma-4-31b-it` | Gemini 4 Carbon (High) `google/gemini-4-carbon` |  |
 | Writing code | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | Kimi K3.2 Flash (Max) `moonshotai/kimi-k3.2-flash` | Gemini 4 Carbon (High) `google/gemini-4-carbon` | 58% |
 | Backends, SaaS and system design | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | Gemini 4 Neon (xHigh) `google/gemini-4-neon` | Mistral 5 Nano (Max) `mistralai/mistral-5-nano` | Claude Opus 4.7 (Max) `anthropic/claude-opus-4.7` | 79% |
 | Autonomous coding agents | Claude Fable 5.2 (Max) `anthropic/claude-fable-5.2` | Claude Fable 5.2 (Max) `anthropic/claude-fable-5.2` | Claude Sonnet 5.6 (Max) `anthropic/claude-sonnet-5.6` | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | 45% |
 | Code review and debugging | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | Gemini 4 Carbon (High) `google/gemini-4-carbon` | MiMo-V2.6-Pro `xiaomi/mimo-v2.6-pro` | Gemini 4 Carbon (High) `google/gemini-4-carbon` | 73% |
 | Websites, UI and screenshot-to-code | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | Kimi K3.2 Flash (Max) `moonshotai/kimi-k3.2-flash` | Claude Opus 5.5 (Max) `anthropic/claude-opus-5.5` | 58% |
 | Games, 3D and interactive scenes | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | Kimi K3.2 Flash (Max) `moonshotai/kimi-k3.2-flash` | Claude Opus 5.6 (High) `anthropic/claude-opus-5.6` | 58% |
-| Tool use and multi-step agents | Claude Fable 5.2 (Max) `anthropic/claude-fable-5.2` | Claude Fable 5.2 (Max) `anthropic/claude-fable-5.2` | Gemini Helium (xHigh) `google/gemini-helium` | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | 49% |
+| Tool use and multi-step agents | Claude Fable 5.2 (Max) `anthropic/claude-fable-5.2` | Claude Fable 5.2 (Max) `anthropic/claude-fable-5.2` | Muse Spark 1.1 (xHigh) `meta/muse-spark-1.1` | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | 52% |
 | Reading images, screenshots and documents | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` |  | 0% |
 | Decks, slides and one-pagers | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | Claude Opus 5.5 (High) `anthropic/claude-opus-5.5` | MiMo-V2.6-Pro `xiaomi/mimo-v2.6-pro` | Gemini 4 Carbon (High) `google/gemini-4-carbon` | 73% |
 | Image generation | GPT-Image-2.6 Sunburst (Medium) |  |  |  |  |

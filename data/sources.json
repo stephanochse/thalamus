@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "sources": {
   "openrouter": {
    "name": "OpenRouter models",
    "url": "https://openrouter.ai/api/v1/models",
    "attribution": "Model ids, prices and context windows from OpenRouter (openrouter.ai).",
    "ok": true,
-   "rows": 377,
-   "fetched": "2026-12-27",
+   "rows": 378,
+   "fetched": "2026-12-28",
    "seconds": 0.1
   },
   "arena": {
@@ -16,8 +16,8 @@
    "attribution": "Human-preference ratings from Arena (arena.ai), dataset CC BY 4.0.",
    "ok": true,
    "rows": 827,
-   "fetched": "2026-12-27",
-   "seconds": 4.2
+   "fetched": "2026-12-28",
+   "seconds": 2.0
   },
   "llmstats": {
    "name": "llm-stats",
@@ -25,8 +25,8 @@
    "attribution": "Category indexes from llm-stats.com.",
    "ok": true,
    "rows": 453,
-   "fetched": "2026-12-27",
-   "seconds": 4.8
+   "fetched": "2026-12-28",
+   "seconds": 1.9
   },
   "epoch": {
    "name": "Epoch AI benchmarking hub",
@@ -34,8 +34,8 @@
    "attribution": "Benchmark data from Epoch AI (epoch.ai), CC BY 4.0.",
    "ok": true,
    "rows": 325,
-   "fetched": "2026-12-27",
-   "seconds": 0.2
+   "fetched": "2026-12-28",
+   "seconds": 0.1
   },
   "vectara": {
    "name": "Vectara hallucination leaderboard",
@@ -43,17 +43,17 @@
    "attribution": "Hallucination rates from Vectara's HHEM leaderboard (github.com/vectara/hallucination-leaderboard), Apache-2.0.",
    "ok": true,
    "rows": 120,
-   "fetched": "2026-12-27",
-   "seconds": 0.2
+   "fetched": "2026-12-28",
+   "seconds": 0.0
   },
   "tau2": {
    "name": "tau2-bench (Sierra)",
    "url": "https://taubench.com",
    "attribution": "Agent results from tau2-bench by Sierra (github.com/sierra-research/tau2-bench), MIT.",
    "ok": true,
-   "rows": 24,
-   "fetched": "2026-12-27",
-   "seconds": 20.3
+   "rows": 27,
+   "fetched": "2026-12-28",
+   "seconds": 0.3
   }
  }
 }

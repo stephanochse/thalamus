@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "note": "Add an entry to data/aliases.json to merge these.",
  "records": [
   {
@@ -1564,6 +1564,12 @@
   },
   {
    "source": "llmstats",
+   "source_id": "muse-glimmer-1.5-30b",
+   "name": "Muse Glimmer 1.5 (30B)",
+   "lab": "Meta"
+  },
+  {
+   "source": "llmstats",
    "source_id": "ling-3.0-flash-fin",
    "name": "Ling 3.0 Flash Fin",
    "lab": "InclusionAI"
@@ -2128,15 +2134,15 @@
   },
   {
    "source": "llmstats",
-   "source_id": "hermes-3-70b",
-   "name": "Hermes 3 70B",
-   "lab": "Nous Research"
-  },
-  {
-   "source": "llmstats",
    "source_id": "mistral-small-24b-instruct-2501",
    "name": "Mistral Small 3 24B Instruct",
    "lab": "Mistral AI"
+  },
+  {
+   "source": "llmstats",
+   "source_id": "hermes-3-70b",
+   "name": "Hermes 3 70B",
+   "lab": "Nous Research"
   },
   {
    "source": "llmstats",
