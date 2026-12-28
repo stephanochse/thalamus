@@ -4,7 +4,7 @@
  "trust": {
   "arena": {
    "trust": 1.0,
-   "agreement": 0.587,
+   "agreement": 0.586,
    "baseline": 0.591,
    "previous": 1.0,
    "weeks": 9,
@@ -12,15 +12,15 @@
   },
   "epoch": {
    "trust": 1.0,
-   "agreement": 0.81,
-   "baseline": 0.814,
+   "agreement": 0.809,
+   "baseline": 0.813,
    "previous": 1.0,
    "weeks": 9,
    "flagged": 0
   },
   "llmstats": {
    "trust": 1.0,
-   "agreement": 0.556,
+   "agreement": 0.555,
    "baseline": 0.56,
    "previous": 1.0,
    "weeks": 9,
@@ -28,7 +28,7 @@
   },
   "tau2": {
    "trust": 1.0,
-   "agreement": 0.698,
+   "agreement": 0.697,
    "baseline": 0.685,
    "previous": 1.0,
    "weeks": 9,
@@ -36,7 +36,7 @@
   },
   "vectara": {
    "trust": 1.0,
-   "agreement": -0.271,
+   "agreement": -0.272,
    "baseline": -0.256,
    "previous": 1.0,
    "weeks": 9,

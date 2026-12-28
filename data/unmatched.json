@@ -100,6 +100,12 @@
   },
   {
    "source": "arena",
+   "source_id": "llm:Gemini 2.5 Pro",
+   "name": "Gemini 2.5 Pro",
+   "lab": "google"
+  },
+  {
+   "source": "arena",
    "source_id": "llm:GPT-4.5 Preview (2025-02-27)",
    "name": "GPT-4.5 Preview (2025-02-27)",
    "lab": "openai"
@@ -1534,6 +1540,12 @@
   },
   {
    "source": "llmstats",
+   "source_id": "ling-3.3-flash",
+   "name": "Ling 3.3 Flash",
+   "lab": "InclusionAI"
+  },
+  {
+   "source": "llmstats",
    "source_id": "longcat-2.5",
    "name": "LongCat-2.5",
    "lab": "Meituan"
@@ -1708,15 +1720,15 @@
   },
   {
    "source": "llmstats",
-   "source_id": "gpt-rosalind-research",
-   "name": "GPT-Rosalind",
-   "lab": "OpenAI"
-  },
-  {
-   "source": "llmstats",
    "source_id": "k2-horizon-32b",
    "name": "K2 Horizon 32B",
    "lab": "Institute of Foundation Models"
+  },
+  {
+   "source": "llmstats",
+   "source_id": "gpt-rosalind-research",
+   "name": "GPT-Rosalind",
+   "lab": "OpenAI"
   },
   {
    "source": "llmstats",
@@ -1732,6 +1744,12 @@
   },
   {
    "source": "llmstats",
+   "source_id": "gemini-2.5-pro-preview-06-05",
+   "name": "Gemini 2.5 Pro Preview 06-05",
+   "lab": "Google"
+  },
+  {
+   "source": "llmstats",
    "source_id": "nemotron-3.5-bolt-74b-a9b-24gb",
    "name": "Nemotron 3.5 Bolt (74B A9B 24GB)",
    "lab": "NVIDIA"
@@ -1741,6 +1759,12 @@
    "source_id": "mai-code-1-flash",
    "name": "MAI-Code-1-Flash",
    "lab": "Microsoft"
+  },
+  {
+   "source": "llmstats",
+   "source_id": "nemotron-labs-dory-2.0-4b",
+   "name": "Nemotron Labs Dory 2.0 (4B)",
+   "lab": "NVIDIA"
   },
   {
    "source": "llmstats",
@@ -1882,15 +1906,15 @@
   },
   {
    "source": "llmstats",
-   "source_id": "granite-4.2-8b",
-   "name": "IBM Granite 4.2 8B",
-   "lab": "IBM"
-  },
-  {
-   "source": "llmstats",
    "source_id": "o1-pro",
    "name": "o1-pro",
    "lab": "OpenAI"
+  },
+  {
+   "source": "llmstats",
+   "source_id": "granite-4.2-8b",
+   "name": "IBM Granite 4.2 8B",
+   "lab": "IBM"
   },
   {
    "source": "llmstats",
@@ -1906,15 +1930,15 @@
   },
   {
    "source": "llmstats",
-   "source_id": "diffusiongemma-26b-a4b-it",
-   "name": "DiffusionGemma 26B-A4B",
-   "lab": "Google"
-  },
-  {
-   "source": "llmstats",
    "source_id": "ernie-5.5-flash-base",
    "name": "ERNIE 5.5 Flash Base",
    "lab": "Baidu"
+  },
+  {
+   "source": "llmstats",
+   "source_id": "diffusiongemma-26b-a4b-it",
+   "name": "DiffusionGemma 26B-A4B",
+   "lab": "Google"
   },
   {
    "source": "llmstats",
@@ -2014,15 +2038,15 @@
   },
   {
    "source": "llmstats",
-   "source_id": "ministral-3b-latest",
-   "name": "Min istral 3 (3B Reasoning 2512)",
-   "lab": "Mistral AI"
-  },
-  {
-   "source": "llmstats",
    "source_id": "medgemma-2-26b-a4b-it",
    "name": "MedGemma 2 26B-A4B IT",
    "lab": "Google"
+  },
+  {
+   "source": "llmstats",
+   "source_id": "ministral-3b-latest",
+   "name": "Min istral 3 (3B Reasoning 2512)",
+   "lab": "Mistral AI"
   },
   {
    "source": "llmstats",
@@ -2050,15 +2074,15 @@
   },
   {
    "source": "llmstats",
-   "source_id": "devstral-small-2507",
-   "name": "Devstral Small 1.1",
-   "lab": "Mistral AI"
-  },
-  {
-   "source": "llmstats",
    "source_id": "nova-2-sonic",
    "name": "Nova 2 Sonic",
    "lab": "Amazon"
+  },
+  {
+   "source": "llmstats",
+   "source_id": "devstral-small-2507",
+   "name": "Devstral Small 1.1",
+   "lab": "Mistral AI"
   },
   {
    "source": "llmstats",
@@ -2134,15 +2158,15 @@
   },
   {
    "source": "llmstats",
-   "source_id": "mistral-small-24b-instruct-2501",
-   "name": "Mistral Small 3 24B Instruct",
-   "lab": "Mistral AI"
-  },
-  {
-   "source": "llmstats",
    "source_id": "hermes-3-70b",
    "name": "Hermes 3 70B",
    "lab": "Nous Research"
+  },
+  {
+   "source": "llmstats",
+   "source_id": "mistral-small-24b-instruct-2501",
+   "name": "Mistral Small 3 24B Instruct",
+   "lab": "Mistral AI"
   },
   {
    "source": "llmstats",

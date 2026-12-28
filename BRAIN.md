@@ -16,11 +16,11 @@ Agreement is the rank correlation between one source's view of every job and all
 
 | Source | Agreement this week | Usual | Trust | Last week |
 |---|---|---|---|---|
-| arena | 0.587 | 0.591 | 1.0 | 1.0 |
-| epoch | 0.81 | 0.814 | 1.0 | 1.0 |
-| llmstats | 0.556 | 0.56 | 1.0 | 1.0 |
-| tau2 | 0.698 | 0.685 | 1.0 | 1.0 |
-| vectara | -0.271 | -0.256 | 1.0 | 1.0 |
+| arena | 0.586 | 0.591 | 1.0 | 1.0 |
+| epoch | 0.809 | 0.813 | 1.0 | 1.0 |
+| llmstats | 0.555 | 0.56 | 1.0 | 1.0 |
+| tau2 | 0.697 | 0.685 | 1.0 | 1.0 |
+| vectara | -0.272 | -0.256 | 1.0 | 1.0 |
 
 ## Left out this week
 
@@ -43,7 +43,7 @@ Agreement is the rank correlation between one source's view of every job and all
 | hidream | 0 | 1 | Animate an image into video (HiDream-O1-Video-1.0), 88% of the top score |
 | Thinking Machines | 0 | 0 | Bulk work at the lowest price (Inkling 2 Mini), 94% of the top score |
 | DeepSeek | 0 | 0 | Bulk work at the lowest price (DeepSeek V4 Flash 0423), 93% of the top score |
-| Moonshot AI | 0 | 0 | Research and facts (Kimi K3.1 Pro (Max)), 91% of the top score |
+| Moonshot AI | 0 | 0 | Research and facts (Kimi K3.1 Pro (Max)), 90% of the top score |
 | Black Forest Labs | 0 | 0 | Animate an image into video (FLUX 3 Video), 88% of the top score |
 | Xiaomi | 0 | 0 | Backends, SaaS and system design (MiMo-V2.6-Pro), 87% of the top score |
 

@@ -6,9 +6,9 @@
    "url": "https://openrouter.ai/api/v1/models",
    "attribution": "Model ids, prices and context windows from OpenRouter (openrouter.ai).",
    "ok": true,
-   "rows": 378,
+   "rows": 374,
    "fetched": "2026-12-28",
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "arena": {
    "name": "Arena (lmarena-ai/leaderboard-dataset)",
@@ -17,16 +17,16 @@
    "ok": true,
    "rows": 827,
    "fetched": "2026-12-28",
-   "seconds": 2.0
+   "seconds": 4.4
   },
   "llmstats": {
    "name": "llm-stats",
    "url": "https://llm-stats.com",
    "attribution": "Category indexes from llm-stats.com.",
    "ok": true,
-   "rows": 453,
+   "rows": 456,
    "fetched": "2026-12-28",
-   "seconds": 1.9
+   "seconds": 4.8
   },
   "epoch": {
    "name": "Epoch AI benchmarking hub",
@@ -35,7 +35,7 @@
    "ok": true,
    "rows": 325,
    "fetched": "2026-12-28",
-   "seconds": 0.1
+   "seconds": 0.3
   },
   "vectara": {
    "name": "Vectara hallucination leaderboard",
@@ -44,7 +44,7 @@
    "ok": true,
    "rows": 120,
    "fetched": "2026-12-28",
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "tau2": {
    "name": "tau2-bench (Sierra)",
@@ -53,7 +53,7 @@
    "ok": true,
    "rows": 27,
    "fetched": "2026-12-28",
-   "seconds": 0.3
+   "seconds": 1.0
   }
  }
 }

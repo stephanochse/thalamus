@@ -6,12 +6,11 @@ Sources: 6 ok.
 
 Pick changes:
 
-- Negotiation, debate and persuasion, budget: GLM 5.3 Flash -> Gemma 4 31B
-- Translation and other languages, budget: GLM 5.3 Flash -> Gemma 4 31B
-- Following instructions and structured output, budget: Gemma 4 26B A4B -> Gemma 4 31B
-- Tool use and multi-step agents, budget: Gemini Helium (xHigh) -> Muse Spark 1.1 (xHigh)
+- Everyday questions and chat, budget: MiMo-V2.6-Pro -> Kimi K3.2 Flash (Max)
+- Writing code, budget: Kimi K3.2 Flash (Max) -> Kimi K3.1 Pro (Max)
 
-Newly scored (1): Muse Glimmer 1.5 (Meta)
+Newly scored (4): Kimi K3.2 Flash (Moonshot AI), Ling 3.3 Flash (InclusionAI), Gemini 2.5 Pro Preview 06-05 (Google), Nemotron Labs Dory 2.0 (NVIDIA)
+
 
 ## 2026-12-27
 
