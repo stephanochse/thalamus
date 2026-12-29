@@ -33,7 +33,7 @@ Thalamus reads open AI leaderboards each week, ranks every model from every lab 
 <!-- thalamus:example:start -->
 ```console
 $ thalamus top general --labs
-Everyday questions and chat (week of 2026-12-28)
+Everyday questions and chat (week of 2026-12-29)
 OpenAI           GPT-6.3 Astra (Max)          #1    100% of the top
 Google           Gemini 4 Carbon (High)       #2     93% of the top
 Anthropic        Claude Fable 5.2 (Max)       #4     89% of the top
@@ -111,7 +111,7 @@ In your brain, the thalamus sits in the middle and relays almost every signal to
 | Video editing | Muse Video 2 |  |  | Dreamina Seedance 2.6 |  |
 | Bulk work at the lowest price | GLM 5.3 Flash | Gemini 4 Neon (xHigh) | Mistral 5 Nano | Mistral 5 Nano (Max) |  |
 
-_Updated 2026-12-28 by the weekly sync. Full tables: [ROUTES.md](ROUTES.md)._
+_Updated 2026-12-29 by the weekly sync. Full tables: [ROUTES.md](ROUTES.md)._
 <!-- thalamus:picks:end -->
 
 </details>
@@ -134,7 +134,7 @@ How each lab did across all 35 jobs this week. "Strongest at" is the job where i
 |---|---|---|---|
 | OpenAI | 21 | 26 | Everyday questions and chat (GPT-6.3 Astra (Max)), 100% of the top |
 | Anthropic | 4 | 12 | Research and facts (Claude Opus 5 (High)), 100% of the top |
-| Google | 2 | 18 | Health and medical (Gemini 4 Carbon (High)), 100% of the top |
+| Google | 2 | 17 | Health and medical (Gemini 4 Carbon (High)), 100% of the top |
 | Meta | 2 | 4 | Video from text (Muse Video), 100% of the top |
 | Alibaba (Qwen) | 1 | 4 | Following instructions and structured output (Qwen3.8 Max (xHigh)), 100% of the top |
 | Zhipu (Z.ai) | 1 | 1 | Bulk work at the lowest price (GLM 5.3 Flash), 100% of the top |
@@ -144,7 +144,7 @@ How each lab did across all 35 jobs this week. "Strongest at" is the job where i
 | Microsoft | 0 | 1 | Image editing (MAI-Image-2.7), 89% of the top |
 | hidream | 0 | 1 | Animate an image into video (HiDream-O1-Video-1.0), 88% of the top |
 | Thinking Machines | 0 | 0 | Bulk work at the lowest price (Inkling 2 Mini), 94% of the top |
-| DeepSeek | 0 | 0 | Bulk work at the lowest price (DeepSeek V4 Flash 0423), 93% of the top |
+| DeepSeek | 0 | 0 | Bulk work at the lowest price (DeepSeek V4 Flash 0423), 92% of the top |
 | Moonshot AI | 0 | 0 | Research and facts (Kimi K3.1 Pro (Max)), 90% of the top |
 <!-- thalamus:labs:end -->
 

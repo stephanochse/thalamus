@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "note": "Add an entry to data/aliases.json to merge these.",
  "records": [
   {
@@ -2530,21 +2530,21 @@
   },
   {
    "source": "epoch",
-   "source_id": "Claude Instant",
-   "name": "Claude Instant",
-   "lab": "Anthropic"
-  },
-  {
-   "source": "epoch",
    "source_id": "phi-3-medium 14B",
    "name": "phi-3-medium 14B",
    "lab": "Microsoft"
   },
   {
    "source": "epoch",
-   "source_id": "PaLM 2-L",
-   "name": "PaLM 2-L",
-   "lab": null
+   "source_id": "Claude Instant",
+   "name": "Claude Instant",
+   "lab": "Anthropic"
+  },
+  {
+   "source": "epoch",
+   "source_id": "Mixtral 8x7B",
+   "name": "Mixtral 8x7B",
+   "lab": "Mistral AI"
   },
   {
    "source": "epoch",
@@ -2554,9 +2554,9 @@
   },
   {
    "source": "epoch",
-   "source_id": "Mixtral 8x7B",
-   "name": "Mixtral 8x7B",
-   "lab": "Mistral AI"
+   "source_id": "PaLM 2-L",
+   "name": "PaLM 2-L",
+   "lab": null
   },
   {
    "source": "epoch",
@@ -2710,15 +2710,15 @@
   },
   {
    "source": "epoch",
-   "source_id": "vicuna-13b-v1.1",
-   "name": "vicuna-13b-v1.1",
-   "lab": null
-  },
-  {
-   "source": "epoch",
    "source_id": "DeepSeek Coder 33B",
    "name": "DeepSeek Coder 33B",
    "lab": "DeepSeek,Peking University"
+  },
+  {
+   "source": "epoch",
+   "source_id": "vicuna-13b-v1.1",
+   "name": "vicuna-13b-v1.1",
+   "lab": null
   },
   {
    "source": "epoch",
