@@ -1,4 +1,4 @@
-# The brain, week of 2026-12-29
+# The brain, week of 2026-12-30
 
 Thalamus checks its own inputs every week before it trusts them, keeps a memory of past weeks and writes down here what it learned. The weekly sync rewrites this page. How each check works is at the bottom.
 
@@ -8,7 +8,10 @@ Thalamus checks its own inputs every week before it trusts them, keeps a memory 
 
 ## Rising this week
 
-- Nothing moved three places or more (or this is the first week on record).
+- GLM 5.3 (Max) up 4 places to #11 for following instructions and structured output
+- Kimi K3.2 Flash (Max) up 4 places to #7 for websites, ui and screenshot-to-code
+- Kimi K3.1 Pro (Max) up 3 places to #12 for backends, saas and system design
+- Claude Fable 5.2 (xHigh) up 3 places to #4 for websites, ui and screenshot-to-code
 
 ## How much it trusts each source
 
@@ -17,10 +20,10 @@ Agreement is the rank correlation between one source's view of every job and all
 | Source | Agreement this week | Usual | Trust | Last week |
 |---|---|---|---|---|
 | arena | 0.586 | 0.591 | 1.0 | 1.0 |
-| epoch | 0.809 | 0.813 | 1.0 | 1.0 |
-| llmstats | 0.555 | 0.56 | 1.0 | 1.0 |
-| tau2 | 0.697 | 0.685 | 1.0 | 1.0 |
-| vectara | -0.272 | -0.256 | 1.0 | 1.0 |
+| epoch | 0.807 | 0.813 | 1.0 | 1.0 |
+| llmstats | 0.552 | 0.559 | 1.0 | 1.0 |
+| tau2 | 0.699 | 0.686 | 1.0 | 1.0 |
+| vectara | -0.271 | -0.256 | 1.0 | 1.0 |
 
 ## Left out this week
 
@@ -35,15 +38,15 @@ Agreement is the rank correlation between one source's view of every job and all
 | Google | 2 | 17 | Health and medical (Gemini 4 Carbon (High)), 100% of the top score |
 | Meta | 2 | 4 | Video from text (Muse Video), 100% of the top score |
 | Alibaba (Qwen) | 1 | 4 | Following instructions and structured output (Qwen3.8 Max (xHigh)), 100% of the top score |
-| Zhipu (Z.ai) | 1 | 1 | Bulk work at the lowest price (GLM 5.3 Flash), 100% of the top score |
+| DeepSeek | 1 | 1 | Bulk work at the lowest price (DeepSeek V4.1 Flash 1214), 100% of the top score |
 | Kuaishou (Kling) | 1 | 1 | Animate an image into video (kling-4.0-20261103), 100% of the top score |
-| Mistral | 0 | 1 | Bulk work at the lowest price (Mistral 5 Nano (Max)), 99% of the top score |
+| Zhipu (Z.ai) | 0 | 1 | Bulk work at the lowest price (GLM 5.3 Flash), 98% of the top score |
 | ByteDance | 0 | 1 | Video editing (Dreamina Seedance 2.6), 96% of the top score |
 | Microsoft | 0 | 1 | Image editing (MAI-Image-2.7), 89% of the top score |
 | hidream | 0 | 1 | Animate an image into video (HiDream-O1-Video-1.0), 88% of the top score |
-| Thinking Machines | 0 | 0 | Bulk work at the lowest price (Inkling 2 Mini), 94% of the top score |
-| DeepSeek | 0 | 0 | Bulk work at the lowest price (DeepSeek V4 Flash 0423), 92% of the top score |
-| Moonshot AI | 0 | 0 | Research and facts (Kimi K3.1 Pro (Max)), 90% of the top score |
+| Mistral | 0 | 0 | Bulk work at the lowest price (Mistral 5 Nano (Max)), 97% of the top score |
+| Moonshot AI | 0 | 0 | Research and facts (Kimi K3.1 Pro (Max)), 91% of the top score |
+| Thinking Machines | 0 | 0 | Bulk work at the lowest price (Inkling 2 Mini), 91% of the top score |
 | Black Forest Labs | 0 | 0 | Animate an image into video (FLUX 3 Video), 88% of the top score |
 | Xiaomi | 0 | 0 | Backends, SaaS and system design (MiMo-V2.6-Pro), 87% of the top score |
 
@@ -51,18 +54,18 @@ Agreement is the rank correlation between one source's view of every job and all
 
 Strong models ranked on far less evidence than the others in the same table, usually because they're new and most leaderboards haven't tested them. Try them on low-stakes work (`thalamus scout <job>`) and file a verdict.
 
-- GPT-6.3 Astra (Max): #1 for websites, ui and screenshot-to-code on 2 signals (60% of the evidence)
 - Claude Opus 5.5 (High): #3 for decks, slides and one-pagers on 4 signals (71% of the evidence)
-- Claude Fable 5.2 (Max): #6 for decks, slides and one-pagers on 4 signals (71% of the evidence)
 - Claude Opus 5.6 (High): #2 for games, 3d and interactive scenes on 2 signals (59% of the evidence)
+- Claude Fable 5.2 (Max): #6 for decks, slides and one-pagers on 4 signals (71% of the evidence)
+- Gemini 4 Hydrogen (xHigh): #10 for math and hard reasoning on 2 signals (80% of the evidence)
 - Claude Opus 5.6 (Medium): #8 for decks, slides and one-pagers on 4 signals (71% of the evidence)
-- Gemini 4 Hydrogen (xHigh): #8 for math and hard reasoning on 2 signals (80% of the evidence)
-- Claude Sonnet 5.6 (Medium): #9 for decks, slides and one-pagers on 4 signals (71% of the evidence)
-- Claude Fable 5.2 (xHigh): #6 for games, 3d and interactive scenes on 2 signals (59% of the evidence)
+- Claude Sonnet 5.6 (Medium): #11 for decks, slides and one-pagers on 4 signals (71% of the evidence)
+- Claude Fable 5.2 (xHigh): #5 for games, 3d and interactive scenes on 2 signals (59% of the evidence)
 - Claude Opus 5.5 (Max): #8 for games, 3d and interactive scenes on 2 signals (59% of the evidence)
 - Kimi K3.2 Flash (Max): #15 for games, 3d and interactive scenes on 2 signals (71% of the evidence)
 - Claude Opus 5 (Max): #2 for research and facts on 4 signals (64% of the evidence)
 - Gemini 4 Neon (xHigh): #12 for websites, ui and screenshot-to-code on 1 signal (53% of the evidence)
+- Claude Opus 4.7 (Max): #13 for autonomous coding agents on 3 signals (50% of the evidence)
 
 ## Names it couldn't match
 

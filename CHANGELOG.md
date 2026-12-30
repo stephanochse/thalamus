@@ -1,5 +1,24 @@
 # Weekly changes
 
+## 2026-12-30
+
+Sources: 6 ok.
+
+Pick changes:
+
+- Everyday questions and chat, budget: Kimi K3.2 Flash (Max) -> GLM 5.3 (Max)
+- Health and medical, budget: DeepSeek V3.1 Terminus (Thinking) -> GLM 5.3 (Max)
+- Writing, copy and voice, value: Gemini Helium (xHigh) -> Gemini 4 Neon (xHigh)
+- Writing, copy and voice, budget: MiMo-V2.6-Pro -> GLM 5.3 (Max)
+- Autonomous coding agents, value: Claude Fable 5.2 (Max) -> Claude Opus 5.6 (High)
+- Websites, UI and screenshot-to-code, budget: Kimi K3.2 Flash (Max) -> Claude Opus 5.6 (High)
+- Games, 3D and interactive scenes, value: GPT-6.3 Astra (Max) -> Claude Opus 5.6 (High)
+- Tool use and multi-step agents, value: Claude Fable 5.2 (Max) -> Claude Opus 5.6 (High)
+- Decks, slides and one-pagers, value: Claude Opus 5.5 (High) -> Gemini 4 Carbon (High)
+- Decks, slides and one-pagers, budget: MiMo-V2.6-Pro -> GLM 5.3 (Max)
+- Bulk work at the lowest price, best: GLM 5.3 Flash -> DeepSeek V4.1 Flash 1214
+- Bulk work at the lowest price, budget: Mistral 5 Nano -> DeepSeek V4.1 Flash 1214
+
 ## 2026-12-29
 
 Sources: 6 ok.

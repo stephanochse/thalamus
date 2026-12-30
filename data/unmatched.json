@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "note": "Add an entry to data/aliases.json to merge these.",
  "records": [
   {
@@ -190,8 +190,8 @@
   },
   {
    "source": "arena",
-   "source_id": "llm:Kimi K2 Preview (0905)",
-   "name": "Kimi K2 Preview (0905)",
+   "source_id": "llm:Kimi K2 Preview (0711)",
+   "name": "Kimi K2 Preview (0711)",
    "lab": "moonshot"
   },
   {
@@ -214,15 +214,15 @@
   },
   {
    "source": "arena",
-   "source_id": "llm:Grok 4 (0709)",
-   "name": "Grok 4 (0709)",
-   "lab": "xai"
-  },
-  {
-   "source": "arena",
    "source_id": "llm:GLM-4.5",
    "name": "GLM-4.5",
    "lab": "zai"
+  },
+  {
+   "source": "arena",
+   "source_id": "llm:Grok 4 (0709)",
+   "name": "Grok 4 (0709)",
+   "lab": "xai"
   },
   {
    "source": "arena",
@@ -328,15 +328,15 @@
   },
   {
    "source": "arena",
-   "source_id": "llm:o3-mini (High)",
-   "name": "o3-mini (High)",
-   "lab": "openai"
-  },
-  {
-   "source": "arena",
    "source_id": "llm:MiniMax-M1",
    "name": "MiniMax-M1",
    "lab": "minimax"
+  },
+  {
+   "source": "arena",
+   "source_id": "llm:o3-mini (High)",
+   "name": "o3-mini (High)",
+   "lab": "openai"
   },
   {
    "source": "arena",
@@ -376,12 +376,6 @@
   },
   {
    "source": "arena",
-   "source_id": "llm:GLM-4.5V",
-   "name": "GLM-4.5V",
-   "lab": "zai"
-  },
-  {
-   "source": "arena",
    "source_id": "llm:NVIDIA-Nemotron-3.5-Lightning-30B-A3B (NVFP4)",
    "name": "NVIDIA-Nemotron-3.5-Lightning-30B-A3B (NVFP4)",
    "lab": "nvidia"
@@ -391,6 +385,12 @@
    "source_id": "llm:Gemini 1.5 Pro (002)",
    "name": "Gemini 1.5 Pro (002)",
    "lab": "google"
+  },
+  {
+   "source": "arena",
+   "source_id": "llm:GLM-4.5V",
+   "name": "GLM-4.5V",
+   "lab": "zai"
   },
   {
    "source": "arena",
@@ -424,15 +424,15 @@
   },
   {
    "source": "arena",
-   "source_id": "llm:Mercury 2",
-   "name": "Mercury 2",
-   "lab": "inception-ai"
-  },
-  {
-   "source": "arena",
    "source_id": "llm:GLM-4-Plus (0111)",
    "name": "GLM-4-Plus (0111)",
    "lab": "zai"
+  },
+  {
+   "source": "arena",
+   "source_id": "llm:Mercury 2",
+   "name": "Mercury 2",
+   "lab": "inception-ai"
   },
   {
    "source": "arena",
@@ -634,15 +634,15 @@
   },
   {
    "source": "arena",
-   "source_id": "llm:Mercury",
-   "name": "Mercury",
-   "lab": "inception-ai"
-  },
-  {
-   "source": "arena",
    "source_id": "llm:Magistral Medium (2506)",
    "name": "Magistral Medium (2506)",
    "lab": "mistral"
+  },
+  {
+   "source": "arena",
+   "source_id": "llm:Mercury",
+   "name": "Mercury",
+   "lab": "inception-ai"
   },
   {
    "source": "arena",
@@ -664,12 +664,6 @@
   },
   {
    "source": "arena",
-   "source_id": "llm:Granite 4.2 3B",
-   "name": "Granite 4.2 3B",
-   "lab": "ibm"
-  },
-  {
-   "source": "arena",
    "source_id": "llm:Amazon Nova Pro 1.0",
    "name": "Amazon Nova Pro 1.0",
    "lab": "amazon"
@@ -679,6 +673,12 @@
    "source_id": "llm:Jamba 1.5 Large",
    "name": "Jamba 1.5 Large",
    "lab": "ai21-labs"
+  },
+  {
+   "source": "arena",
+   "source_id": "llm:Granite 4.2 3B",
+   "name": "Granite 4.2 3B",
+   "lab": "ibm"
   },
   {
    "source": "arena",
@@ -820,15 +820,15 @@
   },
   {
    "source": "arena",
-   "source_id": "llm:Reka Flash 21B (Online, 20240226)",
-   "name": "Reka Flash 21B (Online, 20240226)",
-   "lab": "reka-ai"
-  },
-  {
-   "source": "arena",
    "source_id": "llm:Qwen1.5-72B-Chat",
    "name": "Qwen1.5-72B-Chat",
    "lab": "alibaba"
+  },
+  {
+   "source": "arena",
+   "source_id": "llm:Reka Flash 21B (Online, 20240226)",
+   "name": "Reka Flash 21B (Online, 20240226)",
+   "lab": "reka-ai"
   },
   {
    "source": "arena",
@@ -2542,15 +2542,15 @@
   },
   {
    "source": "epoch",
-   "source_id": "Mixtral 8x7B",
-   "name": "Mixtral 8x7B",
-   "lab": "Mistral AI"
-  },
-  {
-   "source": "epoch",
    "source_id": "Qwen2.5-Coder-14B",
    "name": "Qwen2.5-Coder-14B",
    "lab": null
+  },
+  {
+   "source": "epoch",
+   "source_id": "Mixtral 8x7B",
+   "name": "Mixtral 8x7B",
+   "lab": "Mistral AI"
   },
   {
    "source": "epoch",
@@ -2602,15 +2602,15 @@
   },
   {
    "source": "epoch",
-   "source_id": "Nemotron-4 15B",
-   "name": "Nemotron-4 15B",
-   "lab": "Nvidia"
-  },
-  {
-   "source": "epoch",
    "source_id": "Falcon 2 11B",
    "name": "Falcon 2 11B",
    "lab": "Technology Innovation Institute"
+  },
+  {
+   "source": "epoch",
+   "source_id": "Nemotron-4 15B",
+   "name": "Nemotron-4 15B",
+   "lab": "Nvidia"
   },
   {
    "source": "epoch",
@@ -2638,15 +2638,15 @@
   },
   {
    "source": "epoch",
-   "source_id": "LLaMA-33B",
-   "name": "LLaMA-33B",
-   "lab": "Meta AI"
-  },
-  {
-   "source": "epoch",
    "source_id": "StarCoder 2 15B",
    "name": "StarCoder 2 15B",
    "lab": "Hugging Face,ServiceNow,Nvidia,BigCode"
+  },
+  {
+   "source": "epoch",
+   "source_id": "LLaMA-33B",
+   "name": "LLaMA-33B",
+   "lab": "Meta AI"
   },
   {
    "source": "epoch",
