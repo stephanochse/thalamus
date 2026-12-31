@@ -18940,7 +18940,7 @@
    }
   },
   {
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "jobs": {
     "general": [
      [
@@ -20087,14 +20087,14 @@
       "Gemini 3.8 Flash (High)"
      ],
      [
+      "google/gemma-4-26b-a4b-it",
+      66.9,
+      "Gemma 4 26B A4B"
+     ],
+     [
       "arena:gemini-2.5-pro",
       66.9,
       "Gemini 2.5 Pro"
-     ],
-     [
-      "google/gemma-4-31b-it",
-      66.8,
-      "Gemma 4 31B"
      ]
     ],
     "code-build": [
@@ -20105,12 +20105,12 @@
      ],
      [
       "google/gemini-4-carbon@high",
-      80.4,
+      80.5,
       "Gemini 4 Carbon (High)"
      ],
      [
       "openai/gpt-6-astra@max",
-      79.2,
+      79.4,
       "GPT-6 Astra (Max)"
      ],
      [
@@ -20120,12 +20120,12 @@
      ],
      [
       "openai/gpt-6.2-astra@max",
-      77.6,
+      77.7,
       "GPT-6.2 Astra (Max)"
      ],
      [
       "anthropic/claude-sonnet-5.5@xhigh",
-      77.3,
+      77.4,
       "Claude Sonnet 5.5 (xHigh)"
      ],
      [
@@ -20135,42 +20135,42 @@
      ],
      [
       "openai/gpt-6.1-sol@max",
-      75.7,
+      75.8,
       "GPT-6.1 Sol (Max)"
      ],
      [
       "google/gemini-helium@xhigh",
-      75.5,
+      75.6,
       "Gemini Helium (xHigh)"
      ],
      [
       "google/gemini-4-argon@high",
-      74.8,
+      74.9,
       "Gemini 4 Argon (High)"
      ],
      [
       "openai/gpt-6.2-sol@max",
-      74.3,
+      74.5,
       "GPT-6.2 Sol (Max)"
      ],
      [
       "anthropic/claude-fable-5@high",
-      74.0,
+      74.1,
       "Claude Fable 5 (High)"
      ],
      [
       "moonshotai/kimi-k3.1-pro@max",
-      72.7,
+      72.8,
       "Kimi K3.1 Pro (Max)"
      ],
      [
       "anthropic/claude-fable-5.1@max",
-      72.7,
+      72.8,
       "Claude Fable 5.1 (Max)"
      ],
      [
       "meta/muse-wonder@max",
-      71.2,
+      71.3,
       "Muse Wonder (Max)"
      ]
     ],
@@ -20412,73 +20412,73 @@
       "GPT-6.3 Astra (Max)"
      ],
      [
-      "anthropic/claude-opus-5.6@high",
-      82.5,
-      "Claude Opus 5.6 (High)"
+      "anthropic/claude-opus-5.6@max",
+      90.3,
+      "Claude Opus 5.6 (Max)"
      ],
      [
       "anthropic/claude-opus-5.5@max",
-      78.9,
+      79.1,
       "Claude Opus 5.5 (Max)"
      ],
      [
       "anthropic/claude-fable-5.2@xhigh",
-      76.1,
+      76.4,
       "Claude Fable 5.2 (xHigh)"
      ],
      [
       "openai/gpt-6.2-astra@max",
-      73.5,
+      73.7,
       "GPT-6.2 Astra (Max)"
      ],
      [
       "anthropic/claude-sonnet-5.5@xhigh",
-      72.9,
+      73.1,
       "Claude Sonnet 5.5 (xHigh)"
      ],
      [
-      "moonshotai/kimi-k3.2-flash@max",
-      71.0,
-      "Kimi K3.2 Flash (Max)"
-     ],
-     [
       "openai/gpt-6-astra@max",
-      71.0,
+      71.3,
       "GPT-6 Astra (Max)"
      ],
      [
+      "moonshotai/kimi-k3.2-flash@max",
+      71.1,
+      "Kimi K3.2 Flash (Max)"
+     ],
+     [
       "anthropic/claude-fable-5.1@max",
-      69.8,
+      69.9,
       "Claude Fable 5.1 (Max)"
      ],
      [
       "openai/gpt-6.2-sol@max",
-      69.2,
+      69.4,
       "GPT-6.2 Sol (Max)"
      ],
      [
       "openai/gpt-6.1-sol@max",
-      68.7,
+      69.0,
       "GPT-6.1 Sol (Max)"
      ],
      [
       "google/gemini-4-neon@xhigh",
-      68.3,
+      68.6,
       "Gemini 4 Neon (xHigh)"
      ],
      [
-      "google/gemini-4-carbon@high",
-      65.7,
-      "Gemini 4 Carbon (High)"
-     ],
-     [
       "arena:mai-code-2.1",
-      65.4,
+      66.0,
       "MAI-Code-2.1"
      ],
      [
+      "google/gemini-4-carbon@high",
+      65.9,
+      "Gemini 4 Carbon (High)"
+     ],
+     [
       "google/gemini-helium@xhigh",
-      64.0,
+      64.3,
       "Gemini Helium (xHigh)"
      ]
     ],
@@ -20489,73 +20489,73 @@
       "GPT-6.3 Astra (Max)"
      ],
      [
-      "anthropic/claude-opus-5.6@high",
-      85.0,
-      "Claude Opus 5.6 (High)"
+      "anthropic/claude-opus-5.6@max",
+      91.4,
+      "Claude Opus 5.6 (Max)"
      ],
      [
       "google/gemini-4-neon@xhigh",
-      80.4,
+      80.5,
       "Gemini 4 Neon (xHigh)"
      ],
      [
       "openai/gpt-6-astra@max",
-      79.7,
+      79.8,
       "GPT-6 Astra (Max)"
      ],
      [
       "anthropic/claude-fable-5.2@xhigh",
-      79.0,
+      79.3,
       "Claude Fable 5.2 (xHigh)"
      ],
      [
       "openai/gpt-6.2-astra@max",
-      78.8,
+      79.0,
       "GPT-6.2 Astra (Max)"
      ],
      [
-      "google/gemini-4-carbon@high",
-      78.5,
-      "Gemini 4 Carbon (High)"
-     ],
-     [
       "anthropic/claude-opus-5.5@max",
-      78.5,
+      78.9,
       "Claude Opus 5.5 (Max)"
      ],
      [
+      "google/gemini-4-carbon@high",
+      78.6,
+      "Gemini 4 Carbon (High)"
+     ],
+     [
       "openai/gpt-6.1-sol@max",
-      78.2,
+      78.4,
       "GPT-6.1 Sol (Max)"
      ],
      [
       "anthropic/claude-sonnet-5.5@xhigh",
-      77.2,
+      77.3,
       "Claude Sonnet 5.5 (xHigh)"
      ],
      [
       "openai/gpt-6.2-sol@max",
-      76.7,
+      76.9,
       "GPT-6.2 Sol (Max)"
      ],
      [
       "anthropic/claude-fable-5.1@max",
-      76.7,
+      76.8,
       "Claude Fable 5.1 (Max)"
      ],
      [
       "google/gemini-helium@xhigh",
-      75.9,
+      76.1,
       "Gemini Helium (xHigh)"
      ],
      [
       "google/gemini-4-argon@high",
-      74.0,
+      74.2,
       "Gemini 4 Argon (High)"
      ],
      [
       "moonshotai/kimi-k3.2-flash@max",
-      73.5,
+      73.6,
       "Kimi K3.2 Flash (Max)"
      ]
     ],
@@ -20587,17 +20587,17 @@
      ],
      [
       "anthropic/claude-sonnet-5.6@max",
-      78.9,
+      78.8,
       "Claude Sonnet 5.6 (Max)"
      ],
      [
       "anthropic/claude-sonnet-5.5@max",
-      75.5,
+      75.4,
       "Claude Sonnet 5.5 (Max)"
      ],
      [
       "google/gemini-4-carbon@high",
-      74.9,
+      74.8,
       "Gemini 4 Carbon (High)"
      ],
      [
@@ -20607,12 +20607,12 @@
      ],
      [
       "meta/muse-spark-1.1@xhigh",
-      71.1,
+      71.0,
       "Muse Spark 1.1 (xHigh)"
      ],
      [
       "openai/gpt-6-astra@max",
-      71.0,
+      70.9,
       "GPT-6 Astra (Max)"
      ],
      [
@@ -20627,7 +20627,7 @@
      ],
      [
       "google/gemini-4-hydrogen@xhigh",
-      64.3,
+      64.2,
       "Gemini 4 Hydrogen (xHigh)"
      ],
      [
@@ -20721,7 +20721,7 @@
      ],
      [
       "google/gemini-4-carbon@high",
-      91.6,
+      91.7,
       "Gemini 4 Carbon (High)"
      ],
      [
@@ -20731,12 +20731,12 @@
      ],
      [
       "google/gemini-4-neon@xhigh",
-      87.6,
+      87.7,
       "Gemini 4 Neon (xHigh)"
      ],
      [
       "google/gemini-4-argon@high",
-      86.3,
+      86.4,
       "Gemini 4 Argon (High)"
      ],
      [
@@ -20755,14 +20755,14 @@
       "Claude Opus 5.6 (Medium)"
      ],
      [
+      "google/gemini-4-hydrogen@xhigh",
+      81.9,
+      "Gemini 4 Hydrogen (xHigh)"
+     ],
+     [
       "google/gemini-helium@xhigh",
       81.9,
       "Gemini Helium (xHigh)"
-     ],
-     [
-      "google/gemini-4-hydrogen@xhigh",
-      81.8,
-      "Gemini 4 Hydrogen (xHigh)"
      ],
      [
       "anthropic/claude-sonnet-5.6@medium",
@@ -20771,7 +20771,7 @@
      ],
      [
       "anthropic/claude-fable-5@high",
-      81.6,
+      81.7,
       "Claude Fable 5 (High)"
      ],
      [
@@ -20781,12 +20781,12 @@
      ],
      [
       "openai/gpt-6-astra@max",
-      80.8,
+      80.9,
       "GPT-6 Astra (Max)"
      ],
      [
       "openai/gpt-6.1-sol@max",
-      80.0,
+      80.1,
       "GPT-6.1 Sol (Max)"
      ]
     ],
@@ -21308,11 +21308,6 @@
       "Qwen3.6-Max-Preview"
      ],
      [
-      "deepseek/deepseek-v4.1-flash-1214",
-      64.5,
-      "DeepSeek V4.1 Flash 1214"
-     ],
-     [
       "arena:gemini-2.5-pro",
       63.5,
       "Gemini 2.5 Pro"
@@ -21323,11 +21318,6 @@
       "GLM 5.3 Flash"
      ],
      [
-      "google/gemma-4-31b-it",
-      62.6,
-      "Gemma 4 31B"
-     ],
-     [
       "mistralai/mistral-5-nano@max",
       62.4,
       "Mistral 5 Nano (Max)"
@@ -21336,6 +21326,11 @@
       "arena:claude-opus-4@thinking",
       61.9,
       "Claude Opus 4 (Thinking 16K, 20250514)"
+     ],
+     [
+      "google/gemma-4-26b-a4b-it",
+      61.6,
+      "Gemma 4 26B A4B"
      ],
      [
       "mistralai/mistral-5-flash@max",
@@ -21361,6 +21356,11 @@
       "arena:inkling-small",
       59.5,
       "Inkling-Small"
+     ],
+     [
+      "google/gemma-4-31b-it",
+      59.3,
+      "Gemma 4 31B"
      ],
      [
       "thinkingmachines/inkling-2-mini",

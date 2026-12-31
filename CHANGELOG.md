@@ -1,5 +1,21 @@
 # Weekly changes
 
+## 2026-12-31
+
+Sources: 6 ok.
+
+Pick changes:
+
+- Negotiation, debate and persuasion, budget: Gemma 4 31B -> GLM 5.3 Flash
+- Translation and other languages, budget: Gemma 4 31B -> GLM 5.3 Flash
+- Following instructions and structured output, budget: Gemma 4 31B -> GLM 5.3 Flash
+- Writing code, budget: Kimi K3.1 Pro (Max) -> MiniMax M4
+- Websites, UI and screenshot-to-code, value: GPT-6.3 Astra (Max) -> Claude Opus 5.6 (Max)
+- Websites, UI and screenshot-to-code, budget: Claude Opus 5.6 (High) -> Claude Opus 5.6 (Max)
+- Games, 3D and interactive scenes, value: Claude Opus 5.6 (High) -> Claude Opus 5.6 (Max)
+- Bulk work at the lowest price, best: DeepSeek V4.1 Flash 1214 -> GLM 5.3 Flash
+- Bulk work at the lowest price, budget: DeepSeek V4.1 Flash 1214 -> DeepSeek V4.1 Flash 1017
+
 ## 2026-12-30
 
 Sources: 6 ok.

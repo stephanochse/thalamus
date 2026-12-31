@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "sources": {
   "openrouter": {
    "name": "OpenRouter models",
@@ -7,7 +7,7 @@
    "attribution": "Model ids, prices and context windows from OpenRouter (openrouter.ai).",
    "ok": true,
    "rows": 374,
-   "fetched": "2026-12-30",
+   "fetched": "2026-12-31",
    "seconds": 0.1
   },
   "arena": {
@@ -15,9 +15,9 @@
    "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
    "attribution": "Human-preference ratings from Arena (arena.ai), dataset CC BY 4.0.",
    "ok": true,
-   "rows": 829,
-   "fetched": "2026-12-30",
-   "seconds": 3.1
+   "rows": 830,
+   "fetched": "2026-12-31",
+   "seconds": 2.0
   },
   "llmstats": {
    "name": "llm-stats",
@@ -25,8 +25,8 @@
    "attribution": "Category indexes from llm-stats.com.",
    "ok": true,
    "rows": 456,
-   "fetched": "2026-12-30",
-   "seconds": 5.9
+   "fetched": "2026-12-31",
+   "seconds": 1.8
   },
   "epoch": {
    "name": "Epoch AI benchmarking hub",
@@ -34,8 +34,8 @@
    "attribution": "Benchmark data from Epoch AI (epoch.ai), CC BY 4.0.",
    "ok": true,
    "rows": 325,
-   "fetched": "2026-12-30",
-   "seconds": 0.3
+   "fetched": "2026-12-31",
+   "seconds": 0.2
   },
   "vectara": {
    "name": "Vectara hallucination leaderboard",
@@ -43,7 +43,7 @@
    "attribution": "Hallucination rates from Vectara's HHEM leaderboard (github.com/vectara/hallucination-leaderboard), Apache-2.0.",
    "ok": true,
    "rows": 120,
-   "fetched": "2026-12-30",
+   "fetched": "2026-12-31",
    "seconds": 0.0
   },
   "tau2": {
@@ -52,8 +52,8 @@
    "attribution": "Agent results from tau2-bench by Sierra (github.com/sierra-research/tau2-bench), MIT.",
    "ok": true,
    "rows": 27,
-   "fetched": "2026-12-30",
-   "seconds": 0.6
+   "fetched": "2026-12-31",
+   "seconds": 0.5
   }
  },
  "personal": false,
@@ -1287,7 +1287,7 @@
      "rank": 86,
      "place": 81,
      "of_best": 69,
-     "price": 1.0442,
+     "price": 1.625,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -1295,8 +1295,8 @@
      "id": "minimax/minimax-m4",
      "name": "MiniMax M4",
      "score": 66.1,
-     "rank": 92,
-     "place": 86,
+     "rank": 91,
+     "place": 85,
      "of_best": 68,
      "price": 1.375,
      "price_unit": "usd_per_mtok"
@@ -1447,7 +1447,7 @@
     "unit": "M",
     "saves_pct": 77
    },
-   "median_price": 1.5625
+   "median_price": 1.625
   },
   "persuasion": {
    "title": "Negotiation, debate and persuasion",
@@ -2665,7 +2665,7 @@
      "rank": 93,
      "place": 80,
      "of_best": 78,
-     "price": 1.0442,
+     "price": 1.625,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -2794,13 +2794,13 @@
      ]
     },
     "budget": {
-     "id": "google/gemma-4-31b-it",
-     "name": "Gemma 4 31B",
-     "lab": "Google",
-     "score": 76.7,
-     "price": 0.0688,
+     "id": "z-ai/glm-5.3-flash",
+     "name": "GLM 5.3 Flash",
+     "lab": "Zhipu (Z.ai)",
+     "score": 81.2,
+     "price": 0.1187,
      "price_unit": "usd_per_mtok",
-     "openrouter": "google/gemma-4-31b-it",
+     "openrouter": "z-ai/glm-5.3-flash",
      "access": [
       "openrouter"
      ]
@@ -2831,12 +2831,12 @@
     }
    },
    "mix": {
-    "mixed_per_mtok": 3.441,
+    "mixed_per_mtok": 3.471,
     "all_best_per_mtok": 16.0,
     "unit": "M",
     "saves_pct": 78
    },
-   "median_price": 1.5
+   "median_price": 1.5625
   },
   "tutor": {
    "title": "Learning a skill and being taught",
@@ -4105,7 +4105,7 @@
      "rank": 90,
      "place": 78,
      "of_best": 73,
-     "price": 1.0442,
+     "price": 1.625,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -4265,7 +4265,7 @@
     "unit": "M",
     "saves_pct": 78
    },
-   "median_price": 1.5
+   "median_price": 1.5625
   },
   "strategy": {
    "title": "Strategy, plans and decisions",
@@ -5507,7 +5507,7 @@
      "rank": 96,
      "place": 83,
      "of_best": 75,
-     "price": 1.0442,
+     "price": 1.625,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -5656,7 +5656,7 @@
     "unit": "M",
     "saves_pct": 78
    },
-   "median_price": 1.5
+   "median_price": 1.5625
   },
   "business": {
    "title": "Business, finance and analysis",
@@ -6736,7 +6736,7 @@
      "rank": 63,
      "place": 53,
      "of_best": 80,
-     "price": 1.0442,
+     "price": 1.625,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -6940,7 +6940,7 @@
     "unit": "M",
     "saves_pct": 78
    },
-   "median_price": 1.5
+   "median_price": 1.5625
   },
   "legal": {
    "title": "Legal and compliance",
@@ -8208,7 +8208,7 @@
     "unit": "M",
     "saves_pct": 73
    },
-   "median_price": 1.5
+   "median_price": 1.5625
   },
   "health": {
    "title": "Health and medical",
@@ -9480,7 +9480,7 @@
     "unit": "M",
     "saves_pct": 64
    },
-   "median_price": 1.5
+   "median_price": 1.5625
   },
   "research": {
    "title": "Research and facts",
@@ -10558,7 +10558,7 @@
      "open_weights": true,
      "score": 51.3,
      "coverage": 0.93,
-     "price": 1.0442,
+     "price": 1.625,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -10666,7 +10666,7 @@
      "rank": 40,
      "place": 37,
      "of_best": 73,
-     "price": 1.0442,
+     "price": 1.625,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -11679,7 +11679,7 @@
      "open_weights": true,
      "score": 52.5,
      "coverage": 0.8,
-     "price": 1.0442,
+     "price": 1.625,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -11970,7 +11970,7 @@
      "rank": 32,
      "place": 31,
      "of_best": 71,
-     "price": 1.0442,
+     "price": 1.625,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -12049,7 +12049,7 @@
      "name": "DeepSeek V4 Pro (Max)",
      "lab": "DeepSeek",
      "score": 52.5,
-     "price": 1.0442,
+     "price": 1.625,
      "price_unit": "usd_per_mtok",
      "openrouter": "deepseek/deepseek-v4-pro",
      "access": [
@@ -13301,7 +13301,7 @@
      "rank": 87,
      "place": 82,
      "of_best": 73,
-     "price": 1.0442,
+     "price": 1.625,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -13428,7 +13428,7 @@
     "unit": "M",
     "saves_pct": 60
    },
-   "median_price": 1.5625
+   "median_price": 1.625
   },
   "long-context": {
    "title": "Long documents and big codebases",
@@ -14244,7 +14244,7 @@
      "open_weights": true,
      "score": 42.7,
      "coverage": 0.5,
-     "price": 1.0442,
+     "price": 1.625,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -14555,7 +14555,7 @@
      "rank": 31,
      "place": 31,
      "of_best": 51,
-     "price": 1.0442,
+     "price": 1.625,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -15762,7 +15762,7 @@
      "rank": 73,
      "place": 67,
      "of_best": 76,
-     "price": 1.0442,
+     "price": 1.625,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -15933,7 +15933,7 @@
     "unit": "M",
     "saves_pct": 64
    },
-   "median_price": 1.5
+   "median_price": 1.5625
   },
   "personality": {
    "title": "Personality and conversation",
@@ -17061,7 +17061,7 @@
      "rank": 86,
      "place": 75,
      "of_best": 77,
-     "price": 1.0442,
+     "price": 1.625,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -17232,7 +17232,7 @@
     "unit": "M",
     "saves_pct": 78
    },
-   "median_price": 1.5
+   "median_price": 1.5625
   },
   "translation": {
    "title": "Translation and other languages",
@@ -18294,7 +18294,7 @@
      "rank": 67,
      "place": 58,
      "of_best": 82,
-     "price": 1.0442,
+     "price": 1.625,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -18302,8 +18302,8 @@
      "id": "minimax/minimax-m4",
      "name": "MiniMax M4",
      "score": 76.3,
-     "rank": 98,
-     "place": 84,
+     "rank": 97,
+     "place": 83,
      "of_best": 79,
      "price": 1.375,
      "price_unit": "usd_per_mtok"
@@ -18423,13 +18423,13 @@
      ]
     },
     "budget": {
-     "id": "google/gemma-4-31b-it",
-     "name": "Gemma 4 31B",
-     "lab": "Google",
-     "score": 75.9,
-     "price": 0.0688,
+     "id": "z-ai/glm-5.3-flash",
+     "name": "GLM 5.3 Flash",
+     "lab": "Zhipu (Z.ai)",
+     "score": 80.1,
+     "price": 0.1187,
      "price_unit": "usd_per_mtok",
-     "openrouter": "google/gemma-4-31b-it",
+     "openrouter": "z-ai/glm-5.3-flash",
      "access": [
       "openrouter"
      ]
@@ -18460,12 +18460,12 @@
     }
    },
    "mix": {
-    "mixed_per_mtok": 3.441,
+    "mixed_per_mtok": 3.471,
     "all_best_per_mtok": 16.0,
     "unit": "M",
     "saves_pct": 78
    },
-   "median_price": 1.5
+   "median_price": 1.5625
   },
   "extraction": {
    "title": "Following instructions and structured output",
@@ -18857,6 +18857,31 @@
      "rank": 14
     },
     {
+     "quality": 74.7,
+     "id": "google/gemma-4-26b-a4b-it",
+     "name": "Gemma 4 26B A4B",
+     "lab": "Google",
+     "open_weights": true,
+     "score": 66.9,
+     "coverage": 0.64,
+     "price": 0.0548,
+     "price_unit": "usd_per_mtok",
+     "task_cost": null,
+     "context": 262144,
+     "openrouter": "google/gemma-4-26b-a4b-it",
+     "access": [
+      "openrouter"
+     ],
+     "basis": {
+      "arena.if": 75,
+      "x.price": 57,
+      "vectara.hallucination": 72
+     },
+     "pickable": true,
+     "unreleased": false,
+     "rank": 15
+    },
+    {
      "quality": 72.4,
      "id": "arena:gemini-2.5-pro",
      "name": "Gemini 2.5 Pro",
@@ -18875,31 +18900,6 @@
       "vectara.hallucination": 57
      },
      "pickable": false,
-     "unreleased": false,
-     "rank": 15
-    },
-    {
-     "quality": 75.3,
-     "id": "google/gemma-4-31b-it",
-     "name": "Gemma 4 31B",
-     "lab": "Google",
-     "open_weights": true,
-     "score": 66.8,
-     "coverage": 0.64,
-     "price": 0.0688,
-     "price_unit": "usd_per_mtok",
-     "task_cost": null,
-     "context": 262144,
-     "openrouter": "google/gemma-4-31b-it",
-     "access": [
-      "openrouter"
-     ],
-     "basis": {
-      "arena.if": 79,
-      "x.price": 54,
-      "vectara.hallucination": 54
-     },
-     "pickable": true,
      "unreleased": false,
      "rank": 16
     },
@@ -19022,25 +19022,25 @@
      "rank": 21
     },
     {
-     "quality": 74.7,
-     "id": "google/gemma-4-26b-a4b-it",
-     "name": "Gemma 4 26B A4B",
+     "quality": 75.3,
+     "id": "google/gemma-4-31b-it",
+     "name": "Gemma 4 31B",
      "lab": "Google",
      "open_weights": true,
-     "score": 65.6,
+     "score": 65.5,
      "coverage": 0.64,
-     "price": 0.0956,
+     "price": 0.1253,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 262144,
-     "openrouter": "google/gemma-4-26b-a4b-it",
+     "openrouter": "google/gemma-4-31b-it",
      "access": [
       "openrouter"
      ],
      "basis": {
-      "arena.if": 75,
-      "x.price": 50,
-      "vectara.hallucination": 72
+      "arena.if": 79,
+      "x.price": 48,
+      "vectara.hallucination": 54
      },
      "pickable": true,
      "unreleased": false,
@@ -19643,8 +19643,8 @@
      "id": "minimax/minimax-m4",
      "name": "MiniMax M4",
      "score": 59.8,
-     "rank": 79,
-     "place": 64,
+     "rank": 78,
+     "place": 63,
      "of_best": 78,
      "price": 1.375,
      "price_unit": "usd_per_mtok"
@@ -19654,8 +19654,8 @@
      "id": "stepfun/step-5",
      "name": "Step 5",
      "score": 59.5,
-     "rank": 85,
-     "place": 70,
+     "rank": 83,
+     "place": 68,
      "of_best": 77,
      "price": 1.425,
      "price_unit": "usd_per_mtok"
@@ -19731,13 +19731,13 @@
      ]
     },
     "budget": {
-     "id": "google/gemma-4-31b-it",
-     "name": "Gemma 4 31B",
-     "lab": "Google",
-     "score": 66.8,
-     "price": 0.0688,
+     "id": "z-ai/glm-5.3-flash",
+     "name": "GLM 5.3 Flash",
+     "lab": "Zhipu (Z.ai)",
+     "score": 67.5,
+     "price": 0.1187,
      "price_unit": "usd_per_mtok",
-     "openrouter": "google/gemma-4-31b-it",
+     "openrouter": "z-ai/glm-5.3-flash",
      "access": [
       "openrouter"
      ]
@@ -19768,7 +19768,7 @@
     }
    },
    "mix": null,
-   "median_price": 1.5
+   "median_price": 1.5625
   },
   "code-build": {
    "title": "Writing code",
@@ -19829,12 +19829,12 @@
      "rank": 1
     },
     {
-     "quality": 84.0,
+     "quality": 84.1,
      "id": "google/gemini-4-carbon@high",
      "name": "Gemini 4 Carbon (High)",
      "lab": "Google",
      "open_weights": false,
-     "score": 80.4,
+     "score": 80.5,
      "coverage": 0.71,
      "price": 8.0,
      "price_unit": "usd_per_mtok",
@@ -19854,12 +19854,12 @@
      "rank": 2
     },
     {
-     "quality": 82.8,
+     "quality": 82.9,
      "id": "openai/gpt-6-astra@max",
      "name": "GPT-6 Astra (Max)",
      "lab": "OpenAI",
      "open_weights": false,
-     "score": 79.2,
+     "score": 79.4,
      "coverage": 0.71,
      "price": 20.0,
      "price_unit": "usd_per_mtok",
@@ -19871,7 +19871,7 @@
      ],
      "basis": {
       "arena.coding": 91,
-      "arena.webdev": 74,
+      "arena.webdev": 75,
       "llmstats.code": 83
      },
      "pickable": true,
@@ -19879,7 +19879,7 @@
      "rank": 3
     },
     {
-     "quality": 82.5,
+     "quality": 82.6,
      "id": "google/gemini-4-neon@xhigh",
      "name": "Gemini 4 Neon (xHigh)",
      "lab": "Google",
@@ -19896,7 +19896,7 @@
      ],
      "basis": {
       "arena.coding": 92,
-      "arena.webdev": 73,
+      "arena.webdev": 74,
       "llmstats.code": 82
      },
      "pickable": true,
@@ -19904,12 +19904,12 @@
      "rank": 4
     },
     {
-     "quality": 81.1,
+     "quality": 81.2,
      "id": "openai/gpt-6.2-astra@max",
      "name": "GPT-6.2 Astra (Max)",
      "lab": "OpenAI",
      "open_weights": false,
-     "score": 77.6,
+     "score": 77.7,
      "coverage": 0.71,
      "price": 16.0,
      "price_unit": "usd_per_mtok",
@@ -19921,7 +19921,7 @@
      ],
      "basis": {
       "arena.coding": 83,
-      "arena.webdev": 76,
+      "arena.webdev": 77,
       "llmstats.code": 86
      },
      "pickable": true,
@@ -19929,12 +19929,12 @@
      "rank": 5
     },
     {
-     "quality": 80.7,
+     "quality": 80.9,
      "id": "anthropic/claude-sonnet-5.5@xhigh",
      "name": "Claude Sonnet 5.5 (xHigh)",
      "lab": "Anthropic",
      "open_weights": false,
-     "score": 77.3,
+     "score": 77.4,
      "coverage": 0.71,
      "price": 4.0,
      "price_unit": "usd_per_mtok",
@@ -19971,7 +19971,7 @@
      ],
      "basis": {
       "arena.coding": 90,
-      "arena.webdev": 42,
+      "arena.webdev": 43,
       "epoch.swebench": 100,
       "llmstats.code": 66,
       "llmstats.swe_verified": 84
@@ -19981,12 +19981,12 @@
      "rank": 7
     },
     {
-     "quality": 79.1,
+     "quality": 79.2,
      "id": "openai/gpt-6.1-sol@max",
      "name": "GPT-6.1 Sol (Max)",
      "lab": "OpenAI",
      "open_weights": false,
-     "score": 75.7,
+     "score": 75.8,
      "coverage": 0.71,
      "price": 4.0,
      "price_unit": "usd_per_mtok",
@@ -20006,12 +20006,12 @@
      "rank": 8
     },
     {
-     "quality": 78.9,
+     "quality": 79.0,
      "id": "google/gemini-helium@xhigh",
      "name": "Gemini Helium (xHigh)",
      "lab": "Google",
      "open_weights": false,
-     "score": 75.5,
+     "score": 75.6,
      "coverage": 0.71,
      "price": 3.0,
      "price_unit": "usd_per_mtok",
@@ -20031,12 +20031,12 @@
      "rank": 9
     },
     {
-     "quality": 78.1,
+     "quality": 78.3,
      "id": "google/gemini-4-argon@high",
      "name": "Gemini 4 Argon (High)",
      "lab": "Google",
      "open_weights": false,
-     "score": 74.8,
+     "score": 74.9,
      "coverage": 0.71,
      "price": 8.0,
      "price_unit": "usd_per_mtok",
@@ -20056,12 +20056,12 @@
      "rank": 10
     },
     {
-     "quality": 77.7,
+     "quality": 77.8,
      "id": "openai/gpt-6.2-sol@max",
      "name": "GPT-6.2 Sol (Max)",
      "lab": "OpenAI",
      "open_weights": false,
-     "score": 74.3,
+     "score": 74.5,
      "coverage": 0.71,
      "price": 4.0,
      "price_unit": "usd_per_mtok",
@@ -20081,12 +20081,12 @@
      "rank": 11
     },
     {
-     "quality": 76.4,
+     "quality": 76.6,
      "id": "anthropic/claude-fable-5@high",
      "name": "Claude Fable 5 (High)",
      "lab": "Anthropic",
      "open_weights": false,
-     "score": 74.0,
+     "score": 74.1,
      "coverage": 0.79,
      "price": 20.0,
      "price_unit": "usd_per_mtok",
@@ -20107,12 +20107,12 @@
      "rank": 12
     },
     {
-     "quality": 76.0,
+     "quality": 76.1,
      "id": "moonshotai/kimi-k3.1-pro@max",
      "name": "Kimi K3.1 Pro (Max)",
      "lab": "Moonshot AI",
      "open_weights": true,
-     "score": 72.7,
+     "score": 72.8,
      "coverage": 0.71,
      "price": 2.225,
      "price_unit": "usd_per_mtok",
@@ -20132,12 +20132,12 @@
      "rank": 13
     },
     {
-     "quality": 76.0,
+     "quality": 76.1,
      "id": "anthropic/claude-fable-5.1@max",
      "name": "Claude Fable 5.1 (Max)",
      "lab": "Anthropic",
      "open_weights": false,
-     "score": 72.7,
+     "score": 72.8,
      "coverage": 0.71,
      "price": 20.0,
      "price_unit": "usd_per_mtok",
@@ -20149,7 +20149,7 @@
      ],
      "basis": {
       "arena.coding": 87,
-      "arena.webdev": 70,
+      "arena.webdev": 71,
       "llmstats.code": 65
      },
      "pickable": true,
@@ -20157,12 +20157,12 @@
      "rank": 14
     },
     {
-     "quality": 74.4,
+     "quality": 74.5,
      "id": "meta/muse-wonder@max",
      "name": "Muse Wonder (Max)",
      "lab": "Meta",
      "open_weights": false,
-     "score": 71.2,
+     "score": 71.3,
      "coverage": 0.71,
      "price": 8.0,
      "price_unit": "usd_per_mtok",
@@ -20182,12 +20182,12 @@
      "rank": 15
     },
     {
-     "quality": 73.7,
+     "quality": 73.8,
      "id": "minimax/minimax-m4",
      "name": "MiniMax M4",
      "lab": "MiniMax",
      "open_weights": false,
-     "score": 70.6,
+     "score": 70.7,
      "coverage": 0.71,
      "price": 1.375,
      "price_unit": "usd_per_mtok",
@@ -20207,12 +20207,12 @@
      "rank": 16
     },
     {
-     "quality": 73.7,
+     "quality": 73.9,
      "id": "openai/gpt-6.1-terra@max",
      "name": "GPT-6.1 Terra (Max)",
      "lab": "OpenAI",
      "open_weights": false,
-     "score": 70.6,
+     "score": 70.7,
      "coverage": 0.71,
      "price": 2.0,
      "price_unit": "usd_per_mtok",
@@ -20224,7 +20224,7 @@
      ],
      "basis": {
       "arena.coding": 88,
-      "arena.webdev": 63,
+      "arena.webdev": 64,
       "llmstats.code": 66
      },
      "pickable": true,
@@ -20232,12 +20232,12 @@
      "rank": 17
     },
     {
-     "quality": 73.7,
+     "quality": 73.8,
      "id": "anthropic/claude-opus-5@max",
      "name": "Claude Opus 5 (Max)",
      "lab": "Anthropic",
      "open_weights": false,
-     "score": 70.5,
+     "score": 70.6,
      "coverage": 0.71,
      "price": 10.0,
      "price_unit": "usd_per_mtok",
@@ -20257,12 +20257,12 @@
      "rank": 18
     },
     {
-     "quality": 73.3,
+     "quality": 73.4,
      "id": "moonshotai/kimi-k3@max",
      "name": "Kimi K3 (Max)",
      "lab": "Moonshot AI",
      "open_weights": true,
-     "score": 70.1,
+     "score": 70.3,
      "coverage": 0.71,
      "price": 4.119,
      "price_unit": "usd_per_mtok",
@@ -20282,12 +20282,12 @@
      "rank": 19
     },
     {
-     "quality": 69.5,
+     "quality": 69.6,
      "id": "z-ai/glm-5.2@max",
      "name": "GLM 5.2 (Max)",
      "lab": "Zhipu (Z.ai)",
      "open_weights": true,
-     "score": 69.5,
+     "score": 69.6,
      "coverage": 1.0,
      "price": 1.3488,
      "price_unit": "usd_per_mtok",
@@ -20299,7 +20299,7 @@
      ],
      "basis": {
       "arena.coding": 82,
-      "arena.webdev": 50,
+      "arena.webdev": 51,
       "epoch.swebench": 81,
       "llmstats.code": 59
      },
@@ -20308,12 +20308,12 @@
      "rank": 20
     },
     {
-     "quality": 69.5,
+     "quality": 69.6,
      "id": "anthropic/claude-opus-4.6@high",
      "name": "Claude Opus 4.6 (High)",
      "lab": "Anthropic",
      "open_weights": false,
-     "score": 69.5,
+     "score": 69.6,
      "coverage": 1.0,
      "price": 10.0,
      "price_unit": "usd_per_mtok",
@@ -20360,12 +20360,12 @@
      "rank": 22
     },
     {
-     "quality": 72.1,
+     "quality": 72.3,
      "id": "anthropic/claude-opus-5@high",
      "name": "Claude Opus 5 (High)",
      "lab": "Anthropic",
      "open_weights": false,
-     "score": 69.1,
+     "score": 69.2,
      "coverage": 0.71,
      "price": 10.0,
      "price_unit": "usd_per_mtok",
@@ -20383,6 +20383,87 @@
      "pickable": true,
      "unreleased": false,
      "rank": 23
+    },
+    {
+     "quality": 69.1,
+     "id": "anthropic/claude-opus-4.6",
+     "name": "Claude Opus 4.6",
+     "lab": "Anthropic",
+     "open_weights": false,
+     "score": 69.1,
+     "coverage": 1.0,
+     "price": 10.0,
+     "price_unit": "usd_per_mtok",
+     "task_cost": null,
+     "context": 1000000,
+     "openrouter": "anthropic/claude-opus-4.6",
+     "access": [
+      "openrouter"
+     ],
+     "basis": {
+      "arena.coding": 90,
+      "arena.webdev": 40,
+      "epoch.swebench": 81,
+      "llmstats.code": 60,
+      "llmstats.swe_verified": 70
+     },
+     "pickable": true,
+     "unreleased": false,
+     "rank": 24
+    },
+    {
+     "quality": 69.1,
+     "id": "anthropic/claude-opus-4.6@search",
+     "name": "Claude Opus 4.6 (Search)",
+     "lab": "Anthropic",
+     "open_weights": false,
+     "score": 69.1,
+     "coverage": 1.0,
+     "price": 10.0,
+     "price_unit": "usd_per_mtok",
+     "task_cost": null,
+     "context": 1000000,
+     "openrouter": "anthropic/claude-opus-4.6",
+     "access": [
+      "openrouter"
+     ],
+     "basis": {
+      "arena.coding": 90,
+      "arena.webdev": 40,
+      "epoch.swebench": 81,
+      "llmstats.code": 60,
+      "llmstats.swe_verified": 70
+     },
+     "pickable": true,
+     "unreleased": false,
+     "rank": 25
+    },
+    {
+     "quality": 69.1,
+     "id": "anthropic/claude-opus-4.6@max",
+     "name": "Claude Opus 4.6 (Max)",
+     "lab": "Anthropic",
+     "open_weights": false,
+     "score": 69.1,
+     "coverage": 1.0,
+     "price": 10.0,
+     "price_unit": "usd_per_mtok",
+     "task_cost": null,
+     "context": 1000000,
+     "openrouter": "anthropic/claude-opus-4.6",
+     "access": [
+      "openrouter"
+     ],
+     "basis": {
+      "arena.coding": 90,
+      "arena.webdev": 40,
+      "epoch.swebench": 81,
+      "llmstats.code": 60,
+      "llmstats.swe_verified": 70
+     },
+     "pickable": true,
+     "unreleased": false,
+     "rank": 26
     },
     {
      "quality": 72.1,
@@ -20407,96 +20488,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 24
-    },
-    {
-     "quality": 69.0,
-     "id": "anthropic/claude-opus-4.6",
-     "name": "Claude Opus 4.6",
-     "lab": "Anthropic",
-     "open_weights": false,
-     "score": 69.0,
-     "coverage": 1.0,
-     "price": 10.0,
-     "price_unit": "usd_per_mtok",
-     "task_cost": null,
-     "context": 1000000,
-     "openrouter": "anthropic/claude-opus-4.6",
-     "access": [
-      "openrouter"
-     ],
-     "basis": {
-      "arena.coding": 90,
-      "arena.webdev": 40,
-      "epoch.swebench": 81,
-      "llmstats.code": 60,
-      "llmstats.swe_verified": 70
-     },
-     "pickable": true,
-     "unreleased": false,
-     "rank": 25
-    },
-    {
-     "quality": 69.0,
-     "id": "anthropic/claude-opus-4.6@search",
-     "name": "Claude Opus 4.6 (Search)",
-     "lab": "Anthropic",
-     "open_weights": false,
-     "score": 69.0,
-     "coverage": 1.0,
-     "price": 10.0,
-     "price_unit": "usd_per_mtok",
-     "task_cost": null,
-     "context": 1000000,
-     "openrouter": "anthropic/claude-opus-4.6",
-     "access": [
-      "openrouter"
-     ],
-     "basis": {
-      "arena.coding": 90,
-      "arena.webdev": 40,
-      "epoch.swebench": 81,
-      "llmstats.code": 60,
-      "llmstats.swe_verified": 70
-     },
-     "pickable": true,
-     "unreleased": false,
-     "rank": 26
-    },
-    {
-     "quality": 69.0,
-     "id": "anthropic/claude-opus-4.6@max",
-     "name": "Claude Opus 4.6 (Max)",
-     "lab": "Anthropic",
-     "open_weights": false,
-     "score": 69.0,
-     "coverage": 1.0,
-     "price": 10.0,
-     "price_unit": "usd_per_mtok",
-     "task_cost": null,
-     "context": 1000000,
-     "openrouter": "anthropic/claude-opus-4.6",
-     "access": [
-      "openrouter"
-     ],
-     "basis": {
-      "arena.coding": 90,
-      "arena.webdev": 40,
-      "epoch.swebench": 81,
-      "llmstats.code": 60,
-      "llmstats.swe_verified": 70
-     },
-     "pickable": true,
-     "unreleased": false,
      "rank": 27
     },
     {
-     "quality": 71.4,
+     "quality": 71.5,
      "id": "qwen/qwen3.8-max-0902",
      "name": "Qwen3.8 Max (0902)",
      "lab": "Alibaba (Qwen)",
      "open_weights": false,
-     "score": 68.3,
+     "score": 68.4,
      "coverage": 0.71,
      "price": 3.0,
      "price_unit": "usd_per_mtok",
@@ -20516,12 +20516,12 @@
      "rank": 28
     },
     {
-     "quality": 71.4,
+     "quality": 71.5,
      "id": "qwen/qwen3.8-max-0902@xhigh",
      "name": "Qwen3.8 Max (xHigh)",
      "lab": "Alibaba (Qwen)",
      "open_weights": false,
-     "score": 68.3,
+     "score": 68.4,
      "coverage": 0.71,
      "price": 3.0,
      "price_unit": "usd_per_mtok",
@@ -20541,12 +20541,12 @@
      "rank": 29
     },
     {
-     "quality": 68.1,
+     "quality": 68.2,
      "id": "openai/gpt-5.5@xhigh",
      "name": "GPT-5.5 (xHigh)",
      "lab": "OpenAI",
      "open_weights": false,
-     "score": 68.1,
+     "score": 68.2,
      "coverage": 1.0,
      "price": 11.25,
      "price_unit": "usd_per_mtok",
@@ -20595,12 +20595,12 @@
      "rank": 31
     },
     {
-     "quality": 70.7,
+     "quality": 70.8,
      "id": "xiaomi/mimo-v2.6-pro",
      "name": "MiMo-V2.6-Pro",
      "lab": "Xiaomi",
      "open_weights": true,
-     "score": 67.6,
+     "score": 67.8,
      "coverage": 0.71,
      "price": 0.5437,
      "price_unit": "usd_per_mtok",
@@ -20612,7 +20612,7 @@
      ],
      "basis": {
       "arena.coding": 88,
-      "arena.webdev": 53,
+      "arena.webdev": 54,
       "llmstats.code": 70
      },
      "pickable": true,
@@ -20620,12 +20620,12 @@
      "rank": 32
     },
     {
-     "quality": 70.5,
+     "quality": 70.6,
      "id": "openai/gpt-5.6-sol@xhigh",
      "name": "GPT-5.6 Sol (xHigh)",
      "lab": "OpenAI",
      "open_weights": false,
-     "score": 67.5,
+     "score": 67.6,
      "coverage": 0.71,
      "price": 12.375,
      "price_unit": "usd_per_mtok",
@@ -20643,6 +20643,31 @@
      "pickable": true,
      "unreleased": false,
      "rank": 33
+    },
+    {
+     "quality": 69.4,
+     "id": "openai/gpt-6-sol@max",
+     "name": "GPT-6 Sol (Max)",
+     "lab": "OpenAI",
+     "open_weights": false,
+     "score": 66.5,
+     "coverage": 0.71,
+     "price": 4.0,
+     "price_unit": "usd_per_mtok",
+     "task_cost": null,
+     "context": 1050000,
+     "openrouter": "openai/gpt-6-sol",
+     "access": [
+      "openrouter"
+     ],
+     "basis": {
+      "arena.coding": 84,
+      "arena.webdev": 61,
+      "llmstats.code": 57
+     },
+     "pickable": true,
+     "unreleased": false,
+     "rank": 34
     },
     {
      "quality": 68.6,
@@ -20668,40 +20693,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 34
-    },
-    {
-     "quality": 69.3,
-     "id": "openai/gpt-6-sol@max",
-     "name": "GPT-6 Sol (Max)",
-     "lab": "OpenAI",
-     "open_weights": false,
-     "score": 66.3,
-     "coverage": 0.71,
-     "price": 4.0,
-     "price_unit": "usd_per_mtok",
-     "task_cost": null,
-     "context": 1050000,
-     "openrouter": "openai/gpt-6-sol",
-     "access": [
-      "openrouter"
-     ],
-     "basis": {
-      "arena.coding": 84,
-      "arena.webdev": 60,
-      "llmstats.code": 57
-     },
-     "pickable": true,
-     "unreleased": false,
      "rank": 35
     },
     {
-     "quality": 66.1,
+     "quality": 66.2,
      "id": "moonshotai/kimi-k2.6",
      "name": "Kimi K2.6",
      "lab": "Moonshot AI",
      "open_weights": true,
-     "score": 66.1,
+     "score": 66.2,
      "coverage": 1.0,
      "price": 1.34,
      "price_unit": "usd_per_mtok",
@@ -20713,7 +20713,7 @@
      ],
      "basis": {
       "arena.coding": 83,
-      "arena.webdev": 35,
+      "arena.webdev": 36,
       "epoch.swebench": 73,
       "llmstats.code": 64,
       "llmstats.swe_verified": 69,
@@ -20724,12 +20724,12 @@
      "rank": 36
     },
     {
-     "quality": 68.9,
+     "quality": 69.0,
      "id": "z-ai/glm-5.3@max",
      "name": "GLM 5.3 (Max)",
      "lab": "Zhipu (Z.ai)",
      "open_weights": true,
-     "score": 66.0,
+     "score": 66.1,
      "coverage": 0.71,
      "price": 0.4466,
      "price_unit": "usd_per_mtok",
@@ -20749,7 +20749,7 @@
      "rank": 37
     },
     {
-     "quality": 68.1,
+     "quality": 68.2,
      "id": "anthropic/claude-opus-4.8@high",
      "name": "Claude Opus 4.8 (High)",
      "lab": "Anthropic",
@@ -20775,7 +20775,7 @@
      "rank": 38
     },
     {
-     "quality": 68.0,
+     "quality": 68.1,
      "id": "anthropic/claude-opus-4.7",
      "name": "Claude Opus 4.7",
      "lab": "Anthropic",
@@ -20792,7 +20792,7 @@
      ],
      "basis": {
       "arena.coding": 90,
-      "arena.webdev": 42,
+      "arena.webdev": 43,
       "llmstats.code": 66,
       "llmstats.swe_verified": 84
      },
@@ -20801,12 +20801,12 @@
      "rank": 39
     },
     {
-     "quality": 67.5,
+     "quality": 67.6,
      "id": "thinkingmachines/inkling-2-small",
      "name": "Inkling 2 Small",
      "lab": "Thinking Machines",
      "open_weights": true,
-     "score": 65.3,
+     "score": 65.4,
      "coverage": 0.79,
      "price": 0.5175,
      "price_unit": "usd_per_mtok",
@@ -20843,10 +20843,10 @@
      "lab": "Google",
      "id": "google/gemini-4-carbon@high",
      "name": "Gemini 4 Carbon (High)",
-     "score": 80.4,
+     "score": 80.5,
      "rank": 2,
      "place": 2,
-     "of_best": 85,
+     "of_best": 86,
      "price": 8.0,
      "price_unit": "usd_per_mtok"
     },
@@ -20854,7 +20854,7 @@
      "lab": "Anthropic",
      "id": "anthropic/claude-sonnet-5.5@xhigh",
      "name": "Claude Sonnet 5.5 (xHigh)",
-     "score": 77.3,
+     "score": 77.4,
      "rank": 6,
      "place": 6,
      "of_best": 82,
@@ -20865,7 +20865,7 @@
      "lab": "Moonshot AI",
      "id": "moonshotai/kimi-k3.1-pro@max",
      "name": "Kimi K3.1 Pro (Max)",
-     "score": 72.7,
+     "score": 72.8,
      "rank": 13,
      "place": 13,
      "of_best": 77,
@@ -20876,7 +20876,7 @@
      "lab": "Meta",
      "id": "meta/muse-wonder@max",
      "name": "Muse Wonder (Max)",
-     "score": 71.2,
+     "score": 71.3,
      "rank": 15,
      "place": 15,
      "of_best": 76,
@@ -20887,7 +20887,7 @@
      "lab": "MiniMax",
      "id": "minimax/minimax-m4",
      "name": "MiniMax M4",
-     "score": 70.6,
+     "score": 70.7,
      "rank": 16,
      "place": 16,
      "of_best": 75,
@@ -20898,7 +20898,7 @@
      "lab": "Zhipu (Z.ai)",
      "id": "z-ai/glm-5.2@max",
      "name": "GLM 5.2 (Max)",
-     "score": 69.5,
+     "score": 69.6,
      "rank": 20,
      "place": 20,
      "of_best": 74,
@@ -20909,7 +20909,7 @@
      "lab": "Alibaba (Qwen)",
      "id": "qwen/qwen3.8-max-0902",
      "name": "Qwen3.8 Max (0902)",
-     "score": 68.3,
+     "score": 68.4,
      "rank": 28,
      "place": 28,
      "of_best": 73,
@@ -20920,7 +20920,7 @@
      "lab": "Xiaomi",
      "id": "xiaomi/mimo-v2.6-pro",
      "name": "MiMo-V2.6-Pro",
-     "score": 67.6,
+     "score": 67.8,
      "rank": 32,
      "place": 32,
      "of_best": 72,
@@ -20931,10 +20931,10 @@
      "lab": "Thinking Machines",
      "id": "thinkingmachines/inkling-2-small",
      "name": "Inkling 2 Small",
-     "score": 65.3,
+     "score": 65.4,
      "rank": 40,
      "place": 40,
-     "of_best": 69,
+     "of_best": 70,
      "price": 0.5175,
      "price_unit": "usd_per_mtok"
     },
@@ -20953,7 +20953,7 @@
      "lab": "SpaceXSI",
      "id": "x-ai/grok-4.7@xhigh",
      "name": "Grok 4.7 (xHigh)",
-     "score": 62.1,
+     "score": 62.2,
      "rank": 51,
      "place": 50,
      "of_best": 66,
@@ -20964,20 +20964,20 @@
      "lab": "DeepSeek",
      "id": "deepseek/deepseek-v4-pro@max",
      "name": "DeepSeek V4 Pro (Max)",
-     "score": 61.2,
+     "score": 61.3,
      "rank": 57,
      "place": 56,
      "of_best": 65,
-     "price": 1.0442,
+     "price": 1.625,
      "price_unit": "usd_per_mtok"
     },
     {
      "lab": "StepFun",
      "id": "stepfun/step-5@high",
      "name": "Step 5 (High)",
-     "score": 54.9,
-     "rank": 89,
-     "place": 85,
+     "score": 55.0,
+     "rank": 88,
+     "place": 84,
      "of_best": 58,
      "price": 1.425,
      "price_unit": "usd_per_mtok"
@@ -20987,8 +20987,8 @@
      "id": "reflection/beam-1.0-501b-a23b",
      "name": "Beam 1.0 501B A23B",
      "score": 48.5,
-     "rank": 112,
-     "place": 102,
+     "rank": 114,
+     "place": 104,
      "of_best": 52,
      "price": 0.1937,
      "price_unit": "usd_per_mtok"
@@ -20998,8 +20998,8 @@
      "id": "upstage/solar-pro4",
      "name": "Solar Pro 4",
      "score": 39.9,
-     "rank": 148,
-     "place": 134,
+     "rank": 149,
+     "place": 135,
      "of_best": 42,
      "price": 0.2625,
      "price_unit": "usd_per_mtok"
@@ -21031,13 +21031,13 @@
      ]
     },
     "budget": {
-     "id": "moonshotai/kimi-k3.1-pro@max",
-     "name": "Kimi K3.1 Pro (Max)",
-     "lab": "Moonshot AI",
-     "score": 72.7,
-     "price": 2.225,
+     "id": "minimax/minimax-m4",
+     "name": "MiniMax M4",
+     "lab": "MiniMax",
+     "score": 70.7,
+     "price": 1.375,
      "price_unit": "usd_per_mtok",
-     "openrouter": "moonshotai/kimi-k3.1-pro",
+     "openrouter": "minimax/minimax-m4",
      "access": [
       "openrouter"
      ]
@@ -21046,7 +21046,7 @@
      "id": "moonshotai/kimi-k3.1-pro@max",
      "name": "Kimi K3.1 Pro (Max)",
      "lab": "Moonshot AI",
-     "score": 72.7,
+     "score": 72.8,
      "price": 2.225,
      "price_unit": "usd_per_mtok",
      "openrouter": "moonshotai/kimi-k3.1-pro",
@@ -21058,7 +21058,7 @@
      "id": "google/gemini-4-carbon@high",
      "name": "Gemini 4 Carbon (High)",
      "lab": "Google",
-     "score": 80.4,
+     "score": 80.5,
      "price": 8.0,
      "price_unit": "usd_per_mtok",
      "openrouter": "google/gemini-4-carbon",
@@ -21068,10 +21068,10 @@
     }
    },
    "mix": {
-    "mixed_per_mtok": 7.735,
+    "mixed_per_mtok": 7.225,
     "all_best_per_mtok": 16.0,
     "unit": "M",
-    "saves_pct": 52
+    "saves_pct": 55
    },
    "median_price": 3.0
   },
@@ -22220,7 +22220,7 @@
      "rank": 76,
      "place": 67,
      "of_best": 80,
-     "price": 1.0442,
+     "price": 1.625,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -22261,8 +22261,8 @@
      "id": "stepfun/step-5",
      "name": "Step 5",
      "score": 73.6,
-     "rank": 101,
-     "place": 88,
+     "rank": 100,
+     "place": 87,
      "of_best": 77,
      "price": 1.425,
      "price_unit": "usd_per_mtok"
@@ -22402,7 +22402,7 @@
     "unit": "M",
     "saves_pct": 79
    },
-   "median_price": 1.5
+   "median_price": 1.5625
   },
   "code-agent": {
    "title": "Autonomous coding agents",
@@ -23552,13 +23552,13 @@
     },
     {
      "lab": "DeepSeek",
-     "id": "deepseek/deepseek-v4.1-flash-1214@max",
+     "id": "deepseek/deepseek-v4.1-flash-1017@max",
      "name": "DeepSeek V4.1 Flash (Max)",
      "score": 48.0,
      "rank": 42,
      "place": 42,
      "of_best": 50,
-     "price": 0.0262,
+     "price": 0.105,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -24805,7 +24805,7 @@
      "rank": 73,
      "place": 68,
      "of_best": 72,
-     "price": 1.0442,
+     "price": 1.625,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -24987,7 +24987,7 @@
     "unit": "M",
     "saves_pct": 73
    },
-   "median_price": 1.5
+   "median_price": 1.5625
   },
   "frontend": {
    "title": "Websites, UI and screenshot-to-code",
@@ -25010,7 +25010,7 @@
     "llmstats.frontend_development": 1.0,
     "arena.vision": 0.5
    },
-   "ranked": 204,
+   "ranked": 205,
    "top": [
     {
      "quality": 100.0,
@@ -25038,12 +25038,35 @@
      "rank": 1
     },
     {
-     "quality": 88.7,
+     "quality": 97.1,
+     "id": "anthropic/claude-opus-5.6@max",
+     "name": "Claude Opus 5.6 (Max)",
+     "lab": "Anthropic",
+     "open_weights": false,
+     "score": 90.3,
+     "coverage": 0.53,
+     "price": 8.0,
+     "price_unit": "usd_per_mtok",
+     "task_cost": null,
+     "context": 1000000,
+     "openrouter": "anthropic/claude-opus-5.6",
+     "access": [
+      "openrouter"
+     ],
+     "basis": {
+      "arena.webdev": 97
+     },
+     "pickable": true,
+     "unreleased": false,
+     "rank": 2
+    },
+    {
+     "quality": 89.3,
      "id": "anthropic/claude-opus-5.6@high",
      "name": "Claude Opus 5.6 (High)",
      "lab": "Anthropic",
      "open_weights": false,
-     "score": 82.5,
+     "score": 83.0,
      "coverage": 0.53,
      "price": 8.0,
      "price_unit": "usd_per_mtok",
@@ -25058,15 +25081,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 2
+     "rank": 3
     },
     {
-     "quality": 81.3,
+     "quality": 81.6,
      "id": "anthropic/claude-opus-5.5@max",
      "name": "Claude Opus 5.5 (Max)",
      "lab": "Anthropic",
      "open_weights": false,
-     "score": 78.9,
+     "score": 79.1,
      "coverage": 0.8,
      "price": 8.0,
      "price_unit": "usd_per_mtok",
@@ -25082,15 +25105,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 3
+     "rank": 4
     },
     {
-     "quality": 81.8,
+     "quality": 82.2,
      "id": "anthropic/claude-fable-5.2@xhigh",
      "name": "Claude Fable 5.2 (xHigh)",
      "lab": "Anthropic",
      "open_weights": false,
-     "score": 76.1,
+     "score": 76.4,
      "coverage": 0.53,
      "price": 16.0,
      "price_unit": "usd_per_mtok",
@@ -25105,15 +25128,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 4
+     "rank": 5
     },
     {
-     "quality": 75.0,
+     "quality": 75.2,
      "id": "openai/gpt-6.2-astra@max",
      "name": "GPT-6.2 Astra (Max)",
      "lab": "OpenAI",
      "open_weights": false,
-     "score": 73.5,
+     "score": 73.7,
      "coverage": 0.87,
      "price": 16.0,
      "price_unit": "usd_per_mtok",
@@ -25124,21 +25147,21 @@
       "openrouter"
      ],
      "basis": {
-      "arena.webdev": 76,
+      "arena.webdev": 77,
       "arena.image_to_webdev": 75,
       "arena.vision": 65
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 5
+     "rank": 6
     },
     {
-     "quality": 74.4,
+     "quality": 74.6,
      "id": "anthropic/claude-sonnet-5.5@xhigh",
      "name": "Claude Sonnet 5.5 (xHigh)",
      "lab": "Anthropic",
      "open_weights": false,
-     "score": 72.9,
+     "score": 73.1,
      "coverage": 0.87,
      "price": 4.0,
      "price_unit": "usd_per_mtok",
@@ -25155,7 +25178,32 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 6
+     "rank": 7
+    },
+    {
+     "quality": 72.7,
+     "id": "openai/gpt-6-astra@max",
+     "name": "GPT-6 Astra (Max)",
+     "lab": "OpenAI",
+     "open_weights": false,
+     "score": 71.3,
+     "coverage": 0.87,
+     "price": 20.0,
+     "price_unit": "usd_per_mtok",
+     "task_cost": null,
+     "context": 1050000,
+     "openrouter": "openai/gpt-6-astra",
+     "access": [
+      "openrouter"
+     ],
+     "basis": {
+      "arena.webdev": 75,
+      "arena.image_to_webdev": 69,
+      "arena.vision": 74
+     },
+     "pickable": true,
+     "unreleased": false,
+     "rank": 8
     },
     {
      "quality": 72.5,
@@ -25163,7 +25211,7 @@
      "name": "Kimi K3.2 Flash (Max)",
      "lab": "Moonshot AI",
      "open_weights": false,
-     "score": 71.0,
+     "score": 71.1,
      "coverage": 0.87,
      "price": 0.525,
      "price_unit": "usd_per_mtok",
@@ -25180,40 +25228,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 7
+     "rank": 9
     },
     {
-     "quality": 72.5,
-     "id": "openai/gpt-6-astra@max",
-     "name": "GPT-6 Astra (Max)",
-     "lab": "OpenAI",
-     "open_weights": false,
-     "score": 71.0,
-     "coverage": 0.87,
-     "price": 20.0,
-     "price_unit": "usd_per_mtok",
-     "task_cost": null,
-     "context": 1050000,
-     "openrouter": "openai/gpt-6-astra",
-     "access": [
-      "openrouter"
-     ],
-     "basis": {
-      "arena.webdev": 74,
-      "arena.image_to_webdev": 69,
-      "arena.vision": 74
-     },
-     "pickable": true,
-     "unreleased": false,
-     "rank": 8
-    },
-    {
-     "quality": 71.2,
+     "quality": 71.4,
      "id": "anthropic/claude-fable-5.1@max",
      "name": "Claude Fable 5.1 (Max)",
      "lab": "Anthropic",
      "open_weights": false,
-     "score": 69.8,
+     "score": 69.9,
      "coverage": 0.87,
      "price": 20.0,
      "price_unit": "usd_per_mtok",
@@ -25224,21 +25247,21 @@
       "openrouter"
      ],
      "basis": {
-      "arena.webdev": 70,
+      "arena.webdev": 71,
       "arena.image_to_webdev": 69,
       "arena.vision": 85
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 9
+     "rank": 10
     },
     {
-     "quality": 71.3,
+     "quality": 71.5,
      "id": "openai/gpt-6.2-sol@max",
      "name": "GPT-6.2 Sol (Max)",
      "lab": "OpenAI",
      "open_weights": false,
-     "score": 69.2,
+     "score": 69.4,
      "coverage": 0.8,
      "price": 4.0,
      "price_unit": "usd_per_mtok",
@@ -25254,15 +25277,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 10
+     "rank": 11
     },
     {
-     "quality": 70.2,
+     "quality": 70.4,
      "id": "openai/gpt-6.1-sol@max",
      "name": "GPT-6.1 Sol (Max)",
      "lab": "OpenAI",
      "open_weights": false,
-     "score": 68.7,
+     "score": 69.0,
      "coverage": 0.87,
      "price": 4.0,
      "price_unit": "usd_per_mtok",
@@ -25279,15 +25302,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 11
+     "rank": 12
     },
     {
-     "quality": 73.5,
+     "quality": 73.7,
      "id": "google/gemini-4-neon@xhigh",
      "name": "Gemini 4 Neon (xHigh)",
      "lab": "Google",
      "open_weights": false,
-     "score": 68.3,
+     "score": 68.6,
      "coverage": 0.53,
      "price": 6.0,
      "price_unit": "usd_per_mtok",
@@ -25298,19 +25321,40 @@
       "openrouter"
      ],
      "basis": {
-      "arena.webdev": 73
+      "arena.webdev": 74
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 12
+     "rank": 13
     },
     {
-     "quality": 69.2,
+     "quality": 71.0,
+     "id": "arena:mai-code-2.1",
+     "name": "MAI-Code-2.1",
+     "lab": "Microsoft",
+     "open_weights": false,
+     "score": 66.0,
+     "coverage": 0.53,
+     "price": null,
+     "price_unit": "usd_per_mtok",
+     "task_cost": null,
+     "context": null,
+     "openrouter": null,
+     "access": [],
+     "basis": {
+      "arena.webdev": 71
+     },
+     "pickable": false,
+     "unreleased": false,
+     "rank": 14
+    },
+    {
+     "quality": 69.4,
      "id": "google/gemini-4-carbon@high",
      "name": "Gemini 4 Carbon (High)",
      "lab": "Google",
      "open_weights": false,
-     "score": 65.7,
+     "score": 65.9,
      "coverage": 0.67,
      "price": 8.0,
      "price_unit": "usd_per_mtok",
@@ -25326,36 +25370,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 13
+     "rank": 15
     },
     {
-     "quality": 70.4,
-     "id": "arena:mai-code-2.1",
-     "name": "MAI-Code-2.1",
-     "lab": "Microsoft",
-     "open_weights": false,
-     "score": 65.4,
-     "coverage": 0.53,
-     "price": null,
-     "price_unit": "usd_per_mtok",
-     "task_cost": null,
-     "context": null,
-     "openrouter": null,
-     "access": [],
-     "basis": {
-      "arena.webdev": 70
-     },
-     "pickable": false,
-     "unreleased": false,
-     "rank": 14
-    },
-    {
-     "quality": 67.4,
+     "quality": 67.7,
      "id": "google/gemini-helium@xhigh",
      "name": "Gemini Helium (xHigh)",
      "lab": "Google",
      "open_weights": false,
-     "score": 64.0,
+     "score": 64.3,
      "coverage": 0.67,
      "price": 3.0,
      "price_unit": "usd_per_mtok",
@@ -25371,15 +25394,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 15
+     "rank": 16
     },
     {
-     "quality": 63.9,
+     "quality": 64.1,
      "id": "minimax/minimax-m4",
      "name": "MiniMax M4",
      "lab": "MiniMax",
      "open_weights": false,
-     "score": 63.9,
+     "score": 64.1,
      "coverage": 1.0,
      "price": 1.375,
      "price_unit": "usd_per_mtok",
@@ -25397,15 +25420,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 16
+     "rank": 17
     },
     {
-     "quality": 67.6,
+     "quality": 67.9,
      "id": "arena:muse-wonder-full@max",
      "name": "Muse Wonder Full (Max)",
      "lab": "Meta",
      "open_weights": false,
-     "score": 62.9,
+     "score": 63.1,
      "coverage": 0.53,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -25418,15 +25441,15 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 17
+     "rank": 18
     },
     {
-     "quality": 63.1,
+     "quality": 63.2,
      "id": "qwen/qwen4-max@xhigh",
      "name": "Qwen4 Max (xHigh)",
      "lab": "Alibaba (Qwen)",
      "open_weights": false,
-     "score": 62.5,
+     "score": 62.6,
      "coverage": 0.93,
      "price": 2.1375,
      "price_unit": "usd_per_mtok",
@@ -25443,15 +25466,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 18
+     "rank": 19
     },
     {
-     "quality": 62.9,
+     "quality": 63.1,
      "id": "openai/gpt-6.1-terra@max",
      "name": "GPT-6.1 Terra (Max)",
      "lab": "OpenAI",
      "open_weights": false,
-     "score": 61.7,
+     "score": 61.9,
      "coverage": 0.87,
      "price": 2.0,
      "price_unit": "usd_per_mtok",
@@ -25462,21 +25485,21 @@
       "openrouter"
      ],
      "basis": {
-      "arena.webdev": 63,
+      "arena.webdev": 64,
       "arena.image_to_webdev": 61,
       "arena.vision": 67
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 19
+     "rank": 20
     },
     {
-     "quality": 65.9,
+     "quality": 66.2,
      "id": "anthropic/claude-sonnet-5.5@high",
      "name": "Claude Sonnet 5.5 (High)",
      "lab": "Anthropic",
      "open_weights": false,
-     "score": 61.3,
+     "score": 61.5,
      "coverage": 0.53,
      "price": 4.0,
      "price_unit": "usd_per_mtok",
@@ -25491,15 +25514,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 20
+     "rank": 21
     },
     {
-     "quality": 60.4,
+     "quality": 60.6,
      "id": "anthropic/claude-fable-5@high",
      "name": "Claude Fable 5 (High)",
      "lab": "Anthropic",
      "open_weights": false,
-     "score": 60.4,
+     "score": 60.6,
      "coverage": 1.0,
      "price": 20.0,
      "price_unit": "usd_per_mtok",
@@ -25517,15 +25540,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 21
+     "rank": 22
     },
     {
-     "quality": 61.1,
+     "quality": 61.2,
      "id": "z-ai/glm-5.4@max",
      "name": "GLM 5.4 (Max)",
      "lab": "Zhipu (Z.ai)",
      "open_weights": true,
-     "score": 59.9,
+     "score": 60.0,
      "coverage": 0.87,
      "price": 2.15,
      "price_unit": "usd_per_mtok",
@@ -25536,45 +25559,21 @@
       "openrouter"
      ],
      "basis": {
-      "arena.webdev": 63,
+      "arena.webdev": 64,
       "arena.image_to_webdev": 52,
       "arena.vision": 77
-     },
-     "pickable": true,
-     "unreleased": false,
-     "rank": 22
-    },
-    {
-     "quality": 61.3,
-     "id": "anthropic/claude-opus-5@max",
-     "name": "Claude Opus 5 (Max)",
-     "lab": "Anthropic",
-     "open_weights": false,
-     "score": 59.5,
-     "coverage": 0.8,
-     "price": 10.0,
-     "price_unit": "usd_per_mtok",
-     "task_cost": null,
-     "context": 1000000,
-     "openrouter": "anthropic/claude-opus-5",
-     "access": [
-      "openrouter"
-     ],
-     "basis": {
-      "arena.webdev": 63,
-      "arena.image_to_webdev": 58
      },
      "pickable": true,
      "unreleased": false,
      "rank": 23
     },
     {
-     "quality": 63.9,
+     "quality": 64.3,
      "id": "google/gemini-4-hydrogen@xhigh",
      "name": "Gemini 4 Hydrogen (xHigh)",
      "lab": "Google",
      "open_weights": false,
-     "score": 59.4,
+     "score": 59.8,
      "coverage": 0.53,
      "price": 3.0,
      "price_unit": "usd_per_mtok",
@@ -25592,12 +25591,36 @@
      "rank": 24
     },
     {
-     "quality": 59.6,
+     "quality": 61.5,
+     "id": "anthropic/claude-opus-5@max",
+     "name": "Claude Opus 5 (Max)",
+     "lab": "Anthropic",
+     "open_weights": false,
+     "score": 59.7,
+     "coverage": 0.8,
+     "price": 10.0,
+     "price_unit": "usd_per_mtok",
+     "task_cost": null,
+     "context": 1000000,
+     "openrouter": "anthropic/claude-opus-5",
+     "access": [
+      "openrouter"
+     ],
+     "basis": {
+      "arena.webdev": 63,
+      "arena.image_to_webdev": 58
+     },
+     "pickable": true,
+     "unreleased": false,
+     "rank": 25
+    },
+    {
+     "quality": 59.8,
      "id": "openai/gpt-6-sol@max",
      "name": "GPT-6 Sol (Max)",
      "lab": "OpenAI",
      "open_weights": false,
-     "score": 58.5,
+     "score": 58.6,
      "coverage": 0.87,
      "price": 4.0,
      "price_unit": "usd_per_mtok",
@@ -25608,21 +25631,21 @@
       "openrouter"
      ],
      "basis": {
-      "arena.webdev": 60,
+      "arena.webdev": 61,
       "arena.image_to_webdev": 58,
       "arena.vision": 60
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 25
+     "rank": 26
     },
     {
-     "quality": 61.9,
+     "quality": 62.2,
      "id": "google/gemini-4-argon@high",
      "name": "Gemini 4 Argon (High)",
      "lab": "Google",
      "open_weights": false,
-     "score": 57.6,
+     "score": 57.8,
      "coverage": 0.53,
      "price": 8.0,
      "price_unit": "usd_per_mtok",
@@ -25637,15 +25660,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 26
+     "rank": 27
     },
     {
-     "quality": 60.6,
+     "quality": 60.9,
      "id": "anthropic/claude-opus-5@high",
      "name": "Claude Opus 5 (High)",
      "lab": "Anthropic",
      "open_weights": false,
-     "score": 57.0,
+     "score": 57.2,
      "coverage": 0.6,
      "price": 10.0,
      "price_unit": "usd_per_mtok",
@@ -25661,15 +25684,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 27
+     "rank": 28
     },
     {
-     "quality": 58.6,
+     "quality": 58.7,
      "id": "moonshotai/kimi-k3.1-pro@max",
      "name": "Kimi K3.1 Pro (Max)",
      "lab": "Moonshot AI",
      "open_weights": true,
-     "score": 56.8,
+     "score": 56.9,
      "coverage": 0.8,
      "price": 2.225,
      "price_unit": "usd_per_mtok",
@@ -25685,40 +25708,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 28
+     "rank": 29
     },
     {
-     "quality": 57.8,
+     "quality": 58.0,
      "id": "qwen/qwen3.8-max-0902",
      "name": "Qwen3.8 Max (0902)",
      "lab": "Alibaba (Qwen)",
      "open_weights": false,
-     "score": 56.7,
-     "coverage": 0.87,
-     "price": 3.0,
-     "price_unit": "usd_per_mtok",
-     "task_cost": null,
-     "context": 1000000,
-     "openrouter": "qwen/qwen3.8-max-0902",
-     "access": [
-      "openrouter"
-     ],
-     "basis": {
-      "arena.webdev": 60,
-      "arena.image_to_webdev": 48,
-      "arena.vision": 81
-     },
-     "pickable": true,
-     "unreleased": false,
-     "rank": 29
-    },
-    {
-     "quality": 57.8,
-     "id": "qwen/qwen3.8-max-0902@xhigh",
-     "name": "Qwen3.8 Max (xHigh)",
-     "lab": "Alibaba (Qwen)",
-     "open_weights": false,
-     "score": 56.7,
+     "score": 56.8,
      "coverage": 0.87,
      "price": 3.0,
      "price_unit": "usd_per_mtok",
@@ -25738,14 +25736,39 @@
      "rank": 30
     },
     {
-     "quality": 58.4,
+     "quality": 58.0,
+     "id": "qwen/qwen3.8-max-0902@xhigh",
+     "name": "Qwen3.8 Max (xHigh)",
+     "lab": "Alibaba (Qwen)",
+     "open_weights": false,
+     "score": 56.8,
+     "coverage": 0.87,
+     "price": 3.0,
+     "price_unit": "usd_per_mtok",
+     "task_cost": null,
+     "context": 1000000,
+     "openrouter": "qwen/qwen3.8-max-0902",
+     "access": [
+      "openrouter"
+     ],
+     "basis": {
+      "arena.webdev": 60,
+      "arena.image_to_webdev": 48,
+      "arena.vision": 81
+     },
+     "pickable": true,
+     "unreleased": false,
+     "rank": 31
+    },
+    {
+     "quality": 58.8,
      "id": "deepseek/deepseek-v4.1-flash-1214@max",
      "name": "DeepSeek V4.1 Flash (Max)",
      "lab": "DeepSeek",
      "open_weights": true,
-     "score": 56.1,
+     "score": 56.4,
      "coverage": 0.73,
-     "price": 0.0262,
+     "price": 0.525,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -25754,21 +25777,21 @@
       "openrouter"
      ],
      "basis": {
-      "arena.webdev": 63,
+      "arena.webdev": 64,
       "llmstats.frontend_development": 28,
       "arena.vision": 78
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 31
+     "rank": 32
     },
     {
-     "quality": 57.2,
+     "quality": 57.3,
      "id": "meta/muse-spark-1.3@max",
      "name": "Muse Spark 1.3 (Max)",
      "lab": "Meta",
      "open_weights": false,
-     "score": 56.0,
+     "score": 56.2,
      "coverage": 0.87,
      "price": 2.0,
      "price_unit": "usd_per_mtok",
@@ -25785,15 +25808,36 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 32
+     "rank": 33
     },
     {
-     "quality": 55.8,
+     "quality": 60.3,
+     "id": "arena:seed-2.2-turbo",
+     "name": "Seed-2.2-turbo",
+     "lab": "ByteDance",
+     "open_weights": false,
+     "score": 56.1,
+     "coverage": 0.53,
+     "price": null,
+     "price_unit": "usd_per_mtok",
+     "task_cost": null,
+     "context": null,
+     "openrouter": null,
+     "access": [],
+     "basis": {
+      "arena.webdev": 60
+     },
+     "pickable": false,
+     "unreleased": false,
+     "rank": 34
+    },
+    {
+     "quality": 55.9,
      "id": "thinkingmachines/inkling-2-small",
      "name": "Inkling 2 Small",
      "lab": "Thinking Machines",
      "open_weights": true,
-     "score": 55.8,
+     "score": 55.9,
      "coverage": 1.0,
      "price": 0.5175,
      "price_unit": "usd_per_mtok",
@@ -25811,36 +25855,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 33
+     "rank": 35
     },
     {
-     "quality": 59.9,
-     "id": "arena:seed-2.2-turbo",
-     "name": "Seed-2.2-turbo",
-     "lab": "ByteDance",
-     "open_weights": false,
-     "score": 55.7,
-     "coverage": 0.53,
-     "price": null,
-     "price_unit": "usd_per_mtok",
-     "task_cost": null,
-     "context": null,
-     "openrouter": null,
-     "access": [],
-     "basis": {
-      "arena.webdev": 60
-     },
-     "pickable": false,
-     "unreleased": false,
-     "rank": 34
-    },
-    {
-     "quality": 58.8,
+     "quality": 59.0,
      "id": "meta/muse-wonder@max",
      "name": "Muse Wonder (Max)",
      "lab": "Meta",
      "open_weights": false,
-     "score": 55.2,
+     "score": 55.5,
      "coverage": 0.6,
      "price": 8.0,
      "price_unit": "usd_per_mtok",
@@ -25856,15 +25879,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 35
+     "rank": 36
     },
     {
-     "quality": 54.8,
+     "quality": 55.0,
      "id": "moonshotai/kimi-k3@max",
      "name": "Kimi K3 (Max)",
      "lab": "Moonshot AI",
      "open_weights": true,
-     "score": 53.7,
+     "score": 53.9,
      "coverage": 0.87,
      "price": 4.119,
      "price_unit": "usd_per_mtok",
@@ -25881,15 +25904,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 36
+     "rank": 37
     },
     {
-     "quality": 57.5,
+     "quality": 57.9,
      "id": "meta/muse-ember-1.1@max",
      "name": "Muse Ember 1.1 (Max)",
      "lab": "Meta",
      "open_weights": false,
-     "score": 53.5,
+     "score": 53.8,
      "coverage": 0.53,
      "price": 0.14,
      "price_unit": "usd_per_mtok",
@@ -25904,15 +25927,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 37
+     "rank": 38
     },
     {
-     "quality": 54.4,
+     "quality": 54.6,
      "id": "tencent/hy4",
      "name": "Hy4",
      "lab": "Tencent",
      "open_weights": true,
-     "score": 52.8,
+     "score": 53.0,
      "coverage": 0.8,
      "price": 0.6254,
      "price_unit": "usd_per_mtok",
@@ -25928,15 +25951,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 38
+     "rank": 39
     },
     {
-     "quality": 54.7,
+     "quality": 54.8,
      "id": "anthropic/claude-opus-4.8@high",
      "name": "Claude Opus 4.8 (High)",
      "lab": "Anthropic",
      "open_weights": false,
-     "score": 52.5,
+     "score": 52.6,
      "coverage": 0.73,
      "price": 10.0,
      "price_unit": "usd_per_mtok",
@@ -25950,30 +25973,6 @@
       "arena.webdev": 43,
       "llmstats.frontend_development": 92,
       "arena.vision": 77
-     },
-     "pickable": true,
-     "unreleased": false,
-     "rank": 39
-    },
-    {
-     "quality": 53.9,
-     "id": "deepseek/deepseek-v4.1-flash-1017@max",
-     "name": "DeepSeek V4.1 Flash (Max)",
-     "lab": "DeepSeek",
-     "open_weights": true,
-     "score": 52.3,
-     "coverage": 0.8,
-     "price": 0.105,
-     "price_unit": "usd_per_mtok",
-     "task_cost": null,
-     "context": 1048576,
-     "openrouter": "deepseek/deepseek-v4.1-flash-1017",
-     "access": [
-      "openrouter"
-     ],
-     "basis": {
-      "arena.webdev": 58,
-      "arena.image_to_webdev": 46
      },
      "pickable": true,
      "unreleased": false,
@@ -25994,12 +25993,12 @@
     },
     {
      "lab": "Anthropic",
-     "id": "anthropic/claude-opus-5.6@high",
-     "name": "Claude Opus 5.6 (High)",
-     "score": 82.5,
+     "id": "anthropic/claude-opus-5.6@max",
+     "name": "Claude Opus 5.6 (Max)",
+     "score": 90.3,
      "rank": 2,
      "place": 2,
-     "of_best": 84,
+     "of_best": 92,
      "price": 8.0,
      "price_unit": "usd_per_mtok"
     },
@@ -26007,10 +26006,10 @@
      "lab": "Moonshot AI",
      "id": "moonshotai/kimi-k3.2-flash@max",
      "name": "Kimi K3.2 Flash (Max)",
-     "score": 71.0,
-     "rank": 7,
-     "place": 7,
-     "of_best": 72,
+     "score": 71.1,
+     "rank": 9,
+     "place": 9,
+     "of_best": 73,
      "price": 0.525,
      "price_unit": "usd_per_mtok"
     },
@@ -26018,9 +26017,9 @@
      "lab": "Google",
      "id": "google/gemini-4-neon@xhigh",
      "name": "Gemini 4 Neon (xHigh)",
-     "score": 68.3,
-     "rank": 12,
-     "place": 12,
+     "score": 68.6,
+     "rank": 13,
+     "place": 13,
      "of_best": 70,
      "price": 6.0,
      "price_unit": "usd_per_mtok"
@@ -26029,9 +26028,9 @@
      "lab": "MiniMax",
      "id": "minimax/minimax-m4",
      "name": "MiniMax M4",
-     "score": 63.9,
-     "rank": 16,
-     "place": 15,
+     "score": 64.1,
+     "rank": 17,
+     "place": 16,
      "of_best": 65,
      "price": 1.375,
      "price_unit": "usd_per_mtok"
@@ -26040,9 +26039,9 @@
      "lab": "Alibaba (Qwen)",
      "id": "qwen/qwen4-max@xhigh",
      "name": "Qwen4 Max (xHigh)",
-     "score": 62.5,
-     "rank": 18,
-     "place": 16,
+     "score": 62.6,
+     "rank": 19,
+     "place": 17,
      "of_best": 64,
      "price": 2.1375,
      "price_unit": "usd_per_mtok"
@@ -26051,9 +26050,9 @@
      "lab": "Zhipu (Z.ai)",
      "id": "z-ai/glm-5.4@max",
      "name": "GLM 5.4 (Max)",
-     "score": 59.9,
-     "rank": 22,
-     "place": 20,
+     "score": 60.0,
+     "rank": 23,
+     "place": 21,
      "of_best": 61,
      "price": 2.15,
      "price_unit": "usd_per_mtok"
@@ -26062,20 +26061,20 @@
      "lab": "DeepSeek",
      "id": "deepseek/deepseek-v4.1-flash-1214@max",
      "name": "DeepSeek V4.1 Flash (Max)",
-     "score": 56.1,
-     "rank": 31,
-     "place": 29,
-     "of_best": 57,
-     "price": 0.0262,
+     "score": 56.4,
+     "rank": 32,
+     "place": 30,
+     "of_best": 58,
+     "price": 0.525,
      "price_unit": "usd_per_mtok"
     },
     {
      "lab": "Meta",
      "id": "meta/muse-spark-1.3@max",
      "name": "Muse Spark 1.3 (Max)",
-     "score": 56.0,
-     "rank": 32,
-     "place": 30,
+     "score": 56.2,
+     "rank": 33,
+     "place": 31,
      "of_best": 57,
      "price": 2.0,
      "price_unit": "usd_per_mtok"
@@ -26084,9 +26083,9 @@
      "lab": "Thinking Machines",
      "id": "thinkingmachines/inkling-2-small",
      "name": "Inkling 2 Small",
-     "score": 55.8,
-     "rank": 33,
-     "place": 31,
+     "score": 55.9,
+     "rank": 35,
+     "place": 32,
      "of_best": 57,
      "price": 0.5175,
      "price_unit": "usd_per_mtok"
@@ -26095,9 +26094,9 @@
      "lab": "Tencent",
      "id": "tencent/hy4",
      "name": "Hy4",
-     "score": 52.8,
-     "rank": 38,
-     "place": 35,
+     "score": 53.0,
+     "rank": 39,
+     "place": 36,
      "of_best": 54,
      "price": 0.6254,
      "price_unit": "usd_per_mtok"
@@ -26106,9 +26105,9 @@
      "lab": "Xiaomi",
      "id": "xiaomi/mimo-v2.6-flash",
      "name": "MiMo-V2.6-Flash",
-     "score": 51.1,
-     "rank": 42,
-     "place": 39,
+     "score": 51.2,
+     "rank": 43,
+     "place": 40,
      "of_best": 52,
      "price": 0.175,
      "price_unit": "usd_per_mtok"
@@ -26117,9 +26116,9 @@
      "lab": "SpaceXSI",
      "id": "x-ai/grok-4.7@xhigh",
      "name": "Grok 4.7 (xHigh)",
-     "score": 50.8,
-     "rank": 43,
-     "place": 40,
+     "score": 51.0,
+     "rank": 44,
+     "place": 41,
      "of_best": 52,
      "price": 3.0,
      "price_unit": "usd_per_mtok"
@@ -26129,8 +26128,8 @@
      "id": "mistralai/mistral-5-flash@max",
      "name": "Mistral 5 Flash (Max)",
      "score": 49.5,
-     "rank": 54,
-     "place": 50,
+     "rank": 56,
+     "place": 52,
      "of_best": 51,
      "price": 0.123,
      "price_unit": "usd_per_mtok"
@@ -26139,9 +26138,9 @@
      "lab": "Baidu",
      "id": "baidu/ernie-5.5-flash-preview",
      "name": "ERNIE-5.5-Flash-Preview",
-     "score": 48.2,
-     "rank": 58,
-     "place": 54,
+     "score": 48.5,
+     "rank": 59,
+     "place": 55,
      "of_best": 49,
      "price": 0.4925,
      "price_unit": "usd_per_mtok"
@@ -26150,9 +26149,9 @@
      "lab": "StepFun",
      "id": "stepfun/step-5@high",
      "name": "Step 5 (High)",
-     "score": 43.9,
-     "rank": 74,
-     "place": 67,
+     "score": 44.1,
+     "rank": 75,
+     "place": 68,
      "of_best": 45,
      "price": 1.425,
      "price_unit": "usd_per_mtok"
@@ -26161,10 +26160,10 @@
      "lab": "Reflection",
      "id": "reflection/beam-1.0-501b-a23b",
      "name": "Beam 1.0 501B A23B",
-     "score": 23.0,
-     "rank": 143,
-     "place": 126,
-     "of_best": 23,
+     "score": 23.1,
+     "rank": 144,
+     "place": 127,
+     "of_best": 24,
      "price": 0.1937,
      "price_unit": "usd_per_mtok"
     },
@@ -26172,9 +26171,9 @@
      "lab": "Upstage",
      "id": "upstage/solar-pro4",
      "name": "Solar Pro 4",
-     "score": 17.8,
-     "rank": 156,
-     "place": 138,
+     "score": 17.9,
+     "rank": 157,
+     "place": 139,
      "of_best": 18,
      "price": 0.2625,
      "price_unit": "usd_per_mtok"
@@ -26194,22 +26193,22 @@
      ]
     },
     "value": {
-     "id": "openai/gpt-6.3-astra@max",
-     "name": "GPT-6.3 Astra (Max)",
-     "lab": "OpenAI",
-     "score": 98.0,
-     "price": 16.0,
+     "id": "anthropic/claude-opus-5.6@max",
+     "name": "Claude Opus 5.6 (Max)",
+     "lab": "Anthropic",
+     "score": 90.3,
+     "price": 8.0,
      "price_unit": "usd_per_mtok",
-     "openrouter": "openai/gpt-6.3-astra",
+     "openrouter": "anthropic/claude-opus-5.6",
      "access": [
       "openrouter"
      ]
     },
     "budget": {
-     "id": "anthropic/claude-opus-5.6@high",
-     "name": "Claude Opus 5.6 (High)",
+     "id": "anthropic/claude-opus-5.6@max",
+     "name": "Claude Opus 5.6 (Max)",
      "lab": "Anthropic",
-     "score": 82.5,
+     "score": 90.3,
      "price": 8.0,
      "price_unit": "usd_per_mtok",
      "openrouter": "anthropic/claude-opus-5.6",
@@ -26221,7 +26220,7 @@
      "id": "z-ai/glm-5.4@max",
      "name": "GLM 5.4 (Max)",
      "lab": "Zhipu (Z.ai)",
-     "score": 59.9,
+     "score": 60.0,
      "price": 2.15,
      "price_unit": "usd_per_mtok",
      "openrouter": "z-ai/glm-5.4",
@@ -26230,10 +26229,10 @@
      ]
     },
     "rival": {
-     "id": "anthropic/claude-opus-5.6@high",
-     "name": "Claude Opus 5.6 (High)",
+     "id": "anthropic/claude-opus-5.6@max",
+     "name": "Claude Opus 5.6 (Max)",
      "lab": "Anthropic",
-     "score": 82.5,
+     "score": 90.3,
      "price": 8.0,
      "price_unit": "usd_per_mtok",
      "openrouter": "anthropic/claude-opus-5.6",
@@ -26243,12 +26242,12 @@
     }
    },
    "mix": {
-    "mixed_per_mtok": 11.2,
+    "mixed_per_mtok": 8.8,
     "all_best_per_mtok": 16.0,
     "unit": "M",
-    "saves_pct": 30
+    "saves_pct": 45
    },
-   "median_price": 2.225
+   "median_price": 2.6125
   },
   "games-3d": {
    "title": "Games, 3D and interactive scenes",
@@ -26275,7 +26274,7 @@
     "arena.math": 0.5,
     "llmstats.livecodebench": 0.5
    },
-   "ranked": 222,
+   "ranked": 223,
    "top": [
     {
      "quality": 99.5,
@@ -26304,12 +26303,36 @@
      "rank": 1
     },
     {
-     "quality": 90.6,
+     "quality": 97.4,
+     "id": "anthropic/claude-opus-5.6@max",
+     "name": "Claude Opus 5.6 (Max)",
+     "lab": "Anthropic",
+     "open_weights": false,
+     "score": 91.4,
+     "coverage": 0.59,
+     "price": 8.0,
+     "price_unit": "usd_per_mtok",
+     "task_cost": null,
+     "context": 1000000,
+     "openrouter": "anthropic/claude-opus-5.6",
+     "access": [
+      "openrouter"
+     ],
+     "basis": {
+      "arena.webdev": 97,
+      "epoch.eci": 98
+     },
+     "pickable": true,
+     "unreleased": false,
+     "rank": 2
+    },
+    {
+     "quality": 91.1,
      "id": "anthropic/claude-opus-5.6@high",
      "name": "Claude Opus 5.6 (High)",
      "lab": "Anthropic",
      "open_weights": false,
-     "score": 85.0,
+     "score": 85.5,
      "coverage": 0.59,
      "price": 8.0,
      "price_unit": "usd_per_mtok",
@@ -26325,15 +26348,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 2
+     "rank": 3
     },
     {
-     "quality": 81.8,
+     "quality": 81.9,
      "id": "google/gemini-4-neon@xhigh",
      "name": "Gemini 4 Neon (xHigh)",
      "lab": "Google",
      "open_weights": false,
-     "score": 80.4,
+     "score": 80.5,
      "coverage": 0.88,
      "price": 6.0,
      "price_unit": "usd_per_mtok",
@@ -26344,22 +26367,22 @@
       "openrouter"
      ],
      "basis": {
-      "arena.webdev": 73,
+      "arena.webdev": 74,
       "arena.coding": 92,
       "epoch.eci": 92,
       "arena.math": 89
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 3
+     "rank": 4
     },
     {
-     "quality": 81.1,
+     "quality": 81.3,
      "id": "openai/gpt-6-astra@max",
      "name": "GPT-6 Astra (Max)",
      "lab": "OpenAI",
      "open_weights": false,
-     "score": 79.7,
+     "score": 79.8,
      "coverage": 0.88,
      "price": 20.0,
      "price_unit": "usd_per_mtok",
@@ -26370,22 +26393,22 @@
       "openrouter"
      ],
      "basis": {
-      "arena.webdev": 74,
+      "arena.webdev": 75,
       "arena.coding": 91,
       "epoch.eci": 90,
       "arena.math": 78
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 4
+     "rank": 5
     },
     {
-     "quality": 84.2,
+     "quality": 84.5,
      "id": "anthropic/claude-fable-5.2@xhigh",
      "name": "Claude Fable 5.2 (xHigh)",
      "lab": "Anthropic",
      "open_weights": false,
-     "score": 79.0,
+     "score": 79.3,
      "coverage": 0.59,
      "price": 16.0,
      "price_unit": "usd_per_mtok",
@@ -26401,15 +26424,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 5
+     "rank": 6
     },
     {
-     "quality": 80.2,
+     "quality": 80.4,
      "id": "openai/gpt-6.2-astra@max",
      "name": "GPT-6.2 Astra (Max)",
      "lab": "OpenAI",
      "open_weights": false,
-     "score": 78.8,
+     "score": 79.0,
      "coverage": 0.88,
      "price": 16.0,
      "price_unit": "usd_per_mtok",
@@ -26420,49 +26443,22 @@
       "openrouter"
      ],
      "basis": {
-      "arena.webdev": 76,
+      "arena.webdev": 77,
       "arena.coding": 83,
       "epoch.eci": 92,
       "arena.math": 76
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 6
-    },
-    {
-     "quality": 78.5,
-     "id": "google/gemini-4-carbon@high",
-     "name": "Gemini 4 Carbon (High)",
-     "lab": "Google",
-     "open_weights": false,
-     "score": 78.5,
-     "coverage": 1.0,
-     "price": 8.0,
-     "price_unit": "usd_per_mtok",
-     "task_cost": null,
-     "context": 1048576,
-     "openrouter": "google/gemini-4-carbon",
-     "access": [
-      "openrouter"
-     ],
-     "basis": {
-      "arena.webdev": 73,
-      "arena.coding": 94,
-      "llmstats.frontend_development": 53,
-      "epoch.eci": 90,
-      "arena.math": 88
-     },
-     "pickable": true,
-     "unreleased": false,
      "rank": 7
     },
     {
-     "quality": 83.7,
+     "quality": 84.1,
      "id": "anthropic/claude-opus-5.5@max",
      "name": "Claude Opus 5.5 (Max)",
      "lab": "Anthropic",
      "open_weights": false,
-     "score": 78.5,
+     "score": 78.9,
      "coverage": 0.59,
      "price": 8.0,
      "price_unit": "usd_per_mtok",
@@ -26481,12 +26477,39 @@
      "rank": 8
     },
     {
-     "quality": 79.6,
+     "quality": 78.6,
+     "id": "google/gemini-4-carbon@high",
+     "name": "Gemini 4 Carbon (High)",
+     "lab": "Google",
+     "open_weights": false,
+     "score": 78.6,
+     "coverage": 1.0,
+     "price": 8.0,
+     "price_unit": "usd_per_mtok",
+     "task_cost": null,
+     "context": 1048576,
+     "openrouter": "google/gemini-4-carbon",
+     "access": [
+      "openrouter"
+     ],
+     "basis": {
+      "arena.webdev": 73,
+      "arena.coding": 94,
+      "llmstats.frontend_development": 53,
+      "epoch.eci": 90,
+      "arena.math": 88
+     },
+     "pickable": true,
+     "unreleased": false,
+     "rank": 9
+    },
+    {
+     "quality": 79.8,
      "id": "openai/gpt-6.1-sol@max",
      "name": "GPT-6.1 Sol (Max)",
      "lab": "OpenAI",
      "open_weights": false,
-     "score": 78.2,
+     "score": 78.4,
      "coverage": 0.88,
      "price": 4.0,
      "price_unit": "usd_per_mtok",
@@ -26504,15 +26527,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 9
+     "rank": 10
     },
     {
-     "quality": 78.5,
+     "quality": 78.7,
      "id": "anthropic/claude-sonnet-5.5@xhigh",
      "name": "Claude Sonnet 5.5 (xHigh)",
      "lab": "Anthropic",
      "open_weights": false,
-     "score": 77.2,
+     "score": 77.3,
      "coverage": 0.88,
      "price": 4.0,
      "price_unit": "usd_per_mtok",
@@ -26530,15 +26553,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 10
+     "rank": 11
     },
     {
-     "quality": 78.1,
+     "quality": 78.2,
      "id": "openai/gpt-6.2-sol@max",
      "name": "GPT-6.2 Sol (Max)",
      "lab": "OpenAI",
      "open_weights": false,
-     "score": 76.7,
+     "score": 76.9,
      "coverage": 0.88,
      "price": 4.0,
      "price_unit": "usd_per_mtok",
@@ -26556,15 +26579,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 11
+     "rank": 12
     },
     {
-     "quality": 78.0,
+     "quality": 78.2,
      "id": "anthropic/claude-fable-5.1@max",
      "name": "Claude Fable 5.1 (Max)",
      "lab": "Anthropic",
      "open_weights": false,
-     "score": 76.7,
+     "score": 76.8,
      "coverage": 0.88,
      "price": 20.0,
      "price_unit": "usd_per_mtok",
@@ -26575,22 +26598,22 @@
       "openrouter"
      ],
      "basis": {
-      "arena.webdev": 70,
+      "arena.webdev": 71,
       "arena.coding": 87,
       "epoch.eci": 86,
       "arena.math": 88
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 12
+     "rank": 13
     },
     {
-     "quality": 75.9,
+     "quality": 76.1,
      "id": "google/gemini-helium@xhigh",
      "name": "Gemini Helium (xHigh)",
      "lab": "Google",
      "open_weights": false,
-     "score": 75.9,
+     "score": 76.1,
      "coverage": 1.0,
      "price": 3.0,
      "price_unit": "usd_per_mtok",
@@ -26609,15 +26632,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 13
+     "rank": 14
     },
     {
-     "quality": 75.3,
+     "quality": 75.5,
      "id": "google/gemini-4-argon@high",
      "name": "Gemini 4 Argon (High)",
      "lab": "Google",
      "open_weights": false,
-     "score": 74.0,
+     "score": 74.2,
      "coverage": 0.88,
      "price": 8.0,
      "price_unit": "usd_per_mtok",
@@ -26635,15 +26658,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 14
+     "rank": 15
     },
     {
-     "quality": 76.9,
+     "quality": 77.0,
      "id": "moonshotai/kimi-k3.2-flash@max",
      "name": "Kimi K3.2 Flash (Max)",
      "lab": "Moonshot AI",
      "open_weights": false,
-     "score": 73.5,
+     "score": 73.6,
      "coverage": 0.71,
      "price": 0.525,
      "price_unit": "usd_per_mtok",
@@ -26659,15 +26682,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 15
+     "rank": 16
     },
     {
-     "quality": 73.0,
+     "quality": 73.2,
      "id": "anthropic/claude-fable-5@high",
      "name": "Claude Fable 5 (High)",
      "lab": "Anthropic",
      "open_weights": false,
-     "score": 73.0,
+     "score": 73.2,
      "coverage": 1.0,
      "price": 20.0,
      "price_unit": "usd_per_mtok",
@@ -26686,15 +26709,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 16
+     "rank": 17
     },
     {
-     "quality": 73.8,
+     "quality": 74.0,
      "id": "openai/gpt-6.1-terra@max",
      "name": "GPT-6.1 Terra (Max)",
      "lab": "OpenAI",
      "open_weights": false,
-     "score": 72.5,
+     "score": 72.7,
      "coverage": 0.88,
      "price": 2.0,
      "price_unit": "usd_per_mtok",
@@ -26705,22 +26728,22 @@
       "openrouter"
      ],
      "basis": {
-      "arena.webdev": 63,
+      "arena.webdev": 64,
       "arena.coding": 88,
       "epoch.eci": 87,
       "arena.math": 74
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 17
+     "rank": 18
     },
     {
-     "quality": 73.3,
+     "quality": 73.6,
      "id": "google/gemini-4-hydrogen@xhigh",
      "name": "Gemini 4 Hydrogen (xHigh)",
      "lab": "Google",
      "open_weights": false,
-     "score": 72.0,
+     "score": 72.3,
      "coverage": 0.88,
      "price": 3.0,
      "price_unit": "usd_per_mtok",
@@ -26738,15 +26761,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 18
+     "rank": 19
     },
     {
-     "quality": 73.2,
+     "quality": 73.3,
      "id": "anthropic/claude-opus-5@max",
      "name": "Claude Opus 5 (Max)",
      "lab": "Anthropic",
      "open_weights": false,
-     "score": 71.9,
+     "score": 72.0,
      "coverage": 0.88,
      "price": 10.0,
      "price_unit": "usd_per_mtok",
@@ -26764,15 +26787,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 19
+     "rank": 20
     },
     {
-     "quality": 72.7,
+     "quality": 72.8,
      "id": "moonshotai/kimi-k3.1-pro@max",
      "name": "Kimi K3.1 Pro (Max)",
      "lab": "Moonshot AI",
      "open_weights": true,
-     "score": 71.4,
+     "score": 71.5,
      "coverage": 0.88,
      "price": 2.225,
      "price_unit": "usd_per_mtok",
@@ -26790,7 +26813,7 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 20
+     "rank": 21
     },
     {
      "quality": 75.8,
@@ -26814,15 +26837,15 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 21
+     "rank": 22
     },
     {
-     "quality": 70.8,
+     "quality": 71.0,
      "id": "anthropic/claude-opus-5@high",
      "name": "Claude Opus 5 (High)",
      "lab": "Anthropic",
      "open_weights": false,
-     "score": 69.6,
+     "score": 69.7,
      "coverage": 0.88,
      "price": 10.0,
      "price_unit": "usd_per_mtok",
@@ -26840,7 +26863,7 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 22
+     "rank": 23
     },
     {
      "quality": 73.9,
@@ -26867,15 +26890,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 23
+     "rank": 24
     },
     {
-     "quality": 70.4,
+     "quality": 70.6,
      "id": "openai/gpt-6-sol@max",
      "name": "GPT-6 Sol (Max)",
      "lab": "OpenAI",
      "open_weights": false,
-     "score": 69.1,
+     "score": 69.3,
      "coverage": 0.88,
      "price": 4.0,
      "price_unit": "usd_per_mtok",
@@ -26886,22 +26909,22 @@
       "openrouter"
      ],
      "basis": {
-      "arena.webdev": 60,
+      "arena.webdev": 61,
       "arena.coding": 84,
       "epoch.eci": 83,
       "arena.math": 71
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 24
+     "rank": 25
     },
     {
-     "quality": 70.3,
+     "quality": 70.5,
      "id": "meta/muse-wonder@max",
      "name": "Muse Wonder (Max)",
      "lab": "Meta",
      "open_weights": false,
-     "score": 69.1,
+     "score": 69.2,
      "coverage": 0.88,
      "price": 8.0,
      "price_unit": "usd_per_mtok",
@@ -26919,15 +26942,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 25
+     "rank": 26
     },
     {
-     "quality": 70.0,
+     "quality": 70.2,
      "id": "moonshotai/kimi-k3@max",
      "name": "Kimi K3 (Max)",
      "lab": "Moonshot AI",
      "open_weights": true,
-     "score": 68.8,
+     "score": 68.9,
      "coverage": 0.88,
      "price": 4.119,
      "price_unit": "usd_per_mtok",
@@ -26945,41 +26968,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 26
+     "rank": 27
     },
     {
-     "quality": 69.9,
+     "quality": 70.1,
      "id": "qwen/qwen3.8-max-0902",
      "name": "Qwen3.8 Max (0902)",
      "lab": "Alibaba (Qwen)",
      "open_weights": false,
-     "score": 68.7,
-     "coverage": 0.88,
-     "price": 3.0,
-     "price_unit": "usd_per_mtok",
-     "task_cost": null,
-     "context": 1000000,
-     "openrouter": "qwen/qwen3.8-max-0902",
-     "access": [
-      "openrouter"
-     ],
-     "basis": {
-      "arena.webdev": 60,
-      "arena.coding": 85,
-      "epoch.eci": 74,
-      "arena.math": 83
-     },
-     "pickable": true,
-     "unreleased": false,
-     "rank": 27
-    },
-    {
-     "quality": 69.9,
-     "id": "qwen/qwen3.8-max-0902@xhigh",
-     "name": "Qwen3.8 Max (xHigh)",
-     "lab": "Alibaba (Qwen)",
-     "open_weights": false,
-     "score": 68.7,
+     "score": 68.8,
      "coverage": 0.88,
      "price": 3.0,
      "price_unit": "usd_per_mtok",
@@ -27000,12 +26997,38 @@
      "rank": 28
     },
     {
-     "quality": 69.3,
+     "quality": 70.1,
+     "id": "qwen/qwen3.8-max-0902@xhigh",
+     "name": "Qwen3.8 Max (xHigh)",
+     "lab": "Alibaba (Qwen)",
+     "open_weights": false,
+     "score": 68.8,
+     "coverage": 0.88,
+     "price": 3.0,
+     "price_unit": "usd_per_mtok",
+     "task_cost": null,
+     "context": 1000000,
+     "openrouter": "qwen/qwen3.8-max-0902",
+     "access": [
+      "openrouter"
+     ],
+     "basis": {
+      "arena.webdev": 60,
+      "arena.coding": 85,
+      "epoch.eci": 74,
+      "arena.math": 83
+     },
+     "pickable": true,
+     "unreleased": false,
+     "rank": 29
+    },
+    {
+     "quality": 69.4,
      "id": "meta/muse-spark-1.3@max",
      "name": "Muse Spark 1.3 (Max)",
      "lab": "Meta",
      "open_weights": false,
-     "score": 68.1,
+     "score": 68.2,
      "coverage": 0.88,
      "price": 2.0,
      "price_unit": "usd_per_mtok",
@@ -27023,15 +27046,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 29
+     "rank": 30
     },
     {
-     "quality": 68.5,
+     "quality": 68.7,
      "id": "minimax/minimax-m4",
      "name": "MiniMax M4",
      "lab": "MiniMax",
      "open_weights": false,
-     "score": 67.3,
+     "score": 67.5,
      "coverage": 0.88,
      "price": 1.375,
      "price_unit": "usd_per_mtok",
@@ -27049,15 +27072,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 30
+     "rank": 31
     },
     {
-     "quality": 67.2,
+     "quality": 67.4,
      "id": "xiaomi/mimo-v2.6-pro",
      "name": "MiMo-V2.6-Pro",
      "lab": "Xiaomi",
      "open_weights": true,
-     "score": 66.1,
+     "score": 66.2,
      "coverage": 0.88,
      "price": 0.5437,
      "price_unit": "usd_per_mtok",
@@ -27068,22 +27091,22 @@
       "openrouter"
      ],
      "basis": {
-      "arena.webdev": 53,
+      "arena.webdev": 54,
       "arena.coding": 88,
       "epoch.eci": 75,
       "arena.math": 78
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 31
+     "rank": 32
     },
     {
-     "quality": 66.5,
+     "quality": 66.6,
      "id": "thinkingmachines/inkling-2-small",
      "name": "Inkling 2 Small",
      "lab": "Thinking Machines",
      "open_weights": true,
-     "score": 65.9,
+     "score": 66.0,
      "coverage": 0.94,
      "price": 0.5175,
      "price_unit": "usd_per_mtok",
@@ -27101,15 +27124,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 32
+     "rank": 33
     },
     {
-     "quality": 65.8,
+     "quality": 65.9,
      "id": "anthropic/claude-opus-4.7@high",
      "name": "Claude Opus 4.7 (High)",
      "lab": "Anthropic",
      "open_weights": false,
-     "score": 65.8,
+     "score": 65.9,
      "coverage": 1.0,
      "price": 10.0,
      "price_unit": "usd_per_mtok",
@@ -27128,15 +27151,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 33
+     "rank": 34
     },
     {
-     "quality": 66.9,
+     "quality": 67.0,
      "id": "openai/gpt-5.6-sol@xhigh",
      "name": "GPT-5.6 Sol (xHigh)",
      "lab": "OpenAI",
      "open_weights": false,
-     "score": 65.7,
+     "score": 65.8,
      "coverage": 0.88,
      "price": 12.375,
      "price_unit": "usd_per_mtok",
@@ -27154,15 +27177,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 34
+     "rank": 35
     },
     {
-     "quality": 69.8,
+     "quality": 70.0,
      "id": "anthropic/claude-sonnet-5.5@high",
      "name": "Claude Sonnet 5.5 (High)",
      "lab": "Anthropic",
      "open_weights": false,
-     "score": 65.5,
+     "score": 65.7,
      "coverage": 0.59,
      "price": 4.0,
      "price_unit": "usd_per_mtok",
@@ -27178,15 +27201,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 35
+     "rank": 36
     },
     {
-     "quality": 65.2,
+     "quality": 65.3,
      "id": "anthropic/claude-opus-4.7",
      "name": "Claude Opus 4.7",
      "lab": "Anthropic",
      "open_weights": false,
-     "score": 65.2,
+     "score": 65.3,
      "coverage": 1.0,
      "price": 10.0,
      "price_unit": "usd_per_mtok",
@@ -27197,34 +27220,7 @@
       "openrouter"
      ],
      "basis": {
-      "arena.webdev": 42,
-      "arena.coding": 90,
-      "llmstats.frontend_development": 90,
-      "epoch.eci": 74,
-      "arena.math": 80
-     },
-     "pickable": true,
-     "unreleased": false,
-     "rank": 36
-    },
-    {
-     "quality": 65.2,
-     "id": "anthropic/claude-opus-4.7@max",
-     "name": "Claude Opus 4.7 (Max)",
-     "lab": "Anthropic",
-     "open_weights": false,
-     "score": 65.2,
-     "coverage": 1.0,
-     "price": 10.0,
-     "price_unit": "usd_per_mtok",
-     "task_cost": null,
-     "context": 1000000,
-     "openrouter": "anthropic/claude-opus-4.7",
-     "access": [
-      "openrouter"
-     ],
-     "basis": {
-      "arena.webdev": 42,
+      "arena.webdev": 43,
       "arena.coding": 90,
       "llmstats.frontend_development": 90,
       "epoch.eci": 74,
@@ -27235,12 +27231,39 @@
      "rank": 37
     },
     {
-     "quality": 65.1,
+     "quality": 65.3,
+     "id": "anthropic/claude-opus-4.7@max",
+     "name": "Claude Opus 4.7 (Max)",
+     "lab": "Anthropic",
+     "open_weights": false,
+     "score": 65.3,
+     "coverage": 1.0,
+     "price": 10.0,
+     "price_unit": "usd_per_mtok",
+     "task_cost": null,
+     "context": 1000000,
+     "openrouter": "anthropic/claude-opus-4.7",
+     "access": [
+      "openrouter"
+     ],
+     "basis": {
+      "arena.webdev": 43,
+      "arena.coding": 90,
+      "llmstats.frontend_development": 90,
+      "epoch.eci": 74,
+      "arena.math": 80
+     },
+     "pickable": true,
+     "unreleased": false,
+     "rank": 38
+    },
+    {
+     "quality": 65.2,
      "id": "anthropic/claude-opus-4.8@high",
      "name": "Claude Opus 4.8 (High)",
      "lab": "Anthropic",
      "open_weights": false,
-     "score": 65.1,
+     "score": 65.2,
      "coverage": 1.0,
      "price": 10.0,
      "price_unit": "usd_per_mtok",
@@ -27259,15 +27282,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 38
+     "rank": 39
     },
     {
-     "quality": 65.5,
+     "quality": 65.6,
      "id": "z-ai/glm-5.3@max",
      "name": "GLM 5.3 (Max)",
      "lab": "Zhipu (Z.ai)",
      "open_weights": true,
-     "score": 64.3,
+     "score": 64.4,
      "coverage": 0.88,
      "price": 0.4466,
      "price_unit": "usd_per_mtok",
@@ -27282,32 +27305,6 @@
       "arena.coding": 84,
       "epoch.eci": 74,
       "arena.math": 82
-     },
-     "pickable": true,
-     "unreleased": false,
-     "rank": 39
-    },
-    {
-     "quality": 69.0,
-     "id": "deepseek/deepseek-v4-flash",
-     "name": "DeepSeek V4 Flash 0423",
-     "lab": "DeepSeek",
-     "open_weights": true,
-     "score": 64.2,
-     "coverage": 0.53,
-     "price": 0.1125,
-     "price_unit": "usd_per_mtok",
-     "task_cost": null,
-     "context": 1048576,
-     "openrouter": "deepseek/deepseek-v4-flash",
-     "access": [
-      "openrouter"
-     ],
-     "basis": {
-      "arena.coding": 74,
-      "llmstats.frontend_development": 69,
-      "epoch.eci": 61,
-      "arena.math": 65
      },
      "pickable": true,
      "unreleased": false,
@@ -27328,12 +27325,12 @@
     },
     {
      "lab": "Anthropic",
-     "id": "anthropic/claude-opus-5.6@high",
-     "name": "Claude Opus 5.6 (High)",
-     "score": 85.0,
+     "id": "anthropic/claude-opus-5.6@max",
+     "name": "Claude Opus 5.6 (Max)",
+     "score": 91.4,
      "rank": 2,
      "place": 2,
-     "of_best": 87,
+     "of_best": 94,
      "price": 8.0,
      "price_unit": "usd_per_mtok"
     },
@@ -27341,9 +27338,9 @@
      "lab": "Google",
      "id": "google/gemini-4-neon@xhigh",
      "name": "Gemini 4 Neon (xHigh)",
-     "score": 80.4,
-     "rank": 3,
-     "place": 3,
+     "score": 80.5,
+     "rank": 4,
+     "place": 4,
      "of_best": 82,
      "price": 6.0,
      "price_unit": "usd_per_mtok"
@@ -27352,9 +27349,9 @@
      "lab": "Moonshot AI",
      "id": "moonshotai/kimi-k3.2-flash@max",
      "name": "Kimi K3.2 Flash (Max)",
-     "score": 73.5,
-     "rank": 15,
-     "place": 15,
+     "score": 73.6,
+     "rank": 16,
+     "place": 16,
      "of_best": 75,
      "price": 0.525,
      "price_unit": "usd_per_mtok"
@@ -27364,8 +27361,8 @@
      "id": "qwen/qwen3.7-plus",
      "name": "Qwen3.7 Plus",
      "score": 69.3,
-     "rank": 23,
-     "place": 22,
+     "rank": 24,
+     "place": 23,
      "of_best": 71,
      "price": 0.56,
      "price_unit": "usd_per_mtok"
@@ -27374,9 +27371,9 @@
      "lab": "Meta",
      "id": "meta/muse-wonder@max",
      "name": "Muse Wonder (Max)",
-     "score": 69.1,
-     "rank": 25,
-     "place": 24,
+     "score": 69.2,
+     "rank": 26,
+     "place": 25,
      "of_best": 71,
      "price": 8.0,
      "price_unit": "usd_per_mtok"
@@ -27385,9 +27382,9 @@
      "lab": "MiniMax",
      "id": "minimax/minimax-m4",
      "name": "MiniMax M4",
-     "score": 67.3,
-     "rank": 30,
-     "place": 29,
+     "score": 67.5,
+     "rank": 31,
+     "place": 30,
      "of_best": 69,
      "price": 1.375,
      "price_unit": "usd_per_mtok"
@@ -27396,9 +27393,9 @@
      "lab": "Xiaomi",
      "id": "xiaomi/mimo-v2.6-pro",
      "name": "MiMo-V2.6-Pro",
-     "score": 66.1,
-     "rank": 31,
-     "place": 30,
+     "score": 66.2,
+     "rank": 32,
+     "place": 31,
      "of_best": 68,
      "price": 0.5437,
      "price_unit": "usd_per_mtok"
@@ -27407,10 +27404,10 @@
      "lab": "Thinking Machines",
      "id": "thinkingmachines/inkling-2-small",
      "name": "Inkling 2 Small",
-     "score": 65.9,
-     "rank": 32,
-     "place": 31,
-     "of_best": 67,
+     "score": 66.0,
+     "rank": 33,
+     "place": 32,
+     "of_best": 68,
      "price": 0.5175,
      "price_unit": "usd_per_mtok"
     },
@@ -27418,9 +27415,9 @@
      "lab": "Zhipu (Z.ai)",
      "id": "z-ai/glm-5.3@max",
      "name": "GLM 5.3 (Max)",
-     "score": 64.3,
-     "rank": 39,
-     "place": 38,
+     "score": 64.4,
+     "rank": 40,
+     "place": 39,
      "of_best": 66,
      "price": 0.4466,
      "price_unit": "usd_per_mtok"
@@ -27430,8 +27427,8 @@
      "id": "deepseek/deepseek-v4-flash",
      "name": "DeepSeek V4 Flash 0423",
      "score": 64.2,
-     "rank": 40,
-     "place": 39,
+     "rank": 41,
+     "place": 40,
      "of_best": 66,
      "price": 0.1125,
      "price_unit": "usd_per_mtok"
@@ -27440,9 +27437,9 @@
      "lab": "SpaceXSI",
      "id": "x-ai/grok-4.7@xhigh",
      "name": "Grok 4.7 (xHigh)",
-     "score": 63.3,
-     "rank": 43,
-     "place": 42,
+     "score": 63.4,
+     "rank": 44,
+     "place": 43,
      "of_best": 65,
      "price": 3.0,
      "price_unit": "usd_per_mtok"
@@ -27452,8 +27449,8 @@
      "id": "mistralai/mistral-5-flash@max",
      "name": "Mistral 5 Flash (Max)",
      "score": 62.4,
-     "rank": 53,
-     "place": 51,
+     "rank": 54,
+     "place": 52,
      "of_best": 64,
      "price": 0.123,
      "price_unit": "usd_per_mtok"
@@ -27462,9 +27459,9 @@
      "lab": "StepFun",
      "id": "stepfun/step-5@high",
      "name": "Step 5 (High)",
-     "score": 56.7,
-     "rank": 85,
-     "place": 81,
+     "score": 56.9,
+     "rank": 86,
+     "place": 82,
      "of_best": 58,
      "price": 1.425,
      "price_unit": "usd_per_mtok"
@@ -27473,9 +27470,9 @@
      "lab": "Reflection",
      "id": "reflection/beam-1.0-501b-a23b",
      "name": "Beam 1.0 501B A23B",
-     "score": 43.7,
-     "rank": 160,
-     "place": 133,
+     "score": 43.8,
+     "rank": 161,
+     "place": 134,
      "of_best": 45,
      "price": 0.1937,
      "price_unit": "usd_per_mtok"
@@ -27484,9 +27481,9 @@
      "lab": "Upstage",
      "id": "upstage/solar-pro4",
      "name": "Solar Pro 4",
-     "score": 34.1,
-     "rank": 195,
-     "place": 159,
+     "score": 34.2,
+     "rank": 196,
+     "place": 160,
      "of_best": 35,
      "price": 0.2625,
      "price_unit": "usd_per_mtok"
@@ -27506,10 +27503,10 @@
      ]
     },
     "value": {
-     "id": "anthropic/claude-opus-5.6@high",
-     "name": "Claude Opus 5.6 (High)",
+     "id": "anthropic/claude-opus-5.6@max",
+     "name": "Claude Opus 5.6 (Max)",
      "lab": "Anthropic",
-     "score": 85.0,
+     "score": 91.4,
      "price": 8.0,
      "price_unit": "usd_per_mtok",
      "openrouter": "anthropic/claude-opus-5.6",
@@ -27521,7 +27518,7 @@
      "id": "moonshotai/kimi-k3.2-flash@max",
      "name": "Kimi K3.2 Flash (Max)",
      "lab": "Moonshot AI",
-     "score": 73.5,
+     "score": 73.6,
      "price": 0.525,
      "price_unit": "usd_per_mtok",
      "openrouter": "moonshotai/kimi-k3.2-flash",
@@ -27533,7 +27530,7 @@
      "id": "moonshotai/kimi-k3.1-pro@max",
      "name": "Kimi K3.1 Pro (Max)",
      "lab": "Moonshot AI",
-     "score": 71.4,
+     "score": 71.5,
      "price": 2.225,
      "price_unit": "usd_per_mtok",
      "openrouter": "moonshotai/kimi-k3.1-pro",
@@ -27542,10 +27539,10 @@
      ]
     },
     "rival": {
-     "id": "anthropic/claude-opus-5.6@high",
-     "name": "Claude Opus 5.6 (High)",
+     "id": "anthropic/claude-opus-5.6@max",
+     "name": "Claude Opus 5.6 (Max)",
      "lab": "Anthropic",
-     "score": 85.0,
+     "score": 91.4,
      "price": 8.0,
      "price_unit": "usd_per_mtok",
      "openrouter": "anthropic/claude-opus-5.6",
@@ -27560,7 +27557,7 @@
     "unit": "M",
     "saves_pct": 73
    },
-   "median_price": 2.21875
+   "median_price": 2.225
   },
   "agentic": {
    "title": "Tool use and multi-step agents",
@@ -27652,7 +27649,7 @@
      "rank": 2
     },
     {
-     "quality": 90.2,
+     "quality": 90.1,
      "id": "anthropic/claude-opus-5.6@high",
      "name": "Claude Opus 5.6 (High)",
      "lab": "Anthropic",
@@ -27677,7 +27674,7 @@
      "rank": 3
     },
     {
-     "quality": 87.6,
+     "quality": 87.5,
      "id": "anthropic/claude-opus-5.5@max",
      "name": "Claude Opus 5.5 (Max)",
      "lab": "Anthropic",
@@ -27732,7 +27729,7 @@
      "name": "Claude Sonnet 5.6 (Max)",
      "lab": "Anthropic",
      "open_weights": false,
-     "score": 78.9,
+     "score": 78.8,
      "coverage": 0.7,
      "price": 4.0,
      "price_unit": "usd_per_mtok",
@@ -27744,7 +27741,7 @@
      ],
      "basis": {
       "arena.agent": 81,
-      "llmstats.tool_calling": 81,
+      "llmstats.tool_calling": 80,
       "llmstats.agents": 94
      },
      "pickable": true,
@@ -27752,12 +27749,12 @@
      "rank": 6
     },
     {
-     "quality": 80.0,
+     "quality": 79.9,
      "id": "openai/gpt-6.3-astra@medium",
      "name": "GPT-6.3 Astra (Medium)",
      "lab": "OpenAI",
      "open_weights": false,
-     "score": 76.4,
+     "score": 76.3,
      "coverage": 0.7,
      "price": 16.0,
      "price_unit": "usd_per_mtok",
@@ -27782,7 +27779,7 @@
      "name": "Claude Sonnet 5.5 (Max)",
      "lab": "Anthropic",
      "open_weights": false,
-     "score": 75.5,
+     "score": 75.4,
      "coverage": 0.7,
      "price": 4.0,
      "price_unit": "usd_per_mtok",
@@ -27807,7 +27804,7 @@
      "name": "Gemini 4 Carbon (High)",
      "lab": "Google",
      "open_weights": false,
-     "score": 74.9,
+     "score": 74.8,
      "coverage": 0.7,
      "price": 8.0,
      "price_unit": "usd_per_mtok",
@@ -27877,12 +27874,12 @@
      "rank": 11
     },
     {
-     "quality": 74.4,
+     "quality": 74.3,
      "id": "meta/muse-spark-1.1@xhigh",
      "name": "Muse Spark 1.1 (xHigh)",
      "lab": "Meta",
      "open_weights": false,
-     "score": 71.1,
+     "score": 71.0,
      "coverage": 0.7,
      "price": 2.0,
      "price_unit": "usd_per_mtok",
@@ -27910,7 +27907,7 @@
      "name": "GPT-6 Astra (Max)",
      "lab": "OpenAI",
      "open_weights": false,
-     "score": 71.0,
+     "score": 70.9,
      "coverage": 0.75,
      "price": 20.0,
      "price_unit": "usd_per_mtok",
@@ -27956,7 +27953,7 @@
      "rank": 14
     },
     {
-     "quality": 68.5,
+     "quality": 68.4,
      "id": "anthropic/claude-opus-4.8@max",
      "name": "Claude Opus 4.8 (Max)",
      "lab": "Anthropic",
@@ -27985,7 +27982,7 @@
      "rank": 15
     },
     {
-     "quality": 68.2,
+     "quality": 68.1,
      "id": "anthropic/claude-sonnet-5.5@high",
      "name": "Claude Sonnet 5.5 (High)",
      "lab": "Anthropic",
@@ -28010,12 +28007,12 @@
      "rank": 16
     },
     {
-     "quality": 67.3,
+     "quality": 67.2,
      "id": "google/gemini-4-hydrogen@xhigh",
      "name": "Gemini 4 Hydrogen (xHigh)",
      "lab": "Google",
      "open_weights": false,
-     "score": 64.3,
+     "score": 64.2,
      "coverage": 0.7,
      "price": 3.0,
      "price_unit": "usd_per_mtok",
@@ -28052,7 +28049,7 @@
      ],
      "basis": {
       "arena.agent": 48,
-      "llmstats.tool_calling": 63,
+      "llmstats.tool_calling": 62,
       "llmstats.agents": 74,
       "tau2.banking": 85,
       "llmstats.browsecomp": 95
@@ -28087,7 +28084,7 @@
      "rank": 19
     },
     {
-     "quality": 65.9,
+     "quality": 65.8,
      "id": "openai/gpt-5.5@xhigh",
      "name": "GPT-5.5 (xHigh)",
      "lab": "OpenAI",
@@ -28133,7 +28130,7 @@
      ],
      "basis": {
       "arena.agent": 55,
-      "llmstats.tool_calling": 81,
+      "llmstats.tool_calling": 80,
       "llmstats.agents": 81
      },
      "pickable": true,
@@ -28141,12 +28138,12 @@
      "rank": 21
     },
     {
-     "quality": 65.7,
+     "quality": 65.6,
      "id": "anthropic/claude-fable-5.1@max",
      "name": "Claude Fable 5.1 (Max)",
      "lab": "Anthropic",
      "open_weights": false,
-     "score": 62.7,
+     "score": 62.6,
      "coverage": 0.7,
      "price": 20.0,
      "price_unit": "usd_per_mtok",
@@ -28183,7 +28180,7 @@
      ],
      "basis": {
       "arena.agent": 28,
-      "llmstats.tool_calling": 73,
+      "llmstats.tool_calling": 72,
       "llmstats.agents": 67,
       "tau2.banking": 100,
       "llmstats.toolathlon": 85,
@@ -28199,7 +28196,7 @@
      "name": "GPT-6.2 Sol (Max)",
      "lab": "OpenAI",
      "open_weights": false,
-     "score": 62.3,
+     "score": 62.2,
      "coverage": 0.7,
      "price": 4.0,
      "price_unit": "usd_per_mtok",
@@ -28211,7 +28208,7 @@
      ],
      "basis": {
       "arena.agent": 53,
-      "llmstats.tool_calling": 83,
+      "llmstats.tool_calling": 82,
       "llmstats.agents": 78
      },
      "pickable": true,
@@ -28219,12 +28216,12 @@
      "rank": 24
     },
     {
-     "quality": 66.3,
+     "quality": 66.2,
      "id": "anthropic/claude-fable-5@max",
      "name": "Claude Fable 5 (Max)",
      "lab": "Anthropic",
      "open_weights": false,
-     "score": 61.8,
+     "score": 61.7,
      "coverage": 0.55,
      "price": 20.0,
      "price_unit": "usd_per_mtok",
@@ -28273,12 +28270,12 @@
      "rank": 26
     },
     {
-     "quality": 62.5,
+     "quality": 62.4,
      "id": "anthropic/claude-opus-4.7@max",
      "name": "Claude Opus 4.7 (Max)",
      "lab": "Anthropic",
      "open_weights": false,
-     "score": 59.5,
+     "score": 59.4,
      "coverage": 0.68,
      "price": 10.0,
      "price_unit": "usd_per_mtok",
@@ -28301,12 +28298,12 @@
      "rank": 27
     },
     {
-     "quality": 63.3,
+     "quality": 63.1,
      "id": "x-ai/grok-4.5@high",
      "name": "Grok 4.5 (High)",
      "lab": "SpaceXSI",
      "open_weights": false,
-     "score": 58.5,
+     "score": 58.4,
      "coverage": 0.5,
      "price": 3.0,
      "price_unit": "usd_per_mtok",
@@ -28317,38 +28314,13 @@
       "openrouter"
      ],
      "basis": {
-      "llmstats.tool_calling": 50,
+      "llmstats.tool_calling": 49,
       "llmstats.agents": 51,
       "tau2.banking": 83
      },
      "pickable": true,
      "unreleased": false,
      "rank": 28
-    },
-    {
-     "quality": 59.7,
-     "id": "openai/gpt-6.1-sol@max",
-     "name": "GPT-6.1 Sol (Max)",
-     "lab": "OpenAI",
-     "open_weights": false,
-     "score": 57.0,
-     "coverage": 0.7,
-     "price": 4.0,
-     "price_unit": "usd_per_mtok",
-     "task_cost": null,
-     "context": 1050000,
-     "openrouter": "openai/gpt-6.1-sol",
-     "access": [
-      "openrouter"
-     ],
-     "basis": {
-      "arena.agent": 57,
-      "llmstats.tool_calling": 59,
-      "llmstats.agents": 71
-     },
-     "pickable": true,
-     "unreleased": false,
-     "rank": 29
     },
     {
      "quality": 57.0,
@@ -28377,15 +28349,40 @@
      },
      "pickable": true,
      "unreleased": false,
+     "rank": 29
+    },
+    {
+     "quality": 59.6,
+     "id": "openai/gpt-6.1-sol@max",
+     "name": "GPT-6.1 Sol (Max)",
+     "lab": "OpenAI",
+     "open_weights": false,
+     "score": 56.9,
+     "coverage": 0.7,
+     "price": 4.0,
+     "price_unit": "usd_per_mtok",
+     "task_cost": null,
+     "context": 1050000,
+     "openrouter": "openai/gpt-6.1-sol",
+     "access": [
+      "openrouter"
+     ],
+     "basis": {
+      "arena.agent": 57,
+      "llmstats.tool_calling": 58,
+      "llmstats.agents": 71
+     },
+     "pickable": true,
+     "unreleased": false,
      "rank": 30
     },
     {
-     "quality": 57.5,
+     "quality": 57.4,
      "id": "tencent/hy4",
      "name": "Hy4",
      "lab": "Tencent",
      "open_weights": true,
-     "score": 56.2,
+     "score": 56.1,
      "coverage": 0.85,
      "price": 0.6254,
      "price_unit": "usd_per_mtok",
@@ -28397,7 +28394,7 @@
      ],
      "basis": {
       "arena.agent": 38,
-      "llmstats.tool_calling": 72,
+      "llmstats.tool_calling": 71,
       "llmstats.agents": 65,
       "llmstats.toolathlon": 89,
       "llmstats.mcp_atlas": 83
@@ -28412,7 +28409,7 @@
      "name": "Kimi K3.1 Pro (Max)",
      "lab": "Moonshot AI",
      "open_weights": true,
-     "score": 56.1,
+     "score": 56.0,
      "coverage": 0.75,
      "price": 2.225,
      "price_unit": "usd_per_mtok",
@@ -28433,12 +28430,12 @@
      "rank": 32
     },
     {
-     "quality": 58.0,
+     "quality": 57.9,
      "id": "moonshotai/kimi-k3.2-flash@max",
      "name": "Kimi K3.2 Flash (Max)",
      "lab": "Moonshot AI",
      "open_weights": false,
-     "score": 55.4,
+     "score": 55.3,
      "coverage": 0.7,
      "price": 0.525,
      "price_unit": "usd_per_mtok",
@@ -28458,12 +28455,12 @@
      "rank": 33
     },
     {
-     "quality": 57.9,
+     "quality": 57.8,
      "id": "openai/gpt-6.1-terra@medium",
      "name": "GPT-6.1 Terra (Medium)",
      "lab": "OpenAI",
      "open_weights": false,
-     "score": 55.3,
+     "score": 55.2,
      "coverage": 0.7,
      "price": 2.0,
      "price_unit": "usd_per_mtok",
@@ -28483,12 +28480,12 @@
      "rank": 34
     },
     {
-     "quality": 56.0,
+     "quality": 55.9,
      "id": "anthropic/claude-fable-5@high",
      "name": "Claude Fable 5 (High)",
      "lab": "Anthropic",
      "open_weights": false,
-     "score": 53.9,
+     "score": 53.8,
      "coverage": 0.75,
      "price": 20.0,
      "price_unit": "usd_per_mtok",
@@ -28509,12 +28506,12 @@
      "rank": 35
     },
     {
-     "quality": 55.9,
+     "quality": 55.8,
      "id": "openai/gpt-5.4@xhigh",
      "name": "GPT-5.4 (xHigh)",
      "lab": "OpenAI",
      "open_weights": false,
-     "score": 53.8,
+     "score": 53.7,
      "coverage": 0.75,
      "price": 5.625,
      "price_unit": "usd_per_mtok",
@@ -28538,12 +28535,12 @@
      "rank": 36
     },
     {
-     "quality": 55.5,
+     "quality": 55.4,
      "id": "openai/gpt-6.1-sol@medium",
      "name": "GPT-6.1 Sol (Medium)",
      "lab": "OpenAI",
      "open_weights": false,
-     "score": 53.0,
+     "score": 52.9,
      "coverage": 0.7,
      "price": 4.0,
      "price_unit": "usd_per_mtok",
@@ -28555,7 +28552,7 @@
      ],
      "basis": {
       "arena.agent": 50,
-      "llmstats.tool_calling": 59,
+      "llmstats.tool_calling": 58,
       "llmstats.agents": 71
      },
      "pickable": true,
@@ -28563,12 +28560,12 @@
      "rank": 37
     },
     {
-     "quality": 55.1,
+     "quality": 55.0,
      "id": "minimax/minimax-m4",
      "name": "MiniMax M4",
      "lab": "MiniMax",
      "open_weights": false,
-     "score": 52.7,
+     "score": 52.6,
      "coverage": 0.7,
      "price": 1.375,
      "price_unit": "usd_per_mtok",
@@ -28588,7 +28585,7 @@
      "rank": 38
     },
     {
-     "quality": 54.4,
+     "quality": 54.3,
      "id": "qwen/qwen4-max@xhigh",
      "name": "Qwen4 Max (xHigh)",
      "lab": "Alibaba (Qwen)",
@@ -28605,7 +28602,7 @@
      ],
      "basis": {
       "arena.agent": 42,
-      "llmstats.tool_calling": 70,
+      "llmstats.tool_calling": 69,
       "llmstats.agents": 75
      },
      "pickable": true,
@@ -28630,7 +28627,7 @@
      ],
      "basis": {
       "arena.agent": 28,
-      "llmstats.tool_calling": 73,
+      "llmstats.tool_calling": 72,
       "llmstats.agents": 67,
       "llmstats.toolathlon": 85,
       "llmstats.osworld": 100
@@ -28678,7 +28675,7 @@
      "lab": "Meta",
      "id": "meta/muse-spark-1.1@xhigh",
      "name": "Muse Spark 1.1 (xHigh)",
-     "score": 71.1,
+     "score": 71.0,
      "rank": 12,
      "place": 12,
      "of_best": 76,
@@ -28700,7 +28697,7 @@
      "lab": "SpaceXSI",
      "id": "x-ai/grok-4.5@high",
      "name": "Grok 4.5 (High)",
-     "score": 58.5,
+     "score": 58.4,
      "rank": 28,
      "place": 28,
      "of_best": 62,
@@ -28712,8 +28709,8 @@
      "id": "moonshotai/kimi-k3@max",
      "name": "Kimi K3 (Max)",
      "score": 57.0,
-     "rank": 30,
-     "place": 30,
+     "rank": 29,
+     "place": 29,
      "of_best": 61,
      "price": 4.119,
      "price_unit": "usd_per_mtok"
@@ -28722,7 +28719,7 @@
      "lab": "Tencent",
      "id": "tencent/hy4",
      "name": "Hy4",
-     "score": 56.2,
+     "score": 56.1,
      "rank": 31,
      "place": 31,
      "of_best": 60,
@@ -28733,7 +28730,7 @@
      "lab": "MiniMax",
      "id": "minimax/minimax-m4",
      "name": "MiniMax M4",
-     "score": 52.7,
+     "score": 52.6,
      "rank": 38,
      "place": 38,
      "of_best": 56,
@@ -28755,7 +28752,7 @@
      "lab": "Zhipu (Z.ai)",
      "id": "z-ai/glm-5.3@max",
      "name": "GLM 5.3 (Max)",
-     "score": 49.7,
+     "score": 49.6,
      "rank": 42,
      "place": 42,
      "of_best": 53,
@@ -28777,11 +28774,11 @@
      "lab": "DeepSeek",
      "id": "deepseek/deepseek-v4.1-flash-1214@max",
      "name": "DeepSeek V4.1 Flash (Max)",
-     "score": 48.2,
+     "score": 48.1,
      "rank": 45,
      "place": 45,
      "of_best": 51,
-     "price": 0.0262,
+     "price": 0.525,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -28799,7 +28796,7 @@
      "lab": "StepFun",
      "id": "stepfun/step-5",
      "name": "Step 5",
-     "score": 29.3,
+     "score": 29.2,
      "rank": 84,
      "place": 81,
      "of_best": 31,
@@ -28810,7 +28807,7 @@
      "lab": "Upstage",
      "id": "upstage/solar-pro4",
      "name": "Solar Pro 4",
-     "score": 6.0,
+     "score": 5.9,
      "rank": 97,
      "place": 93,
      "of_best": 6,
@@ -28858,7 +28855,7 @@
      "id": "meta/muse-spark-1.1@xhigh",
      "name": "Muse Spark 1.1 (xHigh)",
      "lab": "Meta",
-     "score": 71.1,
+     "score": 71.0,
      "price": 2.0,
      "price_unit": "usd_per_mtok",
      "openrouter": "meta/muse-spark-1.1",
@@ -29584,7 +29581,7 @@
      "open_weights": true,
      "score": 58.9,
      "coverage": 1.0,
-     "price": 0.0262,
+     "price": 0.525,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -30079,7 +30076,7 @@
      "rank": 25,
      "place": 25,
      "of_best": 63,
-     "price": 0.0262,
+     "price": 0.525,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -30273,12 +30270,12 @@
      "rank": 1
     },
     {
-     "quality": 92.4,
+     "quality": 92.5,
      "id": "google/gemini-4-carbon@high",
      "name": "Gemini 4 Carbon (High)",
      "lab": "Google",
      "open_weights": false,
-     "score": 91.6,
+     "score": 91.7,
      "coverage": 0.94,
      "price": 8.0,
      "price_unit": "usd_per_mtok",
@@ -30326,12 +30323,12 @@
      "rank": 3
     },
     {
-     "quality": 88.4,
+     "quality": 88.5,
      "id": "google/gemini-4-neon@xhigh",
      "name": "Gemini 4 Neon (xHigh)",
      "lab": "Google",
      "open_weights": false,
-     "score": 87.6,
+     "score": 87.7,
      "coverage": 0.94,
      "price": 6.0,
      "price_unit": "usd_per_mtok",
@@ -30344,7 +30341,7 @@
      "basis": {
       "arena.business": 90,
       "arena.writing": 95,
-      "arena.webdev": 73,
+      "arena.webdev": 74,
       "arena.if": 95,
       "arena.expert": 95
      },
@@ -30353,12 +30350,12 @@
      "rank": 4
     },
     {
-     "quality": 87.1,
+     "quality": 87.2,
      "id": "google/gemini-4-argon@high",
      "name": "Gemini 4 Argon (High)",
      "lab": "Google",
      "open_weights": false,
-     "score": 86.3,
+     "score": 86.4,
      "coverage": 0.94,
      "price": 8.0,
      "price_unit": "usd_per_mtok",
@@ -30406,7 +30403,7 @@
      "rank": 6
     },
     {
-     "quality": 84.1,
+     "quality": 84.2,
      "id": "anthropic/claude-fable-5.1@max",
      "name": "Claude Fable 5.1 (Max)",
      "lab": "Anthropic",
@@ -30424,7 +30421,7 @@
      "basis": {
       "arena.business": 87,
       "arena.writing": 89,
-      "arena.webdev": 70,
+      "arena.webdev": 71,
       "arena.if": 90,
       "arena.expert": 90
      },
@@ -30460,6 +30457,33 @@
     },
     {
      "quality": 82.6,
+     "id": "google/gemini-4-hydrogen@xhigh",
+     "name": "Gemini 4 Hydrogen (xHigh)",
+     "lab": "Google",
+     "open_weights": false,
+     "score": 81.9,
+     "coverage": 0.94,
+     "price": 3.0,
+     "price_unit": "usd_per_mtok",
+     "task_cost": null,
+     "context": 1048576,
+     "openrouter": "google/gemini-4-hydrogen",
+     "access": [
+      "openrouter"
+     ],
+     "basis": {
+      "arena.business": 86,
+      "arena.writing": 89,
+      "arena.webdev": 64,
+      "arena.if": 89,
+      "arena.expert": 91
+     },
+     "pickable": true,
+     "unreleased": false,
+     "rank": 9
+    },
+    {
+     "quality": 82.7,
      "id": "google/gemini-helium@xhigh",
      "name": "Gemini Helium (xHigh)",
      "lab": "Google",
@@ -30480,33 +30504,6 @@
       "arena.webdev": 73,
       "arena.if": 86,
       "arena.expert": 88
-     },
-     "pickable": true,
-     "unreleased": false,
-     "rank": 9
-    },
-    {
-     "quality": 82.5,
-     "id": "google/gemini-4-hydrogen@xhigh",
-     "name": "Gemini 4 Hydrogen (xHigh)",
-     "lab": "Google",
-     "open_weights": false,
-     "score": 81.8,
-     "coverage": 0.94,
-     "price": 3.0,
-     "price_unit": "usd_per_mtok",
-     "task_cost": null,
-     "context": 1048576,
-     "openrouter": "google/gemini-4-hydrogen",
-     "access": [
-      "openrouter"
-     ],
-     "basis": {
-      "arena.business": 86,
-      "arena.writing": 89,
-      "arena.webdev": 64,
-      "arena.if": 89,
-      "arena.expert": 91
      },
      "pickable": true,
      "unreleased": false,
@@ -30539,12 +30536,12 @@
      "rank": 11
     },
     {
-     "quality": 82.3,
+     "quality": 82.4,
      "id": "anthropic/claude-fable-5@high",
      "name": "Claude Fable 5 (High)",
      "lab": "Anthropic",
      "open_weights": false,
-     "score": 81.6,
+     "score": 81.7,
      "coverage": 0.94,
      "price": 20.0,
      "price_unit": "usd_per_mtok",
@@ -30566,7 +30563,7 @@
      "rank": 12
     },
     {
-     "quality": 81.8,
+     "quality": 81.9,
      "id": "meta/muse-wonder@max",
      "name": "Muse Wonder (Max)",
      "lab": "Meta",
@@ -30598,7 +30595,7 @@
      "name": "GPT-6 Astra (Max)",
      "lab": "OpenAI",
      "open_weights": false,
-     "score": 80.8,
+     "score": 80.9,
      "coverage": 0.94,
      "price": 20.0,
      "price_unit": "usd_per_mtok",
@@ -30611,7 +30608,7 @@
      "basis": {
       "arena.business": 86,
       "arena.writing": 81,
-      "arena.webdev": 74,
+      "arena.webdev": 75,
       "arena.if": 84,
       "arena.expert": 85
      },
@@ -30620,12 +30617,12 @@
      "rank": 14
     },
     {
-     "quality": 80.7,
+     "quality": 80.8,
      "id": "openai/gpt-6.1-sol@max",
      "name": "GPT-6.1 Sol (Max)",
      "lab": "OpenAI",
      "open_weights": false,
-     "score": 80.0,
+     "score": 80.1,
      "coverage": 0.94,
      "price": 4.0,
      "price_unit": "usd_per_mtok",
@@ -30652,7 +30649,7 @@
      "name": "Claude Sonnet 5.5 (xHigh)",
      "lab": "Anthropic",
      "open_weights": false,
-     "score": 79.9,
+     "score": 80.0,
      "coverage": 0.94,
      "price": 4.0,
      "price_unit": "usd_per_mtok",
@@ -30674,12 +30671,12 @@
      "rank": 16
     },
     {
-     "quality": 80.5,
+     "quality": 80.6,
      "id": "anthropic/claude-opus-5@max",
      "name": "Claude Opus 5 (Max)",
      "lab": "Anthropic",
      "open_weights": false,
-     "score": 79.8,
+     "score": 79.9,
      "coverage": 0.94,
      "price": 10.0,
      "price_unit": "usd_per_mtok",
@@ -30833,12 +30830,12 @@
      "rank": 22
     },
     {
-     "quality": 78.3,
+     "quality": 78.4,
      "id": "qwen/qwen3.8-max-0902",
      "name": "Qwen3.8 Max (0902)",
      "lab": "Alibaba (Qwen)",
      "open_weights": false,
-     "score": 78.3,
+     "score": 78.4,
      "coverage": 1.0,
      "price": 3.0,
      "price_unit": "usd_per_mtok",
@@ -30861,12 +30858,12 @@
      "rank": 23
     },
     {
-     "quality": 78.3,
+     "quality": 78.4,
      "id": "qwen/qwen3.8-max-0902@xhigh",
      "name": "Qwen3.8 Max (xHigh)",
      "lab": "Alibaba (Qwen)",
      "open_weights": false,
-     "score": 78.3,
+     "score": 78.4,
      "coverage": 1.0,
      "price": 3.0,
      "price_unit": "usd_per_mtok",
@@ -30889,12 +30886,12 @@
      "rank": 24
     },
     {
-     "quality": 78.7,
+     "quality": 78.8,
      "id": "anthropic/claude-opus-4.7@high",
      "name": "Claude Opus 4.7 (High)",
      "lab": "Anthropic",
      "open_weights": false,
-     "score": 78.0,
+     "score": 78.1,
      "coverage": 0.94,
      "price": 10.0,
      "price_unit": "usd_per_mtok",
@@ -30916,7 +30913,7 @@
      "rank": 25
     },
     {
-     "quality": 78.4,
+     "quality": 78.5,
      "id": "anthropic/claude-opus-4.6@high",
      "name": "Claude Opus 4.6 (High)",
      "lab": "Anthropic",
@@ -30943,12 +30940,12 @@
      "rank": 26
     },
     {
-     "quality": 78.1,
+     "quality": 78.2,
      "id": "openai/gpt-5.6-sol@xhigh",
      "name": "GPT-5.6 Sol (xHigh)",
      "lab": "OpenAI",
      "open_weights": false,
-     "score": 77.4,
+     "score": 77.5,
      "coverage": 0.94,
      "price": 12.375,
      "price_unit": "usd_per_mtok",
@@ -31069,12 +31066,12 @@
      "rank": 31
     },
     {
-     "quality": 77.7,
+     "quality": 77.8,
      "id": "openai/gpt-6.2-sol@max",
      "name": "GPT-6.2 Sol (Max)",
      "lab": "OpenAI",
      "open_weights": false,
-     "score": 77.0,
+     "score": 77.1,
      "coverage": 0.94,
      "price": 4.0,
      "price_unit": "usd_per_mtok",
@@ -31096,12 +31093,12 @@
      "rank": 32
     },
     {
-     "quality": 77.6,
+     "quality": 77.7,
      "id": "openai/gpt-6.2-astra@max",
      "name": "GPT-6.2 Astra (Max)",
      "lab": "OpenAI",
      "open_weights": false,
-     "score": 76.9,
+     "score": 77.0,
      "coverage": 0.94,
      "price": 16.0,
      "price_unit": "usd_per_mtok",
@@ -31114,7 +31111,7 @@
      "basis": {
       "arena.business": 76,
       "arena.writing": 78,
-      "arena.webdev": 76,
+      "arena.webdev": 77,
       "arena.if": 78,
       "arena.expert": 82
      },
@@ -31152,7 +31149,7 @@
      "name": "Gemini 3.7 Flash (High)",
      "lab": "Google",
      "open_weights": false,
-     "score": 76.5,
+     "score": 76.6,
      "coverage": 0.94,
      "price": 1.5,
      "price_unit": "usd_per_mtok",
@@ -31172,6 +31169,33 @@
      "pickable": true,
      "unreleased": false,
      "rank": 35
+    },
+    {
+     "quality": 76.6,
+     "id": "anthropic/claude-opus-4.7",
+     "name": "Claude Opus 4.7",
+     "lab": "Anthropic",
+     "open_weights": false,
+     "score": 75.9,
+     "coverage": 0.94,
+     "price": 10.0,
+     "price_unit": "usd_per_mtok",
+     "task_cost": null,
+     "context": 1000000,
+     "openrouter": "anthropic/claude-opus-4.7",
+     "access": [
+      "openrouter"
+     ],
+     "basis": {
+      "arena.business": 89,
+      "arena.writing": 85,
+      "arena.webdev": 43,
+      "arena.if": 89,
+      "arena.expert": 90
+     },
+     "pickable": true,
+     "unreleased": false,
+     "rank": 36
     },
     {
      "quality": 76.6,
@@ -31198,7 +31222,7 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 36
+     "rank": 37
     },
     {
      "quality": 76.6,
@@ -31225,7 +31249,34 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 37
+     "rank": 38
+    },
+    {
+     "quality": 76.6,
+     "id": "anthropic/claude-opus-4.7@max",
+     "name": "Claude Opus 4.7 (Max)",
+     "lab": "Anthropic",
+     "open_weights": false,
+     "score": 75.9,
+     "coverage": 0.94,
+     "price": 10.0,
+     "price_unit": "usd_per_mtok",
+     "task_cost": null,
+     "context": 1000000,
+     "openrouter": "anthropic/claude-opus-4.7",
+     "access": [
+      "openrouter"
+     ],
+     "basis": {
+      "arena.business": 89,
+      "arena.writing": 85,
+      "arena.webdev": 43,
+      "arena.if": 89,
+      "arena.expert": 90
+     },
+     "pickable": true,
+     "unreleased": false,
+     "rank": 39
     },
     {
      "quality": 76.6,
@@ -31252,57 +31303,6 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 38
-    },
-    {
-     "quality": 79.4,
-     "id": "arena:ernie-5.1",
-     "name": "ERNIE 5.1",
-     "lab": "Baidu",
-     "open_weights": false,
-     "score": 75.9,
-     "coverage": 0.71,
-     "price": null,
-     "price_unit": "usd_per_mtok",
-     "task_cost": null,
-     "context": null,
-     "openrouter": null,
-     "access": [],
-     "basis": {
-      "arena.business": 84,
-      "arena.writing": 75,
-      "arena.if": 79,
-      "arena.expert": 79
-     },
-     "pickable": false,
-     "unreleased": false,
-     "rank": 39
-    },
-    {
-     "quality": 76.5,
-     "id": "anthropic/claude-opus-4.7",
-     "name": "Claude Opus 4.7",
-     "lab": "Anthropic",
-     "open_weights": false,
-     "score": 75.8,
-     "coverage": 0.94,
-     "price": 10.0,
-     "price_unit": "usd_per_mtok",
-     "task_cost": null,
-     "context": 1000000,
-     "openrouter": "anthropic/claude-opus-4.7",
-     "access": [
-      "openrouter"
-     ],
-     "basis": {
-      "arena.business": 89,
-      "arena.writing": 85,
-      "arena.webdev": 42,
-      "arena.if": 89,
-      "arena.expert": 90
-     },
-     "pickable": true,
-     "unreleased": false,
      "rank": 40
     }
    ],
@@ -31322,7 +31322,7 @@
      "lab": "Google",
      "id": "google/gemini-4-carbon@high",
      "name": "Gemini 4 Carbon (High)",
-     "score": 91.6,
+     "score": 91.7,
      "rank": 2,
      "place": 2,
      "of_best": 93,
@@ -31366,7 +31366,7 @@
      "lab": "Alibaba (Qwen)",
      "id": "qwen/qwen3.8-max-0902",
      "name": "Qwen3.8 Max (0902)",
-     "score": 78.3,
+     "score": 78.4,
      "rank": 23,
      "place": 22,
      "of_best": 80,
@@ -31378,8 +31378,8 @@
      "id": "z-ai/glm-5.3@max",
      "name": "GLM 5.3 (Max)",
      "score": 75.3,
-     "rank": 42,
-     "place": 36,
+     "rank": 43,
+     "place": 37,
      "of_best": 77,
      "price": 0.4466,
      "price_unit": "usd_per_mtok"
@@ -31388,7 +31388,7 @@
      "lab": "MiniMax",
      "id": "minimax/minimax-m4",
      "name": "MiniMax M4",
-     "score": 74.8,
+     "score": 74.9,
      "rank": 45,
      "place": 38,
      "of_best": 76,
@@ -31399,9 +31399,9 @@
      "lab": "Xiaomi",
      "id": "xiaomi/mimo-v2.6-pro",
      "name": "MiMo-V2.6-Pro",
-     "score": 73.7,
-     "rank": 49,
-     "place": 41,
+     "score": 73.8,
+     "rank": 47,
+     "place": 40,
      "of_best": 75,
      "price": 0.5437,
      "price_unit": "usd_per_mtok"
@@ -31422,8 +31422,8 @@
      "id": "stepfun/step-5",
      "name": "Step 5",
      "score": 72.7,
-     "rank": 52,
-     "place": 44,
+     "rank": 54,
+     "place": 46,
      "of_best": 74,
      "price": 1.425,
      "price_unit": "usd_per_mtok"
@@ -31436,7 +31436,7 @@
      "rank": 68,
      "place": 56,
      "of_best": 72,
-     "price": 1.0442,
+     "price": 1.625,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -31487,7 +31487,7 @@
      "lab": "Upstage",
      "id": "upstage/solar-pro4",
      "name": "Solar Pro 4",
-     "score": 46.1,
+     "score": 46.2,
      "rank": 258,
      "place": 176,
      "of_best": 47,
@@ -31534,7 +31534,7 @@
      "id": "google/gemini-4-carbon@high",
      "name": "Gemini 4 Carbon (High)",
      "lab": "Google",
-     "score": 91.6,
+     "score": 91.7,
      "price": 8.0,
      "price_unit": "usd_per_mtok",
      "openrouter": "google/gemini-4-carbon",
@@ -31570,7 +31570,7 @@
      "id": "google/gemini-4-carbon@high",
      "name": "Gemini 4 Carbon (High)",
      "lab": "Google",
-     "score": 91.6,
+     "score": 91.7,
      "price": 8.0,
      "price_unit": "usd_per_mtok",
      "openrouter": "google/gemini-4-carbon",
@@ -31585,7 +31585,7 @@
     "unit": "M",
     "saves_pct": 73
    },
-   "median_price": 1.5
+   "median_price": 1.5625
   },
   "image-gen": {
    "title": "Image generation",
@@ -37826,7 +37826,7 @@
     "x.tps": 1.0,
     "arena.if": 1.0
    },
-   "ranked": 380,
+   "ranked": 381,
    "top": [
     {
      "quality": 78.4,
@@ -37921,54 +37921,6 @@
      "rank": 4
     },
     {
-     "quality": 78.1,
-     "id": "deepseek/deepseek-v4.1-flash-1214",
-     "name": "DeepSeek V4.1 Flash 1214",
-     "lab": "DeepSeek",
-     "open_weights": true,
-     "score": 64.5,
-     "coverage": 0.67,
-     "price": 0.0262,
-     "price_unit": "usd_per_mtok",
-     "task_cost": null,
-     "context": 1048576,
-     "openrouter": "deepseek/deepseek-v4.1-flash-1214",
-     "access": [
-      "openrouter"
-     ],
-     "basis": {
-      "epoch.eci": 78,
-      "x.price": 65
-     },
-     "pickable": true,
-     "unreleased": false,
-     "rank": 5
-    },
-    {
-     "quality": 78.1,
-     "id": "deepseek/deepseek-v4.1-flash-1214@max",
-     "name": "DeepSeek V4.1 Flash (Max)",
-     "lab": "DeepSeek",
-     "open_weights": true,
-     "score": 64.5,
-     "coverage": 0.67,
-     "price": 0.0262,
-     "price_unit": "usd_per_mtok",
-     "task_cost": null,
-     "context": 1048576,
-     "openrouter": "deepseek/deepseek-v4.1-flash-1214",
-     "access": [
-      "openrouter"
-     ],
-     "basis": {
-      "epoch.eci": 78,
-      "x.price": 65
-     },
-     "pickable": true,
-     "unreleased": false,
-     "rank": 6
-    },
-    {
      "quality": 68.7,
      "id": "arena:gemini-2.5-pro",
      "name": "Gemini 2.5 Pro",
@@ -37989,7 +37941,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 7
+     "rank": 5
     },
     {
      "quality": 68.7,
@@ -38012,7 +37964,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 8
+     "rank": 6
     },
     {
      "quality": 77.8,
@@ -38038,33 +37990,7 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 9
-    },
-    {
-     "quality": 71.1,
-     "id": "google/gemma-4-31b-it",
-     "name": "Gemma 4 31B",
-     "lab": "Google",
-     "open_weights": true,
-     "score": 62.6,
-     "coverage": 1.0,
-     "price": 0.0688,
-     "price_unit": "usd_per_mtok",
-     "task_cost": null,
-     "context": 262144,
-     "openrouter": "google/gemma-4-31b-it",
-     "access": [
-      "openrouter"
-     ],
-     "basis": {
-      "epoch.eci": 60,
-      "arena.text": 74,
-      "x.price": 54,
-      "arena.if": 79
-     },
-     "pickable": true,
-     "unreleased": false,
-     "rank": 10
+     "rank": 7
     },
     {
      "quality": 69.6,
@@ -38090,7 +38016,7 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 11
+     "rank": 8
     },
     {
      "quality": 66.9,
@@ -38113,7 +38039,33 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 12
+     "rank": 9
+    },
+    {
+     "quality": 66.6,
+     "id": "google/gemma-4-26b-a4b-it",
+     "name": "Gemma 4 26B A4B",
+     "lab": "Google",
+     "open_weights": true,
+     "score": 61.6,
+     "coverage": 1.0,
+     "price": 0.0548,
+     "price_unit": "usd_per_mtok",
+     "task_cost": null,
+     "context": 262144,
+     "openrouter": "google/gemma-4-26b-a4b-it",
+     "access": [
+      "openrouter"
+     ],
+     "basis": {
+      "epoch.eci": 54,
+      "arena.text": 71,
+      "x.price": 57,
+      "arena.if": 75
+     },
+     "pickable": true,
+     "unreleased": false,
+     "rank": 10
     },
     {
      "quality": 74.4,
@@ -38139,7 +38091,7 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 13
+     "rank": 11
     },
     {
      "quality": 65.5,
@@ -38162,7 +38114,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 14
+     "rank": 12
     },
     {
      "quality": 65.5,
@@ -38185,7 +38137,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 15
+     "rank": 13
     },
     {
      "quality": 65.5,
@@ -38208,7 +38160,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 16
+     "rank": 14
     },
     {
      "quality": 65.5,
@@ -38231,7 +38183,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 17
+     "rank": 15
     },
     {
      "quality": 65.5,
@@ -38254,7 +38206,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 18
+     "rank": 16
     },
     {
      "quality": 65.1,
@@ -38277,7 +38229,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 19
+     "rank": 17
     },
     {
      "quality": 64.3,
@@ -38300,7 +38252,33 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 20
+     "rank": 18
+    },
+    {
+     "quality": 71.1,
+     "id": "google/gemma-4-31b-it",
+     "name": "Gemma 4 31B",
+     "lab": "Google",
+     "open_weights": true,
+     "score": 59.3,
+     "coverage": 1.0,
+     "price": 0.1253,
+     "price_unit": "usd_per_mtok",
+     "task_cost": null,
+     "context": 262144,
+     "openrouter": "google/gemma-4-31b-it",
+     "access": [
+      "openrouter"
+     ],
+     "basis": {
+      "epoch.eci": 60,
+      "arena.text": 74,
+      "x.price": 48,
+      "arena.if": 79
+     },
+     "pickable": true,
+     "unreleased": false,
+     "rank": 19
     },
     {
      "quality": 58.3,
@@ -38326,7 +38304,7 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 21
+     "rank": 20
     },
     {
      "quality": 63.4,
@@ -38349,7 +38327,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 22
+     "rank": 21
     },
     {
      "quality": 63.4,
@@ -38372,33 +38350,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 23
-    },
-    {
-     "quality": 66.6,
-     "id": "google/gemma-4-26b-a4b-it",
-     "name": "Gemma 4 26B A4B",
-     "lab": "Google",
-     "open_weights": true,
-     "score": 58.6,
-     "coverage": 1.0,
-     "price": 0.0956,
-     "price_unit": "usd_per_mtok",
-     "task_cost": null,
-     "context": 262144,
-     "openrouter": "google/gemma-4-26b-a4b-it",
-     "access": [
-      "openrouter"
-     ],
-     "basis": {
-      "epoch.eci": 54,
-      "arena.text": 71,
-      "x.price": 50,
-      "arena.if": 75
-     },
-     "pickable": true,
-     "unreleased": false,
-     "rank": 24
+     "rank": 22
     },
     {
      "quality": 67.8,
@@ -38424,7 +38376,7 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 25
+     "rank": 23
     },
     {
      "quality": 67.8,
@@ -38450,7 +38402,7 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 26
+     "rank": 24
     },
     {
      "quality": 63.0,
@@ -38473,7 +38425,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 27
+     "rank": 25
     },
     {
      "quality": 63.0,
@@ -38496,7 +38448,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 28
+     "rank": 26
     },
     {
      "quality": 62.5,
@@ -38519,7 +38471,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 29
+     "rank": 27
     },
     {
      "quality": 62.5,
@@ -38542,7 +38494,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 30
+     "rank": 28
     },
     {
      "quality": 62.5,
@@ -38565,7 +38517,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 31
+     "rank": 29
     },
     {
      "quality": 73.0,
@@ -38591,7 +38543,7 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 32
+     "rank": 30
     },
     {
      "quality": 62.0,
@@ -38614,7 +38566,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 33
+     "rank": 31
     },
     {
      "quality": 71.9,
@@ -38640,7 +38592,7 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 34
+     "rank": 32
     },
     {
      "quality": 80.3,
@@ -38666,7 +38618,7 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 35
+     "rank": 33
     },
     {
      "quality": 73.8,
@@ -38690,7 +38642,7 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 36
+     "rank": 34
     },
     {
      "quality": 60.9,
@@ -38713,7 +38665,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 37
+     "rank": 35
     },
     {
      "quality": 60.9,
@@ -38736,7 +38688,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 38
+     "rank": 36
     },
     {
      "quality": 60.8,
@@ -38759,7 +38711,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 39
+     "rank": 37
     },
     {
      "quality": 80.4,
@@ -38785,41 +38737,65 @@
      },
      "pickable": true,
      "unreleased": false,
+     "rank": 38
+    },
+    {
+     "quality": 60.1,
+     "id": "arena:claude-3.7-sonnet@thinking",
+     "name": "Claude 3.7 Sonnet (Thinking 32K, 20250219)",
+     "lab": "Anthropic",
+     "open_weights": false,
+     "score": 55.6,
+     "coverage": 0.5,
+     "price": null,
+     "price_unit": "usd_per_mtok",
+     "task_cost": null,
+     "context": null,
+     "openrouter": null,
+     "access": [],
+     "basis": {
+      "epoch.eci": 54,
+      "arena.text": 58,
+      "arena.if": 68
+     },
+     "pickable": false,
+     "unreleased": false,
+     "rank": 39
+    },
+    {
+     "quality": 60.0,
+     "id": "arena:grok-3",
+     "name": "Grok 3 Preview",
+     "lab": "xAI",
+     "open_weights": false,
+     "score": 55.5,
+     "coverage": 0.5,
+     "price": null,
+     "price_unit": "usd_per_mtok",
+     "task_cost": null,
+     "context": null,
+     "openrouter": null,
+     "access": [],
+     "basis": {
+      "epoch.eci": 50,
+      "arena.text": 64,
+      "arena.if": 66
+     },
+     "pickable": false,
+     "unreleased": false,
      "rank": 40
     }
    ],
    "labs": [
     {
-     "lab": "DeepSeek",
-     "id": "deepseek/deepseek-v4.1-flash-1214",
-     "name": "DeepSeek V4.1 Flash 1214",
-     "score": 64.5,
-     "rank": 5,
-     "place": 1,
-     "of_best": 100,
-     "price": 0.0262,
-     "price_unit": "usd_per_mtok"
-    },
-    {
      "lab": "Zhipu (Z.ai)",
      "id": "z-ai/glm-5.3-flash",
      "name": "GLM 5.3 Flash",
      "score": 62.9,
-     "rank": 9,
-     "place": 3,
-     "of_best": 98,
+     "rank": 7,
+     "place": 1,
+     "of_best": 100,
      "price": 0.1187,
-     "price_unit": "usd_per_mtok"
-    },
-    {
-     "lab": "Google",
-     "id": "google/gemma-4-31b-it",
-     "name": "Gemma 4 31B",
-     "score": 62.6,
-     "rank": 10,
-     "place": 4,
-     "of_best": 97,
-     "price": 0.0688,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -38827,10 +38803,21 @@
      "id": "mistralai/mistral-5-nano@max",
      "name": "Mistral 5 Nano (Max)",
      "score": 62.4,
-     "rank": 11,
-     "place": 5,
-     "of_best": 97,
+     "rank": 8,
+     "place": 2,
+     "of_best": 99,
      "price": 0.0615,
+     "price_unit": "usd_per_mtok"
+    },
+    {
+     "lab": "Google",
+     "id": "google/gemma-4-26b-a4b-it",
+     "name": "Gemma 4 26B A4B",
+     "score": 61.6,
+     "rank": 10,
+     "place": 3,
+     "of_best": 98,
+     "price": 0.0548,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -38838,10 +38825,21 @@
      "id": "thinkingmachines/inkling-2-mini",
      "name": "Inkling 2 Mini",
      "score": 58.7,
-     "rank": 21,
-     "place": 7,
-     "of_best": 91,
+     "rank": 20,
+     "place": 6,
+     "of_best": 93,
      "price": 0.0433,
+     "price_unit": "usd_per_mtok"
+    },
+    {
+     "lab": "DeepSeek",
+     "id": "deepseek/deepseek-v4-flash",
+     "name": "DeepSeek V4 Flash 0423",
+     "score": 58.3,
+     "rank": 23,
+     "place": 7,
+     "of_best": 93,
+     "price": 0.1125,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -38849,9 +38847,9 @@
      "id": "openai/gpt-6-luna@max",
      "name": "GPT-6 Luna (Max)",
      "score": 57.7,
-     "rank": 32,
-     "place": 11,
-     "of_best": 89,
+     "rank": 30,
+     "place": 9,
+     "of_best": 92,
      "price": 0.2,
      "price_unit": "usd_per_mtok"
     },
@@ -38860,9 +38858,9 @@
      "id": "anthropic/claude-haiku-5.5@high",
      "name": "Claude Haiku 5.5 (High)",
      "score": 57.2,
-     "rank": 34,
-     "place": 12,
-     "of_best": 89,
+     "rank": 32,
+     "place": 10,
+     "of_best": 91,
      "price": 0.2,
      "price_unit": "usd_per_mtok"
     },
@@ -38871,9 +38869,9 @@
      "id": "xiaomi/mimo-v2.6-pro",
      "name": "MiMo-V2.6-Pro",
      "score": 56.0,
-     "rank": 40,
-     "place": 15,
-     "of_best": 87,
+     "rank": 38,
+     "place": 13,
+     "of_best": 89,
      "price": 0.5437,
      "price_unit": "usd_per_mtok"
     },
@@ -38882,9 +38880,9 @@
      "id": "qwen/qwen3.5-flash-02-23",
      "name": "Qwen3.5-Flash",
      "score": 54.1,
-     "rank": 47,
-     "place": 18,
-     "of_best": 84,
+     "rank": 45,
+     "place": 16,
+     "of_best": 86,
      "price": 0.1138,
      "price_unit": "usd_per_mtok"
     },
@@ -38893,9 +38891,9 @@
      "id": "reflection/beam-1.0-501b-a23b",
      "name": "Beam 1.0 501B A23B",
      "score": 52.8,
-     "rank": 56,
-     "place": 24,
-     "of_best": 82,
+     "rank": 54,
+     "place": 22,
+     "of_best": 84,
      "price": 0.1937,
      "price_unit": "usd_per_mtok"
     },
@@ -38904,9 +38902,9 @@
      "id": "meta/muse-glimmer-1.5@xhigh",
      "name": "Muse Glimmer 1.5 (xHigh)",
      "score": 52.7,
-     "rank": 57,
-     "place": 25,
-     "of_best": 82,
+     "rank": 55,
+     "place": 23,
+     "of_best": 84,
      "price": 0.525,
      "price_unit": "usd_per_mtok"
     },
@@ -38915,9 +38913,9 @@
      "id": "minimax/minimax-m3",
      "name": "MiniMax M3",
      "score": 50.0,
-     "rank": 74,
-     "place": 41,
-     "of_best": 78,
+     "rank": 72,
+     "place": 39,
+     "of_best": 79,
      "price": 0.525,
      "price_unit": "usd_per_mtok"
     },
@@ -38926,9 +38924,9 @@
      "id": "moonshotai/kimi-k3.1-pro@max",
      "name": "Kimi K3.1 Pro (Max)",
      "score": 49.3,
-     "rank": 84,
-     "place": 50,
-     "of_best": 76,
+     "rank": 81,
+     "place": 47,
+     "of_best": 78,
      "price": 2.225,
      "price_unit": "usd_per_mtok"
     },
@@ -38937,9 +38935,9 @@
      "id": "x-ai/grok-4.20@reasoning",
      "name": "Grok 4.20 (Reasoning)",
      "score": 47.4,
-     "rank": 124,
-     "place": 86,
-     "of_best": 73,
+     "rank": 120,
+     "place": 82,
+     "of_best": 75,
      "price": 1.5625,
      "price_unit": "usd_per_mtok"
     },
@@ -38948,9 +38946,9 @@
      "id": "upstage/solar-pro4",
      "name": "Solar Pro 4",
      "score": 46.0,
-     "rank": 143,
-     "place": 103,
-     "of_best": 71,
+     "rank": 142,
+     "place": 102,
+     "of_best": 73,
      "price": 0.2625,
      "price_unit": "usd_per_mtok"
     },
@@ -38959,9 +38957,9 @@
      "id": "ibm-granite/granite-4.2-8b",
      "name": "Granite 4.2 8B",
      "score": 43.9,
-     "rank": 170,
-     "place": 128,
-     "of_best": 68,
+     "rank": 168,
+     "place": 126,
+     "of_best": 70,
      "price": 0.0825,
      "price_unit": "usd_per_mtok"
     },
@@ -38970,9 +38968,9 @@
      "id": "stepfun/step-5",
      "name": "Step 5",
      "score": 41.9,
-     "rank": 204,
-     "place": 159,
-     "of_best": 65,
+     "rank": 202,
+     "place": 157,
+     "of_best": 67,
      "price": 1.425,
      "price_unit": "usd_per_mtok"
     },
@@ -38983,7 +38981,7 @@
      "score": 40.8,
      "rank": 226,
      "place": 181,
-     "of_best": 63,
+     "of_best": 65,
      "price": 0.0875,
      "price_unit": "usd_per_mtok"
     },
@@ -38994,7 +38992,7 @@
      "score": 37.3,
      "rank": 265,
      "place": 218,
-     "of_best": 58,
+     "of_best": 59,
      "price": 0.525,
      "price_unit": "usd_per_mtok"
     },
@@ -39005,7 +39003,7 @@
      "score": 32.3,
      "rank": 287,
      "place": 235,
-     "of_best": 50,
+     "of_best": 51,
      "price": 0.2625,
      "price_unit": "usd_per_mtok"
     },
@@ -39016,20 +39014,20 @@
      "score": 32.3,
      "rank": 288,
      "place": 236,
-     "of_best": 50,
+     "of_best": 51,
      "price": 1.5,
      "price_unit": "usd_per_mtok"
     }
    ],
    "picks": {
     "best": {
-     "id": "deepseek/deepseek-v4.1-flash-1214",
-     "name": "DeepSeek V4.1 Flash 1214",
-     "lab": "DeepSeek",
-     "score": 64.5,
-     "price": 0.0262,
+     "id": "z-ai/glm-5.3-flash",
+     "name": "GLM 5.3 Flash",
+     "lab": "Zhipu (Z.ai)",
+     "score": 62.9,
+     "price": 0.1187,
      "price_unit": "usd_per_mtok",
-     "openrouter": "deepseek/deepseek-v4.1-flash-1214",
+     "openrouter": "z-ai/glm-5.3-flash",
      "access": [
       "openrouter"
      ]
@@ -39047,30 +39045,18 @@
      ]
     },
     "budget": {
-     "id": "deepseek/deepseek-v4.1-flash-1214",
-     "name": "DeepSeek V4.1 Flash 1214",
+     "id": "deepseek/deepseek-v4.1-flash-1017",
+     "name": "DeepSeek V4.1 Flash 1017",
      "lab": "DeepSeek",
-     "score": 64.5,
-     "price": 0.0262,
+     "score": 53.3,
+     "price": 0.105,
      "price_unit": "usd_per_mtok",
-     "openrouter": "deepseek/deepseek-v4.1-flash-1214",
+     "openrouter": "deepseek/deepseek-v4.1-flash-1017",
      "access": [
       "openrouter"
      ]
     },
     "open": {
-     "id": "deepseek/deepseek-v4.1-flash-1214",
-     "name": "DeepSeek V4.1 Flash 1214",
-     "lab": "DeepSeek",
-     "score": 64.5,
-     "price": 0.0262,
-     "price_unit": "usd_per_mtok",
-     "openrouter": "deepseek/deepseek-v4.1-flash-1214",
-     "access": [
-      "openrouter"
-     ]
-    },
-    "rival": {
      "id": "z-ai/glm-5.3-flash",
      "name": "GLM 5.3 Flash",
      "lab": "Zhipu (Z.ai)",
@@ -39081,10 +39067,22 @@
      "access": [
       "openrouter"
      ]
+    },
+    "rival": {
+     "id": "mistralai/mistral-5-nano@max",
+     "name": "Mistral 5 Nano (Max)",
+     "lab": "Mistral",
+     "score": 62.4,
+     "price": 0.0615,
+     "price_unit": "usd_per_mtok",
+     "openrouter": "mistralai/mistral-5-nano",
+     "access": [
+      "openrouter"
+     ]
     }
    },
    "mix": null,
-   "median_price": 1.6875
+   "median_price": 1.83375
   },
   "fast": {
    "title": "Instant answers (lowest latency)",

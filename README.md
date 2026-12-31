@@ -33,7 +33,7 @@ Thalamus reads open AI leaderboards each week, ranks every model from every lab 
 <!-- thalamus:example:start -->
 ```console
 $ thalamus top general --labs
-Everyday questions and chat (week of 2026-12-30)
+Everyday questions and chat (week of 2026-12-31)
 OpenAI           GPT-6.3 Astra (Max)          #1    100% of the top
 Google           Gemini 4 Carbon (High)       #2     93% of the top
 Anthropic        Claude Fable 5.2 (Max)       #4     89% of the top
@@ -87,18 +87,18 @@ In your brain, the thalamus sits in the middle and relays almost every signal to
 | Deep research and investigations | Claude Opus 5 (High) | Qwen3.8 Max (0902) | Qwen3.8 Max (0902) | Qwen3.8 Max (0902) | 63% |
 | Math and hard reasoning | GPT-6.3 Astra (Max) | GPT-6.3 Astra (Max) | GLM 5.3 Flash | Claude Fable 5.2 (Max) | 60% |
 | Long documents and big codebases | GPT-6.3 Astra (Max) | GPT-6.3 Astra (Max) | Mistral Small 4 |  | 59% |
-| Negotiation, debate and persuasion | GPT-6.3 Astra (Max) | Gemini 4 Neon (xHigh) | Gemma 4 31B | Gemini 4 Carbon (High) | 78% |
+| Negotiation, debate and persuasion | GPT-6.3 Astra (Max) | Gemini 4 Neon (xHigh) | GLM 5.3 Flash | Gemini 4 Carbon (High) | 78% |
 | Learning a skill and being taught | GPT-6.3 Astra (Max) | Gemini 4 Neon (xHigh) | GLM 5.3 Flash | Gemini 4 Carbon (High) | 78% |
 | Writing, copy and voice | Gemini 4 Carbon (High) | Gemini 4 Neon (xHigh) | GLM 5.3 (Max) | GPT-6.3 Astra (Max) | 64% |
 | Personality and conversation | GPT-6.3 Astra (Max) | Gemini 4 Neon (xHigh) | GLM 5.3 Flash | Gemini 4 Carbon (High) | 78% |
-| Translation and other languages | GPT-6.3 Astra (Max) | Gemini 4 Neon (xHigh) | Gemma 4 31B | Gemini 4 Carbon (High) | 78% |
-| Following instructions and structured output | Qwen3.8 Max (xHigh) | Gemini 4 Neon (xHigh) | Gemma 4 31B | Gemini 4 Carbon (High) |  |
-| Writing code | GPT-6.3 Astra (Max) | GPT-6.3 Astra (Max) | Kimi K3.1 Pro (Max) | Gemini 4 Carbon (High) | 52% |
+| Translation and other languages | GPT-6.3 Astra (Max) | Gemini 4 Neon (xHigh) | GLM 5.3 Flash | Gemini 4 Carbon (High) | 78% |
+| Following instructions and structured output | Qwen3.8 Max (xHigh) | Gemini 4 Neon (xHigh) | GLM 5.3 Flash | Gemini 4 Carbon (High) |  |
+| Writing code | GPT-6.3 Astra (Max) | GPT-6.3 Astra (Max) | MiniMax M4 | Gemini 4 Carbon (High) | 55% |
 | Backends, SaaS and system design | GPT-6.3 Astra (Max) | Gemini 4 Neon (xHigh) | Mistral 5 Nano (Max) | Claude Opus 4.7 (Max) | 79% |
 | Autonomous coding agents | Claude Fable 5.2 (Max) | Claude Opus 5.6 (High) | Claude Sonnet 5.6 (Max) | GPT-6.3 Astra (Max) | 60% |
 | Code review and debugging | GPT-6.3 Astra (Max) | Gemini 4 Carbon (High) | MiMo-V2.6-Pro | Gemini 4 Carbon (High) | 73% |
-| Websites, UI and screenshot-to-code | GPT-6.3 Astra (Max) | GPT-6.3 Astra (Max) | Claude Opus 5.6 (High) | Claude Opus 5.6 (High) | 30% |
-| Games, 3D and interactive scenes | GPT-6.3 Astra (Max) | Claude Opus 5.6 (High) | Kimi K3.2 Flash (Max) | Claude Opus 5.6 (High) | 73% |
+| Websites, UI and screenshot-to-code | GPT-6.3 Astra (Max) | Claude Opus 5.6 (Max) | Claude Opus 5.6 (Max) | Claude Opus 5.6 (Max) | 45% |
+| Games, 3D and interactive scenes | GPT-6.3 Astra (Max) | Claude Opus 5.6 (Max) | Kimi K3.2 Flash (Max) | Claude Opus 5.6 (Max) | 73% |
 | Tool use and multi-step agents | Claude Fable 5.2 (Max) | Claude Opus 5.6 (High) | Muse Spark 1.1 (xHigh) | GPT-6.3 Astra (Max) | 68% |
 | Reading images, screenshots and documents | GPT-6.3 Astra (Max) | GPT-6.3 Astra (Max) | GPT-6.3 Astra (Max) |  | 0% |
 | Decks, slides and one-pagers | GPT-6.3 Astra (Max) | Gemini 4 Carbon (High) | GLM 5.3 (Max) | Gemini 4 Carbon (High) | 73% |
@@ -109,9 +109,9 @@ In your brain, the thalamus sits in the middle and relays almost every signal to
 | Video from text | Muse Video |  |  | Sora 2 Pro |  |
 | Animate an image into video | kling-4.0-20261103 |  |  | Gemini Omni 1.1 Flash |  |
 | Video editing | Muse Video 2 |  |  | Dreamina Seedance 2.6 |  |
-| Bulk work at the lowest price | DeepSeek V4.1 Flash 1214 | Gemini 4 Neon (xHigh) | DeepSeek V4.1 Flash 1214 | GLM 5.3 Flash |  |
+| Bulk work at the lowest price | GLM 5.3 Flash | Gemini 4 Neon (xHigh) | DeepSeek V4.1 Flash 1017 | Mistral 5 Nano (Max) |  |
 
-_Updated 2026-12-30 by the weekly sync. Full tables: [ROUTES.md](ROUTES.md)._
+_Updated 2026-12-31 by the weekly sync. Full tables: [ROUTES.md](ROUTES.md)._
 <!-- thalamus:picks:end -->
 
 </details>
@@ -137,15 +137,15 @@ How each lab did across all 35 jobs this week. "Strongest at" is the job where i
 | Google | 2 | 17 | Health and medical (Gemini 4 Carbon (High)), 100% of the top |
 | Meta | 2 | 4 | Video from text (Muse Video), 100% of the top |
 | Alibaba (Qwen) | 1 | 4 | Following instructions and structured output (Qwen3.8 Max (xHigh)), 100% of the top |
-| DeepSeek | 1 | 1 | Bulk work at the lowest price (DeepSeek V4.1 Flash 1214), 100% of the top |
+| Zhipu (Z.ai) | 1 | 1 | Bulk work at the lowest price (GLM 5.3 Flash), 100% of the top |
 | Kuaishou (Kling) | 1 | 1 | Animate an image into video (kling-4.0-20261103), 100% of the top |
-| Zhipu (Z.ai) | 0 | 1 | Bulk work at the lowest price (GLM 5.3 Flash), 98% of the top |
+| Mistral | 0 | 1 | Bulk work at the lowest price (Mistral 5 Nano (Max)), 99% of the top |
 | ByteDance | 0 | 1 | Video editing (Dreamina Seedance 2.6), 96% of the top |
 | Microsoft | 0 | 1 | Image editing (MAI-Image-2.7), 89% of the top |
 | hidream | 0 | 1 | Animate an image into video (HiDream-O1-Video-1.0), 88% of the top |
-| Mistral | 0 | 0 | Bulk work at the lowest price (Mistral 5 Nano (Max)), 97% of the top |
+| DeepSeek | 0 | 0 | Bulk work at the lowest price (DeepSeek V4 Flash 0423), 93% of the top |
+| Thinking Machines | 0 | 0 | Bulk work at the lowest price (Inkling 2 Mini), 93% of the top |
 | Moonshot AI | 0 | 0 | Research and facts (Kimi K3.1 Pro (Max)), 91% of the top |
-| Thinking Machines | 0 | 0 | Bulk work at the lowest price (Inkling 2 Mini), 91% of the top |
 <!-- thalamus:labs:end -->
 
 ## Quick start
