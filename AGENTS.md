@@ -75,7 +75,7 @@ Run `doctor`. It names the failed lane and the fix (`codex login`, `claude` then
 ## 8. This week's picks
 
 <!-- thalamus:picks:start -->
-Current picks, week of 2026-12-31 (ids are OpenRouter slugs):
+Current picks, week of 2027-01-01 (ids are OpenRouter slugs):
 
 | Job | Best | Value | Budget | Other lab | Mix saves |
 |---|---|---|---|---|---|
@@ -88,12 +88,12 @@ Current picks, week of 2026-12-31 (ids are OpenRouter slugs):
 | Deep research and investigations | Claude Opus 5 (High) `anthropic/claude-opus-5` | Qwen3.8 Max (0902) `qwen/qwen3.8-max-0902` | Qwen3.8 Max (0902) `qwen/qwen3.8-max-0902` | Qwen3.8 Max (0902) `qwen/qwen3.8-max-0902` | 63% |
 | Math and hard reasoning | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Claude Fable 5.2 (Max) `anthropic/claude-fable-5.2` | 60% |
 | Long documents and big codebases | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | Mistral Small 4 `mistralai/mistral-small-2603` |  | 59% |
-| Negotiation, debate and persuasion | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | Gemini 4 Neon (xHigh) `google/gemini-4-neon` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Gemini 4 Carbon (High) `google/gemini-4-carbon` | 78% |
+| Negotiation, debate and persuasion | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | Gemini 4 Neon (xHigh) `google/gemini-4-neon` | Gemma 4 31B `google/gemma-4-31b-it` | Gemini 4 Carbon (High) `google/gemini-4-carbon` | 78% |
 | Learning a skill and being taught | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | Gemini 4 Neon (xHigh) `google/gemini-4-neon` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Gemini 4 Carbon (High) `google/gemini-4-carbon` | 78% |
 | Writing, copy and voice | Gemini 4 Carbon (High) `google/gemini-4-carbon` | Gemini 4 Neon (xHigh) `google/gemini-4-neon` | GLM 5.3 (Max) `z-ai/glm-5.3` | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | 64% |
 | Personality and conversation | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | Gemini 4 Neon (xHigh) `google/gemini-4-neon` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Gemini 4 Carbon (High) `google/gemini-4-carbon` | 78% |
-| Translation and other languages | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | Gemini 4 Neon (xHigh) `google/gemini-4-neon` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Gemini 4 Carbon (High) `google/gemini-4-carbon` | 78% |
-| Following instructions and structured output | Qwen3.8 Max (xHigh) `qwen/qwen3.8-max-0902` | Gemini 4 Neon (xHigh) `google/gemini-4-neon` | GLM 5.3 Flash `z-ai/glm-5.3-flash` | Gemini 4 Carbon (High) `google/gemini-4-carbon` |  |
+| Translation and other languages | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | Gemini 4 Neon (xHigh) `google/gemini-4-neon` | Gemma 4 31B `google/gemma-4-31b-it` | Gemini 4 Carbon (High) `google/gemini-4-carbon` | 78% |
+| Following instructions and structured output | Qwen3.8 Max (xHigh) `qwen/qwen3.8-max-0902` | Gemini 4 Neon (xHigh) `google/gemini-4-neon` | Gemma 4 31B `google/gemma-4-31b-it` | Gemini 4 Carbon (High) `google/gemini-4-carbon` |  |
 | Writing code | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | MiniMax M4 `minimax/minimax-m4` | Gemini 4 Carbon (High) `google/gemini-4-carbon` | 55% |
 | Backends, SaaS and system design | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | Gemini 4 Neon (xHigh) `google/gemini-4-neon` | Mistral 5 Nano (Max) `mistralai/mistral-5-nano` | Claude Opus 4.7 (Max) `anthropic/claude-opus-4.7` | 79% |
 | Autonomous coding agents | Claude Fable 5.2 (Max) `anthropic/claude-fable-5.2` | Claude Opus 5.6 (High) `anthropic/claude-opus-5.6` | Claude Sonnet 5.6 (Max) `anthropic/claude-sonnet-5.6` | GPT-6.3 Astra (Max) `openai/gpt-6.3-astra` | 60% |
@@ -106,7 +106,7 @@ Current picks, week of 2026-12-31 (ids are OpenRouter slugs):
 | Image generation | GPT-Image-2.6 Sunburst (Medium) |  |  |  |  |
 | Ads, posters and images with text | GPT-Image-2.6 Sunburst (Medium) |  |  |  |  |
 | Photoreal images and product shots | GPT-Image-2.6 Sunburst (Medium) |  |  |  |  |
-| Image editing | GPT-Image-2.5 Sunburst |  |  | MAI-Image-2.7 |  |
+| Image editing | GPT-Image-2.5 Sunburst |  |  | Qwen-Image-3.5 |  |
 | Video from text | Muse Video |  |  | Sora 2 Pro |  |
 | Animate an image into video | kling-4.0-20261103 |  |  | Gemini Omni 1.1 Flash |  |
 | Video editing | Muse Video 2 |  |  | Dreamina Seedance 2.6 |  |

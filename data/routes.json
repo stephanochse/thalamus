@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "sources": {
   "openrouter": {
    "name": "OpenRouter models",
    "url": "https://openrouter.ai/api/v1/models",
    "attribution": "Model ids, prices and context windows from OpenRouter (openrouter.ai).",
    "ok": true,
-   "rows": 374,
-   "fetched": "2026-12-31",
+   "rows": 373,
+   "fetched": "2027-01-01",
    "seconds": 0.1
   },
   "arena": {
@@ -15,9 +15,9 @@
    "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
    "attribution": "Human-preference ratings from Arena (arena.ai), dataset CC BY 4.0.",
    "ok": true,
-   "rows": 830,
-   "fetched": "2026-12-31",
-   "seconds": 2.0
+   "rows": 832,
+   "fetched": "2027-01-01",
+   "seconds": 2.5
   },
   "llmstats": {
    "name": "llm-stats",
@@ -25,8 +25,8 @@
    "attribution": "Category indexes from llm-stats.com.",
    "ok": true,
    "rows": 456,
-   "fetched": "2026-12-31",
-   "seconds": 1.8
+   "fetched": "2027-01-01",
+   "seconds": 2.9
   },
   "epoch": {
    "name": "Epoch AI benchmarking hub",
@@ -34,8 +34,8 @@
    "attribution": "Benchmark data from Epoch AI (epoch.ai), CC BY 4.0.",
    "ok": true,
    "rows": 325,
-   "fetched": "2026-12-31",
-   "seconds": 0.2
+   "fetched": "2027-01-01",
+   "seconds": 0.4
   },
   "vectara": {
    "name": "Vectara hallucination leaderboard",
@@ -43,7 +43,7 @@
    "attribution": "Hallucination rates from Vectara's HHEM leaderboard (github.com/vectara/hallucination-leaderboard), Apache-2.0.",
    "ok": true,
    "rows": 120,
-   "fetched": "2026-12-31",
+   "fetched": "2027-01-01",
    "seconds": 0.0
   },
   "tau2": {
@@ -52,7 +52,7 @@
    "attribution": "Agent results from tau2-bench by Sierra (github.com/sierra-research/tau2-bench), MIT.",
    "ok": true,
    "rows": 27,
-   "fetched": "2026-12-31",
+   "fetched": "2027-01-01",
    "seconds": 0.5
   }
  },
@@ -1328,10 +1328,10 @@
      "id": "reflection/beam-1.0-501b-a23b",
      "name": "Beam 1.0 501B A23B",
      "score": 56.6,
-     "rank": 168,
-     "place": 135,
+     "rank": 169,
+     "place": 136,
      "of_best": 58,
-     "price": 0.1937,
+     "price": 0.445,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -1357,23 +1357,12 @@
      "price_unit": "usd_per_mtok"
     },
     {
-     "lab": "Microsoft",
-     "id": "microsoft/phi-4@reasoning",
-     "name": "Phi 4 (Reasoning)",
-     "score": 27.8,
-     "rank": 290,
-     "place": 186,
-     "of_best": 28,
-     "price": 0.0875,
-     "price_unit": "usd_per_mtok"
-    },
-    {
      "lab": "IBM",
      "id": "ibm-granite/granite-4.2-8b",
      "name": "Granite 4.2 8B",
      "score": 22.8,
      "rank": 304,
-     "place": 192,
+     "place": 190,
      "of_best": 23,
      "price": 0.0825,
      "price_unit": "usd_per_mtok"
@@ -2720,7 +2709,7 @@
      "rank": 151,
      "place": 124,
      "of_best": 71,
-     "price": 0.1937,
+     "price": 0.445,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -2755,17 +2744,6 @@
      "of_best": 35,
      "price": 0.0825,
      "price_unit": "usd_per_mtok"
-    },
-    {
-     "lab": "Microsoft",
-     "id": "microsoft/phi-4",
-     "name": "Phi 4",
-     "score": 23.1,
-     "rank": 349,
-     "place": 200,
-     "of_best": 23,
-     "price": 0.0875,
-     "price_unit": "usd_per_mtok"
     }
    ],
    "picks": {
@@ -2794,13 +2772,13 @@
      ]
     },
     "budget": {
-     "id": "z-ai/glm-5.3-flash",
-     "name": "GLM 5.3 Flash",
-     "lab": "Zhipu (Z.ai)",
-     "score": 81.2,
-     "price": 0.1187,
+     "id": "google/gemma-4-31b-it",
+     "name": "Gemma 4 31B",
+     "lab": "Google",
+     "score": 76.7,
+     "price": 0.0922,
      "price_unit": "usd_per_mtok",
-     "openrouter": "z-ai/glm-5.3-flash",
+     "openrouter": "google/gemma-4-31b-it",
      "access": [
       "openrouter"
      ]
@@ -2831,7 +2809,7 @@
     }
    },
    "mix": {
-    "mixed_per_mtok": 3.471,
+    "mixed_per_mtok": 3.455,
     "all_best_per_mtok": 16.0,
     "unit": "M",
     "saves_pct": 78
@@ -4149,7 +4127,7 @@
      "rank": 140,
      "place": 114,
      "of_best": 66,
-     "price": 0.1937,
+     "price": 0.445,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -4183,17 +4161,6 @@
      "place": 192,
      "of_best": 32,
      "price": 0.0825,
-     "price_unit": "usd_per_mtok"
-    },
-    {
-     "lab": "Microsoft",
-     "id": "microsoft/phi-4@reasoning",
-     "name": "Phi 4 (Reasoning)",
-     "score": 21.2,
-     "rank": 351,
-     "place": 200,
-     "of_best": 21,
-     "price": 0.0875,
      "price_unit": "usd_per_mtok"
     }
    ],
@@ -5540,7 +5507,7 @@
      "rank": 131,
      "place": 112,
      "of_best": 72,
-     "price": 0.1937,
+     "price": 0.445,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -5574,17 +5541,6 @@
      "place": 184,
      "of_best": 37,
      "price": 0.0825,
-     "price_unit": "usd_per_mtok"
-    },
-    {
-     "lab": "Microsoft",
-     "id": "microsoft/phi-4@reasoning",
-     "name": "Phi 4 (Reasoning)",
-     "score": 26.5,
-     "rank": 327,
-     "place": 194,
-     "of_best": 27,
-     "price": 0.0875,
      "price_unit": "usd_per_mtok"
     }
    ],
@@ -5656,7 +5612,7 @@
     "unit": "M",
     "saves_pct": 78
    },
-   "median_price": 1.5625
+   "median_price": 1.625
   },
   "business": {
    "title": "Business, finance and analysis",
@@ -6813,7 +6769,7 @@
      "rank": 138,
      "place": 114,
      "of_best": 73,
-     "price": 0.1937,
+     "price": 0.445,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -6858,17 +6814,6 @@
      "place": 193,
      "of_best": 36,
      "price": 0.0825,
-     "price_unit": "usd_per_mtok"
-    },
-    {
-     "lab": "Microsoft",
-     "id": "microsoft/phi-4",
-     "name": "Phi 4",
-     "score": 30.2,
-     "rank": 336,
-     "place": 197,
-     "of_best": 32,
-     "price": 0.0875,
      "price_unit": "usd_per_mtok"
     }
    ],
@@ -8081,7 +8026,7 @@
      "rank": 170,
      "place": 128,
      "of_best": 58,
-     "price": 0.1937,
+     "price": 0.445,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -8107,23 +8052,12 @@
      "price_unit": "usd_per_mtok"
     },
     {
-     "lab": "Microsoft",
-     "id": "microsoft/phi-4",
-     "name": "Phi 4",
-     "score": 37.8,
-     "rank": 267,
-     "place": 178,
-     "of_best": 40,
-     "price": 0.0875,
-     "price_unit": "usd_per_mtok"
-    },
-    {
      "lab": "Cohere",
      "id": "cohere/command-a",
      "name": "Command A",
      "score": 36.9,
      "rank": 275,
-     "place": 182,
+     "place": 180,
      "of_best": 39,
      "price": 4.375,
      "price_unit": "usd_per_mtok"
@@ -8134,7 +8068,7 @@
      "name": "Granite 4.2 8B",
      "score": 16.6,
      "rank": 351,
-     "place": 202,
+     "place": 200,
      "of_best": 17,
      "price": 0.0825,
      "price_unit": "usd_per_mtok"
@@ -8208,7 +8142,7 @@
     "unit": "M",
     "saves_pct": 73
    },
-   "median_price": 1.5625
+   "median_price": 1.625
   },
   "health": {
    "title": "Health and medical",
@@ -9364,7 +9298,7 @@
      "rank": 234,
      "place": 163,
      "of_best": 53,
-     "price": 0.1937,
+     "price": 0.445,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -9390,23 +9324,12 @@
      "price_unit": "usd_per_mtok"
     },
     {
-     "lab": "Microsoft",
-     "id": "microsoft/phi-4",
-     "name": "Phi 4",
-     "score": 34.1,
-     "rank": 299,
-     "place": 187,
-     "of_best": 38,
-     "price": 0.0875,
-     "price_unit": "usd_per_mtok"
-    },
-    {
      "lab": "IBM",
      "id": "ibm-granite/granite-4.2-8b",
      "name": "Granite 4.2 8B",
      "score": 20.0,
      "rank": 335,
-     "place": 196,
+     "place": 194,
      "of_best": 22,
      "price": 0.0825,
      "price_unit": "usd_per_mtok"
@@ -9480,7 +9403,7 @@
     "unit": "M",
     "saves_pct": 64
    },
-   "median_price": 1.5625
+   "median_price": 1.59375
   },
   "research": {
    "title": "Research and facts",
@@ -10924,7 +10847,7 @@
      "name": "GPT-5.6 Sol (xHigh)",
      "lab": "OpenAI",
      "open_weights": false,
-     "score": 71.4,
+     "score": 71.3,
      "coverage": 1.0,
      "price": 12.375,
      "price_unit": "usd_per_mtok",
@@ -11135,33 +11058,6 @@
      "rank": 11
     },
     {
-     "quality": 61.3,
-     "id": "openai/gpt-5.5@high",
-     "name": "GPT-5.5 (High)",
-     "lab": "OpenAI",
-     "open_weights": false,
-     "score": 58.8,
-     "coverage": 0.73,
-     "price": 11.25,
-     "price_unit": "usd_per_mtok",
-     "task_cost": null,
-     "context": 1050000,
-     "openrouter": "openai/gpt-5.5",
-     "access": [
-      "openrouter"
-     ],
-     "basis": {
-      "arena.factuality": 63,
-      "llmstats.search": 59,
-      "x.context": 60,
-      "vectara.hallucination": 38,
-      "llmstats.browsecomp": 82
-     },
-     "pickable": true,
-     "unreleased": false,
-     "rank": 12
-    },
-    {
      "quality": 58.7,
      "id": "anthropic/claude-opus-4.7@high",
      "name": "Claude Opus 4.7 (High)",
@@ -11187,6 +11083,33 @@
      },
      "pickable": true,
      "unreleased": false,
+     "rank": 12
+    },
+    {
+     "quality": 61.3,
+     "id": "openai/gpt-5.5@high",
+     "name": "GPT-5.5 (High)",
+     "lab": "OpenAI",
+     "open_weights": false,
+     "score": 58.7,
+     "coverage": 0.73,
+     "price": 11.25,
+     "price_unit": "usd_per_mtok",
+     "task_cost": null,
+     "context": 1050000,
+     "openrouter": "openai/gpt-5.5",
+     "access": [
+      "openrouter"
+     ],
+     "basis": {
+      "arena.factuality": 63,
+      "llmstats.search": 59,
+      "x.context": 60,
+      "vectara.hallucination": 38,
+      "llmstats.browsecomp": 82
+     },
+     "pickable": true,
+     "unreleased": false,
      "rank": 13
     },
     {
@@ -11195,7 +11118,7 @@
      "name": "Claude Opus 4.7",
      "lab": "Anthropic",
      "open_weights": false,
-     "score": 58.4,
+     "score": 58.3,
      "coverage": 1.0,
      "price": 10.0,
      "price_unit": "usd_per_mtok",
@@ -11223,7 +11146,7 @@
      "name": "Claude Opus 4.7 (Max)",
      "lab": "Anthropic",
      "open_weights": false,
-     "score": 58.4,
+     "score": 58.3,
      "coverage": 1.0,
      "price": 10.0,
      "price_unit": "usd_per_mtok",
@@ -11305,7 +11228,7 @@
      "name": "GPT-5.5",
      "lab": "OpenAI",
      "open_weights": false,
-     "score": 57.9,
+     "score": 57.8,
      "coverage": 0.73,
      "price": 11.25,
      "price_unit": "usd_per_mtok",
@@ -11332,7 +11255,7 @@
      "name": "GPT-5.5 (xHigh)",
      "lab": "OpenAI",
      "open_weights": false,
-     "score": 57.9,
+     "score": 57.8,
      "coverage": 0.73,
      "price": 11.25,
      "price_unit": "usd_per_mtok",
@@ -11627,7 +11550,7 @@
      "name": "Grok 4.5",
      "lab": "SpaceXSI",
      "open_weights": false,
-     "score": 52.6,
+     "score": 52.5,
      "coverage": 0.73,
      "price": 3.0,
      "price_unit": "usd_per_mtok",
@@ -11652,7 +11575,7 @@
      "name": "Grok 4.5 (High)",
      "lab": "SpaceXSI",
      "open_weights": false,
-     "score": 52.6,
+     "score": 52.5,
      "coverage": 0.73,
      "price": 3.0,
      "price_unit": "usd_per_mtok",
@@ -11677,7 +11600,7 @@
      "name": "DeepSeek V4 Pro (Max)",
      "lab": "DeepSeek",
      "open_weights": true,
-     "score": 52.5,
+     "score": 52.4,
      "coverage": 0.8,
      "price": 1.625,
      "price_unit": "usd_per_mtok",
@@ -11822,7 +11745,7 @@
      "basis": {
       "arena.factuality": 46,
       "llmstats.search": 69,
-      "x.context": 21,
+      "x.context": 20,
       "vectara.hallucination": 26,
       "llmstats.browsecomp": 86
      },
@@ -11933,7 +11856,7 @@
      "lab": "OpenAI",
      "id": "openai/gpt-5.6-sol@xhigh",
      "name": "GPT-5.6 Sol (xHigh)",
-     "score": 71.4,
+     "score": 71.3,
      "rank": 4,
      "place": 4,
      "of_best": 96,
@@ -11955,7 +11878,7 @@
      "lab": "SpaceXSI",
      "id": "x-ai/grok-4.5",
      "name": "Grok 4.5",
-     "score": 52.6,
+     "score": 52.5,
      "rank": 30,
      "place": 29,
      "of_best": 71,
@@ -11966,7 +11889,7 @@
      "lab": "DeepSeek",
      "id": "deepseek/deepseek-v4-pro@max",
      "name": "DeepSeek V4 Pro (Max)",
-     "score": 52.5,
+     "score": 52.4,
      "rank": 32,
      "place": 31,
      "of_best": 71,
@@ -11999,8 +11922,8 @@
      "lab": "Zhipu (Z.ai)",
      "id": "z-ai/glm-5",
      "name": "GLM 5",
-     "score": 39.6,
-     "rank": 47,
+     "score": 39.5,
+     "rank": 48,
      "place": 44,
      "of_best": 53,
      "price": 0.93,
@@ -12048,7 +11971,7 @@
      "id": "deepseek/deepseek-v4-pro@max",
      "name": "DeepSeek V4 Pro (Max)",
      "lab": "DeepSeek",
-     "score": 52.5,
+     "score": 52.4,
      "price": 1.625,
      "price_unit": "usd_per_mtok",
      "openrouter": "deepseek/deepseek-v4-pro",
@@ -13312,7 +13235,7 @@
      "rank": 89,
      "place": 84,
      "of_best": 73,
-     "price": 0.1937,
+     "price": 0.445,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -13346,17 +13269,6 @@
      "place": 176,
      "of_best": 37,
      "price": 4.375,
-     "price_unit": "usd_per_mtok"
-    },
-    {
-     "lab": "Microsoft",
-     "id": "microsoft/phi-4@reasoning",
-     "name": "Phi 4 (Reasoning)",
-     "score": 30.4,
-     "rank": 306,
-     "place": 186,
-     "of_best": 31,
-     "price": 0.0875,
      "price_unit": "usd_per_mtok"
     }
    ],
@@ -15817,7 +15729,7 @@
      "rank": 180,
      "place": 140,
      "of_best": 62,
-     "price": 0.1937,
+     "price": 0.445,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -15843,23 +15755,12 @@
      "price_unit": "usd_per_mtok"
     },
     {
-     "lab": "Microsoft",
-     "id": "microsoft/phi-4",
-     "name": "Phi 4",
-     "score": 22.0,
-     "rank": 351,
-     "place": 200,
-     "of_best": 22,
-     "price": 0.0875,
-     "price_unit": "usd_per_mtok"
-    },
-    {
      "lab": "IBM",
      "id": "ibm-granite/granite-4.2-8b",
      "name": "Granite 4.2 8B",
      "score": 18.4,
      "rank": 360,
-     "place": 204,
+     "place": 202,
      "of_best": 19,
      "price": 0.0825,
      "price_unit": "usd_per_mtok"
@@ -17113,10 +17014,10 @@
      "id": "reflection/beam-1.0-501b-a23b",
      "name": "Beam 1.0 501B A23B",
      "score": 67.0,
-     "rank": 167,
-     "place": 132,
+     "rank": 168,
+     "place": 133,
      "of_best": 67,
-     "price": 0.1937,
+     "price": 0.445,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -17150,17 +17051,6 @@
      "place": 197,
      "of_best": 30,
      "price": 0.0825,
-     "price_unit": "usd_per_mtok"
-    },
-    {
-     "lab": "Microsoft",
-     "id": "microsoft/phi-4",
-     "name": "Phi 4",
-     "score": 23.9,
-     "rank": 354,
-     "place": 201,
-     "of_best": 24,
-     "price": 0.0875,
      "price_unit": "usd_per_mtok"
     }
    ],
@@ -18338,7 +18228,7 @@
      "rank": 156,
      "place": 130,
      "of_best": 72,
-     "price": 0.1937,
+     "price": 0.445,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -18384,17 +18274,6 @@
      "of_best": 38,
      "price": 0.0825,
      "price_unit": "usd_per_mtok"
-    },
-    {
-     "lab": "Microsoft",
-     "id": "microsoft/phi-4",
-     "name": "Phi 4",
-     "score": 29.5,
-     "rank": 350,
-     "place": 200,
-     "of_best": 30,
-     "price": 0.0875,
-     "price_unit": "usd_per_mtok"
     }
    ],
    "picks": {
@@ -18423,13 +18302,13 @@
      ]
     },
     "budget": {
-     "id": "z-ai/glm-5.3-flash",
-     "name": "GLM 5.3 Flash",
-     "lab": "Zhipu (Z.ai)",
-     "score": 80.1,
-     "price": 0.1187,
+     "id": "google/gemma-4-31b-it",
+     "name": "Gemma 4 31B",
+     "lab": "Google",
+     "score": 75.9,
+     "price": 0.0922,
      "price_unit": "usd_per_mtok",
-     "openrouter": "z-ai/glm-5.3-flash",
+     "openrouter": "google/gemma-4-31b-it",
      "access": [
       "openrouter"
      ]
@@ -18460,7 +18339,7 @@
     }
    },
    "mix": {
-    "mixed_per_mtok": 3.471,
+    "mixed_per_mtok": 3.455,
     "all_best_per_mtok": 16.0,
     "unit": "M",
     "saves_pct": 78
@@ -18974,6 +18853,31 @@
      "rank": 19
     },
     {
+     "quality": 75.3,
+     "id": "google/gemma-4-31b-it",
+     "name": "Gemma 4 31B",
+     "lab": "Google",
+     "open_weights": true,
+     "score": 66.2,
+     "coverage": 0.64,
+     "price": 0.0922,
+     "price_unit": "usd_per_mtok",
+     "task_cost": null,
+     "context": 262144,
+     "openrouter": "google/gemma-4-31b-it",
+     "access": [
+      "openrouter"
+     ],
+     "basis": {
+      "arena.if": 79,
+      "x.price": 51,
+      "vectara.hallucination": 54
+     },
+     "pickable": true,
+     "unreleased": false,
+     "rank": 20
+    },
+    {
      "quality": 87.2,
      "id": "google/gemini-3.7-flash@high",
      "name": "Gemini 3.7 Flash (High)",
@@ -18995,7 +18899,7 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 20
+     "rank": 21
     },
     {
      "quality": 89.3,
@@ -19016,31 +18920,6 @@
      "basis": {
       "arena.if": 89,
       "x.price": 13
-     },
-     "pickable": true,
-     "unreleased": false,
-     "rank": 21
-    },
-    {
-     "quality": 75.3,
-     "id": "google/gemma-4-31b-it",
-     "name": "Gemma 4 31B",
-     "lab": "Google",
-     "open_weights": true,
-     "score": 65.5,
-     "coverage": 0.64,
-     "price": 0.1253,
-     "price_unit": "usd_per_mtok",
-     "task_cost": null,
-     "context": 262144,
-     "openrouter": "google/gemma-4-31b-it",
-     "access": [
-      "openrouter"
-     ],
-     "basis": {
-      "arena.if": 79,
-      "x.price": 48,
-      "vectara.hallucination": 54
      },
      "pickable": true,
      "unreleased": false,
@@ -19392,6 +19271,35 @@
      "rank": 36
     },
     {
+     "quality": 68.4,
+     "id": "qwen/qwen3.5-27b",
+     "name": "Qwen3.5-27B",
+     "lab": "Alibaba (Qwen)",
+     "open_weights": true,
+     "score": 63.4,
+     "coverage": 1.0,
+     "price": 0.5363,
+     "price_unit": "usd_per_mtok",
+     "task_cost": null,
+     "context": 262144,
+     "openrouter": "qwen/qwen3.5-27b",
+     "access": [
+      "openrouter"
+     ],
+     "basis": {
+      "arena.if": 66,
+      "llmstats.structured_output": 72,
+      "llmstats.instruction_following": 86,
+      "x.price": 32,
+      "vectara.hallucination": 15,
+      "llmstats.ifbench": 82,
+      "llmstats.ifeval": 92
+     },
+     "pickable": true,
+     "unreleased": false,
+     "rank": 37
+    },
+    {
      "quality": 81.1,
      "id": "meta/muse-spark-1.1@xhigh",
      "name": "Muse Spark 1.1 (xHigh)",
@@ -19414,7 +19322,7 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 37
+     "rank": 38
     },
     {
      "quality": 79.5,
@@ -19438,7 +19346,7 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 38
+     "rank": 39
     },
     {
      "quality": 68.9,
@@ -19464,30 +19372,6 @@
       "vectara.hallucination": 22,
       "llmstats.ifbench": 81,
       "llmstats.ifeval": 85
-     },
-     "pickable": true,
-     "unreleased": false,
-     "rank": 39
-    },
-    {
-     "quality": 84.2,
-     "id": "meta/muse-spark-1.2@xhigh",
-     "name": "Muse Spark 1.2 (xHigh)",
-     "lab": "Meta",
-     "open_weights": false,
-     "score": 63.2,
-     "coverage": 0.57,
-     "price": 2.0,
-     "price_unit": "usd_per_mtok",
-     "task_cost": null,
-     "context": 1048576,
-     "openrouter": "meta/muse-spark-1.2",
-     "access": [
-      "openrouter"
-     ],
-     "basis": {
-      "arena.if": 84,
-      "x.price": 17
      },
      "pickable": true,
      "unreleased": false,
@@ -19588,8 +19472,8 @@
      "id": "thinkingmachines/inkling",
      "name": "Inkling",
      "score": 63.0,
-     "rank": 43,
-     "place": 36,
+     "rank": 44,
+     "place": 37,
      "of_best": 82,
      "price": 2.15,
      "price_unit": "usd_per_mtok"
@@ -19599,8 +19483,8 @@
      "id": "mistralai/mistral-5-flash@max",
      "name": "Mistral 5 Flash (Max)",
      "score": 62.9,
-     "rank": 46,
-     "place": 38,
+     "rank": 47,
+     "place": 39,
      "of_best": 82,
      "price": 0.123,
      "price_unit": "usd_per_mtok"
@@ -19628,23 +19512,12 @@
      "price_unit": "usd_per_mtok"
     },
     {
-     "lab": "Reflection",
-     "id": "reflection/beam-1.0-501b-a23b",
-     "name": "Beam 1.0 501B A23B",
-     "score": 61.3,
-     "rank": 62,
-     "place": 52,
-     "of_best": 80,
-     "price": 0.1937,
-     "price_unit": "usd_per_mtok"
-    },
-    {
      "lab": "MiniMax",
      "id": "minimax/minimax-m4",
      "name": "MiniMax M4",
      "score": 59.8,
-     "rank": 78,
-     "place": 63,
+     "rank": 77,
+     "place": 62,
      "of_best": 78,
      "price": 1.375,
      "price_unit": "usd_per_mtok"
@@ -19654,10 +19527,21 @@
      "id": "stepfun/step-5",
      "name": "Step 5",
      "score": 59.5,
-     "rank": 83,
-     "place": 68,
+     "rank": 82,
+     "place": 67,
      "of_best": 77,
      "price": 1.425,
+     "price_unit": "usd_per_mtok"
+    },
+    {
+     "lab": "Reflection",
+     "id": "reflection/beam-1.0-501b-a23b",
+     "name": "Beam 1.0 501B A23B",
+     "score": 59.2,
+     "rank": 88,
+     "place": 72,
+     "of_best": 77,
+     "price": 0.445,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -19692,17 +19576,6 @@
      "of_best": 49,
      "price": 0.0825,
      "price_unit": "usd_per_mtok"
-    },
-    {
-     "lab": "Microsoft",
-     "id": "microsoft/phi-4@reasoning",
-     "name": "Phi 4 (Reasoning)",
-     "score": 32.7,
-     "rank": 238,
-     "place": 198,
-     "of_best": 43,
-     "price": 0.0875,
-     "price_unit": "usd_per_mtok"
     }
    ],
    "picks": {
@@ -19731,13 +19604,13 @@
      ]
     },
     "budget": {
-     "id": "z-ai/glm-5.3-flash",
-     "name": "GLM 5.3 Flash",
-     "lab": "Zhipu (Z.ai)",
-     "score": 67.5,
-     "price": 0.1187,
+     "id": "google/gemma-4-31b-it",
+     "name": "Gemma 4 31B",
+     "lab": "Google",
+     "score": 66.2,
+     "price": 0.0922,
      "price_unit": "usd_per_mtok",
-     "openrouter": "z-ai/glm-5.3-flash",
+     "openrouter": "google/gemma-4-31b-it",
      "access": [
       "openrouter"
      ]
@@ -19768,7 +19641,7 @@
     }
    },
    "mix": null,
-   "median_price": 1.5625
+   "median_price": 1.59375
   },
   "code-build": {
    "title": "Writing code",
@@ -20990,7 +20863,7 @@
      "rank": 114,
      "place": 104,
      "of_best": 52,
-     "price": 0.1937,
+     "price": 0.445,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -22275,7 +22148,7 @@
      "rank": 110,
      "place": 95,
      "of_best": 76,
-     "price": 0.1937,
+     "price": 0.445,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -22320,17 +22193,6 @@
      "place": 183,
      "of_best": 43,
      "price": 0.0825,
-     "price_unit": "usd_per_mtok"
-    },
-    {
-     "lab": "Microsoft",
-     "id": "microsoft/phi-4@reasoning",
-     "name": "Phi 4 (Reasoning)",
-     "score": 23.5,
-     "rank": 347,
-     "place": 200,
-     "of_best": 25,
-     "price": 0.0875,
      "price_unit": "usd_per_mtok"
     }
    ],
@@ -23635,7 +23497,7 @@
      "rank": 95,
      "place": 89,
      "of_best": 0,
-     "price": 0.1937,
+     "price": 0.445,
      "price_unit": "usd_per_mtok"
     }
    ],
@@ -24871,7 +24733,7 @@
      "rank": 132,
      "place": 110,
      "of_best": 64,
-     "price": 0.1937,
+     "price": 0.445,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -24905,17 +24767,6 @@
      "place": 194,
      "of_best": 30,
      "price": 0.0825,
-     "price_unit": "usd_per_mtok"
-    },
-    {
-     "lab": "Microsoft",
-     "id": "microsoft/phi-4",
-     "name": "Phi 4",
-     "score": 25.8,
-     "rank": 344,
-     "place": 198,
-     "of_best": 27,
-     "price": 0.0875,
      "price_unit": "usd_per_mtok"
     }
    ],
@@ -25768,7 +25619,7 @@
      "open_weights": true,
      "score": 56.4,
      "coverage": 0.73,
-     "price": 0.525,
+     "price": 0.2625,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -26065,7 +25916,7 @@
      "rank": 32,
      "place": 30,
      "of_best": 58,
-     "price": 0.525,
+     "price": 0.2625,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -26164,7 +26015,7 @@
      "rank": 144,
      "place": 127,
      "of_best": 24,
-     "price": 0.1937,
+     "price": 0.445,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -27474,7 +27325,7 @@
      "rank": 161,
      "place": 134,
      "of_best": 45,
-     "price": 0.1937,
+     "price": 0.445,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -28778,7 +28629,7 @@
      "rank": 45,
      "place": 45,
      "of_best": 51,
-     "price": 0.525,
+     "price": 0.2625,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -29581,7 +29432,7 @@
      "open_weights": true,
      "score": 58.9,
      "coverage": 1.0,
-     "price": 0.525,
+     "price": 0.2625,
      "price_unit": "usd_per_mtok",
      "task_cost": null,
      "context": 1048576,
@@ -30076,7 +29927,7 @@
      "rank": 25,
      "place": 25,
      "of_best": 63,
-     "price": 0.525,
+     "price": 0.2625,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -31469,7 +31320,7 @@
      "rank": 174,
      "place": 127,
      "of_best": 60,
-     "price": 0.1937,
+     "price": 0.445,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -31503,17 +31354,6 @@
      "place": 194,
      "of_best": 33,
      "price": 0.0825,
-     "price_unit": "usd_per_mtok"
-    },
-    {
-     "lab": "Microsoft",
-     "id": "microsoft/phi-4@reasoning",
-     "name": "Phi 4 (Reasoning)",
-     "score": 22.0,
-     "rank": 355,
-     "place": 201,
-     "of_best": 22,
-     "price": 0.0875,
      "price_unit": "usd_per_mtok"
     }
    ],
@@ -31628,12 +31468,12 @@
      "rank": 1
     },
     {
-     "quality": 91.3,
+     "quality": 91.1,
      "id": "arena:gpt-image-2@medium",
      "name": "GPT-Image-2 (Medium)",
      "lab": "OpenAI",
      "open_weights": false,
-     "score": 91.3,
+     "score": 91.1,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -31649,12 +31489,12 @@
      "rank": 2
     },
     {
-     "quality": 90.2,
+     "quality": 90.1,
      "id": "arena:gpt-image-2.6-flare@medium",
      "name": "GPT-Image-2.6 Flare (Medium)",
      "lab": "OpenAI",
      "open_weights": false,
-     "score": 90.2,
+     "score": 90.1,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -31670,12 +31510,12 @@
      "rank": 3
     },
     {
-     "quality": 59.9,
+     "quality": 59.8,
      "id": "arena:qwen-image-3.0-pro",
      "name": "Qwen-Image-3.0-Pro",
      "lab": "Alibaba (Qwen)",
      "open_weights": false,
-     "score": 59.9,
+     "score": 59.8,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -31691,12 +31531,12 @@
      "rank": 4
     },
     {
-     "quality": 55.5,
+     "quality": 55.4,
      "id": "arena:gpt-image-1.5@high",
      "name": "GPT-Image-1.5 (High Fidelity)",
      "lab": "OpenAI",
      "open_weights": false,
-     "score": 55.5,
+     "score": 55.4,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -31705,19 +31545,19 @@
      "openrouter": null,
      "access": [],
      "basis": {
-      "arena.t2i": 56
+      "arena.t2i": 55
      },
      "pickable": true,
      "unreleased": false,
      "rank": 5
     },
     {
-     "quality": 45.7,
+     "quality": 45.0,
      "id": "arena:ideogram-4.0",
      "name": "Ideogram 4.0",
      "lab": "Ideogram",
      "open_weights": true,
-     "score": 45.7,
+     "score": 45.0,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -31726,19 +31566,19 @@
      "openrouter": null,
      "access": [],
      "basis": {
-      "arena.t2i": 46
+      "arena.t2i": 45
      },
      "pickable": true,
      "unreleased": false,
      "rank": 6
     },
     {
-     "quality": 42.4,
+     "quality": 42.3,
      "id": "arena:mai-image-2",
      "name": "MAI-Image-2",
      "lab": "Microsoft",
      "open_weights": false,
-     "score": 42.4,
+     "score": 42.3,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -31754,12 +31594,12 @@
      "rank": 7
     },
     {
-     "quality": 39.1,
+     "quality": 39.0,
      "id": "arena:recraft-v-4.1-utility-pro",
      "name": "Recraft V4.1 Utility Pro",
      "lab": "Recraft",
      "open_weights": false,
-     "score": 39.1,
+     "score": 39.0,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -31775,12 +31615,12 @@
      "rank": 8
     },
     {
-     "quality": 37.8,
+     "quality": 37.7,
      "id": "arena:cosmos-3-super-text-2image",
      "name": "Cosmos3-Super-Text2Image",
      "lab": "NVIDIA",
      "open_weights": true,
-     "score": 37.8,
+     "score": 37.7,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -31817,12 +31657,12 @@
      "rank": 10
     },
     {
-     "quality": 35.2,
+     "quality": 35.1,
      "id": "arena:reve-v-1.5",
      "name": "Reve v1.5",
      "lab": "reve",
      "open_weights": false,
-     "score": 35.2,
+     "score": 35.1,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -31838,12 +31678,12 @@
      "rank": 11
     },
     {
-     "quality": 33.2,
+     "quality": 33.1,
      "id": "arena:imagen-4-ultra",
      "name": "Imagen 4 Ultra",
      "lab": "Google",
      "open_weights": false,
-     "score": 33.2,
+     "score": 33.1,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -31857,6 +31697,27 @@
      "pickable": true,
      "unreleased": false,
      "rank": 12
+    },
+    {
+     "quality": 29.9,
+     "id": "arena:krea-2-medium",
+     "name": "Krea 2 Medium",
+     "lab": "krea",
+     "open_weights": false,
+     "score": 29.9,
+     "coverage": 1.0,
+     "price": null,
+     "price_unit": "usd_per_mtok",
+     "task_cost": null,
+     "context": null,
+     "openrouter": null,
+     "access": [],
+     "basis": {
+      "arena.t2i": 30
+     },
+     "pickable": true,
+     "unreleased": false,
+     "rank": 13
     },
     {
      "quality": 29.6,
@@ -31877,36 +31738,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 13
-    },
-    {
-     "quality": 29.5,
-     "id": "arena:krea-2-medium",
-     "name": "Krea 2 Medium",
-     "lab": "krea",
-     "open_weights": false,
-     "score": 29.5,
-     "coverage": 1.0,
-     "price": null,
-     "price_unit": "usd_per_mtok",
-     "task_cost": null,
-     "context": null,
-     "openrouter": null,
-     "access": [],
-     "basis": {
-      "arena.t2i": 30
-     },
-     "pickable": true,
-     "unreleased": false,
      "rank": 14
     },
     {
-     "quality": 28.7,
+     "quality": 28.6,
      "id": "arena:imagen-4",
      "name": "Imagen 4",
      "lab": "Google",
      "open_weights": false,
-     "score": 28.7,
+     "score": 28.6,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -31964,12 +31804,12 @@
      "rank": 17
     },
     {
-     "quality": 25.5,
+     "quality": 25.4,
      "id": "arena:krea-2-turbo",
      "name": "Krea 2 Turbo",
      "lab": "krea",
      "open_weights": true,
-     "score": 25.5,
+     "score": 25.4,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -32006,12 +31846,12 @@
      "rank": 19
     },
     {
-     "quality": 25.2,
+     "quality": 25.1,
      "id": "arena:krea-2-large",
      "name": "Krea 2 Large",
      "lab": "krea",
      "open_weights": false,
-     "score": 25.2,
+     "score": 25.1,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -32027,12 +31867,12 @@
      "rank": 20
     },
     {
-     "quality": 25.0,
+     "quality": 24.9,
      "id": "arena:seedream-4.0@high",
      "name": "Seedream 4.0 (High)",
      "lab": "ByteDance",
      "open_weights": false,
-     "score": 25.0,
+     "score": 24.9,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -32069,12 +31909,12 @@
      "rank": 22
     },
     {
-     "quality": 21.5,
+     "quality": 21.4,
      "id": "arena:recraft-v-4.1-flash",
      "name": "Recraft V4.1 Flash",
      "lab": "Recraft",
      "open_weights": false,
-     "score": 21.5,
+     "score": 21.4,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -32111,12 +31951,12 @@
      "rank": 24
     },
     {
-     "quality": 17.2,
+     "quality": 17.3,
      "id": "arena:z-image-turbo",
      "name": "Z-Image-Turbo",
      "lab": "Alibaba (Qwen)",
      "open_weights": true,
-     "score": 17.2,
+     "score": 17.3,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -32258,12 +32098,12 @@
      "rank": 31
     },
     {
-     "quality": 2.4,
+     "quality": 2.5,
      "id": "arena:recraft-v-3",
      "name": "Recraft V3",
      "lab": "Recraft",
      "open_weights": false,
-     "score": 2.4,
+     "score": 2.5,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -32442,7 +32282,7 @@
      "lab": "Alibaba (Qwen)",
      "id": "arena:qwen-image-3.0-pro",
      "name": "Qwen-Image-3.0-Pro",
-     "score": 59.9,
+     "score": 59.8,
      "rank": 4,
      "place": 4,
      "of_best": 60,
@@ -32453,10 +32293,10 @@
      "lab": "Ideogram",
      "id": "arena:ideogram-4.0",
      "name": "Ideogram 4.0",
-     "score": 45.7,
+     "score": 45.0,
      "rank": 6,
      "place": 6,
-     "of_best": 46,
+     "of_best": 45,
      "price": null,
      "price_unit": "usd_per_mtok"
     },
@@ -32464,7 +32304,7 @@
      "lab": "Microsoft",
      "id": "arena:mai-image-2",
      "name": "MAI-Image-2",
-     "score": 42.4,
+     "score": 42.3,
      "rank": 7,
      "place": 7,
      "of_best": 42,
@@ -32475,7 +32315,7 @@
      "lab": "Recraft",
      "id": "arena:recraft-v-4.1-utility-pro",
      "name": "Recraft V4.1 Utility Pro",
-     "score": 39.1,
+     "score": 39.0,
      "rank": 8,
      "place": 8,
      "of_best": 39,
@@ -32486,7 +32326,7 @@
      "lab": "NVIDIA",
      "id": "arena:cosmos-3-super-text-2image",
      "name": "Cosmos3-Super-Text2Image",
-     "score": 37.8,
+     "score": 37.7,
      "rank": 9,
      "place": 9,
      "of_best": 38,
@@ -32508,7 +32348,7 @@
      "lab": "reve",
      "id": "arena:reve-v-1.5",
      "name": "Reve v1.5",
-     "score": 35.2,
+     "score": 35.1,
      "rank": 11,
      "place": 11,
      "of_best": 35,
@@ -32519,7 +32359,7 @@
      "lab": "Google",
      "id": "arena:imagen-4-ultra",
      "name": "Imagen 4 Ultra",
-     "score": 33.2,
+     "score": 33.1,
      "rank": 12,
      "place": 12,
      "of_best": 33,
@@ -32530,9 +32370,9 @@
      "lab": "krea",
      "id": "arena:krea-2-medium",
      "name": "Krea 2 Medium",
-     "score": 29.5,
-     "rank": 14,
-     "place": 14,
+     "score": 29.9,
+     "rank": 13,
+     "place": 13,
      "of_best": 30,
      "price": null,
      "price_unit": "usd_per_mtok"
@@ -32552,7 +32392,7 @@
      "lab": "ByteDance",
      "id": "arena:seedream-4.0@high",
      "name": "Seedream 4.0 (High)",
-     "score": 25.0,
+     "score": 24.9,
      "rank": 21,
      "place": 21,
      "of_best": 25,
@@ -32651,7 +32491,7 @@
      "id": "arena:ideogram-4.0",
      "name": "Ideogram 4.0",
      "lab": "Ideogram",
-     "score": 45.7,
+     "score": 45.0,
      "price": null,
      "price_unit": "usd_per_mtok",
      "access": []
@@ -32707,12 +32547,12 @@
      "rank": 1
     },
     {
-     "quality": 94.3,
+     "quality": 93.8,
      "id": "arena:gpt-image-2@medium",
      "name": "GPT-Image-2 (Medium)",
      "lab": "OpenAI",
      "open_weights": false,
-     "score": 94.3,
+     "score": 93.8,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -32730,12 +32570,12 @@
      "rank": 2
     },
     {
-     "quality": 90.7,
+     "quality": 90.3,
      "id": "arena:gpt-image-2.6-flare@medium",
      "name": "GPT-Image-2.6 Flare (Medium)",
      "lab": "OpenAI",
      "open_weights": false,
-     "score": 90.7,
+     "score": 90.3,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -32744,7 +32584,7 @@
      "openrouter": null,
      "access": [],
      "basis": {
-      "arena.t2i_text": 91,
+      "arena.t2i_text": 90,
       "arena.t2i_design": 91,
       "arena.t2i": 90
      },
@@ -32753,12 +32593,12 @@
      "rank": 3
     },
     {
-     "quality": 62.4,
+     "quality": 62.0,
      "id": "arena:qwen-image-3.0-pro",
      "name": "Qwen-Image-3.0-Pro",
      "lab": "Alibaba (Qwen)",
      "open_weights": false,
-     "score": 62.4,
+     "score": 62.0,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -32767,8 +32607,8 @@
      "openrouter": null,
      "access": [],
      "basis": {
-      "arena.t2i_text": 64,
-      "arena.t2i_design": 62,
+      "arena.t2i_text": 63,
+      "arena.t2i_design": 61,
       "arena.t2i": 60
      },
      "pickable": true,
@@ -32776,12 +32616,12 @@
      "rank": 4
     },
     {
-     "quality": 56.8,
+     "quality": 56.5,
      "id": "arena:gpt-image-1.5@high",
      "name": "GPT-Image-1.5 (High Fidelity)",
      "lab": "OpenAI",
      "open_weights": false,
-     "score": 56.8,
+     "score": 56.5,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -32792,19 +32632,19 @@
      "basis": {
       "arena.t2i_text": 57,
       "arena.t2i_design": 57,
-      "arena.t2i": 56
+      "arena.t2i": 55
      },
      "pickable": true,
      "unreleased": false,
      "rank": 5
     },
     {
-     "quality": 50.7,
+     "quality": 50.0,
      "id": "arena:ideogram-4.0",
      "name": "Ideogram 4.0",
      "lab": "Ideogram",
      "open_weights": true,
-     "score": 50.7,
+     "score": 50.0,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -32813,21 +32653,21 @@
      "openrouter": null,
      "access": [],
      "basis": {
-      "arena.t2i_text": 52,
-      "arena.t2i_design": 51,
-      "arena.t2i": 46
+      "arena.t2i_text": 51,
+      "arena.t2i_design": 50,
+      "arena.t2i": 45
      },
      "pickable": true,
      "unreleased": false,
      "rank": 6
     },
     {
-     "quality": 41.5,
+     "quality": 41.2,
      "id": "arena:reve-v-1.5",
      "name": "Reve v1.5",
      "lab": "reve",
      "open_weights": false,
-     "score": 41.5,
+     "score": 41.2,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -32836,7 +32676,7 @@
      "openrouter": null,
      "access": [],
      "basis": {
-      "arena.t2i_text": 43,
+      "arena.t2i_text": 42,
       "arena.t2i_design": 43,
       "arena.t2i": 35
      },
@@ -32845,12 +32685,12 @@
      "rank": 7
     },
     {
-     "quality": 41.0,
+     "quality": 40.8,
      "id": "arena:mai-image-2",
      "name": "MAI-Image-2",
      "lab": "Microsoft",
      "open_weights": false,
-     "score": 41.0,
+     "score": 40.8,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -32868,12 +32708,12 @@
      "rank": 8
     },
     {
-     "quality": 39.9,
+     "quality": 39.6,
      "id": "arena:grok-imagine-image-pro",
      "name": "Grok Imagine Image Pro",
      "lab": "xAI",
      "open_weights": false,
-     "score": 39.9,
+     "score": 39.6,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -32891,12 +32731,12 @@
      "rank": 9
     },
     {
-     "quality": 37.9,
+     "quality": 37.7,
      "id": "arena:recraft-v-4.1-utility-pro",
      "name": "Recraft V4.1 Utility Pro",
      "lab": "Recraft",
      "open_weights": false,
-     "score": 37.9,
+     "score": 37.7,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -32914,12 +32754,12 @@
      "rank": 10
     },
     {
-     "quality": 35.0,
+     "quality": 34.8,
      "id": "arena:cosmos-3-super-text-2image",
      "name": "Cosmos3-Super-Text2Image",
      "lab": "NVIDIA",
      "open_weights": true,
-     "score": 35.0,
+     "score": 34.8,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -32937,12 +32777,12 @@
      "rank": 11
     },
     {
-     "quality": 34.3,
+     "quality": 34.1,
      "id": "arena:imagen-4-ultra",
      "name": "Imagen 4 Ultra",
      "lab": "Google",
      "open_weights": false,
-     "score": 34.3,
+     "score": 34.1,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -32960,12 +32800,12 @@
      "rank": 12
     },
     {
-     "quality": 33.4,
+     "quality": 33.2,
      "id": "arena:recraft-v-4.1-pro",
      "name": "Recraft V4.1 Pro",
      "lab": "Recraft",
      "open_weights": false,
-     "score": 33.4,
+     "score": 33.2,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -32974,7 +32814,7 @@
      "openrouter": null,
      "access": [],
      "basis": {
-      "arena.t2i_text": 36,
+      "arena.t2i_text": 35,
       "arena.t2i_design": 32,
       "arena.t2i": 30
      },
@@ -32983,12 +32823,12 @@
      "rank": 13
     },
     {
-     "quality": 30.6,
+     "quality": 30.5,
      "id": "arena:recraft-v-4",
      "name": "Recraft V4",
      "lab": "Recraft",
      "open_weights": false,
-     "score": 30.6,
+     "score": 30.5,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -33006,12 +32846,12 @@
      "rank": 14
     },
     {
-     "quality": 29.9,
+     "quality": 30.1,
      "id": "arena:krea-2-medium",
      "name": "Krea 2 Medium",
      "lab": "krea",
      "open_weights": false,
-     "score": 29.9,
+     "score": 30.1,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -33029,12 +32869,12 @@
      "rank": 15
     },
     {
-     "quality": 29.6,
+     "quality": 29.4,
      "id": "arena:hidream-o-1-image",
      "name": "HiDream-O1-Image",
      "lab": "hidream",
      "open_weights": true,
-     "score": 29.6,
+     "score": 29.4,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -33052,12 +32892,12 @@
      "rank": 16
     },
     {
-     "quality": 28.9,
+     "quality": 28.7,
      "id": "arena:imagen-4",
      "name": "Imagen 4",
      "lab": "Google",
      "open_weights": false,
-     "score": 28.9,
+     "score": 28.7,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -33075,12 +32915,12 @@
      "rank": 17
     },
     {
-     "quality": 28.7,
+     "quality": 28.5,
      "id": "arena:qwen-image",
      "name": "Qwen-Image",
      "lab": "Alibaba (Qwen)",
      "open_weights": true,
-     "score": 28.7,
+     "score": 28.5,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -33090,7 +32930,7 @@
      "access": [],
      "basis": {
       "arena.t2i_text": 28,
-      "arena.t2i_design": 30,
+      "arena.t2i_design": 29,
       "arena.t2i": 28
      },
      "pickable": true,
@@ -33098,12 +32938,12 @@
      "rank": 18
     },
     {
-     "quality": 26.0,
+     "quality": 25.8,
      "id": "arena:krea-2-large",
      "name": "Krea 2 Large",
      "lab": "krea",
      "open_weights": false,
-     "score": 26.0,
+     "score": 25.8,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -33121,12 +32961,35 @@
      "rank": 19
     },
     {
-     "quality": 25.5,
+     "quality": 25.3,
      "id": "arena:seedream-4.0@high",
      "name": "Seedream 4.0 (High)",
      "lab": "ByteDance",
      "open_weights": false,
-     "score": 25.5,
+     "score": 25.3,
+     "coverage": 1.0,
+     "price": null,
+     "price_unit": "usd_per_mtok",
+     "task_cost": null,
+     "context": null,
+     "openrouter": null,
+     "access": [],
+     "basis": {
+      "arena.t2i_text": 25,
+      "arena.t2i_design": 25,
+      "arena.t2i": 25
+     },
+     "pickable": true,
+     "unreleased": false,
+     "rank": 20
+    },
+    {
+     "quality": 25.2,
+     "id": "arena:recraft-v-4.1-flash-v-2",
+     "name": "Recraft V4.1 Flash V2",
+     "lab": "Recraft",
+     "open_weights": false,
+     "score": 25.2,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -33136,20 +32999,20 @@
      "access": [],
      "basis": {
       "arena.t2i_text": 26,
-      "arena.t2i_design": 25,
-      "arena.t2i": 25
+      "arena.t2i_design": 26,
+      "arena.t2i": 22
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 20
+     "rank": 21
     },
     {
-     "quality": 24.9,
+     "quality": 24.7,
      "id": "arena:krea-2-turbo",
      "name": "Krea 2 Turbo",
      "lab": "krea",
      "open_weights": true,
-     "score": 24.9,
+     "score": 24.7,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -33164,38 +33027,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 21
-    },
-    {
-     "quality": 24.7,
-     "id": "arena:recraft-v-4.1-flash-v-2",
-     "name": "Recraft V4.1 Flash V2",
-     "lab": "Recraft",
-     "open_weights": false,
-     "score": 24.7,
-     "coverage": 1.0,
-     "price": null,
-     "price_unit": "usd_per_mtok",
-     "task_cost": null,
-     "context": null,
-     "openrouter": null,
-     "access": [],
-     "basis": {
-      "arena.t2i_text": 26,
-      "arena.t2i_design": 25,
-      "arena.t2i": 22
-     },
-     "pickable": true,
-     "unreleased": false,
      "rank": 22
     },
     {
-     "quality": 24.3,
+     "quality": 24.2,
      "id": "arena:recraft-v-4.1-flash",
      "name": "Recraft V4.1 Flash",
      "lab": "Recraft",
      "open_weights": false,
-     "score": 24.3,
+     "score": 24.2,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -33236,12 +33076,12 @@
      "rank": 24
     },
     {
-     "quality": 16.0,
+     "quality": 15.9,
      "id": "arena:ideogram-3.0",
      "name": "Ideogram 3.0",
      "lab": "Ideogram",
      "open_weights": false,
-     "score": 16.0,
+     "score": 15.9,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -33259,12 +33099,12 @@
      "rank": 25
     },
     {
-     "quality": 14.3,
+     "quality": 14.2,
      "id": "arena:z-image-turbo",
      "name": "Z-Image-Turbo",
      "lab": "Alibaba (Qwen)",
      "open_weights": true,
-     "score": 14.3,
+     "score": 14.2,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -33274,7 +33114,7 @@
      "access": [],
      "basis": {
       "arena.t2i_text": 14,
-      "arena.t2i_design": 13,
+      "arena.t2i_design": 12,
       "arena.t2i": 17
      },
      "pickable": true,
@@ -33282,12 +33122,12 @@
      "rank": 26
     },
     {
-     "quality": 14.2,
+     "quality": 14.1,
      "id": "arena:seedream-3.0",
      "name": "Seedream 3.0",
      "lab": "ByteDance",
      "open_weights": false,
-     "score": 14.2,
+     "score": 14.1,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -33328,12 +33168,12 @@
      "rank": 28
     },
     {
-     "quality": 9.4,
+     "quality": 9.3,
      "id": "arena:luma-photon",
      "name": "Luma Photon",
      "lab": "Luma",
      "open_weights": false,
-     "score": 9.4,
+     "score": 9.3,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -33443,12 +33283,12 @@
      "rank": 33
     },
     {
-     "quality": 2.8,
+     "quality": 2.7,
      "id": "arena:recraft-v-3",
      "name": "Recraft V3",
      "lab": "Recraft",
      "open_weights": false,
-     "score": 2.8,
+     "score": 2.7,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -33597,7 +33437,7 @@
      "lab": "Alibaba (Qwen)",
      "id": "arena:qwen-image-3.0-pro",
      "name": "Qwen-Image-3.0-Pro",
-     "score": 62.4,
+     "score": 62.0,
      "rank": 4,
      "place": 4,
      "of_best": 62,
@@ -33608,10 +33448,10 @@
      "lab": "Ideogram",
      "id": "arena:ideogram-4.0",
      "name": "Ideogram 4.0",
-     "score": 50.7,
+     "score": 50.0,
      "rank": 6,
      "place": 6,
-     "of_best": 51,
+     "of_best": 50,
      "price": null,
      "price_unit": "usd_per_mtok"
     },
@@ -33619,10 +33459,10 @@
      "lab": "reve",
      "id": "arena:reve-v-1.5",
      "name": "Reve v1.5",
-     "score": 41.5,
+     "score": 41.2,
      "rank": 7,
      "place": 7,
-     "of_best": 42,
+     "of_best": 41,
      "price": null,
      "price_unit": "usd_per_mtok"
     },
@@ -33630,7 +33470,7 @@
      "lab": "Microsoft",
      "id": "arena:mai-image-2",
      "name": "MAI-Image-2",
-     "score": 41.0,
+     "score": 40.8,
      "rank": 8,
      "place": 8,
      "of_best": 41,
@@ -33641,7 +33481,7 @@
      "lab": "xAI",
      "id": "arena:grok-imagine-image-pro",
      "name": "Grok Imagine Image Pro",
-     "score": 39.9,
+     "score": 39.6,
      "rank": 9,
      "place": 9,
      "of_best": 40,
@@ -33652,7 +33492,7 @@
      "lab": "Recraft",
      "id": "arena:recraft-v-4.1-utility-pro",
      "name": "Recraft V4.1 Utility Pro",
-     "score": 37.9,
+     "score": 37.7,
      "rank": 10,
      "place": 10,
      "of_best": 38,
@@ -33663,7 +33503,7 @@
      "lab": "NVIDIA",
      "id": "arena:cosmos-3-super-text-2image",
      "name": "Cosmos3-Super-Text2Image",
-     "score": 35.0,
+     "score": 34.8,
      "rank": 11,
      "place": 11,
      "of_best": 35,
@@ -33674,7 +33514,7 @@
      "lab": "Google",
      "id": "arena:imagen-4-ultra",
      "name": "Imagen 4 Ultra",
-     "score": 34.3,
+     "score": 34.1,
      "rank": 12,
      "place": 12,
      "of_best": 34,
@@ -33685,7 +33525,7 @@
      "lab": "krea",
      "id": "arena:krea-2-medium",
      "name": "Krea 2 Medium",
-     "score": 29.9,
+     "score": 30.1,
      "rank": 15,
      "place": 15,
      "of_best": 30,
@@ -33696,10 +33536,10 @@
      "lab": "hidream",
      "id": "arena:hidream-o-1-image",
      "name": "HiDream-O1-Image",
-     "score": 29.6,
+     "score": 29.4,
      "rank": 16,
      "place": 16,
-     "of_best": 30,
+     "of_best": 29,
      "price": null,
      "price_unit": "usd_per_mtok"
     },
@@ -33707,10 +33547,10 @@
      "lab": "ByteDance",
      "id": "arena:seedream-4.0@high",
      "name": "Seedream 4.0 (High)",
-     "score": 25.5,
+     "score": 25.3,
      "rank": 20,
      "place": 20,
-     "of_best": 26,
+     "of_best": 25,
      "price": null,
      "price_unit": "usd_per_mtok"
     },
@@ -33718,7 +33558,7 @@
      "lab": "Luma",
      "id": "arena:luma-photon",
      "name": "Luma Photon",
-     "score": 9.4,
+     "score": 9.3,
      "rank": 29,
      "place": 29,
      "of_best": 9,
@@ -33806,7 +33646,7 @@
      "id": "arena:ideogram-4.0",
      "name": "Ideogram 4.0",
      "lab": "Ideogram",
-     "score": 50.7,
+     "score": 50.0,
      "price": null,
      "price_unit": "usd_per_mtok",
      "access": []
@@ -33859,12 +33699,12 @@
      "rank": 1
     },
     {
-     "quality": 91.8,
+     "quality": 92.3,
      "id": "arena:gpt-image-2.6-flare@medium",
      "name": "GPT-Image-2.6 Flare (Medium)",
      "lab": "OpenAI",
      "open_weights": false,
-     "score": 91.8,
+     "score": 92.3,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -33873,7 +33713,7 @@
      "openrouter": null,
      "access": [],
      "basis": {
-      "arena.t2i_photo": 92,
+      "arena.t2i_photo": 93,
       "arena.t2i": 90
      },
      "pickable": true,
@@ -33881,12 +33721,12 @@
      "rank": 2
     },
     {
-     "quality": 90.4,
+     "quality": 90.6,
      "id": "arena:gpt-image-2@medium",
      "name": "GPT-Image-2 (Medium)",
      "lab": "OpenAI",
      "open_weights": false,
-     "score": 90.4,
+     "score": 90.6,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -33903,12 +33743,12 @@
      "rank": 3
     },
     {
-     "quality": 61.3,
+     "quality": 61.4,
      "id": "arena:qwen-image-3.0-pro",
      "name": "Qwen-Image-3.0-Pro",
      "lab": "Alibaba (Qwen)",
      "open_weights": false,
-     "score": 61.3,
+     "score": 61.4,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -33925,12 +33765,12 @@
      "rank": 4
     },
     {
-     "quality": 58.0,
+     "quality": 58.1,
      "id": "arena:gpt-image-1.5@high",
      "name": "GPT-Image-1.5 (High Fidelity)",
      "lab": "OpenAI",
      "open_weights": false,
-     "score": 58.0,
+     "score": 58.1,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -33940,41 +33780,19 @@
      "access": [],
      "basis": {
       "arena.t2i_photo": 59,
-      "arena.t2i": 56
+      "arena.t2i": 55
      },
      "pickable": true,
      "unreleased": false,
      "rank": 5
     },
     {
-     "quality": 47.1,
-     "id": "arena:ideogram-4.0",
-     "name": "Ideogram 4.0",
-     "lab": "Ideogram",
-     "open_weights": true,
-     "score": 47.1,
-     "coverage": 1.0,
-     "price": null,
-     "price_unit": "usd_per_mtok",
-     "task_cost": null,
-     "context": null,
-     "openrouter": null,
-     "access": [],
-     "basis": {
-      "arena.t2i_photo": 48,
-      "arena.t2i": 46
-     },
-     "pickable": true,
-     "unreleased": false,
-     "rank": 6
-    },
-    {
-     "quality": 47.1,
+     "quality": 47.2,
      "id": "arena:mai-image-2",
      "name": "MAI-Image-2",
      "lab": "Microsoft",
      "open_weights": false,
-     "score": 47.1,
+     "score": 47.2,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -33988,15 +33806,37 @@
      },
      "pickable": true,
      "unreleased": false,
+     "rank": 6
+    },
+    {
+     "quality": 46.8,
+     "id": "arena:ideogram-4.0",
+     "name": "Ideogram 4.0",
+     "lab": "Ideogram",
+     "open_weights": true,
+     "score": 46.8,
+     "coverage": 1.0,
+     "price": null,
+     "price_unit": "usd_per_mtok",
+     "task_cost": null,
+     "context": null,
+     "openrouter": null,
+     "access": [],
+     "basis": {
+      "arena.t2i_photo": 47,
+      "arena.t2i": 45
+     },
+     "pickable": true,
+     "unreleased": false,
      "rank": 7
     },
     {
-     "quality": 42.3,
+     "quality": 42.4,
      "id": "arena:recraft-v-4.1-utility-pro",
      "name": "Recraft V4.1 Utility Pro",
      "lab": "Recraft",
      "open_weights": false,
-     "score": 42.3,
+     "score": 42.4,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -34013,12 +33853,12 @@
      "rank": 8
     },
     {
-     "quality": 39.5,
+     "quality": 39.6,
      "id": "arena:grok-imagine-image-pro",
      "name": "Grok Imagine Image Pro",
      "lab": "xAI",
      "open_weights": false,
-     "score": 39.5,
+     "score": 39.6,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -34027,7 +33867,7 @@
      "openrouter": null,
      "access": [],
      "basis": {
-      "arena.t2i_photo": 40,
+      "arena.t2i_photo": 41,
       "arena.t2i": 37
      },
      "pickable": true,
@@ -34035,12 +33875,12 @@
      "rank": 9
     },
     {
-     "quality": 39.2,
+     "quality": 39.3,
      "id": "arena:cosmos-3-super-text-2image",
      "name": "Cosmos3-Super-Text2Image",
      "lab": "NVIDIA",
      "open_weights": true,
-     "score": 39.2,
+     "score": 39.3,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -34057,12 +33897,12 @@
      "rank": 10
     },
     {
-     "quality": 35.7,
+     "quality": 35.8,
      "id": "arena:imagen-4-ultra",
      "name": "Imagen 4 Ultra",
      "lab": "Google",
      "open_weights": false,
-     "score": 35.7,
+     "score": 35.8,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -34101,12 +33941,12 @@
      "rank": 12
     },
     {
-     "quality": 33.6,
+     "quality": 33.7,
      "id": "arena:recraft-v-4.1-pro",
      "name": "Recraft V4.1 Pro",
      "lab": "Recraft",
      "open_weights": false,
-     "score": 33.6,
+     "score": 33.7,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -34123,12 +33963,12 @@
      "rank": 13
     },
     {
-     "quality": 32.1,
+     "quality": 32.4,
      "id": "arena:krea-2-medium",
      "name": "Krea 2 Medium",
      "lab": "krea",
      "open_weights": false,
-     "score": 32.1,
+     "score": 32.4,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -34145,12 +33985,12 @@
      "rank": 14
     },
     {
-     "quality": 31.2,
+     "quality": 31.3,
      "id": "arena:imagen-4",
      "name": "Imagen 4",
      "lab": "Google",
      "open_weights": false,
-     "score": 31.2,
+     "score": 31.3,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -34189,12 +34029,12 @@
      "rank": 16
     },
     {
-     "quality": 29.5,
+     "quality": 29.6,
      "id": "arena:seedream-4.0@high",
      "name": "Seedream 4.0 (High)",
      "lab": "ByteDance",
      "open_weights": false,
-     "score": 29.5,
+     "score": 29.6,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -34233,12 +34073,12 @@
      "rank": 18
     },
     {
-     "quality": 28.4,
+     "quality": 28.5,
      "id": "arena:recraft-v-4",
      "name": "Recraft V4",
      "lab": "Recraft",
      "open_weights": false,
-     "score": 28.4,
+     "score": 28.5,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -34255,12 +34095,12 @@
      "rank": 19
     },
     {
-     "quality": 27.4,
+     "quality": 27.5,
      "id": "arena:krea-2-turbo",
      "name": "Krea 2 Turbo",
      "lab": "krea",
      "open_weights": true,
-     "score": 27.4,
+     "score": 27.5,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -34277,12 +34117,12 @@
      "rank": 20
     },
     {
-     "quality": 26.2,
+     "quality": 26.5,
      "id": "arena:recraft-v-4.1-flash-v-2",
      "name": "Recraft V4.1 Flash V2",
      "lab": "Recraft",
      "open_weights": false,
-     "score": 26.2,
+     "score": 26.5,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -34297,6 +34137,28 @@
      "pickable": true,
      "unreleased": false,
      "rank": 21
+    },
+    {
+     "quality": 25.8,
+     "id": "arena:hidream-o-1-image",
+     "name": "HiDream-O1-Image",
+     "lab": "hidream",
+     "open_weights": true,
+     "score": 25.8,
+     "coverage": 1.0,
+     "price": null,
+     "price_unit": "usd_per_mtok",
+     "task_cost": null,
+     "context": null,
+     "openrouter": null,
+     "access": [],
+     "basis": {
+      "arena.t2i_photo": 26,
+      "arena.t2i": 25
+     },
+     "pickable": true,
+     "unreleased": false,
+     "rank": 22
     },
     {
      "quality": 25.8,
@@ -34318,37 +34180,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 22
-    },
-    {
-     "quality": 25.7,
-     "id": "arena:hidream-o-1-image",
-     "name": "HiDream-O1-Image",
-     "lab": "hidream",
-     "open_weights": true,
-     "score": 25.7,
-     "coverage": 1.0,
-     "price": null,
-     "price_unit": "usd_per_mtok",
-     "task_cost": null,
-     "context": null,
-     "openrouter": null,
-     "access": [],
-     "basis": {
-      "arena.t2i_photo": 26,
-      "arena.t2i": 25
-     },
-     "pickable": true,
-     "unreleased": false,
      "rank": 23
     },
     {
-     "quality": 25.0,
+     "quality": 25.1,
      "id": "arena:z-image-turbo",
      "name": "Z-Image-Turbo",
      "lab": "Alibaba (Qwen)",
      "open_weights": true,
-     "score": 25.0,
+     "score": 25.1,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -34365,12 +34205,12 @@
      "rank": 24
     },
     {
-     "quality": 23.7,
+     "quality": 23.8,
      "id": "arena:mai-image-1",
      "name": "MAI-Image-1",
      "lab": "Microsoft",
      "open_weights": false,
-     "score": 23.7,
+     "score": 23.8,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -34409,12 +34249,12 @@
      "rank": 26
     },
     {
-     "quality": 16.0,
+     "quality": 16.1,
      "id": "arena:imagen-3",
      "name": "Imagen 3",
      "lab": "Google",
      "open_weights": false,
-     "score": 16.0,
+     "score": 16.1,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -34431,12 +34271,12 @@
      "rank": 27
     },
     {
-     "quality": 14.3,
+     "quality": 14.4,
      "id": "arena:p-image",
      "name": "P-Image",
      "lab": "pruna",
      "open_weights": false,
-     "score": 14.3,
+     "score": 14.4,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -34475,12 +34315,12 @@
      "rank": 29
     },
     {
-     "quality": 10.7,
+     "quality": 10.8,
      "id": "arena:recraft-v-3",
      "name": "Recraft V3",
      "lab": "Recraft",
      "open_weights": false,
-     "score": 10.7,
+     "score": 10.8,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -34489,12 +34329,34 @@
      "openrouter": null,
      "access": [],
      "basis": {
-      "arena.t2i_photo": 13,
+      "arena.t2i_photo": 14,
       "arena.t2i": 2
      },
      "pickable": true,
      "unreleased": false,
      "rank": 30
+    },
+    {
+     "quality": 8.2,
+     "id": "arena:flux-1.1-pro",
+     "name": "FLUX1.1 pro",
+     "lab": "Black Forest Labs",
+     "open_weights": false,
+     "score": 8.2,
+     "coverage": 1.0,
+     "price": null,
+     "price_unit": "usd_per_mtok",
+     "task_cost": null,
+     "context": null,
+     "openrouter": null,
+     "access": [],
+     "basis": {
+      "arena.t2i_photo": 11,
+      "arena.t2i": 1
+     },
+     "pickable": true,
+     "unreleased": false,
+     "rank": 31
     },
     {
      "quality": 8.1,
@@ -34516,37 +34378,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 31
-    },
-    {
-     "quality": 8.1,
-     "id": "arena:flux-1.1-pro",
-     "name": "FLUX1.1 pro",
-     "lab": "Black Forest Labs",
-     "open_weights": false,
-     "score": 8.1,
-     "coverage": 1.0,
-     "price": null,
-     "price_unit": "usd_per_mtok",
-     "task_cost": null,
-     "context": null,
-     "openrouter": null,
-     "access": [],
-     "basis": {
-      "arena.t2i_photo": 11,
-      "arena.t2i": 1
-     },
-     "pickable": true,
-     "unreleased": false,
      "rank": 32
     },
     {
-     "quality": 7.8,
+     "quality": 7.9,
      "id": "arena:luma-photon",
      "name": "Luma Photon",
      "lab": "Luma",
      "open_weights": false,
-     "score": 7.8,
+     "score": 7.9,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -34555,7 +34395,7 @@
      "openrouter": null,
      "access": [],
      "basis": {
-      "arena.t2i_photo": 8,
+      "arena.t2i_photo": 9,
       "arena.t2i": 6
      },
      "pickable": true,
@@ -34711,7 +34551,7 @@
      "lab": "Alibaba (Qwen)",
      "id": "arena:qwen-image-3.0-pro",
      "name": "Qwen-Image-3.0-Pro",
-     "score": 61.3,
+     "score": 61.4,
      "rank": 4,
      "place": 4,
      "of_best": 61,
@@ -34719,10 +34559,10 @@
      "price_unit": "usd_per_mtok"
     },
     {
-     "lab": "Ideogram",
-     "id": "arena:ideogram-4.0",
-     "name": "Ideogram 4.0",
-     "score": 47.1,
+     "lab": "Microsoft",
+     "id": "arena:mai-image-2",
+     "name": "MAI-Image-2",
+     "score": 47.2,
      "rank": 6,
      "place": 6,
      "of_best": 47,
@@ -34730,10 +34570,10 @@
      "price_unit": "usd_per_mtok"
     },
     {
-     "lab": "Microsoft",
-     "id": "arena:mai-image-2",
-     "name": "MAI-Image-2",
-     "score": 47.1,
+     "lab": "Ideogram",
+     "id": "arena:ideogram-4.0",
+     "name": "Ideogram 4.0",
+     "score": 46.8,
      "rank": 7,
      "place": 7,
      "of_best": 47,
@@ -34744,7 +34584,7 @@
      "lab": "Recraft",
      "id": "arena:recraft-v-4.1-utility-pro",
      "name": "Recraft V4.1 Utility Pro",
-     "score": 42.3,
+     "score": 42.4,
      "rank": 8,
      "place": 8,
      "of_best": 42,
@@ -34755,7 +34595,7 @@
      "lab": "xAI",
      "id": "arena:grok-imagine-image-pro",
      "name": "Grok Imagine Image Pro",
-     "score": 39.5,
+     "score": 39.6,
      "rank": 9,
      "place": 9,
      "of_best": 40,
@@ -34766,7 +34606,7 @@
      "lab": "NVIDIA",
      "id": "arena:cosmos-3-super-text-2image",
      "name": "Cosmos3-Super-Text2Image",
-     "score": 39.2,
+     "score": 39.3,
      "rank": 10,
      "place": 10,
      "of_best": 39,
@@ -34777,7 +34617,7 @@
      "lab": "Google",
      "id": "arena:imagen-4-ultra",
      "name": "Imagen 4 Ultra",
-     "score": 35.7,
+     "score": 35.8,
      "rank": 11,
      "place": 11,
      "of_best": 36,
@@ -34799,7 +34639,7 @@
      "lab": "krea",
      "id": "arena:krea-2-medium",
      "name": "Krea 2 Medium",
-     "score": 32.1,
+     "score": 32.4,
      "rank": 14,
      "place": 14,
      "of_best": 32,
@@ -34810,7 +34650,7 @@
      "lab": "ByteDance",
      "id": "arena:seedream-4.0@high",
      "name": "Seedream 4.0 (High)",
-     "score": 29.5,
+     "score": 29.6,
      "rank": 17,
      "place": 17,
      "of_best": 30,
@@ -34821,9 +34661,9 @@
      "lab": "hidream",
      "id": "arena:hidream-o-1-image",
      "name": "HiDream-O1-Image",
-     "score": 25.7,
-     "rank": 23,
-     "place": 23,
+     "score": 25.8,
+     "rank": 22,
+     "place": 22,
      "of_best": 26,
      "price": null,
      "price_unit": "usd_per_mtok"
@@ -34832,7 +34672,7 @@
      "lab": "pruna",
      "id": "arena:p-image",
      "name": "P-Image",
-     "score": 14.3,
+     "score": 14.4,
      "rank": 28,
      "place": 28,
      "of_best": 14,
@@ -34840,10 +34680,10 @@
      "price_unit": "usd_per_mtok"
     },
     {
-     "lab": "Runway",
-     "id": "arena:runway-gen-4",
-     "name": "Runway Gen-4",
-     "score": 8.1,
+     "lab": "Black Forest Labs",
+     "id": "arena:flux-1.1-pro",
+     "name": "FLUX1.1 pro",
+     "score": 8.2,
      "rank": 31,
      "place": 31,
      "of_best": 8,
@@ -34851,9 +34691,9 @@
      "price_unit": "usd_per_mtok"
     },
     {
-     "lab": "Black Forest Labs",
-     "id": "arena:flux-1.1-pro",
-     "name": "FLUX1.1 pro",
+     "lab": "Runway",
+     "id": "arena:runway-gen-4",
+     "name": "Runway Gen-4",
      "score": 8.1,
      "rank": 32,
      "place": 32,
@@ -34865,7 +34705,7 @@
      "lab": "Luma",
      "id": "arena:luma-photon",
      "name": "Luma Photon",
-     "score": 7.8,
+     "score": 7.9,
      "rank": 33,
      "place": 33,
      "of_best": 8,
@@ -34920,7 +34760,7 @@
      "id": "arena:ideogram-4.0",
      "name": "Ideogram 4.0",
      "lab": "Ideogram",
-     "score": 47.1,
+     "score": 46.8,
      "price": null,
      "price_unit": "usd_per_mtok",
      "access": []
@@ -34946,7 +34786,7 @@
     "aa.image_edit": 3.0,
     "arena.image_edit": 3.0
    },
-   "ranked": 56,
+   "ranked": 57,
    "top": [
     {
      "quality": 100.0,
@@ -34991,12 +34831,33 @@
      "rank": 2
     },
     {
-     "quality": 88.6,
+     "quality": 90.4,
+     "id": "arena:qwen-image-3.5",
+     "name": "Qwen-Image-3.5",
+     "lab": "Alibaba (Qwen)",
+     "open_weights": false,
+     "score": 90.4,
+     "coverage": 1.0,
+     "price": null,
+     "price_unit": "usd_per_mtok",
+     "task_cost": null,
+     "context": null,
+     "openrouter": null,
+     "access": [],
+     "basis": {
+      "arena.image_edit": 90
+     },
+     "pickable": true,
+     "unreleased": false,
+     "rank": 3
+    },
+    {
+     "quality": 89.1,
      "id": "arena:mai-image-2.7",
      "name": "MAI-Image-2.7",
      "lab": "Microsoft",
      "open_weights": false,
-     "score": 88.6,
+     "score": 89.1,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -35009,7 +34870,7 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 3
+     "rank": 4
     },
     {
      "quality": 87.4,
@@ -35030,15 +34891,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 4
+     "rank": 5
     },
     {
-     "quality": 84.4,
+     "quality": 82.5,
      "id": "arena:muse-image-2",
      "name": "Muse Image 2",
      "lab": "Meta",
      "open_weights": false,
-     "score": 84.4,
+     "score": 82.5,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -35047,19 +34908,19 @@
      "openrouter": null,
      "access": [],
      "basis": {
-      "arena.image_edit": 84
+      "arena.image_edit": 83
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 5
+     "rank": 6
     },
     {
-     "quality": 78.9,
+     "quality": 79.1,
      "id": "arena:grok-imagine-image-2.0",
      "name": "Grok Imagine Image 2.0",
      "lab": "xAI",
      "open_weights": false,
-     "score": 78.9,
+     "score": 79.1,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -35072,15 +34933,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 6
+     "rank": 7
     },
     {
-     "quality": 76.0,
+     "quality": 76.2,
      "id": "arena:mai-image-2.6",
      "name": "MAI-Image-2.6",
      "lab": "Microsoft",
      "open_weights": false,
-     "score": 76.0,
+     "score": 76.2,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -35093,15 +34954,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 7
+     "rank": 8
     },
     {
-     "quality": 74.0,
+     "quality": 74.1,
      "id": "arena:seedream-5.5",
      "name": "Seedream 5.5",
      "lab": "ByteDance",
      "open_weights": false,
-     "score": 74.0,
+     "score": 74.1,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -35114,15 +34975,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 8
+     "rank": 9
     },
     {
-     "quality": 73.1,
+     "quality": 73.5,
      "id": "arena:gemini-nano-banana-2.1",
      "name": "Gemini Nano Banana 2.1",
      "lab": "Google",
      "open_weights": false,
-     "score": 73.1,
+     "score": 73.5,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -35135,15 +34996,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 9
+     "rank": 10
     },
     {
-     "quality": 71.6,
+     "quality": 72.0,
      "id": "arena:krea-3-ultra",
      "name": "Krea 3 Ultra",
      "lab": "krea",
      "open_weights": false,
-     "score": 71.6,
+     "score": 72.0,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -35156,36 +35017,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 10
+     "rank": 11
     },
     {
-     "quality": 68.8,
+     "quality": 69.0,
      "id": "arena:mai-image-2.5",
      "name": "MAI-Image-2.5",
      "lab": "Microsoft",
      "open_weights": false,
-     "score": 68.8,
-     "coverage": 1.0,
-     "price": null,
-     "price_unit": "usd_per_mtok",
-     "task_cost": null,
-     "context": null,
-     "openrouter": null,
-     "access": [],
-     "basis": {
-      "arena.image_edit": 69
-     },
-     "pickable": true,
-     "unreleased": false,
-     "rank": 11
-    },
-    {
-     "quality": 68.6,
-     "id": "arena:muse-image",
-     "name": "Muse Image",
-     "lab": "Meta",
-     "open_weights": false,
-     "score": 68.6,
+     "score": 69.0,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -35201,12 +35041,12 @@
      "rank": 12
     },
     {
-     "quality": 66.6,
-     "id": "arena:seedream-5.0-pro",
-     "name": "Seedream 5.0 Pro",
-     "lab": "ByteDance",
+     "quality": 68.8,
+     "id": "arena:muse-image",
+     "name": "Muse Image",
+     "lab": "Meta",
      "open_weights": false,
-     "score": 66.6,
+     "score": 68.8,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -35215,19 +35055,19 @@
      "openrouter": null,
      "access": [],
      "basis": {
-      "arena.image_edit": 67
+      "arena.image_edit": 69
      },
      "pickable": true,
      "unreleased": false,
      "rank": 13
     },
     {
-     "quality": 66.5,
-     "id": "arena:grok-imagine-image",
-     "name": "Grok Imagine Image",
-     "lab": "xAI",
+     "quality": 66.8,
+     "id": "arena:seedream-5.0-pro",
+     "name": "Seedream 5.0 Pro",
+     "lab": "ByteDance",
      "open_weights": false,
-     "score": 66.5,
+     "score": 66.8,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -35243,12 +35083,12 @@
      "rank": 14
     },
     {
-     "quality": 66.4,
-     "id": "arena:gemini-3-pro-image",
-     "name": "Gemini 3 Pro Image",
-     "lab": "Google",
+     "quality": 66.7,
+     "id": "arena:grok-imagine-image",
+     "name": "Grok Imagine Image",
+     "lab": "xAI",
      "open_weights": false,
-     "score": 66.4,
+     "score": 66.7,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -35257,19 +35097,40 @@
      "openrouter": null,
      "access": [],
      "basis": {
-      "arena.image_edit": 66
+      "arena.image_edit": 67
      },
      "pickable": true,
      "unreleased": false,
      "rank": 15
     },
     {
-     "quality": 65.5,
+     "quality": 66.6,
+     "id": "arena:gemini-3-pro-image",
+     "name": "Gemini 3 Pro Image",
+     "lab": "Google",
+     "open_weights": false,
+     "score": 66.6,
+     "coverage": 1.0,
+     "price": null,
+     "price_unit": "usd_per_mtok",
+     "task_cost": null,
+     "context": null,
+     "openrouter": null,
+     "access": [],
+     "basis": {
+      "arena.image_edit": 67
+     },
+     "pickable": true,
+     "unreleased": false,
+     "rank": 16
+    },
+    {
+     "quality": 65.7,
      "id": "arena:chatgpt-image@high",
      "name": "ChatGPT Image Latest (High Fidelity, 20251216)",
      "lab": "OpenAI",
      "open_weights": false,
-     "score": 65.5,
+     "score": 65.7,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -35282,15 +35143,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 16
+     "rank": 17
     },
     {
-     "quality": 65.4,
+     "quality": 65.6,
      "id": "arena:gemini-3.1-flash-image",
      "name": "Gemini 3.1 Flash Image",
      "lab": "Google",
      "open_weights": false,
-     "score": 65.4,
+     "score": 65.6,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -35299,19 +35160,19 @@
      "openrouter": null,
      "access": [],
      "basis": {
-      "arena.image_edit": 65
+      "arena.image_edit": 66
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 17
+     "rank": 18
     },
     {
-     "quality": 61.6,
+     "quality": 61.8,
      "id": "arena:reve-2.1",
      "name": "Reve 2.1",
      "lab": "reve",
      "open_weights": false,
-     "score": 61.6,
+     "score": 61.8,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -35324,15 +35185,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 18
+     "rank": 19
     },
     {
-     "quality": 59.1,
+     "quality": 59.2,
      "id": "arena:qwen-image-2.1",
      "name": "Qwen-Image-2.1",
      "lab": "Alibaba (Qwen)",
      "open_weights": true,
-     "score": 59.1,
+     "score": 59.2,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -35345,36 +35206,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 19
+     "rank": 20
     },
     {
-     "quality": 58.0,
+     "quality": 58.1,
      "id": "arena:reve-2.0",
      "name": "Reve 2.0",
      "lab": "reve",
      "open_weights": false,
-     "score": 58.0,
-     "coverage": 1.0,
-     "price": null,
-     "price_unit": "usd_per_mtok",
-     "task_cost": null,
-     "context": null,
-     "openrouter": null,
-     "access": [],
-     "basis": {
-      "arena.image_edit": 58
-     },
-     "pickable": true,
-     "unreleased": false,
-     "rank": 20
-    },
-    {
-     "quality": 57.6,
-     "id": "arena:minimax-h-3-image",
-     "name": "MiniMax H3-Image",
-     "lab": "MiniMax",
-     "open_weights": true,
-     "score": 57.6,
+     "score": 58.1,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -35390,12 +35230,12 @@
      "rank": 21
     },
     {
-     "quality": 53.5,
-     "id": "arena:ideogram-4.5",
-     "name": "Ideogram 4.5",
-     "lab": "Ideogram",
-     "open_weights": false,
-     "score": 53.5,
+     "quality": 57.8,
+     "id": "arena:minimax-h-3-image",
+     "name": "MiniMax H3-Image",
+     "lab": "MiniMax",
+     "open_weights": true,
+     "score": 57.8,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -35404,19 +35244,40 @@
      "openrouter": null,
      "access": [],
      "basis": {
-      "arena.image_edit": 54
+      "arena.image_edit": 58
      },
      "pickable": true,
      "unreleased": false,
      "rank": 22
     },
     {
-     "quality": 51.1,
+     "quality": 53.2,
+     "id": "arena:ideogram-4.5",
+     "name": "Ideogram 4.5",
+     "lab": "Ideogram",
+     "open_weights": false,
+     "score": 53.2,
+     "coverage": 1.0,
+     "price": null,
+     "price_unit": "usd_per_mtok",
+     "task_cost": null,
+     "context": null,
+     "openrouter": null,
+     "access": [],
+     "basis": {
+      "arena.image_edit": 53
+     },
+     "pickable": true,
+     "unreleased": false,
+     "rank": 23
+    },
+    {
+     "quality": 51.3,
      "id": "arena:uni-1.1-max",
      "name": "UNI-1.1 Max",
      "lab": "Luma",
      "open_weights": false,
-     "score": 51.1,
+     "score": 51.3,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -35429,15 +35290,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 23
+     "rank": 24
     },
     {
-     "quality": 47.0,
+     "quality": 47.1,
      "id": "arena:uni-1.1",
      "name": "UNI-1.1",
      "lab": "Luma",
      "open_weights": false,
-     "score": 47.0,
+     "score": 47.1,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -35450,15 +35311,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 24
+     "rank": 25
     },
     {
-     "quality": 45.8,
+     "quality": 46.0,
      "id": "arena:gemini-3.1-flash-lite-image",
      "name": "Gemini 3.1 Flash-Lite Image",
      "lab": "Google",
      "open_weights": false,
-     "score": 45.8,
+     "score": 46.0,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -35471,36 +35332,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 25
+     "rank": 26
     },
     {
-     "quality": 43.1,
+     "quality": 43.2,
      "id": "arena:qwen-image-2.0-pro",
      "name": "Qwen-Image-2.0-Pro",
      "lab": "Alibaba (Qwen)",
      "open_weights": false,
-     "score": 43.1,
-     "coverage": 1.0,
-     "price": null,
-     "price_unit": "usd_per_mtok",
-     "task_cost": null,
-     "context": null,
-     "openrouter": null,
-     "access": [],
-     "basis": {
-      "arena.image_edit": 43
-     },
-     "pickable": true,
-     "unreleased": false,
-     "rank": 26
-    },
-    {
-     "quality": 43.0,
-     "id": "arena:seedream-4.5",
-     "name": "Seedream 4.5",
-     "lab": "ByteDance",
-     "open_weights": false,
-     "score": 43.0,
+     "score": 43.2,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -35516,12 +35356,12 @@
      "rank": 27
     },
     {
-     "quality": 43.0,
-     "id": "arena:wan-2.7-image-pro",
-     "name": "Wan 2.7 Image Pro",
-     "lab": "Alibaba (Qwen)",
+     "quality": 43.1,
+     "id": "arena:seedream-4.5",
+     "name": "Seedream 4.5",
+     "lab": "ByteDance",
      "open_weights": false,
-     "score": 43.0,
+     "score": 43.1,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -35537,12 +35377,12 @@
      "rank": 28
     },
     {
-     "quality": 42.8,
-     "id": "arena:hunyuanimage-3.0",
-     "name": "HunyuanImage 3.0 Instruct",
-     "lab": "Tencent",
-     "open_weights": true,
-     "score": 42.8,
+     "quality": 43.1,
+     "id": "arena:wan-2.7-image-pro",
+     "name": "Wan 2.7 Image Pro",
+     "lab": "Alibaba (Qwen)",
+     "open_weights": false,
+     "score": 43.1,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -35558,12 +35398,12 @@
      "rank": 29
     },
     {
-     "quality": 42.6,
-     "id": "arena:wan-2.7-image",
-     "name": "Wan 2.7 Image",
-     "lab": "Alibaba (Qwen)",
-     "open_weights": false,
-     "score": 42.6,
+     "quality": 42.9,
+     "id": "arena:hunyuanimage-3.0",
+     "name": "HunyuanImage 3.0 Instruct",
+     "lab": "Tencent",
+     "open_weights": true,
+     "score": 42.9,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -35579,12 +35419,33 @@
      "rank": 30
     },
     {
-     "quality": 40.8,
+     "quality": 42.7,
+     "id": "arena:wan-2.7-image",
+     "name": "Wan 2.7 Image",
+     "lab": "Alibaba (Qwen)",
+     "open_weights": false,
+     "score": 42.7,
+     "coverage": 1.0,
+     "price": null,
+     "price_unit": "usd_per_mtok",
+     "task_cost": null,
+     "context": null,
+     "openrouter": null,
+     "access": [],
+     "basis": {
+      "arena.image_edit": 43
+     },
+     "pickable": true,
+     "unreleased": false,
+     "rank": 31
+    },
+    {
+     "quality": 41.2,
      "id": "arena:seedream-5.0-lite",
      "name": "Seedream 5.0 Lite",
      "lab": "ByteDance",
      "open_weights": false,
-     "score": 40.8,
+     "score": 41.2,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -35597,15 +35458,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 31
+     "rank": 32
     },
     {
-     "quality": 40.2,
+     "quality": 40.3,
      "id": "arena:gemini-2.5-flash-image",
      "name": "Gemini 2.5 Flash Image Preview",
      "lab": "Google",
      "open_weights": false,
-     "score": 40.2,
+     "score": 40.3,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -35618,15 +35479,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 32
+     "rank": 33
     },
     {
-     "quality": 33.7,
+     "quality": 33.8,
      "id": "arena:seedream-4.0",
      "name": "Seedream 4.0",
      "lab": "ByteDance",
      "open_weights": false,
-     "score": 33.7,
+     "score": 33.8,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -35639,15 +35500,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 33
+     "rank": 34
     },
     {
-     "quality": 32.3,
+     "quality": 32.4,
      "id": "arena:flux.2-max",
      "name": "FLUX.2 max",
      "lab": "Black Forest Labs",
      "open_weights": false,
-     "score": 32.3,
+     "score": 32.4,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -35660,7 +35521,7 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 34
+     "rank": 35
     },
     {
      "quality": 32.3,
@@ -35681,36 +35542,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 35
+     "rank": 36
     },
     {
-     "quality": 29.3,
+     "quality": 29.4,
      "id": "arena:kling-image-o-1",
      "name": "Kling Image O1",
      "lab": "Kuaishou (Kling)",
      "open_weights": false,
-     "score": 29.3,
-     "coverage": 1.0,
-     "price": null,
-     "price_unit": "usd_per_mtok",
-     "task_cost": null,
-     "context": null,
-     "openrouter": null,
-     "access": [],
-     "basis": {
-      "arena.image_edit": 29
-     },
-     "pickable": true,
-     "unreleased": false,
-     "rank": 36
-    },
-    {
-     "quality": 28.6,
-     "id": "arena:flux.2-pro",
-     "name": "FLUX.2 pro",
-     "lab": "Black Forest Labs",
-     "open_weights": false,
-     "score": 28.6,
+     "score": 29.4,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -35724,6 +35564,27 @@
      "pickable": true,
      "unreleased": false,
      "rank": 37
+    },
+    {
+     "quality": 28.7,
+     "id": "arena:flux.2-pro",
+     "name": "FLUX.2 pro",
+     "lab": "Black Forest Labs",
+     "open_weights": false,
+     "score": 28.7,
+     "coverage": 1.0,
+     "price": null,
+     "price_unit": "usd_per_mtok",
+     "task_cost": null,
+     "context": null,
+     "openrouter": null,
+     "access": [],
+     "basis": {
+      "arena.image_edit": 29
+     },
+     "pickable": true,
+     "unreleased": false,
+     "rank": 38
     },
     {
      "quality": 26.9,
@@ -35744,15 +35605,15 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 38
+     "rank": 39
     },
     {
-     "quality": 25.2,
+     "quality": 25.3,
      "id": "arena:reve-v-1",
      "name": "Reve v1",
      "lab": "reve",
      "open_weights": false,
-     "score": 25.2,
+     "score": 25.3,
      "coverage": 1.0,
      "price": null,
      "price_unit": "usd_per_mtok",
@@ -35762,27 +35623,6 @@
      "access": [],
      "basis": {
       "arena.image_edit": 25
-     },
-     "pickable": true,
-     "unreleased": false,
-     "rank": 39
-    },
-    {
-     "quality": 24.2,
-     "id": "arena:wan-2.6-image",
-     "name": "Wan 2.6 Image",
-     "lab": "Alibaba (Qwen)",
-     "open_weights": false,
-     "score": 24.2,
-     "coverage": 1.0,
-     "price": null,
-     "price_unit": "usd_per_mtok",
-     "task_cost": null,
-     "context": null,
-     "openrouter": null,
-     "access": [],
-     "basis": {
-      "arena.image_edit": 24
      },
      "pickable": true,
      "unreleased": false,
@@ -35802,12 +35642,23 @@
      "price_unit": "usd_per_mtok"
     },
     {
+     "lab": "Alibaba (Qwen)",
+     "id": "arena:qwen-image-3.5",
+     "name": "Qwen-Image-3.5",
+     "score": 90.4,
+     "rank": 3,
+     "place": 3,
+     "of_best": 90,
+     "price": null,
+     "price_unit": "usd_per_mtok"
+    },
+    {
      "lab": "Microsoft",
      "id": "arena:mai-image-2.7",
      "name": "MAI-Image-2.7",
-     "score": 88.6,
-     "rank": 3,
-     "place": 3,
+     "score": 89.1,
+     "rank": 4,
+     "place": 4,
      "of_best": 89,
      "price": null,
      "price_unit": "usd_per_mtok"
@@ -35817,8 +35668,8 @@
      "id": "arena:gemini-nano-banana-3",
      "name": "Gemini Nano Banana 3",
      "score": 87.4,
-     "rank": 4,
-     "place": 4,
+     "rank": 5,
+     "place": 5,
      "of_best": 87,
      "price": null,
      "price_unit": "usd_per_mtok"
@@ -35827,10 +35678,10 @@
      "lab": "Meta",
      "id": "arena:muse-image-2",
      "name": "Muse Image 2",
-     "score": 84.4,
-     "rank": 5,
-     "place": 5,
-     "of_best": 84,
+     "score": 82.5,
+     "rank": 6,
+     "place": 6,
+     "of_best": 82,
      "price": null,
      "price_unit": "usd_per_mtok"
     },
@@ -35838,9 +35689,9 @@
      "lab": "xAI",
      "id": "arena:grok-imagine-image-2.0",
      "name": "Grok Imagine Image 2.0",
-     "score": 78.9,
-     "rank": 6,
-     "place": 6,
+     "score": 79.1,
+     "rank": 7,
+     "place": 7,
      "of_best": 79,
      "price": null,
      "price_unit": "usd_per_mtok"
@@ -35849,9 +35700,9 @@
      "lab": "ByteDance",
      "id": "arena:seedream-5.5",
      "name": "Seedream 5.5",
-     "score": 74.0,
-     "rank": 8,
-     "place": 8,
+     "score": 74.1,
+     "rank": 9,
+     "place": 9,
      "of_best": 74,
      "price": null,
      "price_unit": "usd_per_mtok"
@@ -35860,9 +35711,9 @@
      "lab": "krea",
      "id": "arena:krea-3-ultra",
      "name": "Krea 3 Ultra",
-     "score": 71.6,
-     "rank": 10,
-     "place": 10,
+     "score": 72.0,
+     "rank": 11,
+     "place": 11,
      "of_best": 72,
      "price": null,
      "price_unit": "usd_per_mtok"
@@ -35871,21 +35722,10 @@
      "lab": "reve",
      "id": "arena:reve-2.1",
      "name": "Reve 2.1",
-     "score": 61.6,
-     "rank": 18,
-     "place": 18,
-     "of_best": 62,
-     "price": null,
-     "price_unit": "usd_per_mtok"
-    },
-    {
-     "lab": "Alibaba (Qwen)",
-     "id": "arena:qwen-image-2.1",
-     "name": "Qwen-Image-2.1",
-     "score": 59.1,
+     "score": 61.8,
      "rank": 19,
      "place": 19,
-     "of_best": 59,
+     "of_best": 62,
      "price": null,
      "price_unit": "usd_per_mtok"
     },
@@ -35893,9 +35733,9 @@
      "lab": "MiniMax",
      "id": "arena:minimax-h-3-image",
      "name": "MiniMax H3-Image",
-     "score": 57.6,
-     "rank": 21,
-     "place": 21,
+     "score": 57.8,
+     "rank": 22,
+     "place": 22,
      "of_best": 58,
      "price": null,
      "price_unit": "usd_per_mtok"
@@ -35904,10 +35744,10 @@
      "lab": "Ideogram",
      "id": "arena:ideogram-4.5",
      "name": "Ideogram 4.5",
-     "score": 53.5,
-     "rank": 22,
-     "place": 22,
-     "of_best": 54,
+     "score": 53.2,
+     "rank": 23,
+     "place": 23,
+     "of_best": 53,
      "price": null,
      "price_unit": "usd_per_mtok"
     },
@@ -35915,9 +35755,9 @@
      "lab": "Luma",
      "id": "arena:uni-1.1-max",
      "name": "UNI-1.1 Max",
-     "score": 51.1,
-     "rank": 23,
-     "place": 23,
+     "score": 51.3,
+     "rank": 24,
+     "place": 24,
      "of_best": 51,
      "price": null,
      "price_unit": "usd_per_mtok"
@@ -35926,9 +35766,9 @@
      "lab": "Tencent",
      "id": "arena:hunyuanimage-3.0",
      "name": "HunyuanImage 3.0 Instruct",
-     "score": 42.8,
-     "rank": 29,
-     "place": 29,
+     "score": 42.9,
+     "rank": 30,
+     "place": 30,
      "of_best": 43,
      "price": null,
      "price_unit": "usd_per_mtok"
@@ -35937,9 +35777,9 @@
      "lab": "Black Forest Labs",
      "id": "arena:flux.2-max",
      "name": "FLUX.2 max",
-     "score": 32.3,
-     "rank": 34,
-     "place": 34,
+     "score": 32.4,
+     "rank": 35,
+     "place": 35,
      "of_best": 32,
      "price": null,
      "price_unit": "usd_per_mtok"
@@ -35948,9 +35788,9 @@
      "lab": "Kuaishou (Kling)",
      "id": "arena:kling-image-o-1",
      "name": "Kling Image O1",
-     "score": 29.3,
-     "rank": 36,
-     "place": 36,
+     "score": 29.4,
+     "rank": 37,
+     "place": 37,
      "of_best": 29,
      "price": null,
      "price_unit": "usd_per_mtok"
@@ -35960,8 +35800,8 @@
      "id": "arena:p-image-edit",
      "name": "P-Image-Edit",
      "score": 18.6,
-     "rank": 44,
-     "place": 44,
+     "rank": 45,
+     "place": 45,
      "of_best": 19,
      "price": null,
      "price_unit": "usd_per_mtok"
@@ -35971,8 +35811,8 @@
      "id": "arena:step-1x-edit",
      "name": "Step1X-Edit",
      "score": 0.0,
-     "rank": 56,
-     "place": 56,
+     "rank": 57,
+     "place": 57,
      "of_best": 0,
      "price": null,
      "price_unit": "usd_per_mtok"
@@ -35992,16 +35832,16 @@
      "id": "arena:qwen-image-2.1",
      "name": "Qwen-Image-2.1",
      "lab": "Alibaba (Qwen)",
-     "score": 59.1,
+     "score": 59.2,
      "price": null,
      "price_unit": "usd_per_mtok",
      "access": []
     },
     "rival": {
-     "id": "arena:mai-image-2.7",
-     "name": "MAI-Image-2.7",
-     "lab": "Microsoft",
-     "score": 88.6,
+     "id": "arena:qwen-image-3.5",
+     "name": "Qwen-Image-3.5",
+     "lab": "Alibaba (Qwen)",
+     "score": 90.4,
      "price": null,
      "price_unit": "usd_per_mtok",
      "access": []
@@ -38094,6 +37934,32 @@
      "rank": 11
     },
     {
+     "quality": 71.1,
+     "id": "google/gemma-4-31b-it",
+     "name": "Gemma 4 31B",
+     "lab": "Google",
+     "open_weights": true,
+     "score": 61.0,
+     "coverage": 1.0,
+     "price": 0.0922,
+     "price_unit": "usd_per_mtok",
+     "task_cost": null,
+     "context": 262144,
+     "openrouter": "google/gemma-4-31b-it",
+     "access": [
+      "openrouter"
+     ],
+     "basis": {
+      "epoch.eci": 60,
+      "arena.text": 74,
+      "x.price": 51,
+      "arena.if": 79
+     },
+     "pickable": true,
+     "unreleased": false,
+     "rank": 12
+    },
+    {
      "quality": 65.5,
      "id": "arena:qwen-3-max",
      "name": "Qwen3-Max-Preview",
@@ -38114,7 +37980,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 12
+     "rank": 13
     },
     {
      "quality": 65.5,
@@ -38137,7 +38003,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 13
+     "rank": 14
     },
     {
      "quality": 65.5,
@@ -38160,7 +38026,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 14
+     "rank": 15
     },
     {
      "quality": 65.5,
@@ -38183,7 +38049,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 15
+     "rank": 16
     },
     {
      "quality": 65.5,
@@ -38206,7 +38072,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 16
+     "rank": 17
     },
     {
      "quality": 65.1,
@@ -38229,7 +38095,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 17
+     "rank": 18
     },
     {
      "quality": 64.3,
@@ -38251,32 +38117,6 @@
       "arena.if": 65
      },
      "pickable": false,
-     "unreleased": false,
-     "rank": 18
-    },
-    {
-     "quality": 71.1,
-     "id": "google/gemma-4-31b-it",
-     "name": "Gemma 4 31B",
-     "lab": "Google",
-     "open_weights": true,
-     "score": 59.3,
-     "coverage": 1.0,
-     "price": 0.1253,
-     "price_unit": "usd_per_mtok",
-     "task_cost": null,
-     "context": 262144,
-     "openrouter": "google/gemma-4-31b-it",
-     "access": [
-      "openrouter"
-     ],
-     "basis": {
-      "epoch.eci": 60,
-      "arena.text": 74,
-      "x.price": 48,
-      "arena.if": 79
-     },
-     "pickable": true,
      "unreleased": false,
      "rank": 19
     },
@@ -38668,6 +38508,30 @@
      "rank": 35
     },
     {
+     "quality": 65.9,
+     "id": "qwen/qwen4-35b-a3b",
+     "name": "Qwen4 35B A3B",
+     "lab": "Alibaba (Qwen)",
+     "open_weights": true,
+     "score": 56.3,
+     "coverage": 0.67,
+     "price": 0.0525,
+     "price_unit": "usd_per_mtok",
+     "task_cost": null,
+     "context": 1048576,
+     "openrouter": "qwen/qwen4-35b-a3b",
+     "access": [
+      "openrouter"
+     ],
+     "basis": {
+      "epoch.eci": 66,
+      "x.price": 57
+     },
+     "pickable": true,
+     "unreleased": false,
+     "rank": 36
+    },
+    {
      "quality": 60.9,
      "id": "arena:grok-4-fast@reasoning",
      "name": "Grok 4 Fast (Reasoning)",
@@ -38688,7 +38552,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 36
+     "rank": 37
     },
     {
      "quality": 60.8,
@@ -38711,7 +38575,7 @@
      },
      "pickable": false,
      "unreleased": false,
-     "rank": 37
+     "rank": 38
     },
     {
      "quality": 80.4,
@@ -38737,7 +38601,7 @@
      },
      "pickable": true,
      "unreleased": false,
-     "rank": 38
+     "rank": 39
     },
     {
      "quality": 60.1,
@@ -38757,29 +38621,6 @@
       "epoch.eci": 54,
       "arena.text": 58,
       "arena.if": 68
-     },
-     "pickable": false,
-     "unreleased": false,
-     "rank": 39
-    },
-    {
-     "quality": 60.0,
-     "id": "arena:grok-3",
-     "name": "Grok 3 Preview",
-     "lab": "xAI",
-     "open_weights": false,
-     "score": 55.5,
-     "coverage": 0.5,
-     "price": null,
-     "price_unit": "usd_per_mtok",
-     "task_cost": null,
-     "context": null,
-     "openrouter": null,
-     "access": [],
-     "basis": {
-      "epoch.eci": 50,
-      "arena.text": 64,
-      "arena.if": 66
      },
      "pickable": false,
      "unreleased": false,
@@ -38865,36 +38706,25 @@
      "price_unit": "usd_per_mtok"
     },
     {
+     "lab": "Alibaba (Qwen)",
+     "id": "qwen/qwen4-35b-a3b",
+     "name": "Qwen4 35B A3B",
+     "score": 56.3,
+     "rank": 36,
+     "place": 13,
+     "of_best": 90,
+     "price": 0.0525,
+     "price_unit": "usd_per_mtok"
+    },
+    {
      "lab": "Xiaomi",
      "id": "xiaomi/mimo-v2.6-pro",
      "name": "MiMo-V2.6-Pro",
      "score": 56.0,
-     "rank": 38,
-     "place": 13,
+     "rank": 39,
+     "place": 14,
      "of_best": 89,
      "price": 0.5437,
-     "price_unit": "usd_per_mtok"
-    },
-    {
-     "lab": "Alibaba (Qwen)",
-     "id": "qwen/qwen3.5-flash-02-23",
-     "name": "Qwen3.5-Flash",
-     "score": 54.1,
-     "rank": 45,
-     "place": 16,
-     "of_best": 86,
-     "price": 0.1138,
-     "price_unit": "usd_per_mtok"
-    },
-    {
-     "lab": "Reflection",
-     "id": "reflection/beam-1.0-501b-a23b",
-     "name": "Beam 1.0 501B A23B",
-     "score": 52.8,
-     "rank": 54,
-     "place": 22,
-     "of_best": 84,
-     "price": 0.1937,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -38902,8 +38732,8 @@
      "id": "meta/muse-glimmer-1.5@xhigh",
      "name": "Muse Glimmer 1.5 (xHigh)",
      "score": 52.7,
-     "rank": 55,
-     "place": 23,
+     "rank": 54,
+     "place": 22,
      "of_best": 84,
      "price": 0.525,
      "price_unit": "usd_per_mtok"
@@ -38913,8 +38743,8 @@
      "id": "minimax/minimax-m3",
      "name": "MiniMax M3",
      "score": 50.0,
-     "rank": 72,
-     "place": 39,
+     "rank": 71,
+     "place": 38,
      "of_best": 79,
      "price": 0.525,
      "price_unit": "usd_per_mtok"
@@ -38924,10 +38754,21 @@
      "id": "moonshotai/kimi-k3.1-pro@max",
      "name": "Kimi K3.1 Pro (Max)",
      "score": 49.3,
-     "rank": 81,
-     "place": 47,
+     "rank": 80,
+     "place": 46,
      "of_best": 78,
      "price": 2.225,
+     "price_unit": "usd_per_mtok"
+    },
+    {
+     "lab": "Reflection",
+     "id": "reflection/beam-1.0-501b-a23b",
+     "name": "Beam 1.0 501B A23B",
+     "score": 47.5,
+     "rank": 116,
+     "place": 78,
+     "of_best": 76,
+     "price": 0.445,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -38935,8 +38776,8 @@
      "id": "x-ai/grok-4.20@reasoning",
      "name": "Grok 4.20 (Reasoning)",
      "score": 47.4,
-     "rank": 120,
-     "place": 82,
+     "rank": 119,
+     "place": 81,
      "of_best": 75,
      "price": 1.5625,
      "price_unit": "usd_per_mtok"
@@ -38946,8 +38787,8 @@
      "id": "upstage/solar-pro4",
      "name": "Solar Pro 4",
      "score": 46.0,
-     "rank": 142,
-     "place": 102,
+     "rank": 144,
+     "place": 104,
      "of_best": 73,
      "price": 0.2625,
      "price_unit": "usd_per_mtok"
@@ -38957,8 +38798,8 @@
      "id": "ibm-granite/granite-4.2-8b",
      "name": "Granite 4.2 8B",
      "score": 43.9,
-     "rank": 168,
-     "place": 126,
+     "rank": 170,
+     "place": 128,
      "of_best": 70,
      "price": 0.0825,
      "price_unit": "usd_per_mtok"
@@ -38968,21 +38809,10 @@
      "id": "stepfun/step-5",
      "name": "Step 5",
      "score": 41.9,
-     "rank": 202,
-     "place": 157,
+     "rank": 205,
+     "place": 160,
      "of_best": 67,
      "price": 1.425,
-     "price_unit": "usd_per_mtok"
-    },
-    {
-     "lab": "Microsoft",
-     "id": "microsoft/phi-4",
-     "name": "Phi 4",
-     "score": 40.8,
-     "rank": 226,
-     "place": 181,
-     "of_best": 65,
-     "price": 0.0875,
      "price_unit": "usd_per_mtok"
     },
     {
@@ -38990,8 +38820,8 @@
      "id": "nvidia/nemotron-3-ultra-550b-a55b",
      "name": "Nemotron 3 Ultra",
      "score": 37.3,
-     "rank": 265,
-     "place": 218,
+     "rank": 262,
+     "place": 215,
      "of_best": 59,
      "price": 0.525,
      "price_unit": "usd_per_mtok"
@@ -39001,8 +38831,8 @@
      "id": "cohere/command-r-08-2024",
      "name": "Command R (08-2024)",
      "score": 32.3,
-     "rank": 287,
-     "place": 235,
+     "rank": 285,
+     "place": 233,
      "of_best": 51,
      "price": 0.2625,
      "price_unit": "usd_per_mtok"
@@ -39012,8 +38842,8 @@
      "id": "amazon/ergo-1.0",
      "name": "Amazon Ergo",
      "score": 32.3,
-     "rank": 288,
-     "place": 236,
+     "rank": 286,
+     "place": 234,
      "of_best": 51,
      "price": 1.5,
      "price_unit": "usd_per_mtok"
@@ -39082,7 +38912,7 @@
     }
    },
    "mix": null,
-   "median_price": 1.83375
+   "median_price": 1.99
   },
   "fast": {
    "title": "Instant answers (lowest latency)",

@@ -6884,6 +6884,21 @@
    "llmstats.gpqa": 91.41,
    "epoch.eci": 156.97
   },
+  "qwen/qwen4-35b-a3b": {
+   "arena.webdev": 1563.5699297229633,
+   "arena.agent": -0.009802050790583485,
+   "llmstats.general": 38.46,
+   "llmstats.agents": 24.97,
+   "llmstats.code": 21.6,
+   "llmstats.reasoning": 36.34,
+   "llmstats.tool_calling": 15.92,
+   "llmstats.vision": 1.57,
+   "llmstats.healthcare": 4.99,
+   "llmstats.multimodal": -0.51,
+   "llmstats.gpqa": 86.9,
+   "llmstats.deepswe": 61.8,
+   "epoch.eci": 150.69
+  },
   "minimax/minimax-m4": {
    "arena.text": 1455.198033156061,
    "arena.coding": 1511.4897719828425,
@@ -8317,6 +8332,59 @@
    "vectara.answer_rate": 99.9,
    "llmstats.swe_pro": 57.7
   },
+  "qwen/qwen3.5-27b": {
+   "arena.text": 1408.78609260966,
+   "arena.coding": 1451.9654952339586,
+   "arena.creative": 1358.201807897116,
+   "arena.expert": 1441.6237549281998,
+   "arena.hard": 1427.9228394941174,
+   "arena.business": 1408.0327402596865,
+   "arena.legal": 1406.2224495120893,
+   "arena.health": 1429.2341595881207,
+   "arena.software": 1446.887945086209,
+   "arena.writing": 1380.297221550662,
+   "arena.if": 1401.239712579417,
+   "arena.longer": 1423.1988849126265,
+   "arena.math": 1423.7038825521204,
+   "arena.multiturn": 1413.6016551653202,
+   "arena.multilingual": 1387.0323225395214,
+   "arena.factuality": 1419.5362944942258,
+   "arena.webdev": 1357.9067179572905,
+   "arena.vision": 1239.0264953985786,
+   "arena.diagram": 1249.4783970396074,
+   "arena.ocr": 1243.6598988871303,
+   "llmstats.general": 31.75,
+   "llmstats.agents": 12.38,
+   "llmstats.code": 15.9,
+   "llmstats.reasoning": 32.84,
+   "llmstats.legal": 33.98,
+   "llmstats.finance": 33.98,
+   "llmstats.economics": 19.22,
+   "llmstats.long_context": 20.17,
+   "llmstats.tool_calling": 11.4,
+   "llmstats.vision": 23.92,
+   "llmstats.structured_output": 25.93,
+   "llmstats.search": 12.87,
+   "llmstats.frontend_development": 14.97,
+   "llmstats.instruction_following": 28.64,
+   "llmstats.math": 35.07,
+   "llmstats.healthcare": 34.73,
+   "llmstats.language": 32.04,
+   "llmstats.multimodal": 26.47,
+   "llmstats.gpqa": 85.5,
+   "llmstats.swe_verified": 72.4,
+   "llmstats.hle": 48.5,
+   "llmstats.mmmu_pro": 75.0,
+   "llmstats.browsecomp": 61.0,
+   "llmstats.ifeval": 95.0,
+   "llmstats.livecodebench": 80.7,
+   "llmstats.osworld": 56.2,
+   "llmstats.ifbench": 76.5,
+   "llmstats.lcr": 66.1,
+   "llmstats.charxiv": 79.5,
+   "vectara.hallucination": 12.1,
+   "vectara.answer_rate": 99.8
+  },
   "qwen/qwen3.5-122b-a10b": {
    "arena.text": 1416.5278546079344,
    "arena.coding": 1458.028107204361,
@@ -8368,28 +8436,6 @@
    "llmstats.lcr": 66.9,
    "llmstats.charxiv": 77.2,
    "vectara.hallucination": 11.2,
-   "vectara.answer_rate": 99.8
-  },
-  "qwen/qwen3.5-flash-02-23": {
-   "arena.text": 1396.3799497435407,
-   "arena.coding": 1436.0092991584927,
-   "arena.creative": 1338.6657275091056,
-   "arena.expert": 1419.8011606816044,
-   "arena.hard": 1415.921492507217,
-   "arena.business": 1403.7206175780307,
-   "arena.legal": 1399.8475239268375,
-   "arena.health": 1414.6388020228883,
-   "arena.software": 1430.886054154336,
-   "arena.writing": 1368.090034095838,
-   "arena.if": 1382.0392852066161,
-   "arena.longer": 1400.7625915475112,
-   "arena.math": 1401.8167546020632,
-   "arena.multiturn": 1395.701483579662,
-   "arena.multilingual": 1381.2815505498477,
-   "arena.factuality": 1413.8085847298287,
-   "arena.webdev": 1242.7379224887484,
-   "epoch.eci": 144.07,
-   "vectara.hallucination": 10.5,
    "vectara.answer_rate": 99.8
   },
   "google/gemini-3.1-pro-preview": {
@@ -8782,42 +8828,6 @@
    "arena.factuality": 1362.5025216204472,
    "vectara.hallucination": 9.3,
    "vectara.answer_rate": 97.6
-  },
-  "microsoft/phi-4": {
-   "arena.text": 1256.3661645314432,
-   "arena.coding": 1305.4377751340019,
-   "arena.creative": 1209.9253431198326,
-   "arena.expert": 1268.2781327371001,
-   "arena.hard": 1277.7752138949986,
-   "arena.business": 1255.9061219524267,
-   "arena.legal": 1298.5624758887086,
-   "arena.health": 1272.9633514574516,
-   "arena.software": 1289.2912689457023,
-   "arena.writing": 1229.2470818026245,
-   "arena.if": 1245.299264567219,
-   "arena.longer": 1267.1489865170067,
-   "arena.math": 1264.6916638172333,
-   "arena.multiturn": 1241.775615271262,
-   "arena.multilingual": 1233.260691303236,
-   "llmstats.general": 4.3,
-   "llmstats.code": 3.12,
-   "llmstats.reasoning": 5.49,
-   "llmstats.legal": 12.81,
-   "llmstats.finance": 12.81,
-   "llmstats.structured_output": -2.89,
-   "llmstats.factuality": -1.95,
-   "llmstats.instruction_following": -2.89,
-   "llmstats.math": 12.9,
-   "llmstats.writing": 15.6,
-   "llmstats.creativity": 15.6,
-   "llmstats.healthcare": 12.81,
-   "llmstats.language": 12.81,
-   "llmstats.gpqa": 56.1,
-   "llmstats.ifeval": 63.0,
-   "llmstats.simpleqa": 3.0,
-   "epoch.eci": 129.67,
-   "vectara.hallucination": 3.7,
-   "vectara.answer_rate": 80.7
   },
   "cohere/command-r-08-2024": {
    "arena.text": 1250.6799867107495,
@@ -11264,35 +11274,6 @@
    "arena.multilingual": 1401.2673415651489,
    "arena.math": 1395.8060181680385
   },
-  "arena:grok-3": {
-   "arena.text": 1411.226643213399,
-   "arena.coding": 1442.1421600562976,
-   "arena.creative": 1397.5816589850724,
-   "arena.expert": 1403.9711499224145,
-   "arena.hard": 1425.4695916963515,
-   "arena.business": 1403.5269758112108,
-   "arena.legal": 1425.1702791537966,
-   "arena.health": 1448.8505672927568,
-   "arena.software": 1434.045189027569,
-   "arena.writing": 1405.1859707977796,
-   "arena.if": 1402.2523001270479,
-   "arena.longer": 1427.4768467144966,
-   "arena.math": 1370.7753657778267,
-   "arena.multiturn": 1409.0173736427687,
-   "arena.multilingual": 1399.0592000537622,
-   "llmstats.general": 28.79,
-   "llmstats.code": 17.44,
-   "llmstats.reasoning": 28.61,
-   "llmstats.vision": 12.33,
-   "llmstats.math": 29.27,
-   "llmstats.healthcare": 21.55,
-   "llmstats.multimodal": 15.85,
-   "llmstats.gpqa": 84.6,
-   "llmstats.aime": 93.3,
-   "epoch.eci": 138.15,
-   "vectara.hallucination": 5.8,
-   "vectara.answer_rate": 93.0
-  },
   "arena:grok-4": {
    "arena.text": 1410.7882342429052,
    "arena.coding": 1435.468526408602,
@@ -12445,375 +12426,375 @@
    "epoch.eci": 167.61
   },
   "arena:gpt-image-2.5-sunburst": {
-   "arena.image_edit": 1518.4133182958515
+   "arena.image_edit": 1517.4135729828113
   },
   "arena:gpt-image-2.6-sunburst@medium": {
-   "arena.t2i": 1415.376967352213,
-   "arena.t2i_design": 1406.1048982676564,
-   "arena.t2i_photo": 1418.371408553942,
-   "arena.t2i_text": 1445.063871659183,
-   "arena.image_edit": 1480.1852981756851
+   "arena.t2i": 1416.265948150423,
+   "arena.t2i_design": 1409.111952041483,
+   "arena.t2i_photo": 1417.192251947328,
+   "arena.t2i_text": 1447.9606231866464,
+   "arena.image_edit": 1481.4879083003011
   },
   "arena:gpt-image-2.5-flare": {
-   "arena.image_edit": 1485.3006735030065
+   "arena.image_edit": 1484.564959171791
   },
   "arena:gpt-image-2@medium": {
-   "arena.t2i": 1380.2843889907688,
-   "arena.t2i_design": 1384.2144706551796,
-   "arena.t2i_photo": 1376.9684689513238,
-   "arena.t2i_text": 1423.5462511301089,
-   "arena.image_edit": 1460.238804137935
-  },
-  "arena:mai-image-2.7": {
-   "arena.image_edit": 1475.222400115853
+   "arena.t2i": 1380.3416000113898,
+   "arena.t2i_design": 1384.6396002182405,
+   "arena.t2i_photo": 1377.0298800662556,
+   "arena.t2i_text": 1423.7022643975258,
+   "arena.image_edit": 1460.040005580047
   },
   "arena:gpt-image-2.6-flare@medium": {
-   "arena.t2i": 1375.7949485537533,
-   "arena.t2i_design": 1371.272113923005,
-   "arena.t2i_photo": 1386.061659266685,
-   "arena.t2i_text": 1402.527408680516,
-   "arena.image_edit": 1454.7810896332508
+   "arena.t2i": 1376.177860399778,
+   "arena.t2i_design": 1372.6644743746458,
+   "arena.t2i_photo": 1388.006281240871,
+   "arena.t2i_text": 1402.6801724033908,
+   "arena.image_edit": 1456.5286957104875
+  },
+  "arena:mai-image-2.7": {
+   "arena.image_edit": 1476.2916884861468
   },
   "arena:muse-image-2": {
-   "arena.image_edit": 1459.059714229193
+   "arena.image_edit": 1451.238886483634
+  },
+  "arena:qwen-image-3.5": {
+   "arena.image_edit": 1480.9792852228845
   },
   "arena:gemini-nano-banana-3": {
-   "arena.image_edit": 1470.5496960154326
+   "arena.image_edit": 1469.9171265602042
   },
   "arena:mai-image-2.6": {
-   "arena.image_edit": 1427.2516303752307
+   "arena.image_edit": 1427.330591141505
   },
   "arena:grok-imagine-image-2.0": {
-   "arena.image_edit": 1438.4333726473465
+   "arena.image_edit": 1438.334928998934
   },
   "arena:gemini-nano-banana-2.1": {
-   "arena.image_edit": 1416.4554412686107
+   "arena.image_edit": 1417.0701724942544
   },
   "arena:reve-2.1": {
-   "arena.image_edit": 1372.8315796677846
+   "arena.image_edit": 1373.00606670866
   },
   "arena:seedream-5.5": {
-   "arena.image_edit": 1419.954084340552
+   "arena.image_edit": 1419.3481798649877
   },
   "arena:reve-2.0": {
-   "arena.image_edit": 1359.2004979010558
+   "arena.image_edit": 1359.0210010110616
   },
   "arena:muse-image": {
-   "arena.image_edit": 1399.2351129052445
+   "arena.image_edit": 1399.265098575459
   },
   "arena:gemini-3.1-flash-image": {
-   "arena.image_edit": 1387.2487048592016
+   "arena.image_edit": 1387.238301331241
   },
   "arena:qwen-image-3.0-pro": {
-   "arena.t2i": 1253.4530904778815,
-   "arena.t2i_design": 1255.47570361831,
-   "arena.t2i_photo": 1258.162973107082,
-   "arena.t2i_text": 1281.067374065136
+   "arena.t2i": 1253.5191736254403,
+   "arena.t2i_design": 1255.1219990473687,
+   "arena.t2i_photo": 1258.180195856074,
+   "arena.t2i_text": 1281.4048036488439
   },
   "arena:mai-image-2.5": {
-   "arena.image_edit": 1400.2320153816604
+   "arena.image_edit": 1400.2080467097949
   },
   "arena:gemini-3.1-flash-lite-image": {
-   "arena.image_edit": 1312.8913434098283
+   "arena.image_edit": 1313.0036759417014
   },
   "arena:seedream-5.0-pro": {
-   "arena.image_edit": 1391.8513879884633
+   "arena.image_edit": 1391.9596546245305
   },
   "arena:gemini-3-pro-image": {
-   "arena.image_edit": 1391.0068217994028
+   "arena.image_edit": 1390.966509233966
   },
   "arena:gpt-image-1.5@high": {
-   "arena.t2i": 1235.8873518639953,
-   "arena.t2i_design": 1237.497977217037,
-   "arena.t2i_photo": 1246.1701958461356,
-   "arena.t2i_text": 1250.75061797487,
-   "arena.image_edit": 1367.3400680782624
+   "arena.t2i": 1235.9666861285923,
+   "arena.t2i_design": 1237.6536005266244,
+   "arena.t2i_photo": 1246.1106737067203,
+   "arena.t2i_text": 1251.041314150283,
+   "arena.image_edit": 1367.278996768789
   },
   "arena:qwen-image-2.1": {
-   "arena.image_edit": 1363.3877024086187
+   "arena.image_edit": 1362.890746122248
   },
   "arena:minimax-h-3-image": {
-   "arena.image_edit": 1357.710882993012
+   "arena.image_edit": 1357.7667554984541
   },
   "arena:ideogram-4.0": {
-   "arena.t2i": 1196.4340866221091,
-   "arena.t2i_design": 1213.555736241574,
-   "arena.t2i_photo": 1198.819508619919,
-   "arena.t2i_text": 1228.5397937590933
+   "arena.t2i": 1194.006477164813,
+   "arena.t2i_design": 1212.4095998187304,
+   "arena.t2i_photo": 1197.368388015713,
+   "arena.t2i_text": 1227.5747100686742
   },
   "arena:qwen-image-2.0-pro": {
-   "arena.image_edit": 1302.489913820578
+   "arena.image_edit": 1302.4947715828591
   },
   "arena:uni-1.1-max": {
-   "arena.image_edit": 1333.0469624482512
+   "arena.image_edit": 1333.0749737456458
   },
   "arena:mai-image-2": {
-   "arena.t2i": 1182.9677514309756,
-   "arena.t2i_design": 1174.998949099106,
-   "arena.t2i_photo": 1203.264436480622,
-   "arena.t2i_text": 1175.7208113096467
+   "arena.t2i": 1183.0092853478573,
+   "arena.t2i_design": 1175.1581367530375,
+   "arena.t2i_photo": 1203.2349809872776,
+   "arena.t2i_text": 1175.8079923352145
   },
   "arena:uni-1.1": {
-   "arena.image_edit": 1317.3760650366926
+   "arena.image_edit": 1317.3083600809641
   },
   "arena:recraft-v-4.1-utility-pro": {
-   "arena.t2i": 1169.7791598226743,
-   "arena.t2i_design": 1165.4424291390396,
-   "arena.t2i_photo": 1181.20003973354,
-   "arena.t2i_text": 1160.1342409747813
+   "arena.t2i": 1169.6943717805195,
+   "arena.t2i_design": 1165.4864542465582,
+   "arena.t2i_photo": 1181.1158418496532,
+   "arena.t2i_text": 1160.1212207337587
   },
   "arena:grok-imagine-image": {
-   "arena.image_edit": 1391.5004773104442
+   "arena.image_edit": 1391.499855487688
   },
   "arena:cosmos-3-super-text-2image": {
-   "arena.t2i": 1164.549689882557,
-   "arena.t2i_design": 1155.2462656462094,
-   "arena.t2i_photo": 1165.8014971225532,
-   "arena.t2i_text": 1143.3712020937176
+   "arena.t2i": 1164.4795318614115,
+   "arena.t2i_design": 1155.3327556647253,
+   "arena.t2i_photo": 1165.5891737523757,
+   "arena.t2i_text": 1143.32573153965
   },
   "arena:flux.2-max": {
-   "arena.image_edit": 1261.7302964291548
+   "arena.image_edit": 1261.7445925739587
   },
   "arena:grok-imagine-image-pro": {
-   "arena.t2i": 1160.1253394475852,
-   "arena.t2i_design": 1167.072944427264,
-   "arena.t2i_photo": 1169.0325834983669,
-   "arena.t2i_text": 1180.0716447508794
+   "arena.t2i": 1160.0482446930387,
+   "arena.t2i_design": 1167.1562719246351,
+   "arena.t2i_photo": 1168.870447372014,
+   "arena.t2i_text": 1180.0978955418445
   },
   "arena:reve-v-1.5": {
-   "arena.t2i": 1153.776724995227,
-   "arena.t2i_design": 1181.6513691913517,
-   "arena.t2i_photo": 1147.040461656349,
-   "arena.t2i_text": 1186.1693684310196
+   "arena.t2i": 1153.6906658141404,
+   "arena.t2i_design": 1181.5839391615862,
+   "arena.t2i_photo": 1146.930800544342,
+   "arena.t2i_text": 1186.2333451408228
   },
   "arena:flux.2-pro": {
-   "arena.image_edit": 1247.534345048687
+   "arena.image_edit": 1247.6405435102386
   },
   "arena:hunyuanimage-3.0": {
-   "arena.image_edit": 1301.3523823638793
+   "arena.image_edit": 1301.2479444947737
   },
   "arena:gemini-2.5-flash-image": {
-   "arena.image_edit": 1291.6700563300224
+   "arena.image_edit": 1291.701421658322
   },
   "arena:seedream-4.5": {
-   "arena.image_edit": 1302.3211715046505
+   "arena.image_edit": 1302.3019107019993
   },
   "arena:imagen-4-ultra": {
-   "arena.t2i": 1145.7698892141577,
-   "arena.t2i_design": 1151.2494428906775,
-   "arena.t2i_photo": 1152.5195705568938,
-   "arena.t2i_text": 1147.5264482197592
+   "arena.t2i": 1145.7835111392344,
+   "arena.t2i_design": 1151.2671871557714,
+   "arena.t2i_photo": 1152.513210378191,
+   "arena.t2i_text": 1147.5317370420328
   },
   "arena:seedream-5.0-lite": {
-   "arena.image_edit": 1293.9250911895929
+   "arena.image_edit": 1294.903195677164
   },
   "arena:wan-2.6": {
    "arena.i2v": 1309.6827479395406
   },
   "arena:seedream-4.0": {
-   "arena.image_edit": 1267.0602543052273
-  },
-  "arena:recraft-v-4.1-pro": {
-   "arena.t2i": 1131.1720003132643,
-   "arena.t2i_design": 1137.5069732499783,
-   "arena.t2i_photo": 1145.6643652186945,
-   "arena.t2i_text": 1154.8417016782537
+   "arena.image_edit": 1266.8784955636354
   },
   "arena:krea-2-medium": {
-   "arena.t2i": 1130.9422360938547,
-   "arena.t2i_design": 1128.414252453583,
-   "arena.t2i_photo": 1137.5180879685527,
-   "arena.t2i_text": 1130.9653167422334
+   "arena.t2i": 1132.5501085066758,
+   "arena.t2i_design": 1130.0360481667346,
+   "arena.t2i_photo": 1138.4489972111223,
+   "arena.t2i_text": 1132.5052356733943
+  },
+  "arena:recraft-v-4.1-pro": {
+   "arena.t2i": 1131.4236256257782,
+   "arena.t2i_design": 1137.8325180408447,
+   "arena.t2i_photo": 1145.924206501409,
+   "arena.t2i_text": 1154.8328672471646
   },
   "arena:imagen-4": {
-   "arena.t2i": 1127.6478414424225,
-   "arena.t2i_design": 1129.078875559387,
-   "arena.t2i_photo": 1133.9693553282716,
-   "arena.t2i_text": 1122.1580718409487
+   "arena.t2i": 1127.5582004785135,
+   "arena.t2i_design": 1129.098631389343,
+   "arena.t2i_photo": 1133.8532144938772,
+   "arena.t2i_text": 1122.0394156775585
   },
   "arena:qwen-image": {
-   "arena.t2i": 1124.1391980175385,
-   "arena.t2i_design": 1128.2120821930268,
-   "arena.t2i_photo": 1133.2356635948686,
-   "arena.t2i_text": 1122.7326971199955
+   "arena.t2i": 1124.0991036305556,
+   "arena.t2i_design": 1128.1607763155985,
+   "arena.t2i_photo": 1133.121993388642,
+   "arena.t2i_text": 1122.547005576527
   },
   "arena:recraft-v-4": {
-   "arena.t2i": 1117.0191609033322,
-   "arena.t2i_design": 1131.2867622245326,
-   "arena.t2i_photo": 1121.756621174448,
-   "arena.t2i_text": 1140.2311559925595
+   "arena.t2i": 1117.4279203942235,
+   "arena.t2i_design": 1131.5047961575183,
+   "arena.t2i_photo": 1121.636147234206,
+   "arena.t2i_text": 1140.6181357382027
   },
   "arena:wan-2.5": {
    "arena.i2v": 1321.670320703477
   },
   "arena:krea-2-turbo": {
-   "arena.t2i": 1114.7623590583437,
-   "arena.t2i_design": 1115.4097578281508,
-   "arena.t2i_photo": 1116.899095660928,
-   "arena.t2i_text": 1101.3186214345615
+   "arena.t2i": 1114.7208465414524,
+   "arena.t2i_design": 1115.5326789145322,
+   "arena.t2i_photo": 1117.0014899970492,
+   "arena.t2i_text": 1101.2913273101708
   },
   "arena:hidream-o-1-image": {
-   "arena.t2i": 1113.9601917962323,
-   "arena.t2i_design": 1129.4120828453038,
-   "arena.t2i_photo": 1107.5456555285498,
-   "arena.t2i_text": 1133.5665198213321
+   "arena.t2i": 1114.1039595462373,
+   "arena.t2i_design": 1129.4839802809863,
+   "arena.t2i_photo": 1107.8427018158945,
+   "arena.t2i_text": 1133.5203264222246
   },
   "arena:krea-2-large": {
-   "arena.t2i": 1113.5360737745373,
-   "arena.t2i_design": 1110.4812362383195,
-   "arena.t2i_photo": 1125.9429756557822,
-   "arena.t2i_text": 1115.3893770042528
+   "arena.t2i": 1113.1919655177328,
+   "arena.t2i_design": 1110.235790726286,
+   "arena.t2i_photo": 1125.8224380317065,
+   "arena.t2i_text": 1115.1762432408964
   },
   "arena:seedream-4.0@high": {
-   "arena.t2i": 1112.6682427220894,
-   "arena.t2i_design": 1112.3708248659277,
-   "arena.t2i_photo": 1129.5107974849925,
-   "arena.t2i_text": 1109.827651838868,
-   "arena.image_edit": 1215.5712715090567
+   "arena.t2i": 1112.6487433170305,
+   "arena.t2i_design": 1112.4767232849729,
+   "arena.t2i_photo": 1129.5474293956363,
+   "arena.t2i_text": 1109.7900312165223,
+   "arena.image_edit": 1215.5882432045657
   },
   "arena:wan-2.7-image-pro": {
-   "arena.image_edit": 1302.0675723813742
+   "arena.image_edit": 1302.2697263482867
   },
   "arena:wan-2.7-image": {
-   "arena.image_edit": 1300.780751993088
+   "arena.image_edit": 1300.7593922251806
   },
   "arena:recraft-v-4.1-flash-v-2": {
-   "arena.t2i": 1098.971074714176,
-   "arena.t2i_design": 1110.984612396258,
-   "arena.t2i_photo": 1115.6659387914558,
-   "arena.t2i_text": 1109.3965743005588
+   "arena.t2i": 1099.1676734044297,
+   "arena.t2i_design": 1114.0079924559434,
+   "arena.t2i_photo": 1116.9814449786124,
+   "arena.t2i_text": 1112.2322479496868
   },
   "arena:recraft-v-4.1-flash": {
-   "arena.t2i": 1098.567764656022,
-   "arena.t2i_design": 1102.0859812975318,
-   "arena.t2i_photo": 1113.701305483856,
-   "arena.t2i_text": 1112.6306726816047
+   "arena.t2i": 1098.430606725529,
+   "arena.t2i_design": 1101.9814018893412,
+   "arena.t2i_photo": 1113.238586620248,
+   "arena.t2i_text": 1112.703801261406
   },
   "arena:mai-image-1": {
-   "arena.t2i": 1092.858381449807,
-   "arena.t2i_design": 1085.6662811023891,
-   "arena.t2i_photo": 1103.8851709901458,
-   "arena.t2i_text": 1069.63049497786
+   "arena.t2i": 1093.0062057188304,
+   "arena.t2i_design": 1085.8353681924314,
+   "arena.t2i_photo": 1103.997899295178,
+   "arena.t2i_text": 1069.72536948125
   },
   "arena:z-image-turbo": {
-   "arena.t2i": 1081.4516577006032,
-   "arena.t2i_design": 1061.5922062066443,
-   "arena.t2i_photo": 1115.188510828928,
-   "arena.t2i_text": 1059.4065097681093
+   "arena.t2i": 1081.680444862386,
+   "arena.t2i_design": 1061.516535279722,
+   "arena.t2i_photo": 1115.2133272410083,
+   "arena.t2i_text": 1059.3722344120476
   },
   "arena:seedream-3.0": {
-   "arena.t2i": 1081.259259600676,
-   "arena.t2i_design": 1069.9284515870197,
-   "arena.t2i_photo": 1102.8135423853946,
-   "arena.t2i_text": 1051.9535313421106
+   "arena.t2i": 1081.2343538158266,
+   "arena.t2i_design": 1069.9032094309441,
+   "arena.t2i_photo": 1102.8244058387659,
+   "arena.t2i_text": 1051.9059497547714
   },
   "arena:imagen-3": {
-   "arena.t2i": 1056.8744358767628,
-   "arena.t2i_design": 1055.8771229923527,
-   "arena.t2i_photo": 1073.5813056786055,
-   "arena.t2i_text": 1043.2693241924997
+   "arena.t2i": 1056.8979526599117,
+   "arena.t2i_design": 1055.9476317200547,
+   "arena.t2i_photo": 1073.5902382672314,
+   "arena.t2i_text": 1043.305962060193
   },
   "arena:ideogram-3.0": {
-   "arena.t2i": 1049.0347528712127,
-   "arena.t2i_design": 1082.1931461607533,
-   "arena.t2i_photo": 1051.373408135059,
-   "arena.t2i_text": 1071.4589450114602
+   "arena.t2i": 1048.9537572919564,
+   "arena.t2i_design": 1082.1116784035514,
+   "arena.t2i_photo": 1051.36303264038,
+   "arena.t2i_text": 1071.3037249709018
   },
   "arena:luma-photon": {
-   "arena.t2i": 1035.7331654813395,
-   "arena.t2i_design": 1051.3219435288943,
-   "arena.t2i_photo": 1034.9974374335122,
-   "arena.t2i_text": 1040.2800001223864
+   "arena.t2i": 1035.7825547355594,
+   "arena.t2i_design": 1051.2890664155484,
+   "arena.t2i_photo": 1035.0330534852012,
+   "arena.t2i_text": 1040.1460355104891
   },
   "arena:p-image": {
-   "arena.t2i": 1032.7415937255619,
-   "arena.t2i_design": 1030.2184604678228,
-   "arena.t2i_photo": 1072.3067557946417,
-   "arena.t2i_text": 1021.5759382572212
+   "arena.t2i": 1032.781784671947,
+   "arena.t2i_design": 1030.4311424591388,
+   "arena.t2i_photo": 1072.2612696229853,
+   "arena.t2i_text": 1021.6600649504453
   },
   "arena:runway-gen-4": {
-   "arena.t2i": 1024.3985664490358,
-   "arena.t2i_design": 1026.4508053011375,
-   "arena.t2i_photo": 1040.3588879368483,
-   "arena.t2i_text": 1018.1917649460979
+   "arena.t2i": 1024.3803215858024,
+   "arena.t2i_design": 1026.5265571189002,
+   "arena.t2i_photo": 1040.3427886824581,
+   "arena.t2i_text": 1018.1541281207009
   },
   "arena:recraft-v-3": {
-   "arena.t2i": 1021.7563091807058,
-   "arena.t2i_design": 1026.009262638464,
-   "arena.t2i_photo": 1056.069710388323,
-   "arena.t2i_text": 1004.7359524622852
+   "arena.t2i": 1021.8117818718888,
+   "arena.t2i_design": 1026.0553030217202,
+   "arena.t2i_photo": 1056.0481669114067,
+   "arena.t2i_text": 1004.7375103320477
   },
   "arena:flux-1.1-pro": {
-   "arena.t2i": 1015.5921911331125,
-   "arena.t2i_design": 1011.8646172478218,
-   "arena.t2i_photo": 1043.733202915239,
-   "arena.t2i_text": 994.3000486651581
+   "arena.t2i": 1015.630090321397,
+   "arena.t2i_design": 1011.891267232076,
+   "arena.t2i_photo": 1043.7282445874764,
+   "arena.t2i_text": 994.313547938709
   },
   "arena:ideogram-2.0": {
-   "arena.t2i": 1013.3034764643166,
-   "arena.t2i_design": 1053.22031453553,
-   "arena.t2i_photo": 1019.5640177765669,
-   "arena.t2i_text": 1045.5052879173818
+   "arena.t2i": 1013.3413778278534,
+   "arena.t2i_design": 1053.2469365922545,
+   "arena.t2i_photo": 1019.5588696190478,
+   "arena.t2i_text": 1045.517799041518
   },
   "arena:lucid-origin": {
-   "arena.t2i": 1012.9898352693749,
-   "arena.t2i_design": 1019.4464406233919,
-   "arena.t2i_photo": 1034.9940700742256,
-   "arena.t2i_text": 1004.9655978521764
+   "arena.t2i": 1012.9622918493111,
+   "arena.t2i_design": 1019.4537987527499,
+   "arena.t2i_photo": 1034.9013136988399,
+   "arena.t2i_text": 1004.9502887327249
   },
   "arena:glm-image": {
-   "arena.t2i": 1011.8881135110491,
-   "arena.t2i_design": 1037.0650987541044,
-   "arena.t2i_photo": 999.5716002866134,
-   "arena.t2i_text": 1033.012730990204
+   "arena.t2i": 1011.8044603011521,
+   "arena.t2i_design": 1037.0267962251662,
+   "arena.t2i_photo": 999.5265137330475,
+   "arena.t2i_text": 1033.001921017936
   },
   "arena:flux.1-dev": {
-   "arena.t2i": 969.3579400969259,
-   "arena.t2i_design": 990.8850741340323,
-   "arena.t2i_photo": 990.4519059665472,
-   "arena.t2i_text": 962.2280717773215
+   "arena.t2i": 969.3958636937292,
+   "arena.t2i_design": 990.9117381515704,
+   "arena.t2i_photo": 990.4465216493033,
+   "arena.t2i_text": 962.2421839388694
   },
   "arena:dall-e-3": {
-   "arena.t2i": 967.6395554512435,
-   "arena.t2i_design": 986.9541866935981,
-   "arena.t2i_photo": 940.5109743630941,
-   "arena.t2i_text": 968.8677899799563
+   "arena.t2i": 967.6637393104886,
+   "arena.t2i_design": 986.9771334118177,
+   "arena.t2i_photo": 940.4665197107342,
+   "arena.t2i_text": 969.0148874879028
   },
   "arena:stable-diffusion-3.5-large": {
-   "arena.t2i": 938.2503837689467,
-   "arena.t2i_design": 936.5551185236245,
-   "arena.t2i_photo": 928.3508900966003,
-   "arena.t2i_text": 920.8227637596231
+   "arena.t2i": 938.288343884756,
+   "arena.t2i_design": 936.5818061779748,
+   "arena.t2i_photo": 928.3449940246755,
+   "arena.t2i_text": 920.8376505292038
   },
   "arena:krea-3-ultra": {
-   "arena.image_edit": 1410.6949424512984
+   "arena.image_edit": 1411.3755239101356
   },
   "arena:chatgpt-image@high": {
-   "arena.image_edit": 1387.5924057253403
+   "arena.image_edit": 1387.550585715853
   },
   "arena:ideogram-4.5": {
-   "arena.image_edit": 1342.0353851241453
+   "arena.image_edit": 1340.4381243955236
   },
   "arena:reve-v-1.1": {
-   "arena.image_edit": 1261.4305449051685
+   "arena.image_edit": 1261.44351836957
   },
   "arena:kling-image-o-1": {
-   "arena.image_edit": 1250.2433005121952
+   "arena.image_edit": 1250.1959488181508
   },
   "arena:qwen-image-edit": {
-   "arena.image_edit": 1240.9514186463362
+   "arena.image_edit": 1240.9222234481933
   },
   "arena:reve-v-1": {
-   "arena.image_edit": 1234.7213607948972
-  },
-  "arena:wan-2.6-image": {
-   "arena.image_edit": 1230.9714643649165
+   "arena.image_edit": 1234.7435534521221
   },
   "arena:p-image-edit": {
-   "arena.image_edit": 1209.5815602769376
+   "arena.image_edit": 1209.583516091429
   },
   "arena:step-1x-edit": {
-   "arena.image_edit": 996.0524451432965
+   "arena.image_edit": 996.0405562356727
   },
   "arena:muse-video-2": {
    "arena.video_edit": 1454.2779467166595
@@ -13075,43 +13056,6 @@
    "arena.factuality": 1441.3264555641676,
    "llmstats.aime": 81.6,
    "epoch.eci": 142.19
-  },
-  "microsoft/phi-4@reasoning": {
-   "llmstats.general": 10.72,
-   "llmstats.code": 6.34,
-   "llmstats.reasoning": 11.49,
-   "llmstats.legal": 12.05,
-   "llmstats.finance": 12.05,
-   "llmstats.structured_output": 8.76,
-   "llmstats.instruction_following": 8.76,
-   "llmstats.math": 13.63,
-   "llmstats.writing": 14.69,
-   "llmstats.creativity": 14.69,
-   "llmstats.healthcare": 12.05,
-   "llmstats.language": 12.05,
-   "llmstats.gpqa": 65.8,
-   "llmstats.aime": 62.9,
-   "llmstats.ifeval": 83.4,
-   "arena.text": 1256.3661645314432,
-   "arena.coding": 1305.4377751340019,
-   "arena.creative": 1209.9253431198326,
-   "arena.expert": 1268.2781327371001,
-   "arena.hard": 1277.7752138949986,
-   "arena.business": 1255.9061219524267,
-   "arena.legal": 1298.5624758887086,
-   "arena.health": 1272.9633514574516,
-   "arena.software": 1289.2912689457023,
-   "arena.writing": 1229.2470818026245,
-   "arena.if": 1245.299264567219,
-   "arena.longer": 1267.1489865170067,
-   "arena.math": 1264.6916638172333,
-   "arena.multiturn": 1241.775615271262,
-   "arena.multilingual": 1233.260691303236,
-   "llmstats.factuality": -1.95,
-   "llmstats.simpleqa": 3.0,
-   "epoch.eci": 129.67,
-   "vectara.hallucination": 3.7,
-   "vectara.answer_rate": 80.7
   },
   "anthropic/claude-opus-4.7@max": {
    "epoch.swebench": 0.8347107438016529,

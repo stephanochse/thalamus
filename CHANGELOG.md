@@ -1,5 +1,17 @@
 # Weekly changes
 
+## 2027-01-01
+
+Sources: 6 ok.
+
+Pick changes:
+
+- Negotiation, debate and persuasion, budget: GLM 5.3 Flash -> Gemma 4 31B
+- Translation and other languages, budget: GLM 5.3 Flash -> Gemma 4 31B
+- Following instructions and structured output, budget: GLM 5.3 Flash -> Gemma 4 31B
+
+Newly scored (2): Phi-4 (Microsoft), Qwen-Image-3.5 (Alibaba (Qwen))
+
 ## 2026-12-31
 
 Sources: 6 ok.

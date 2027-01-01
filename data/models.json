@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31",
- "count": 1191,
- "scored": 1042,
+ "updated": "2027-01-01",
+ "count": 1192,
+ "scored": 1043,
  "models": [
   {
    "id": "aion-labs/aion-2.0",
@@ -5179,14 +5179,14 @@
    "country": "CN",
    "kind": "image-edit",
    "open_weights": true,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1026.5189288406882
+    "arena.image_edit": 1026.447435893983
    },
    "where": {
     "arena": "image-edit:BAGEL"
@@ -5375,7 +5375,7 @@
    "country": "US",
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
@@ -5396,14 +5396,14 @@
    "country": "US",
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1387.5924057253403
+    "arena.image_edit": 1387.550585715853
    },
    "where": {
     "arena": "image-edit:ChatGPT Image Latest (High Fidelity, 20251216)"
@@ -6263,17 +6263,17 @@
    "country": "US",
    "kind": "t2i",
    "open_weights": true,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.t2i": 1164.549689882557,
-    "arena.t2i_design": 1155.2462656462094,
-    "arena.t2i_photo": 1165.8014971225532,
-    "arena.t2i_text": 1143.3712020937176
+    "arena.t2i": 1164.4795318614115,
+    "arena.t2i_design": 1155.3327556647253,
+    "arena.t2i_photo": 1165.5891737523757,
+    "arena.t2i_text": 1143.32573153965
    },
    "where": {
     "arena": "t2i:Cosmos3-Super-Text2Image (Agentic)"
@@ -6293,17 +6293,17 @@
    "country": "US",
    "kind": "t2i",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.t2i": 967.6395554512435,
-    "arena.t2i_design": 986.9541866935981,
-    "arena.t2i_photo": 940.5109743630941,
-    "arena.t2i_text": 968.8677899799563
+    "arena.t2i": 967.6637393104886,
+    "arena.t2i_design": 986.9771334118177,
+    "arena.t2i_photo": 940.4665197107342,
+    "arena.t2i_text": 969.0148874879028
    },
    "where": {
     "arena": "t2i:DALL-E 3"
@@ -7059,17 +7059,17 @@
    "country": "DE",
    "kind": "t2i",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.t2i": 1015.5921911331125,
-    "arena.t2i_design": 1011.8646172478218,
-    "arena.t2i_photo": 1043.733202915239,
-    "arena.t2i_text": 994.3000486651581
+    "arena.t2i": 1015.630090321397,
+    "arena.t2i_design": 1011.891267232076,
+    "arena.t2i_photo": 1043.7282445874764,
+    "arena.t2i_text": 994.313547938709
    },
    "where": {
     "arena": "t2i:FLUX1.1 pro"
@@ -7116,17 +7116,17 @@
    "country": "DE",
    "kind": "t2i",
    "open_weights": true,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.t2i": 969.3579400969259,
-    "arena.t2i_design": 990.8850741340323,
-    "arena.t2i_photo": 990.4519059665472,
-    "arena.t2i_text": 962.2280717773215
+    "arena.t2i": 969.3958636937292,
+    "arena.t2i_design": 990.9117381515704,
+    "arena.t2i_photo": 990.4465216493033,
+    "arena.t2i_text": 962.2421839388694
    },
    "where": {
     "arena": "t2i:FLUX.1 dev (FP8)"
@@ -7146,14 +7146,14 @@
    "country": "DE",
    "kind": "image-edit",
    "open_weights": true,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1150.2424271827176
+    "arena.image_edit": 1150.301023752173
    },
    "where": {
     "arena": "image-edit:FLUX.1 Kontext dev"
@@ -7173,14 +7173,14 @@
    "country": "DE",
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1182.1138164358001
+    "arena.image_edit": 1182.1147750590196
    },
    "where": {
     "arena": "image-edit:FLUX.1 Kontext max"
@@ -7200,14 +7200,14 @@
    "country": "DE",
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1177.2671479258547
+    "arena.image_edit": 1177.2499239631363
    },
    "where": {
     "arena": "image-edit:FLUX.1 Kontext pro"
@@ -7227,14 +7227,14 @@
    "country": "DE",
    "kind": "image-edit",
    "open_weights": true,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1223.7852369571156
+    "arena.image_edit": 1223.769177399977
    },
    "where": {
     "arena": "image-edit:FLUX.2 dev"
@@ -7254,14 +7254,14 @@
    "country": "DE",
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1224.3558549403374
+    "arena.image_edit": 1224.3041753685968
    },
    "where": {
     "arena": "image-edit:FLUX.2 flex"
@@ -7281,14 +7281,14 @@
    "country": "DE",
    "kind": "image-edit",
    "open_weights": true,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1187.0582139521125
+    "arena.image_edit": 1187.0355225910364
    },
    "where": {
     "arena": "image-edit:FLUX.2 klein 4B"
@@ -7308,14 +7308,14 @@
    "country": "DE",
    "kind": "image-edit",
    "open_weights": true,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1224.3412944949177
+    "arena.image_edit": 1224.293401251539
    },
    "where": {
     "arena": "image-edit:FLUX.2 klein 9B"
@@ -7335,14 +7335,14 @@
    "country": "DE",
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1261.7302964291548
+    "arena.image_edit": 1261.7445925739587
    },
    "where": {
     "arena": "image-edit:FLUX.2 max"
@@ -7362,14 +7362,14 @@
    "country": "DE",
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1247.534345048687
+    "arena.image_edit": 1247.6405435102386
    },
    "where": {
     "arena": "image-edit:FLUX.2 pro"
@@ -7624,14 +7624,14 @@
    "country": "US",
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1081.9214779101785
+    "arena.image_edit": 1081.9349244449008
    },
    "where": {
     "arena": "image-edit:Gemini 2.0 Flash Preview Image Generation"
@@ -7839,14 +7839,14 @@
    "country": "US",
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1291.6700563300224
+    "arena.image_edit": 1291.701421658322
    },
    "where": {
     "arena": "image-edit:Gemini 2.5 Flash Image Preview (nano-banana)"
@@ -8096,14 +8096,14 @@
    "country": "US",
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1391.0068217994028
+    "arena.image_edit": 1390.966509233966
    },
    "where": {
     "arena": "image-edit:Gemini 3 Pro Image (nano-banana-pro, 2K)"
@@ -8204,14 +8204,14 @@
    "country": "US",
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1387.2487048592016
+    "arena.image_edit": 1387.238301331241
    },
    "where": {
     "arena": "image-edit:Gemini 3.1 Flash Image (nano-banana-2, Web Search)"
@@ -8231,14 +8231,14 @@
    "country": "US",
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1312.8913434098283
+    "arena.image_edit": 1313.0036759417014
    },
    "where": {
     "arena": "image-edit:Gemini 3.1 Flash-Lite Image (nano-banana-2-lite)"
@@ -8299,14 +8299,14 @@
    "country": "US",
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1416.4554412686107
+    "arena.image_edit": 1417.0701724942544
    },
    "where": {
     "arena": "image-edit:Gemini Nano Banana 2.1"
@@ -8326,14 +8326,14 @@
    "country": "US",
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1470.5496960154326
+    "arena.image_edit": 1469.9171265602042
    },
    "where": {
     "arena": "image-edit:Gemini Nano Banana 3"
@@ -8977,17 +8977,17 @@
    "country": "CN",
    "kind": "t2i",
    "open_weights": true,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.t2i": 1011.8881135110491,
-    "arena.t2i_design": 1037.0650987541044,
-    "arena.t2i_photo": 999.5716002866134,
-    "arena.t2i_text": 1033.012730990204
+    "arena.t2i": 1011.8044603011521,
+    "arena.t2i_design": 1037.0267962251662,
+    "arena.t2i_photo": 999.5265137330475,
+    "arena.t2i_text": 1033.001921017936
    },
    "where": {
     "arena": "t2i:GLM-Image"
@@ -9525,14 +9525,14 @@
    "country": "US",
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1138.7896956963586
+    "arena.image_edit": 1138.7798826385736
    },
    "where": {
     "arena": "image-edit:GPT-Image-1"
@@ -9552,14 +9552,14 @@
    "country": "US",
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1123.9150391730345
+    "arena.image_edit": 1123.913758477709
    },
    "where": {
     "arena": "image-edit:GPT-Image-1 mini"
@@ -9579,7 +9579,7 @@
    "country": "US",
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
@@ -9600,18 +9600,18 @@
    "country": "US",
    "kind": "t2i",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.t2i": 1235.8873518639953,
-    "arena.t2i_design": 1237.497977217037,
-    "arena.t2i_photo": 1246.1701958461356,
-    "arena.t2i_text": 1250.75061797487,
-    "arena.image_edit": 1367.3400680782624
+    "arena.t2i": 1235.9666861285923,
+    "arena.t2i_design": 1237.6536005266244,
+    "arena.t2i_photo": 1246.1106737067203,
+    "arena.t2i_text": 1251.041314150283,
+    "arena.image_edit": 1367.278996768789
    },
    "where": {
     "arena": "t2i:GPT-Image-1.5 (High Fidelity)"
@@ -9631,7 +9631,7 @@
    "country": "US",
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
@@ -9652,14 +9652,14 @@
    "country": "US",
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1485.3006735030065
+    "arena.image_edit": 1484.564959171791
    },
    "where": {
     "arena": "image-edit:GPT-Image-2.5 Flare"
@@ -9679,14 +9679,14 @@
    "country": "US",
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1518.4133182958515
+    "arena.image_edit": 1517.4135729828113
    },
    "where": {
     "arena": "image-edit:GPT-Image-2.5 Sunburst"
@@ -9706,7 +9706,7 @@
    "country": "US",
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
@@ -9727,18 +9727,18 @@
    "country": "US",
    "kind": "t2i",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.t2i": 1375.7949485537533,
-    "arena.t2i_design": 1371.272113923005,
-    "arena.t2i_photo": 1386.061659266685,
-    "arena.t2i_text": 1402.527408680516,
-    "arena.image_edit": 1454.7810896332508
+    "arena.t2i": 1376.177860399778,
+    "arena.t2i_design": 1372.6644743746458,
+    "arena.t2i_photo": 1388.006281240871,
+    "arena.t2i_text": 1402.6801724033908,
+    "arena.image_edit": 1456.5286957104875
    },
    "where": {
     "arena": "t2i:GPT-Image-2.6 Flare (Medium)"
@@ -9758,7 +9758,7 @@
    "country": "US",
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
@@ -9779,18 +9779,18 @@
    "country": "US",
    "kind": "t2i",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.t2i": 1415.376967352213,
-    "arena.t2i_design": 1406.1048982676564,
-    "arena.t2i_photo": 1418.371408553942,
-    "arena.t2i_text": 1445.063871659183,
-    "arena.image_edit": 1480.1852981756851
+    "arena.t2i": 1416.265948150423,
+    "arena.t2i_design": 1409.111952041483,
+    "arena.t2i_photo": 1417.192251947328,
+    "arena.t2i_text": 1447.9606231866464,
+    "arena.image_edit": 1481.4879083003011
    },
    "where": {
     "arena": "t2i:GPT-Image-2.6 Sunburst (Medium)"
@@ -9810,18 +9810,18 @@
    "country": "US",
    "kind": "t2i",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.t2i": 1380.2843889907688,
-    "arena.t2i_design": 1384.2144706551796,
-    "arena.t2i_photo": 1376.9684689513238,
-    "arena.t2i_text": 1423.5462511301089,
-    "arena.image_edit": 1460.238804137935
+    "arena.t2i": 1380.3416000113898,
+    "arena.t2i_design": 1384.6396002182405,
+    "arena.t2i_photo": 1377.0298800662556,
+    "arena.t2i_text": 1423.7022643975258,
+    "arena.image_edit": 1460.040005580047
    },
    "where": {
     "arena": "t2i:GPT-Image-2 (Medium)"
@@ -11089,14 +11089,14 @@
    "country": "US",
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1391.5004773104442
+    "arena.image_edit": 1391.499855487688
    },
    "where": {
     "arena": "image-edit:Grok Imagine Image (Quality, 20260519)"
@@ -11116,14 +11116,14 @@
    "country": "US",
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1438.4333726473465
+    "arena.image_edit": 1438.334928998934
    },
    "where": {
     "arena": "image-edit:Grok Imagine Image 2.0"
@@ -11143,17 +11143,17 @@
    "country": "US",
    "kind": "t2i",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.t2i": 1160.1253394475852,
-    "arena.t2i_design": 1167.072944427264,
-    "arena.t2i_photo": 1169.0325834983669,
-    "arena.t2i_text": 1180.0716447508794
+    "arena.t2i": 1160.0482446930387,
+    "arena.t2i_design": 1167.1562719246351,
+    "arena.t2i_photo": 1168.870447372014,
+    "arena.t2i_text": 1180.0978955418445
    },
    "where": {
     "arena": "t2i:Grok Imagine Image Pro"
@@ -11399,17 +11399,17 @@
    "country": null,
    "kind": "t2i",
    "open_weights": true,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.t2i": 1113.9601917962323,
-    "arena.t2i_design": 1129.4120828453038,
-    "arena.t2i_photo": 1107.5456555285498,
-    "arena.t2i_text": 1133.5665198213321
+    "arena.t2i": 1114.1039595462373,
+    "arena.t2i_design": 1129.4839802809863,
+    "arena.t2i_photo": 1107.8427018158945,
+    "arena.t2i_text": 1133.5203264222246
    },
    "where": {
     "arena": "t2i:HiDream-O1-Image"
@@ -11807,14 +11807,14 @@
    "country": "CN",
    "kind": "image-edit",
    "open_weights": true,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1301.3523823638793
+    "arena.image_edit": 1301.2479444947737
    },
    "where": {
     "arena": "image-edit:HunyuanImage 3.0 Instruct"
@@ -11923,17 +11923,17 @@
    "country": "US",
    "kind": "t2i",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.t2i": 1013.3034764643166,
-    "arena.t2i_design": 1053.22031453553,
-    "arena.t2i_photo": 1019.5640177765669,
-    "arena.t2i_text": 1045.5052879173818
+    "arena.t2i": 1013.3413778278534,
+    "arena.t2i_design": 1053.2469365922545,
+    "arena.t2i_photo": 1019.5588696190478,
+    "arena.t2i_text": 1045.517799041518
    },
    "where": {
     "arena": "t2i:Ideogram 2.0"
@@ -11953,17 +11953,17 @@
    "country": "US",
    "kind": "t2i",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.t2i": 1049.0347528712127,
-    "arena.t2i_design": 1082.1931461607533,
-    "arena.t2i_photo": 1051.373408135059,
-    "arena.t2i_text": 1071.4589450114602
+    "arena.t2i": 1048.9537572919564,
+    "arena.t2i_design": 1082.1116784035514,
+    "arena.t2i_photo": 1051.36303264038,
+    "arena.t2i_text": 1071.3037249709018
    },
    "where": {
     "arena": "t2i:Ideogram 3.0 (Quality)"
@@ -11983,17 +11983,17 @@
    "country": "US",
    "kind": "t2i",
    "open_weights": true,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.t2i": 1196.4340866221091,
-    "arena.t2i_design": 1213.555736241574,
-    "arena.t2i_photo": 1198.819508619919,
-    "arena.t2i_text": 1228.5397937590933
+    "arena.t2i": 1194.006477164813,
+    "arena.t2i_design": 1212.4095998187304,
+    "arena.t2i_photo": 1197.368388015713,
+    "arena.t2i_text": 1227.5747100686742
    },
    "where": {
     "arena": "t2i:Ideogram 4.0 (Quality)"
@@ -12013,14 +12013,14 @@
    "country": "US",
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1342.0353851241453
+    "arena.image_edit": 1340.4381243955236
    },
    "where": {
     "arena": "image-edit:Ideogram 4.5"
@@ -12040,17 +12040,17 @@
    "country": "US",
    "kind": "t2i",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.t2i": 1056.8744358767628,
-    "arena.t2i_design": 1055.8771229923527,
-    "arena.t2i_photo": 1073.5813056786055,
-    "arena.t2i_text": 1043.2693241924997
+    "arena.t2i": 1056.8979526599117,
+    "arena.t2i_design": 1055.9476317200547,
+    "arena.t2i_photo": 1073.5902382672314,
+    "arena.t2i_text": 1043.305962060193
    },
    "where": {
     "arena": "t2i:Imagen 3 (generate-002)"
@@ -12070,17 +12070,17 @@
    "country": "US",
    "kind": "t2i",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.t2i": 1127.6478414424225,
-    "arena.t2i_design": 1129.078875559387,
-    "arena.t2i_photo": 1133.9693553282716,
-    "arena.t2i_text": 1122.1580718409487
+    "arena.t2i": 1127.5582004785135,
+    "arena.t2i_design": 1129.098631389343,
+    "arena.t2i_photo": 1133.8532144938772,
+    "arena.t2i_text": 1122.0394156775585
    },
    "where": {
     "arena": "t2i:Imagen 4 (generate-001)"
@@ -12100,17 +12100,17 @@
    "country": "US",
    "kind": "t2i",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.t2i": 1145.7698892141577,
-    "arena.t2i_design": 1151.2494428906775,
-    "arena.t2i_photo": 1152.5195705568938,
-    "arena.t2i_text": 1147.5264482197592
+    "arena.t2i": 1145.7835111392344,
+    "arena.t2i_design": 1151.2671871557714,
+    "arena.t2i_photo": 1152.513210378191,
+    "arena.t2i_text": 1147.5317370420328
    },
    "where": {
     "arena": "t2i:Imagen 4 Ultra (generate-001)"
@@ -12811,14 +12811,14 @@
    "country": "CN",
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1250.2433005121952
+    "arena.image_edit": 1250.1959488181508
    },
    "where": {
     "arena": "image-edit:Kling Image O1"
@@ -12931,17 +12931,17 @@
    "country": null,
    "kind": "t2i",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.t2i": 1113.5360737745373,
-    "arena.t2i_design": 1110.4812362383195,
-    "arena.t2i_photo": 1125.9429756557822,
-    "arena.t2i_text": 1115.3893770042528
+    "arena.t2i": 1113.1919655177328,
+    "arena.t2i_design": 1110.235790726286,
+    "arena.t2i_photo": 1125.8224380317065,
+    "arena.t2i_text": 1115.1762432408964
    },
    "where": {
     "arena": "t2i:Krea 2 Large"
@@ -12961,17 +12961,17 @@
    "country": null,
    "kind": "t2i",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.t2i": 1130.9422360938547,
-    "arena.t2i_design": 1128.414252453583,
-    "arena.t2i_photo": 1137.5180879685527,
-    "arena.t2i_text": 1130.9653167422334
+    "arena.t2i": 1132.5501085066758,
+    "arena.t2i_design": 1130.0360481667346,
+    "arena.t2i_photo": 1138.4489972111223,
+    "arena.t2i_text": 1132.5052356733943
    },
    "where": {
     "arena": "t2i:Krea 2 Medium"
@@ -12991,17 +12991,17 @@
    "country": null,
    "kind": "t2i",
    "open_weights": true,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.t2i": 1114.7623590583437,
-    "arena.t2i_design": 1115.4097578281508,
-    "arena.t2i_photo": 1116.899095660928,
-    "arena.t2i_text": 1101.3186214345615
+    "arena.t2i": 1114.7208465414524,
+    "arena.t2i_design": 1115.5326789145322,
+    "arena.t2i_photo": 1117.0014899970492,
+    "arena.t2i_text": 1101.2913273101708
    },
    "where": {
     "arena": "t2i:Krea 2 Turbo"
@@ -13021,14 +13021,14 @@
    "country": null,
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1410.6949424512984
+    "arena.image_edit": 1411.3755239101356
    },
    "where": {
     "arena": "image-edit:Krea 3 Ultra"
@@ -14195,17 +14195,17 @@
    "country": null,
    "kind": "t2i",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.t2i": 1012.9898352693749,
-    "arena.t2i_design": 1019.4464406233919,
-    "arena.t2i_photo": 1034.9940700742256,
-    "arena.t2i_text": 1004.9655978521764
+    "arena.t2i": 1012.9622918493111,
+    "arena.t2i_design": 1019.4537987527499,
+    "arena.t2i_photo": 1034.9013136988399,
+    "arena.t2i_text": 1004.9502887327249
    },
    "where": {
     "arena": "t2i:Lucid Origin"
@@ -14225,17 +14225,17 @@
    "country": "US",
    "kind": "t2i",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.t2i": 1035.7331654813395,
-    "arena.t2i_design": 1051.3219435288943,
-    "arena.t2i_photo": 1034.9974374335122,
-    "arena.t2i_text": 1040.2800001223864
+    "arena.t2i": 1035.7825547355594,
+    "arena.t2i_design": 1051.2890664155484,
+    "arena.t2i_photo": 1035.0330534852012,
+    "arena.t2i_text": 1040.1460355104891
    },
    "where": {
     "arena": "t2i:Luma Photon"
@@ -14387,17 +14387,17 @@
    "country": "US",
    "kind": "t2i",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.t2i": 1092.858381449807,
-    "arena.t2i_design": 1085.6662811023891,
-    "arena.t2i_photo": 1103.8851709901458,
-    "arena.t2i_text": 1069.63049497786
+    "arena.t2i": 1093.0062057188304,
+    "arena.t2i_design": 1085.8353681924314,
+    "arena.t2i_photo": 1103.997899295178,
+    "arena.t2i_text": 1069.72536948125
    },
    "where": {
     "arena": "t2i:MAI-Image-1"
@@ -14417,17 +14417,17 @@
    "country": "US",
    "kind": "t2i",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.t2i": 1182.9677514309756,
-    "arena.t2i_design": 1174.998949099106,
-    "arena.t2i_photo": 1203.264436480622,
-    "arena.t2i_text": 1175.7208113096467
+    "arena.t2i": 1183.0092853478573,
+    "arena.t2i_design": 1175.1581367530375,
+    "arena.t2i_photo": 1203.2349809872776,
+    "arena.t2i_text": 1175.8079923352145
    },
    "where": {
     "arena": "t2i:MAI-Image-2"
@@ -14447,14 +14447,14 @@
    "country": "US",
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1400.2320153816604
+    "arena.image_edit": 1400.2080467097949
    },
    "where": {
     "arena": "image-edit:MAI-Image-2.5"
@@ -14474,14 +14474,14 @@
    "country": "US",
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1427.2516303752307
+    "arena.image_edit": 1427.330591141505
    },
    "where": {
     "arena": "image-edit:MAI-Image-2.6"
@@ -14501,14 +14501,14 @@
    "country": "US",
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1475.222400115853
+    "arena.image_edit": 1476.2916884861468
    },
    "where": {
     "arena": "image-edit:MAI-Image-2.7"
@@ -15039,14 +15039,14 @@
    "country": "CN",
    "kind": "image-edit",
    "open_weights": true,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1357.710882993012
+    "arena.image_edit": 1357.7667554984541
    },
    "where": {
     "arena": "image-edit:MiniMax H3-Image"
@@ -15946,14 +15946,14 @@
    "country": "US",
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1399.2351129052445
+    "arena.image_edit": 1399.265098575459
    },
    "where": {
     "arena": "image-edit:Muse Image"
@@ -15973,14 +15973,14 @@
    "country": "US",
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1459.059714229193
+    "arena.image_edit": 1451.238886483634
    },
    "where": {
     "arena": "image-edit:Muse Image 2"
@@ -17497,17 +17497,17 @@
    "country": null,
    "kind": "t2i",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.t2i": 1032.7415937255619,
-    "arena.t2i_design": 1030.2184604678228,
-    "arena.t2i_photo": 1072.3067557946417,
-    "arena.t2i_text": 1021.5759382572212
+    "arena.t2i": 1032.781784671947,
+    "arena.t2i_design": 1030.4311424591388,
+    "arena.t2i_photo": 1072.2612696229853,
+    "arena.t2i_text": 1021.6600649504453
    },
    "where": {
     "arena": "t2i:P-Image"
@@ -17527,14 +17527,14 @@
    "country": null,
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1209.5815602769376
+    "arena.image_edit": 1209.583516091429
    },
    "where": {
     "arena": "image-edit:P-Image-Edit"
@@ -17833,6 +17833,134 @@
    },
    "sources": [
     "arena",
+    "llmstats"
+   ],
+   "access": []
+  },
+  {
+   "id": "arena:phi-4",
+   "base": "arena:phi-4",
+   "name": "Phi-4",
+   "variant": null,
+   "lab": "Microsoft",
+   "lab_id": "microsoft",
+   "country": "US",
+   "kind": "llm",
+   "open_weights": true,
+   "released": "2026-12-28",
+   "context": null,
+   "input": null,
+   "reasoning": null,
+   "price": null,
+   "task_cost": null,
+   "metrics": {
+    "arena.text": 1256.3661645314432,
+    "arena.coding": 1305.4377751340019,
+    "arena.creative": 1209.9253431198326,
+    "arena.expert": 1268.2781327371001,
+    "arena.hard": 1277.7752138949986,
+    "arena.business": 1255.9061219524267,
+    "arena.legal": 1298.5624758887086,
+    "arena.health": 1272.9633514574516,
+    "arena.software": 1289.2912689457023,
+    "arena.writing": 1229.2470818026245,
+    "arena.if": 1245.299264567219,
+    "arena.longer": 1267.1489865170067,
+    "arena.math": 1264.6916638172333,
+    "arena.multiturn": 1241.775615271262,
+    "arena.multilingual": 1233.260691303236,
+    "llmstats.general": 4.3,
+    "llmstats.code": 3.12,
+    "llmstats.reasoning": 5.49,
+    "llmstats.legal": 12.81,
+    "llmstats.finance": 12.81,
+    "llmstats.structured_output": -2.89,
+    "llmstats.factuality": -1.95,
+    "llmstats.instruction_following": -2.89,
+    "llmstats.math": 12.9,
+    "llmstats.writing": 15.6,
+    "llmstats.creativity": 15.6,
+    "llmstats.healthcare": 12.81,
+    "llmstats.language": 12.81,
+    "llmstats.gpqa": 56.1,
+    "llmstats.ifeval": 63.0,
+    "llmstats.simpleqa": 3.0,
+    "epoch.eci": 129.67,
+    "vectara.hallucination": 3.7,
+    "vectara.answer_rate": 80.7
+   },
+   "where": {
+    "arena": "llm:Phi-4",
+    "llmstats": "phi-4",
+    "epoch": "Phi-4",
+    "vectara": "microsoft/Phi-4"
+   },
+   "sources": [
+    "arena",
+    "llmstats",
+    "epoch",
+    "vectara"
+   ],
+   "access": []
+  },
+  {
+   "id": "arena:phi-4@reasoning",
+   "base": "arena:phi-4",
+   "name": "Phi-4 (Reasoning)",
+   "variant": "reasoning",
+   "lab": "Microsoft",
+   "lab_id": "microsoft",
+   "country": "US",
+   "kind": "llm",
+   "open_weights": true,
+   "released": "2026-12-28",
+   "context": null,
+   "input": null,
+   "reasoning": null,
+   "price": null,
+   "task_cost": null,
+   "metrics": {
+    "llmstats.general": 10.72,
+    "llmstats.code": 6.34,
+    "llmstats.reasoning": 11.49,
+    "llmstats.legal": 12.05,
+    "llmstats.finance": 12.05,
+    "llmstats.structured_output": 8.76,
+    "llmstats.instruction_following": 8.76,
+    "llmstats.math": 13.63,
+    "llmstats.writing": 14.69,
+    "llmstats.creativity": 14.69,
+    "llmstats.healthcare": 12.05,
+    "llmstats.language": 12.05,
+    "llmstats.gpqa": 65.8,
+    "llmstats.aime": 62.9,
+    "llmstats.ifeval": 83.4,
+    "arena.text": 1256.3661645314432,
+    "arena.coding": 1305.4377751340019,
+    "arena.creative": 1209.9253431198326,
+    "arena.expert": 1268.2781327371001,
+    "arena.hard": 1277.7752138949986,
+    "arena.business": 1255.9061219524267,
+    "arena.legal": 1298.5624758887086,
+    "arena.health": 1272.9633514574516,
+    "arena.software": 1289.2912689457023,
+    "arena.writing": 1229.2470818026245,
+    "arena.if": 1245.299264567219,
+    "arena.longer": 1267.1489865170067,
+    "arena.math": 1264.6916638172333,
+    "arena.multiturn": 1241.775615271262,
+    "arena.multilingual": 1233.260691303236,
+    "llmstats.factuality": -1.95,
+    "llmstats.simpleqa": 3.0,
+    "epoch.eci": 129.67,
+    "vectara.hallucination": 3.7,
+    "vectara.answer_rate": 80.7
+   },
+   "where": {
+    "arena": "llm:Phi-4",
+    "llmstats": "phi-4-reasoning"
+   },
+   "sources": [
     "llmstats"
    ],
    "access": []
@@ -18748,17 +18876,17 @@
    "country": "CN",
    "kind": "t2i",
    "open_weights": true,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.t2i": 1124.1391980175385,
-    "arena.t2i_design": 1128.2120821930268,
-    "arena.t2i_photo": 1133.2356635948686,
-    "arena.t2i_text": 1122.7326971199955
+    "arena.t2i": 1124.0991036305556,
+    "arena.t2i_design": 1128.1607763155985,
+    "arena.t2i_photo": 1133.121993388642,
+    "arena.t2i_text": 1122.547005576527
    },
    "where": {
     "arena": "t2i:Qwen-Image (2512)"
@@ -18778,14 +18906,14 @@
    "country": "CN",
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1302.489913820578
+    "arena.image_edit": 1302.4947715828591
    },
    "where": {
     "arena": "image-edit:Qwen-Image-2.0-Pro (2026-06-22)"
@@ -18805,14 +18933,14 @@
    "country": "CN",
    "kind": "image-edit",
    "open_weights": true,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1363.3877024086187
+    "arena.image_edit": 1362.890746122248
    },
    "where": {
     "arena": "image-edit:Qwen-Image-2.1"
@@ -18832,20 +18960,47 @@
    "country": "CN",
    "kind": "t2i",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.t2i": 1253.4530904778815,
-    "arena.t2i_design": 1255.47570361831,
-    "arena.t2i_photo": 1258.162973107082,
-    "arena.t2i_text": 1281.067374065136
+    "arena.t2i": 1253.5191736254403,
+    "arena.t2i_design": 1255.1219990473687,
+    "arena.t2i_photo": 1258.180195856074,
+    "arena.t2i_text": 1281.4048036488439
    },
    "where": {
     "arena": "t2i:Qwen-Image-3.0-Pro"
+   },
+   "sources": [
+    "arena"
+   ],
+   "access": []
+  },
+  {
+   "id": "arena:qwen-image-3.5",
+   "base": "arena:qwen-image-3.5",
+   "name": "Qwen-Image-3.5",
+   "variant": null,
+   "lab": "Alibaba (Qwen)",
+   "lab_id": "alibaba",
+   "country": "CN",
+   "kind": "image-edit",
+   "open_weights": false,
+   "released": "2026-12-29",
+   "context": null,
+   "input": null,
+   "reasoning": null,
+   "price": null,
+   "task_cost": null,
+   "metrics": {
+    "arena.image_edit": 1480.9792852228845
+   },
+   "where": {
+    "arena": "image-edit:Qwen-Image-3.5"
    },
    "sources": [
     "arena"
@@ -18862,14 +19017,14 @@
    "country": "CN",
    "kind": "image-edit",
    "open_weights": true,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1240.9514186463362
+    "arena.image_edit": 1240.9222234481933
    },
    "where": {
     "arena": "image-edit:Qwen-Image-Edit"
@@ -19014,17 +19169,17 @@
    "country": "US",
    "kind": "t2i",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.t2i": 1021.7563091807058,
-    "arena.t2i_design": 1026.009262638464,
-    "arena.t2i_photo": 1056.069710388323,
-    "arena.t2i_text": 1004.7359524622852
+    "arena.t2i": 1021.8117818718888,
+    "arena.t2i_design": 1026.0553030217202,
+    "arena.t2i_photo": 1056.0481669114067,
+    "arena.t2i_text": 1004.7375103320477
    },
    "where": {
     "arena": "t2i:Recraft V3"
@@ -19044,17 +19199,17 @@
    "country": "US",
    "kind": "t2i",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.t2i": 1117.0191609033322,
-    "arena.t2i_design": 1131.2867622245326,
-    "arena.t2i_photo": 1121.756621174448,
-    "arena.t2i_text": 1140.2311559925595
+    "arena.t2i": 1117.4279203942235,
+    "arena.t2i_design": 1131.5047961575183,
+    "arena.t2i_photo": 1121.636147234206,
+    "arena.t2i_text": 1140.6181357382027
    },
    "where": {
     "arena": "t2i:Recraft V4"
@@ -19074,17 +19229,17 @@
    "country": "US",
    "kind": "t2i",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.t2i": 1098.567764656022,
-    "arena.t2i_design": 1102.0859812975318,
-    "arena.t2i_photo": 1113.701305483856,
-    "arena.t2i_text": 1112.6306726816047
+    "arena.t2i": 1098.430606725529,
+    "arena.t2i_design": 1101.9814018893412,
+    "arena.t2i_photo": 1113.238586620248,
+    "arena.t2i_text": 1112.703801261406
    },
    "where": {
     "arena": "t2i:Recraft V4.1 Flash"
@@ -19104,17 +19259,17 @@
    "country": "US",
    "kind": "t2i",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.t2i": 1098.971074714176,
-    "arena.t2i_design": 1110.984612396258,
-    "arena.t2i_photo": 1115.6659387914558,
-    "arena.t2i_text": 1109.3965743005588
+    "arena.t2i": 1099.1676734044297,
+    "arena.t2i_design": 1114.0079924559434,
+    "arena.t2i_photo": 1116.9814449786124,
+    "arena.t2i_text": 1112.2322479496868
    },
    "where": {
     "arena": "t2i:Recraft V4.1 Flash V2"
@@ -19134,17 +19289,17 @@
    "country": "US",
    "kind": "t2i",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.t2i": 1131.1720003132643,
-    "arena.t2i_design": 1137.5069732499783,
-    "arena.t2i_photo": 1145.6643652186945,
-    "arena.t2i_text": 1154.8417016782537
+    "arena.t2i": 1131.4236256257782,
+    "arena.t2i_design": 1137.8325180408447,
+    "arena.t2i_photo": 1145.924206501409,
+    "arena.t2i_text": 1154.8328672471646
    },
    "where": {
     "arena": "t2i:Recraft V4.1 Pro"
@@ -19164,17 +19319,17 @@
    "country": "US",
    "kind": "t2i",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.t2i": 1169.7791598226743,
-    "arena.t2i_design": 1165.4424291390396,
-    "arena.t2i_photo": 1181.20003973354,
-    "arena.t2i_text": 1160.1342409747813
+    "arena.t2i": 1169.6943717805195,
+    "arena.t2i_design": 1165.4864542465582,
+    "arena.t2i_photo": 1181.1158418496532,
+    "arena.t2i_text": 1160.1212207337587
    },
    "where": {
     "arena": "t2i:Recraft V4.1 Utility Pro"
@@ -19317,14 +19472,14 @@
    "country": null,
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1359.2004979010558
+    "arena.image_edit": 1359.0210010110616
    },
    "where": {
     "arena": "image-edit:Reve 2.0"
@@ -19344,14 +19499,14 @@
    "country": null,
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1372.8315796677846
+    "arena.image_edit": 1373.00606670866
    },
    "where": {
     "arena": "image-edit:Reve 2.1"
@@ -19371,14 +19526,14 @@
    "country": null,
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1197.9634099326654
+    "arena.image_edit": 1197.9598051233097
    },
    "where": {
     "arena": "image-edit:Reve Edit Fast"
@@ -19398,14 +19553,14 @@
    "country": null,
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1234.7213607948972
+    "arena.image_edit": 1234.7435534521221
    },
    "where": {
     "arena": "image-edit:Reve v1"
@@ -19425,14 +19580,14 @@
    "country": null,
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1261.4305449051685
+    "arena.image_edit": 1261.44351836957
    },
    "where": {
     "arena": "image-edit:Reve v1.1"
@@ -19452,14 +19607,14 @@
    "country": null,
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1206.6833194570627
+    "arena.image_edit": 1206.6641221484624
    },
    "where": {
     "arena": "image-edit:Reve v1.1 Fast"
@@ -19479,17 +19634,17 @@
    "country": null,
    "kind": "t2i",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.t2i": 1153.776724995227,
-    "arena.t2i_design": 1181.6513691913517,
-    "arena.t2i_photo": 1147.040461656349,
-    "arena.t2i_text": 1186.1693684310196
+    "arena.t2i": 1153.6906658141404,
+    "arena.t2i_design": 1181.5839391615862,
+    "arena.t2i_photo": 1146.930800544342,
+    "arena.t2i_text": 1186.2333451408228
    },
    "where": {
     "arena": "t2i:Reve v1.5"
@@ -19550,17 +19705,17 @@
    "country": "US",
    "kind": "t2i",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.t2i": 1024.3985664490358,
-    "arena.t2i_design": 1026.4508053011375,
-    "arena.t2i_photo": 1040.3588879368483,
-    "arena.t2i_text": 1018.1917649460979
+    "arena.t2i": 1024.3803215858024,
+    "arena.t2i_design": 1026.5265571189002,
+    "arena.t2i_photo": 1040.3427886824581,
+    "arena.t2i_text": 1018.1541281207009
    },
    "where": {
     "arena": "t2i:Runway Gen-4"
@@ -19861,14 +20016,14 @@
    "country": "CN",
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1139.0975018729146
+    "arena.image_edit": 1139.0417144859146
    },
    "where": {
     "arena": "image-edit:SeedEdit 3.0"
@@ -19888,17 +20043,17 @@
    "country": "CN",
    "kind": "t2i",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.t2i": 1081.259259600676,
-    "arena.t2i_design": 1069.9284515870197,
-    "arena.t2i_photo": 1102.8135423853946,
-    "arena.t2i_text": 1051.9535313421106
+    "arena.t2i": 1081.2343538158266,
+    "arena.t2i_design": 1069.9032094309441,
+    "arena.t2i_photo": 1102.8244058387659,
+    "arena.t2i_text": 1051.9059497547714
    },
    "where": {
     "arena": "t2i:Seedream 3.0"
@@ -19918,14 +20073,14 @@
    "country": "CN",
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1267.0602543052273
+    "arena.image_edit": 1266.8784955636354
    },
    "where": {
     "arena": "image-edit:Seedream 4.0 (2K)"
@@ -19945,18 +20100,18 @@
    "country": "CN",
    "kind": "t2i",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.t2i": 1112.6682427220894,
-    "arena.t2i_design": 1112.3708248659277,
-    "arena.t2i_photo": 1129.5107974849925,
-    "arena.t2i_text": 1109.827651838868,
-    "arena.image_edit": 1215.5712715090567
+    "arena.t2i": 1112.6487433170305,
+    "arena.t2i_design": 1112.4767232849729,
+    "arena.t2i_photo": 1129.5474293956363,
+    "arena.t2i_text": 1109.7900312165223,
+    "arena.image_edit": 1215.5882432045657
    },
    "where": {
     "arena": "t2i:Seedream 4.0 (2K)"
@@ -19976,14 +20131,14 @@
    "country": "CN",
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1302.3211715046505
+    "arena.image_edit": 1302.3019107019993
    },
    "where": {
     "arena": "image-edit:Seedream 4.5"
@@ -20003,14 +20158,14 @@
    "country": "CN",
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1293.9250911895929
+    "arena.image_edit": 1294.903195677164
    },
    "where": {
     "arena": "image-edit:Seedream 5.0 Lite"
@@ -20030,14 +20185,14 @@
    "country": "CN",
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1391.8513879884633
+    "arena.image_edit": 1391.9596546245305
    },
    "where": {
     "arena": "image-edit:Seedream 5.0 Pro"
@@ -20057,14 +20212,14 @@
    "country": "CN",
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1419.954084340552
+    "arena.image_edit": 1419.3481798649877
    },
    "where": {
     "arena": "image-edit:Seedream 5.5"
@@ -20342,17 +20497,17 @@
    "country": "UK",
    "kind": "t2i",
    "open_weights": true,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.t2i": 938.2503837689467,
-    "arena.t2i_design": 936.5551185236245,
-    "arena.t2i_photo": 928.3508900966003,
-    "arena.t2i_text": 920.8227637596231
+    "arena.t2i": 938.288343884756,
+    "arena.t2i_design": 936.5818061779748,
+    "arena.t2i_photo": 928.3449940246755,
+    "arena.t2i_text": 920.8376505292038
    },
    "where": {
     "arena": "t2i:Stable Diffusion 3.5 Large"
@@ -20610,14 +20765,14 @@
    "country": "CN",
    "kind": "image-edit",
    "open_weights": true,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 996.0524451432965
+    "arena.image_edit": 996.0405562356727
    },
    "where": {
     "arena": "image-edit:Step1X-Edit"
@@ -20976,14 +21131,14 @@
    "country": "US",
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1317.3760650366926
+    "arena.image_edit": 1317.3083600809641
    },
    "where": {
     "arena": "image-edit:UNI-1.1"
@@ -21003,14 +21158,14 @@
    "country": "US",
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1333.0469624482512
+    "arena.image_edit": 1333.0749737456458
    },
    "where": {
     "arena": "image-edit:UNI-1.1 Max"
@@ -21449,14 +21604,14 @@
    "country": "CN",
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1230.9714643649165
+    "arena.image_edit": 1230.8888350396621
    },
    "where": {
     "arena": "image-edit:Wan 2.6 Image"
@@ -21503,14 +21658,14 @@
    "country": "CN",
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1300.780751993088
+    "arena.image_edit": 1300.7593922251806
    },
    "where": {
     "arena": "image-edit:Wan 2.7 Image"
@@ -21530,14 +21685,14 @@
    "country": "CN",
    "kind": "image-edit",
    "open_weights": false,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.image_edit": 1302.0675723813742
+    "arena.image_edit": 1302.2697263482867
    },
    "where": {
     "arena": "image-edit:Wan 2.7 Image Pro"
@@ -21817,17 +21972,17 @@
    "country": "CN",
    "kind": "t2i",
    "open_weights": true,
-   "released": "2026-12-16",
+   "released": "2026-12-29",
    "context": null,
    "input": null,
    "reasoning": null,
    "price": null,
    "task_cost": null,
    "metrics": {
-    "arena.t2i": 1081.4516577006032,
-    "arena.t2i_design": 1061.5922062066443,
-    "arena.t2i_photo": 1115.188510828928,
-    "arena.t2i_text": 1059.4065097681093
+    "arena.t2i": 1081.680444862386,
+    "arena.t2i_design": 1061.516535279722,
+    "arena.t2i_photo": 1115.2133272410083,
+    "arena.t2i_text": 1059.3722344120476
    },
    "where": {
     "arena": "t2i:Z-Image-Turbo"
@@ -22893,15 +23048,15 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.3,
-    "output": 1.2,
-    "blended": 0.525,
+    "input": 0.15,
+    "output": 0.6,
+    "blended": 0.2625,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
    "metrics": {
     "x.context": 1048576,
-    "x.price": 0.525
+    "x.price": 0.2625
    },
    "where": {
     "openrouter": "deepseek/deepseek-flash-latest"
@@ -24116,9 +24271,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.05,
-    "output": 0.24,
-    "blended": 0.0975,
+    "input": 0.13,
+    "output": 0.59,
+    "blended": 0.245,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -24139,7 +24294,7 @@
     "vectara.hallucination": 4.2,
     "vectara.answer_rate": 99.9,
     "x.context": 1048576,
-    "x.price": 0.0975
+    "x.price": 0.245
    },
    "where": {
     "openrouter": "deepseek/deepseek-v4.1-flash",
@@ -24320,9 +24475,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.3,
-    "output": 1.2,
-    "blended": 0.525,
+    "input": 0.15,
+    "output": 0.6,
+    "blended": 0.2625,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -24340,7 +24495,7 @@
     "llmstats.finance_agent": 65.22,
     "epoch.eci": 160.33,
     "x.context": 1048576,
-    "x.price": 0.525
+    "x.price": 0.2625
    },
    "where": {
     "openrouter": "deepseek/deepseek-v4.1-flash-1214",
@@ -24413,9 +24568,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.3,
-    "output": 1.2,
-    "blended": 0.525,
+    "input": 0.15,
+    "output": 0.6,
+    "blended": 0.2625,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -24438,7 +24593,7 @@
     "llmstats.finance_agent": 65.22,
     "epoch.eci": 160.33,
     "x.context": 1048576,
-    "x.price": 0.525
+    "x.price": 0.2625
    },
    "where": {
     "openrouter": "deepseek/deepseek-v4.1-flash-1214",
@@ -29528,9 +29683,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.107,
-    "output": 0.18,
-    "blended": 0.1253,
+    "input": 0.079,
+    "output": 0.132,
+    "blended": 0.0922,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -29577,7 +29732,7 @@
     "vectara.hallucination": 7.4,
     "vectara.answer_rate": 100.0,
     "x.context": 262144,
-    "x.price": 0.1253
+    "x.price": 0.0922
    },
    "where": {
     "openrouter": "google/gemma-4-31b-it",
@@ -35968,9 +36123,9 @@
    ],
    "reasoning": false,
    "price": {
-    "input": 0.02,
-    "output": 0.04,
-    "blended": 0.025,
+    "input": 0.05,
+    "output": 0.08,
+    "blended": 0.0575,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -36005,7 +36160,7 @@
     "llmstats.ifeval": 80.4,
     "epoch.eci": 110.82,
     "x.context": 131072,
-    "x.price": 0.025
+    "x.price": 0.0575
    },
    "where": {
     "openrouter": "meta-llama/llama-3.1-8b-instruct",
@@ -37424,159 +37579,6 @@
    ]
   },
   {
-   "id": "microsoft/phi-4",
-   "base": "microsoft/phi-4",
-   "name": "Phi 4",
-   "variant": null,
-   "lab": "Microsoft",
-   "lab_id": "microsoft",
-   "country": "US",
-   "kind": "llm",
-   "open_weights": true,
-   "released": "2025-01-10",
-   "context": 16384,
-   "input": [
-    "text"
-   ],
-   "reasoning": false,
-   "price": {
-    "input": 0.07,
-    "output": 0.14,
-    "blended": 0.0875,
-    "unit": "usd_per_mtok"
-   },
-   "task_cost": null,
-   "metrics": {
-    "arena.text": 1256.3661645314432,
-    "arena.coding": 1305.4377751340019,
-    "arena.creative": 1209.9253431198326,
-    "arena.expert": 1268.2781327371001,
-    "arena.hard": 1277.7752138949986,
-    "arena.business": 1255.9061219524267,
-    "arena.legal": 1298.5624758887086,
-    "arena.health": 1272.9633514574516,
-    "arena.software": 1289.2912689457023,
-    "arena.writing": 1229.2470818026245,
-    "arena.if": 1245.299264567219,
-    "arena.longer": 1267.1489865170067,
-    "arena.math": 1264.6916638172333,
-    "arena.multiturn": 1241.775615271262,
-    "arena.multilingual": 1233.260691303236,
-    "llmstats.general": 4.3,
-    "llmstats.code": 3.12,
-    "llmstats.reasoning": 5.49,
-    "llmstats.legal": 12.81,
-    "llmstats.finance": 12.81,
-    "llmstats.structured_output": -2.89,
-    "llmstats.factuality": -1.95,
-    "llmstats.instruction_following": -2.89,
-    "llmstats.math": 12.9,
-    "llmstats.writing": 15.6,
-    "llmstats.creativity": 15.6,
-    "llmstats.healthcare": 12.81,
-    "llmstats.language": 12.81,
-    "llmstats.gpqa": 56.1,
-    "llmstats.ifeval": 63.0,
-    "llmstats.simpleqa": 3.0,
-    "epoch.eci": 129.67,
-    "vectara.hallucination": 3.7,
-    "vectara.answer_rate": 80.7,
-    "x.context": 16384,
-    "x.price": 0.0875
-   },
-   "where": {
-    "openrouter": "microsoft/phi-4",
-    "arena": "llm:Phi-4",
-    "llmstats": "phi-4",
-    "epoch": "Phi-4",
-    "vectara": "microsoft/Phi-4"
-   },
-   "sources": [
-    "openrouter",
-    "arena",
-    "llmstats",
-    "epoch",
-    "vectara"
-   ],
-   "access": [
-    "openrouter"
-   ]
-  },
-  {
-   "id": "microsoft/phi-4@reasoning",
-   "base": "microsoft/phi-4",
-   "name": "Phi 4 (Reasoning)",
-   "variant": "reasoning",
-   "lab": "Microsoft",
-   "lab_id": "microsoft",
-   "country": "US",
-   "kind": "llm",
-   "open_weights": true,
-   "released": "2025-01-10",
-   "context": 16384,
-   "input": [
-    "text"
-   ],
-   "reasoning": false,
-   "price": {
-    "input": 0.07,
-    "output": 0.14,
-    "blended": 0.0875,
-    "unit": "usd_per_mtok"
-   },
-   "task_cost": null,
-   "metrics": {
-    "llmstats.general": 10.72,
-    "llmstats.code": 6.34,
-    "llmstats.reasoning": 11.49,
-    "llmstats.legal": 12.05,
-    "llmstats.finance": 12.05,
-    "llmstats.structured_output": 8.76,
-    "llmstats.instruction_following": 8.76,
-    "llmstats.math": 13.63,
-    "llmstats.writing": 14.69,
-    "llmstats.creativity": 14.69,
-    "llmstats.healthcare": 12.05,
-    "llmstats.language": 12.05,
-    "llmstats.gpqa": 65.8,
-    "llmstats.aime": 62.9,
-    "llmstats.ifeval": 83.4,
-    "arena.text": 1256.3661645314432,
-    "arena.coding": 1305.4377751340019,
-    "arena.creative": 1209.9253431198326,
-    "arena.expert": 1268.2781327371001,
-    "arena.hard": 1277.7752138949986,
-    "arena.business": 1255.9061219524267,
-    "arena.legal": 1298.5624758887086,
-    "arena.health": 1272.9633514574516,
-    "arena.software": 1289.2912689457023,
-    "arena.writing": 1229.2470818026245,
-    "arena.if": 1245.299264567219,
-    "arena.longer": 1267.1489865170067,
-    "arena.math": 1264.6916638172333,
-    "arena.multiturn": 1241.775615271262,
-    "arena.multilingual": 1233.260691303236,
-    "llmstats.factuality": -1.95,
-    "llmstats.simpleqa": 3.0,
-    "epoch.eci": 129.67,
-    "vectara.hallucination": 3.7,
-    "vectara.answer_rate": 80.7,
-    "x.context": 16384,
-    "x.price": 0.0875
-   },
-   "where": {
-    "openrouter": "microsoft/phi-4",
-    "arena": "llm:Phi-4",
-    "llmstats": "phi-4-reasoning"
-   },
-   "sources": [
-    "llmstats"
-   ],
-   "access": [
-    "openrouter"
-   ]
-  },
-  {
    "id": "minimax/minimax-m2.5",
    "base": "minimax/minimax-m2.5",
    "name": "MiniMax M2.5",
@@ -37940,45 +37942,6 @@
    "access": [
     "openrouter"
    ]
-  },
-  {
-   "id": "mistralai/codestral-2508",
-   "base": "mistralai/codestral-2508",
-   "name": "Codestral 2508",
-   "variant": null,
-   "lab": "Mistral",
-   "lab_id": "mistral",
-   "country": "FR",
-   "kind": "llm",
-   "open_weights": false,
-   "released": "2025-08-01",
-   "context": 256000,
-   "input": [
-    "text",
-    "file"
-   ],
-   "reasoning": false,
-   "price": {
-    "input": 0.3,
-    "output": 0.9,
-    "blended": 0.45,
-    "unit": "usd_per_mtok"
-   },
-   "task_cost": null,
-   "metrics": {
-    "x.context": 256000,
-    "x.price": 0.45
-   },
-   "where": {
-    "openrouter": "mistralai/codestral-2508"
-   },
-   "sources": [
-    "openrouter"
-   ],
-   "access": [
-    "openrouter"
-   ],
-   "catalog_only": true
   },
   {
    "id": "mistralai/ministral-14b-2512",
@@ -49149,9 +49112,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.26,
-    "output": 2.6,
-    "blended": 0.845,
+    "input": 0.195,
+    "output": 1.56,
+    "blended": 0.5363,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -49208,7 +49171,7 @@
     "vectara.hallucination": 12.1,
     "vectara.answer_rate": 99.8,
     "x.context": 262144,
-    "x.price": 0.845
+    "x.price": 0.5363
    },
    "where": {
     "openrouter": "qwen/qwen3.5-27b",
@@ -49695,9 +49658,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.45,
+    "input": 0.32,
     "output": 3.2,
-    "blended": 1.1375,
+    "blended": 1.04,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -49728,7 +49691,7 @@
     "vectara.hallucination": 9.9,
     "vectara.answer_rate": 99.8,
     "x.context": 262144,
-    "x.price": 1.1375
+    "x.price": 1.04
    },
    "where": {
     "openrouter": "qwen/qwen3.6-27b",
@@ -50725,9 +50688,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.06,
-    "output": 0.36,
-    "blended": 0.135,
+    "input": 0.02,
+    "output": 0.15,
+    "blended": 0.0525,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -50746,7 +50709,7 @@
     "llmstats.deepswe": 61.8,
     "epoch.eci": 150.69,
     "x.context": 1048576,
-    "x.price": 0.135
+    "x.price": 0.0525
    },
    "where": {
     "openrouter": "qwen/qwen4-35b-a3b",
@@ -50984,9 +50947,9 @@
    ],
    "reasoning": true,
    "price": {
-    "input": 0.125,
-    "output": 0.4,
-    "blended": 0.1937,
+    "input": 0.26,
+    "output": 1.0,
+    "blended": 0.445,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
@@ -51010,7 +50973,7 @@
     "arena.webdev": 1438.4651697232216,
     "arena.agent": -0.1334658844700815,
     "x.context": 1048576,
-    "x.price": 0.1937
+    "x.price": 0.445
    },
    "where": {
     "openrouter": "reflection/beam-1.0-501b-a23b",
@@ -55642,6 +55605,46 @@
    ]
   },
   {
+   "id": "z-ai/glm-5.4:tee",
+   "base": "z-ai/glm-5.4:tee",
+   "name": "GLM 5.4 (TEE)",
+   "variant": null,
+   "lab": "Zhipu (Z.ai)",
+   "lab_id": "zhipu",
+   "country": "CN",
+   "kind": "llm",
+   "open_weights": true,
+   "released": "2026-12-02",
+   "context": 262144,
+   "input": [
+    "text",
+    "image",
+    "video"
+   ],
+   "reasoning": true,
+   "price": {
+    "input": 1.4,
+    "output": 4.4,
+    "blended": 2.15,
+    "unit": "usd_per_mtok"
+   },
+   "task_cost": null,
+   "metrics": {
+    "x.context": 262144,
+    "x.price": 2.15
+   },
+   "where": {
+    "openrouter": "z-ai/glm-5.4:tee"
+   },
+   "sources": [
+    "openrouter"
+   ],
+   "access": [
+    "openrouter"
+   ],
+   "catalog_only": true
+  },
+  {
    "id": "z-ai/glm-5.4@max",
    "base": "z-ai/glm-5.4",
    "name": "GLM 5.4 (Max)",
@@ -55867,21 +55870,23 @@
    "kind": "llm",
    "open_weights": false,
    "released": "2026-08-19",
-   "context": 1048576,
+   "context": 262144,
    "input": [
-    "text"
+    "text",
+    "image",
+    "video"
    ],
    "reasoning": true,
    "price": {
-    "input": 1.8,
-    "output": 5.75,
-    "blended": 2.7875,
+    "input": 1.4,
+    "output": 4.4,
+    "blended": 2.15,
     "unit": "usd_per_mtok"
    },
    "task_cost": null,
    "metrics": {
-    "x.context": 1048576,
-    "x.price": 2.7875
+    "x.context": 262144,
+    "x.price": 2.15
    },
    "where": {
     "openrouter": "z-ai/glm-latest:tee"
