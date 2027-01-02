@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "note": "Add an entry to data/aliases.json to merge these.",
  "records": [
   {
@@ -1537,6 +1537,12 @@
    "source_id": "gpt-ada",
    "name": "GPT-Ada",
    "lab": "OpenAI"
+  },
+  {
+   "source": "llmstats",
+   "source_id": "grok-5-beta",
+   "name": "Grok 5 Beta",
+   "lab": "xAI"
   },
   {
    "source": "llmstats",

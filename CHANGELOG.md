@@ -1,5 +1,15 @@
 # Weekly changes
 
+## 2027-01-02
+
+Sources: 6 ok.
+
+Pick changes:
+
+- Backends, SaaS and system design, budget: Mistral 5 Nano (Max) -> Gemma 4 31B
+
+Newly scored (1): Grok 5 Beta (xAI)
+
 ## 2027-01-01
 
 Sources: 6 ok.

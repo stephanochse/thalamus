@@ -33,7 +33,7 @@ Thalamus reads open AI leaderboards each week, ranks every model from every lab 
 <!-- thalamus:example:start -->
 ```console
 $ thalamus top general --labs
-Everyday questions and chat (week of 2027-01-01)
+Everyday questions and chat (week of 2027-01-02)
 OpenAI           GPT-6.3 Astra (Max)          #1    100% of the top
 Google           Gemini 4 Carbon (High)       #2     93% of the top
 Anthropic        Claude Fable 5.2 (Max)       #4     89% of the top
@@ -41,7 +41,7 @@ Meta             Muse Wonder (Max)            #11    84% of the top
 Moonshot AI      Kimi K3.1 Pro (Max)          #22    80% of the top
 Xiaomi           MiMo-V2.6-Pro                #34    78% of the top
 Alibaba (Qwen)   Qwen3.8 Max (0902)           #41    77% of the top
-Zhipu (Z.ai)     GLM 5.3 (Max)                #45    77% of the top
+Zhipu (Z.ai)     GLM 5.3 (Max)                #43    77% of the top
 SpaceXSI         Grok 4.5                     #66    73% of the top
 Mistral          Mistral 5 Flash (Max)        #81    70% of the top
 ```
@@ -94,7 +94,7 @@ In your brain, the thalamus sits in the middle and relays almost every signal to
 | Translation and other languages | GPT-6.3 Astra (Max) | Gemini 4 Neon (xHigh) | Gemma 4 31B | Gemini 4 Carbon (High) | 78% |
 | Following instructions and structured output | Qwen3.8 Max (xHigh) | Gemini 4 Neon (xHigh) | Gemma 4 31B | Gemini 4 Carbon (High) |  |
 | Writing code | GPT-6.3 Astra (Max) | GPT-6.3 Astra (Max) | MiniMax M4 | Gemini 4 Carbon (High) | 55% |
-| Backends, SaaS and system design | GPT-6.3 Astra (Max) | Gemini 4 Neon (xHigh) | Mistral 5 Nano (Max) | Claude Opus 4.7 (Max) | 79% |
+| Backends, SaaS and system design | GPT-6.3 Astra (Max) | Gemini 4 Neon (xHigh) | Gemma 4 31B | Claude Opus 4.7 (Max) | 78% |
 | Autonomous coding agents | Claude Fable 5.2 (Max) | Claude Opus 5.6 (High) | Claude Sonnet 5.6 (Max) | GPT-6.3 Astra (Max) | 60% |
 | Code review and debugging | GPT-6.3 Astra (Max) | Gemini 4 Carbon (High) | MiMo-V2.6-Pro | Gemini 4 Carbon (High) | 73% |
 | Websites, UI and screenshot-to-code | GPT-6.3 Astra (Max) | Claude Opus 5.6 (Max) | Claude Opus 5.6 (Max) | Claude Opus 5.6 (Max) | 45% |
@@ -109,9 +109,9 @@ In your brain, the thalamus sits in the middle and relays almost every signal to
 | Video from text | Muse Video |  |  | Sora 2 Pro |  |
 | Animate an image into video | kling-4.0-20261103 |  |  | Gemini Omni 1.1 Flash |  |
 | Video editing | Muse Video 2 |  |  | Dreamina Seedance 2.6 |  |
-| Bulk work at the lowest price | GLM 5.3 Flash | Gemini 4 Neon (xHigh) | DeepSeek V4.1 Flash 1017 | Mistral 5 Nano (Max) |  |
+| Bulk work at the lowest price | GLM 5.3 Flash | Gemini 4 Neon (xHigh) | DeepSeek V4.1 Flash 1017 | Gemma 4 31B |  |
 
-_Updated 2027-01-01 by the weekly sync. Full tables: [ROUTES.md](ROUTES.md)._
+_Updated 2027-01-02 by the weekly sync. Full tables: [ROUTES.md](ROUTES.md)._
 <!-- thalamus:picks:end -->
 
 </details>
@@ -139,9 +139,9 @@ How each lab did across all 35 jobs this week. "Strongest at" is the job where i
 | Alibaba (Qwen) | 1 | 5 | Following instructions and structured output (Qwen3.8 Max (xHigh)), 100% of the top |
 | Zhipu (Z.ai) | 1 | 1 | Bulk work at the lowest price (GLM 5.3 Flash), 100% of the top |
 | Kuaishou (Kling) | 1 | 1 | Animate an image into video (kling-4.0-20261103), 100% of the top |
-| Mistral | 0 | 1 | Bulk work at the lowest price (Mistral 5 Nano (Max)), 99% of the top |
 | ByteDance | 0 | 1 | Video editing (Dreamina Seedance 2.6), 96% of the top |
 | hidream | 0 | 1 | Animate an image into video (HiDream-O1-Video-1.0), 88% of the top |
+| Mistral | 0 | 0 | Bulk work at the lowest price (Mistral 5 Nano (Max)), 93% of the top |
 | DeepSeek | 0 | 0 | Bulk work at the lowest price (DeepSeek V4 Flash 0423), 93% of the top |
 | Thinking Machines | 0 | 0 | Bulk work at the lowest price (Inkling 2 Mini), 93% of the top |
 | Moonshot AI | 0 | 0 | Research and facts (Kimi K3.1 Pro (Max)), 91% of the top |

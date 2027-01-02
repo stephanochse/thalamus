@@ -819,6 +819,7 @@
 "llmstats:grok-4.1-thinking",
 "llmstats:grok-4.20-non-reasoning",
 "llmstats:grok-4.20-reasoning",
+"llmstats:grok-5",
 "llmstats:hermes-3-405b",
 "llmstats:hermes-3-70b",
 "llmstats:ibm-granite-4.0-tiny",

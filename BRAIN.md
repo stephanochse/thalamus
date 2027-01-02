@@ -1,4 +1,4 @@
-# The brain, week of 2027-01-01
+# The brain, week of 2027-01-02
 
 Thalamus checks its own inputs every week before it trusts them, keeps a memory of past weeks and writes down here what it learned. The weekly sync rewrites this page. How each check works is at the bottom.
 
@@ -42,9 +42,9 @@ Agreement is the rank correlation between one source's view of every job and all
 | Alibaba (Qwen) | 1 | 5 | Following instructions and structured output (Qwen3.8 Max (xHigh)), 100% of the top score |
 | Zhipu (Z.ai) | 1 | 1 | Bulk work at the lowest price (GLM 5.3 Flash), 100% of the top score |
 | Kuaishou (Kling) | 1 | 1 | Animate an image into video (kling-4.0-20261103), 100% of the top score |
-| Mistral | 0 | 1 | Bulk work at the lowest price (Mistral 5 Nano (Max)), 99% of the top score |
 | ByteDance | 0 | 1 | Video editing (Dreamina Seedance 2.6), 96% of the top score |
 | hidream | 0 | 1 | Animate an image into video (HiDream-O1-Video-1.0), 88% of the top score |
+| Mistral | 0 | 0 | Bulk work at the lowest price (Mistral 5 Nano (Max)), 93% of the top score |
 | DeepSeek | 0 | 0 | Bulk work at the lowest price (DeepSeek V4 Flash 0423), 93% of the top score |
 | Thinking Machines | 0 | 0 | Bulk work at the lowest price (Inkling 2 Mini), 93% of the top score |
 | Moonshot AI | 0 | 0 | Research and facts (Kimi K3.1 Pro (Max)), 91% of the top score |
